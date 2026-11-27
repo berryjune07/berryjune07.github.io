@@ -30,11 +30,11 @@
 <meta property="og:url" content="http://localhost:4000/computer-science/segment-tree-beats.html">
 <meta property="og:site_name" content="Jiho’s Blog">
 <meta property="og:type" content="article">
-<meta property="article:published_time" content="2026-06-23T00:00:00+09:00">
+<meta property="article:published_time" content="2026-11-25T00:00:00+09:00">
 <meta name="twitter:card" content="summary">
 <meta property="twitter:title" content="Segment Tree Beats">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Jiho Jun"},"dateModified":"2026-06-23T00:00:00+09:00","datePublished":"2026-06-23T00:00:00+09:00","description":"noting down my thoughts and experiences","headline":"Segment Tree Beats","mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/computer-science/segment-tree-beats.html"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/berry.jpg"},"name":"Jiho Jun"},"url":"http://localhost:4000/computer-science/segment-tree-beats.html"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Jiho Jun"},"dateModified":"2026-11-25T00:00:00+09:00","datePublished":"2026-11-25T00:00:00+09:00","description":"noting down my thoughts and experiences","headline":"Segment Tree Beats","mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/computer-science/segment-tree-beats.html"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/berry.jpg"},"name":"Jiho Jun"},"url":"http://localhost:4000/computer-science/segment-tree-beats.html"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -129,7 +129,7 @@
   w._search = {
     DATA_URL: '/assets/sitedata.json?no-cache',
     STORAGE_KEY: 'mini-search/',
-    INDEX_KEY: 'index--2026-08-29T03:45:48+09:00',
+    INDEX_KEY: 'index--2026-11-27T20:17:53+09:00',
   };
 }(window);</script>
 
@@ -249,7 +249,7 @@
     <div class="post-date">
       
       <span class="ellipsis mr1">
-        <time datetime="2026-06-23T00:00:00+09:00">23 Jun 2026</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
+        <time datetime="2026-11-25T00:00:00+09:00">25 Nov 2026</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
       </span>
       
         
@@ -278,9 +278,9 @@
 
 
 <!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="0 words">
+<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="2365 words">
   <i class="fa-regular fa-hourglass-half"></i>
-   1 min
+   39 min
 </span>
 
       </span>
@@ -300,6 +300,471 @@
 
   
     <!--more-->
+<ul id="markdown-toc">
+  <li><a href="#introduction" id="markdown-toc-introduction">Introduction</a></li>
+  <li>
+<a href="#explanation" id="markdown-toc-explanation">Explanation</a>    <ul>
+      <li><a href="#summaries-and-lazy-tags" id="markdown-toc-summaries-and-lazy-tags">Summaries and Lazy Tags</a></li>
+      <li><a href="#partial-conversion" id="markdown-toc-partial-conversion">Partial Conversion</a></li>
+      <li><a href="#lazy-propagation" id="markdown-toc-lazy-propagation">Lazy Propagation</a></li>
+      <li><a href="#an-absorbing-extension" id="markdown-toc-an-absorbing-extension">An Absorbing Extension</a></li>
+      <li><a href="#algebraic-representation-and-efficiency" id="markdown-toc-algebraic-representation-and-efficiency">Algebraic Representation and Efficiency</a></li>
+    </ul>
+  </li>
+  <li><a href="#proof-of-correctness" id="markdown-toc-proof-of-correctness">Proof of Correctness</a></li>
+  <li><a href="#complexity" id="markdown-toc-complexity">Complexity</a></li>
+  <li><a href="#code" id="markdown-toc-code">Code</a></li>
+  <li><a href="#applications" id="markdown-toc-applications">Applications</a></li>
+</ul>
+
+<h2 id="introduction">Introduction</h2>
+
+<p><strong>Segment Tree Beats</strong> is a technique used to solve problems that involve range queries and updates on arrays,
+particularly when the operations are more complex than simple sum or minimum/maximum queries.
+It is an extension of the segment tree with lazy propagation, designed to handle more advanced operations efficiently.
+Read posts on <a href="/computer-science/segment-tree.html">segment tree</a> and <a href="/computer-science/lazy-propagation.html">lazy propagation</a>
+for a prerequisite understanding of the concepts.</p>
+
+<h2 id="explanation">Explanation</h2>
+
+<h3 id="summaries-and-lazy-tags">Summaries and Lazy Tags</h3>
+
+<p>Suppose that $X$, a space of elements of a certain type, is given.
+Then $(X^\ast, \Vert, \varepsilon)$ is a monoid, where $X^\ast$ is the set of
+all finite sequences of elements of $X$, $\Vert$ is the concatenation operation,
+and $\varepsilon$ is the empty sequence.
+Also, $\mathcal{T}$ is a set of all given updates on $X$:
+for $T \in \mathcal{T}$, $T: X \to X$ is a function that updates an element of $X$ into another element of $X$.
+Then naturally $T^\ast: X^\ast \to X^\ast$ is defined as:</p>
+
+<p>\[
+[T^\ast A ]_i = T(A_i) \qquad (A \in X^\ast, 1 \le i \le \abs{A})
+\]</p>
+
+<p>To handle these updates efficiently, we should define a monoid $(\mathcal{S}, \oplus, e_\mathcal{S})$,
+where $\mathcal{S}$ is a space of summaries of $X^\ast$ which will be stored in the segment tree nodes,
+$\oplus$ is a binary operation that combines two summaries, and $e_\mathcal{S}$ is the identity element of the operation $\oplus$.
+We only require $\Phi(X^\ast)\subseteq\mathcal{S}$; some algebraic states of $\mathcal{S}$ may not represent an actual sequence.
+Thus, we need to define a monoid homomorphism $\Phi: (X^\ast, \Vert, \varepsilon) \to (\mathcal{S}, \oplus, e_\mathcal{S})$ that satisfies the following properties:</p>
+<ul>
+  <li>$\Phi(\varepsilon) = e_\mathcal{S}$</li>
+  <li>$\Phi(A \Vert B) = \Phi(A) \oplus \Phi(B)$</li>
+</ul>
+
+<p>In other words, $\Phi$ is a sequence summarizing function.
+Now, we should transform the update functions $T \in \mathcal{T}$ into a lazy tag to use the lazy propagation technique.
+We then again need to define a monoid $(\mathcal{L}, \odot, e_\mathcal{L})$, where $\mathcal{L}$ is a space of lazy tags,
+$\odot$ is a binary operation that combines two lazy tags, and $e_\mathcal{L}$ is the identity element of the operation $\odot$.
+Each lazy tag $l \in \mathcal{L}$ acts on a summary $s \in \mathcal{S}$ to produce another summary,
+so it can be mapped to a function $\lambda_l: \mathcal{S} \to \mathcal{S}$, which is an endomorphism of the monoid $(\mathcal{S}, \oplus, e_\mathcal{S})$.</p>
+<ul>
+  <li>$\lambda_{e_\mathcal{L}} = \text{id}_{\mathcal{S}}$</li>
+  <li>$\lambda_{l_2 \odot l_1} = \lambda_{l_2} \circ \lambda_{l_1}$</li>
+  <li>$\lambda_l(e_\mathcal{S}) = e_\mathcal{S}$</li>
+  <li>$\lambda_l(s_1 \oplus s_2) = \lambda_l(s_1) \oplus \lambda_l(s_2)$</li>
+</ul>
+
+<p>Here $l_2\odot l_1$ means that $l_1$ is applied first, and $l_2$ afterward.
+Therefore, if we define $\Lambda \coloneqq \Set{\lambda_l | l \in \mathcal{L}}$, then the monoid
+$(\Lambda, \circ, \text{id}_{\mathcal{S}})$ is a submonoid of the endomorphism monoid $\text{End}(\mathcal{S})$.
+Also, the function defined by $\rho: \mathcal{L} \to \Lambda: l \mapsto \lambda_l$ becomes a monoid homomorphism.
+Thus, we can summarize the above discussion as follows:</p>
+
+<p>\[
+(X^\ast, \Vert, \varepsilon) \xrightarrow{\Phi} (\mathcal{S}, \oplus, e_\mathcal{S}), \qquad
+(\mathcal{L}, \odot, e_\mathcal{L}) \xrightarrow{\rho} (\Lambda, \circ, \text{id}_{\mathcal{S}}) \quad (\Lambda \subseteq \text{End}(\mathcal{S}))
+\]</p>
+
+<p>Now we should map the update functions $T \in \mathcal{T}$ to lazy tags $l \in \mathcal{L}$.
+However, here we face a major problem: unlike the case of simple updates, the update functions $T$ may not be converted to lazy tags $l$ in a straightforward manner.
+More specifically, those conversions may exist mathematically, but could be very inefficient to compute in practice:
+some update functions $T$ may require a lot of information about the elements of $X$ to compute the corresponding lazy tag $l$,
+so the size of the summary space, lazy tag space, and the time complexity of the operations may become too large to handle.
+To overcome this problem, we use a technique called <strong>segment tree beats</strong>.</p>
+
+<h3 id="partial-conversion">Partial Conversion</h3>
+
+<p>First, we define:</p>
+
+<p>\[
+X_s \coloneqq \Set{x \in X | \exists A \in \Phi^{-1}(s), x \in A} \qquad (s \in \mathcal{S})
+\]</p>
+
+<p>Then we define a lazy tag conversion function $C: \mathcal{T} \times \mathcal{S} \rightharpoonup \mathcal{L}$, which is a partial function.
+Let’s denote the domain of $C$ by $D \coloneqq \text{dom}(C) \subseteq \mathcal{T} \times \mathcal{S}$.
+Then we require that for any $(T, s) \in D$, for all $x\in X_s$:</p>
+
+<p>\[
+\lambda_{C(T, s)}(\Phi([x])) = \Phi([T(x)])
+\]</p>
+
+<p>In other words, the converted lazy tag $C(T, s)$ should act on every possible element $x$ in the summary $s$ in the same way as the original update function $T$.
+Then we can define a following new update function:</p>
+
+<p>\[
+\widehat{\mathcal{T}}: D \to \mathcal{S}: (T, s) \mapsto \lambda_{C(T, s)}(s)
+\]</p>
+
+<p>We require conversion to succeed on every singleton summary $\Phi([x])$.
+At a fully covered node with summary $s$, there are two cases:</p>
+
+<ol>
+  <li>$(T,s)\in D$: apply the lazy tag $C(T,s)$ and stop.</li>
+  <li>$(T,s)\notin D$: push the pending tag, recursively update both children, and merge their summaries.</li>
+</ol>
+
+<p>We call these nodes <strong>easy</strong> and <strong>hard</strong>, respectively.
+At a partially covered node, we push and recurse as in ordinary lazy propagation.
+At a disjoint node, we return immediately.
+Since every leaf is easy, the recursion always terminates.</p>
+
+<p>Finally, we should find a potential function $\Psi: \text{Tree} \to \mathbb{R}_{\ge 0}$
+which pays for the extra recursion at hard nodes.
+The potential is problem-specific; it may depend on a node’s distinct values, numerical width, or its relation to its parent.
+It is used only for the complexity proof and need not be stored in the tree.
+Summarizing the above discussion, the data structure is expressed as follows:</p>
+
+<p>\[
+\Big( X, (\mathcal{S}, \oplus, e_\mathcal{S}), \Phi, \mathcal{T}, (\mathcal{L}, \odot, e_\mathcal{L}),
+\Lambda, \rho, C, \widehat{\mathcal{T}}, \Psi \Big)
+\]</p>
+
+<h3 id="lazy-propagation">Lazy Propagation</h3>
+
+<p>Let $s_v$ be the stored summary and $p_v$ the pending lazy tag of a node $v$.
+The tag $p_v$ has already been applied to $s_v$, but has not been propagated to its children.
+For every internal node, we maintain:</p>
+
+<p>\[
+s_v=\lambda_{p_v}(s_{2v}\oplus s_{2v+1})
+\]</p>
+
+<p>Applying a converted tag $l$ to the whole node gives:</p>
+
+<p>\[
+s_v\gets\lambda_l(s_v),\qquad p_v\gets l\odot p_v
+\]</p>
+
+<p>Before accessing the children, we push:</p>
+
+<p>\[
+\begin{align*}
+s_{2v}&amp;\gets\lambda_{p_v}(s_{2v}), &amp; p_{2v}&amp;\gets p_v\odot p_{2v}, \nl
+s_{2v+1}&amp;\gets\lambda_{p_v}(s_{2v+1}), &amp; p_{2v+1}&amp;\gets p_v\odot p_{2v+1}, \nl
+&amp;&amp;p_v&amp;\gets e_\mathcal{L}
+\end{align*}
+\]</p>
+
+<p>The same tag is sent to both children. We do not run $C$ again while pushing:
+conversion concerns a new update $T$, whereas a pending tag already has an exact summary action.
+After recursively updating the children, we set $s_v=s_{2v}\oplus s_{2v+1}$.</p>
+
+<h3 id="an-absorbing-extension">An Absorbing Extension</h3>
+
+<p>The condition $\lambda_l\in\operatorname{End}(\mathcal{S})$ is a global condition.
+A formula which is correct only when the node passes an easy-case test does not by itself define an endomorphism.
+For example, changing only the maximum class requires information about which input values the tag is allowed to act on.</p>
+
+<p>Suppose that $\mathcal{S}_0=\Phi(X^\ast)$ is the ordinary summary monoid.
+We can extend it by an absorbing element $\bot$:</p>
+
+<p>\[
+\mathcal{S}=\mathcal{S}_0\sqcup\{\bot\},\qquad
+\bot\oplus s=s\oplus\bot=\bot
+\]</p>
+
+<p>Let a tag $l$ describe a point transformation $f_l:Y_l\to X$ on an allowed set $Y_l\subseteq X$.
+Assume that the summary determines whether every point is in $Y_l$, and determines the exact transformed summary when this is true.
+Define:</p>
+
+<p>\[
+\lambda_l(s)=
+\begin{cases}
+e_\mathcal{S} &amp;; s=e_\mathcal{S} \nl
+\Phi(f_l^\ast A) &amp;; s=\Phi(A),\ A\in Y_l^\ast \nl
+\bot &amp;; \text{otherwise}
+\end{cases}
+\]</p>
+
+<p>In particular, $\lambda_l(\bot)=\bot$.
+The middle expression must be independent of the choice of $A$ representing $s$.
+Then $\lambda_l$ is a total endomorphism of $\mathcal{S}$.</p>
+
+<p><em>Proof.</em>
+If either input summary is rejected, their concatenation contains a disallowed point and is also rejected.
+Both sides of the endomorphism law are $\bot$.
+Otherwise, pointwise transformation commutes with concatenation:</p>
+
+<p>\[
+\begin{align*}
+\lambda_l(\Phi(A)\oplus\Phi(B))
+&amp;=\Phi(f_l^\ast(A\Vert B)) \nl
+&amp;=\Phi(f_l^\ast A\Vert f_l^\ast B) \nl
+&amp;=\lambda_l(\Phi(A))\oplus\lambda_l(\Phi(B)).
+\end{align*}
+\]</p>
+
+<p>The empty summary and $\bot$ satisfy the same law by definition.</p>
+
+<hr>
+
+<p>Tag composition must retain the allowed inputs as well as their outputs:</p>
+
+<p>\[
+Y_{l_2\odot l_1}
+=\Set{x\in Y_{l_1}\mid f_{l_1}(x)\in Y_{l_2}},\qquad
+f_{l_2\odot l_1}=f_{l_2}\circ f_{l_1}
+\]</p>
+
+<p>If these partial transformations have constant-size records closed under composition,
+we obtain a lazy tag monoid satisfying the required action law.
+Converted tags are valid on every point of the actual node, and therefore on every point of either child.
+Thus $\bot$ is never stored during execution.</p>
+
+<h3 id="algebraic-representation-and-efficiency">Algebraic Representation and Efficiency</h3>
+
+<p>The algebraic conditions alone do not imply an efficient algorithm.
+For arbitrary pointwise updates, we could choose $\mathcal{S}=X^\ast$, $\Phi=\operatorname{id}$,
+and let a lazy tag be the entire chronological list of updates.
+Every pointwise update preserves concatenation, so this is an endomorphic representation.
+However, summaries and tags may grow arbitrarily large.</p>
+
+<p>Conversely, some queries cannot be recovered from constant-size mergeable summaries.
+Consider exact distinct-count queries over values in $[1:2n]$.
+For every $n$-element subset $U$, let $A_U$ list its elements.
+If $U\neq V$ and $\Phi(A_U)=\Phi(A_V)$, choose $z\in U\setminus V$.
+Then:</p>
+
+<p>\[
+\Phi(A_U\Vert[z])=\Phi(A_U)\oplus\Phi([z])
+=\Phi(A_V)\oplus\Phi([z])=\Phi(A_V\Vert[z])
+\]</p>
+
+<p>But the two sequences have $n$ and $n+1$ distinct values.
+Thus at least $\binom{2n}{n}$ summaries are necessary, requiring:</p>
+
+<p>\[
+\log_2\binom{2n}{n}\ge n
+\]</p>
+
+<p>bits in the worst case. In particular, $O(1)$ words of $O(\log n)$ bits do not suffice.
+This concerns queries answered from the summary alone; it does not exclude queries which inspect descendants.</p>
+
+<h2 id="proof-of-correctness">Proof of Correctness</h2>
+
+<p>First, we show that the singleton conversion condition gives the correct update on an entire easy node.</p>
+
+<p><em>Proof.</em>
+Let $A=[a_1,\ldots,a_k]$ and suppose that $(T,\Phi(A))\in D$.
+Write $l=C(T,\Phi(A))$.
+Since every $a_i\in X_{\Phi(A)}$, we have:</p>
+
+<p>\[
+\begin{align*}
+\widehat{\mathcal{T}}(T,\Phi(A))
+&amp;=\lambda_l\left(\bigoplus_{i=1}^k\Phi([a_i])\right) \nl
+&amp;=\bigoplus_{i=1}^k\lambda_l(\Phi([a_i])) \nl
+&amp;=\bigoplus_{i=1}^k\Phi([T(a_i)]) \nl
+&amp;=\Phi(T^\ast A).
+\end{align*}
+\]</p>
+
+<p>For $A=\varepsilon$, the result follows from $\lambda_l(e_\mathcal{S})=e_\mathcal{S}$.</p>
+
+<hr>
+
+<p>Applying a tag preserves the lazy invariant because:</p>
+
+<p>\[
+\lambda_l(s_v)
+=\lambda_l\bigl(\lambda_{p_v}(s_{2v}\oplus s_{2v+1})\bigr)
+=\lambda_{l\odot p_v}(s_{2v}\oplus s_{2v+1})
+\]</p>
+
+<p>Pushing also preserves it, since:</p>
+
+<p>\[
+\lambda_{p_v}(s_{2v}\oplus s_{2v+1})
+=\lambda_{p_v}(s_{2v})\oplus\lambda_{p_v}(s_{2v+1})
+\]</p>
+
+<p>Thus an easy node is updated exactly.
+At a hard or partially covered node, pushing makes the children available with the correct summaries.
+Inductively, their recursive updates are correct, and merging them gives the correct parent summary.
+Every leaf is easy, so this proves correctness of the range update.</p>
+
+<p>A range query returns the stored summary at fully covered nodes and merges a disjoint ordered cover of the query interval.
+By the homomorphism property of $\Phi$, this is the correct summary of the queried sequence.</p>
+
+<h2 id="complexity">Complexity</h2>
+
+<p>Let $N$ be the array size and $M$ the total number of operations. Define:</p>
+
+<p>\[
+h=\max(1,\lceil\log_2N\rceil)
+\]</p>
+
+<p>Assume that summaries and lazy tags use $O(1)$ words, and that merge, conversion, tag composition,
+and tag application each take $O(1)$ time.
+All arithmetic is assumed to fit the word model.
+Building the tree takes $O(N)$ time and $O(N)$ memory.
+A range query takes $O(h)$ time, as in ordinary lazy propagation.</p>
+
+<p>For the $t$-th update, let $P_t$ be the number of partially covered nodes and $H_t$ the number of fully covered hard nodes.
+Only these nodes recurse into their children, so the work is:</p>
+
+<p>\[
+O(P_t+H_t+1)
+\]</p>
+
+<p>There are at most two partially covered nodes at each depth. Thus $P_t=O(h)$.
+The extra term $H_t$ can be large for one update, so we need an amortized analysis.
+Suppose that a nonnegative potential satisfies:</p>
+
+<p>\[
+\Psi_t-\Psi_{t-1}\le b_t-H_t
+\]</p>
+
+<p>where $b_t$ bounds the potential increase caused by the update.
+Summing over all updates gives:</p>
+
+<p>\[
+\sum_t H_t
+\le\Psi_0-\Psi_{\mathrm{final}}+\sum_t b_t
+\le\Psi_0+\sum_t b_t
+\]</p>
+
+<p>Therefore, including construction and queries, the total time is:</p>
+
+<p>\[
+O\left(N+Mh+\Psi_0+\sum_t b_t\right)
+\]</p>
+
+<p>For example, $\Psi_0=O(Nh)$ and $b_t=O(h)$ give $O((N+M)h)$ total time.
+If $b_t=O(h^2)$ instead, the bound becomes $O(Nh+Mh^2)$.
+Other problems have an additional factor depending on the numerical range or the word size.
+There is no single amortized bound for every segment tree beats problem.</p>
+
+<p>The potential is evaluated on the logical array after all pending updates, including those not yet pushed to descendants.
+Queries and pushes change only the representation of this array, so they do not change the potential.</p>
+
+<h2 id="code">Code</h2>
+
+<p>Let’s see the sample code in the same <code class="language-plaintext highlighter-rouge">Node</code> style as the ordinary segment tree.
+<code class="language-plaintext highlighter-rouge">Update::convert</code> returns <code class="language-plaintext highlighter-rouge">optional&lt;Lazy&gt;</code>: a tag for an easy node, and <code class="language-plaintext highlighter-rouge">nullopt</code> for a hard node.
+An update which changes nothing should return the identity tag.</p>
+
+<div class="language-cpp highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">struct</span> <span class="nc">Lazy</span> <span class="p">{</span>
+    <span class="p">...</span>
+    <span class="k">static</span> <span class="n">Lazy</span> <span class="n">identity</span><span class="p">();</span>
+    <span class="k">static</span> <span class="n">Lazy</span> <span class="n">compose</span><span class="p">(</span><span class="k">const</span> <span class="n">Lazy</span><span class="o">&amp;</span> <span class="n">newer</span><span class="p">,</span> <span class="k">const</span> <span class="n">Lazy</span><span class="o">&amp;</span> <span class="n">older</span><span class="p">);</span>
+    <span class="kt">bool</span> <span class="n">is_identity</span><span class="p">()</span> <span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+
+<span class="k">struct</span> <span class="nc">Node</span> <span class="p">{</span>
+    <span class="p">...</span>
+    <span class="k">static</span> <span class="n">Node</span> <span class="n">identity</span><span class="p">();</span>
+    <span class="k">static</span> <span class="n">Node</span> <span class="n">merge</span><span class="p">(</span><span class="k">const</span> <span class="n">Node</span><span class="o">&amp;</span> <span class="n">a</span><span class="p">,</span> <span class="k">const</span> <span class="n">Node</span><span class="o">&amp;</span> <span class="n">b</span><span class="p">);</span>
+    <span class="kt">void</span> <span class="n">apply_lazy</span><span class="p">(</span><span class="k">const</span> <span class="n">Lazy</span><span class="o">&amp;</span> <span class="n">lz</span><span class="p">);</span>
+<span class="p">};</span>
+
+<span class="k">struct</span> <span class="nc">Update</span> <span class="p">{</span>
+    <span class="p">...</span>
+    <span class="n">optional</span><span class="o">&lt;</span><span class="n">Lazy</span><span class="o">&gt;</span> <span class="n">convert</span><span class="p">(</span><span class="k">const</span> <span class="n">Node</span><span class="o">&amp;</span> <span class="n">s</span><span class="p">)</span> <span class="k">const</span><span class="p">;</span>
+<span class="p">};</span>
+
+<span class="k">template</span> <span class="o">&lt;</span><span class="k">class</span> <span class="nc">Node</span><span class="p">,</span> <span class="k">class</span> <span class="nc">Lazy</span><span class="p">,</span> <span class="k">class</span> <span class="nc">Update</span><span class="p">&gt;</span>
+<span class="k">struct</span> <span class="nc">SegTreeBeats</span> <span class="p">{</span>
+    <span class="kt">int</span> <span class="n">n</span><span class="p">;</span>
+    <span class="n">vector</span><span class="o">&lt;</span><span class="n">Node</span><span class="o">&gt;</span> <span class="n">tree</span><span class="p">;</span>
+    <span class="n">vector</span><span class="o">&lt;</span><span class="n">Lazy</span><span class="o">&gt;</span> <span class="n">lazy</span><span class="p">;</span>
+
+    <span class="n">SegTreeBeats</span><span class="p">(</span><span class="k">const</span> <span class="n">vector</span><span class="o">&lt;</span><span class="n">Node</span><span class="o">&gt;&amp;</span> <span class="n">a</span><span class="p">)</span> <span class="p">{</span>
+        <span class="n">n</span> <span class="o">=</span> <span class="p">(</span><span class="kt">int</span><span class="p">)</span><span class="n">a</span><span class="p">.</span><span class="n">size</span><span class="p">()</span> <span class="o">-</span> <span class="mi">1</span><span class="p">;</span> <span class="c1">// 1-indexed, n &gt;= 1</span>
+        <span class="n">tree</span><span class="p">.</span><span class="n">assign</span><span class="p">(</span><span class="mi">4</span> <span class="o">*</span> <span class="n">n</span> <span class="o">+</span> <span class="mi">5</span><span class="p">,</span> <span class="n">Node</span><span class="o">::</span><span class="n">identity</span><span class="p">());</span>
+        <span class="n">lazy</span><span class="p">.</span><span class="n">assign</span><span class="p">(</span><span class="mi">4</span> <span class="o">*</span> <span class="n">n</span> <span class="o">+</span> <span class="mi">5</span><span class="p">,</span> <span class="n">Lazy</span><span class="o">::</span><span class="n">identity</span><span class="p">());</span>
+        <span class="n">build</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="n">a</span><span class="p">);</span>
+    <span class="p">}</span>
+
+    <span class="kt">void</span> <span class="n">pull</span><span class="p">(</span><span class="kt">int</span> <span class="n">nd</span><span class="p">)</span> <span class="p">{</span>
+        <span class="n">tree</span><span class="p">[</span><span class="n">nd</span><span class="p">]</span> <span class="o">=</span> <span class="n">Node</span><span class="o">::</span><span class="n">merge</span><span class="p">(</span><span class="n">tree</span><span class="p">[</span><span class="n">nd</span> <span class="o">&lt;&lt;</span> <span class="mi">1</span><span class="p">],</span> <span class="n">tree</span><span class="p">[</span><span class="n">nd</span> <span class="o">&lt;&lt;</span> <span class="mi">1</span> <span class="o">|</span> <span class="mi">1</span><span class="p">]);</span>
+    <span class="p">}</span>
+
+    <span class="kt">void</span> <span class="n">build</span><span class="p">(</span><span class="kt">int</span> <span class="n">nd</span><span class="p">,</span> <span class="kt">int</span> <span class="n">l</span><span class="p">,</span> <span class="kt">int</span> <span class="n">r</span><span class="p">,</span> <span class="k">const</span> <span class="n">vector</span><span class="o">&lt;</span><span class="n">Node</span><span class="o">&gt;&amp;</span> <span class="n">a</span><span class="p">)</span> <span class="p">{</span>
+        <span class="k">if</span><span class="p">(</span><span class="n">l</span> <span class="o">==</span> <span class="n">r</span><span class="p">)</span> <span class="p">{</span>
+            <span class="n">tree</span><span class="p">[</span><span class="n">nd</span><span class="p">]</span> <span class="o">=</span> <span class="n">a</span><span class="p">[</span><span class="n">l</span><span class="p">];</span>
+            <span class="k">return</span><span class="p">;</span>
+        <span class="p">}</span>
+        <span class="kt">int</span> <span class="n">m</span> <span class="o">=</span> <span class="p">(</span><span class="n">l</span> <span class="o">+</span> <span class="n">r</span><span class="p">)</span> <span class="o">&gt;&gt;</span> <span class="mi">1</span><span class="p">;</span>
+        <span class="n">build</span><span class="p">(</span><span class="n">nd</span> <span class="o">&lt;&lt;</span> <span class="mi">1</span><span class="p">,</span> <span class="n">l</span><span class="p">,</span> <span class="n">m</span><span class="p">,</span> <span class="n">a</span><span class="p">);</span>
+        <span class="n">build</span><span class="p">(</span><span class="n">nd</span> <span class="o">&lt;&lt;</span> <span class="mi">1</span> <span class="o">|</span> <span class="mi">1</span><span class="p">,</span> <span class="n">m</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="n">r</span><span class="p">,</span> <span class="n">a</span><span class="p">);</span>
+        <span class="n">pull</span><span class="p">(</span><span class="n">nd</span><span class="p">);</span>
+    <span class="p">}</span>
+
+    <span class="kt">void</span> <span class="n">apply</span><span class="p">(</span><span class="kt">int</span> <span class="n">nd</span><span class="p">,</span> <span class="k">const</span> <span class="n">Lazy</span><span class="o">&amp;</span> <span class="n">lz</span><span class="p">)</span> <span class="p">{</span>
+        <span class="n">tree</span><span class="p">[</span><span class="n">nd</span><span class="p">].</span><span class="n">apply_lazy</span><span class="p">(</span><span class="n">lz</span><span class="p">);</span>
+        <span class="n">lazy</span><span class="p">[</span><span class="n">nd</span><span class="p">]</span> <span class="o">=</span> <span class="n">Lazy</span><span class="o">::</span><span class="n">compose</span><span class="p">(</span><span class="n">lz</span><span class="p">,</span> <span class="n">lazy</span><span class="p">[</span><span class="n">nd</span><span class="p">]);</span>
+    <span class="p">}</span>
+
+    <span class="kt">void</span> <span class="n">push</span><span class="p">(</span><span class="kt">int</span> <span class="n">nd</span><span class="p">)</span> <span class="p">{</span>
+        <span class="k">if</span><span class="p">(</span><span class="n">lazy</span><span class="p">[</span><span class="n">nd</span><span class="p">].</span><span class="n">is_identity</span><span class="p">())</span> <span class="k">return</span><span class="p">;</span>
+        <span class="n">apply</span><span class="p">(</span><span class="n">nd</span> <span class="o">&lt;&lt;</span> <span class="mi">1</span><span class="p">,</span> <span class="n">lazy</span><span class="p">[</span><span class="n">nd</span><span class="p">]);</span>
+        <span class="n">apply</span><span class="p">(</span><span class="n">nd</span> <span class="o">&lt;&lt;</span> <span class="mi">1</span> <span class="o">|</span> <span class="mi">1</span><span class="p">,</span> <span class="n">lazy</span><span class="p">[</span><span class="n">nd</span><span class="p">]);</span>
+        <span class="n">lazy</span><span class="p">[</span><span class="n">nd</span><span class="p">]</span> <span class="o">=</span> <span class="n">Lazy</span><span class="o">::</span><span class="n">identity</span><span class="p">();</span>
+    <span class="p">}</span>
+
+    <span class="kt">void</span> <span class="n">update</span><span class="p">(</span><span class="kt">int</span> <span class="n">nd</span><span class="p">,</span> <span class="kt">int</span> <span class="n">l</span><span class="p">,</span> <span class="kt">int</span> <span class="n">r</span><span class="p">,</span> <span class="kt">int</span> <span class="n">ql</span><span class="p">,</span> <span class="kt">int</span> <span class="n">qr</span><span class="p">,</span> <span class="k">const</span> <span class="n">Update</span><span class="o">&amp;</span> <span class="n">op</span><span class="p">)</span> <span class="p">{</span>
+        <span class="k">if</span><span class="p">(</span><span class="n">qr</span> <span class="o">&lt;</span> <span class="n">l</span> <span class="o">||</span> <span class="n">r</span> <span class="o">&lt;</span> <span class="n">ql</span><span class="p">)</span> <span class="k">return</span><span class="p">;</span>
+        <span class="k">if</span><span class="p">(</span><span class="n">ql</span> <span class="o">&lt;=</span> <span class="n">l</span> <span class="o">&amp;&amp;</span> <span class="n">r</span> <span class="o">&lt;=</span> <span class="n">qr</span><span class="p">)</span> <span class="p">{</span>
+            <span class="k">auto</span> <span class="n">tag</span> <span class="o">=</span> <span class="n">op</span><span class="p">.</span><span class="n">convert</span><span class="p">(</span><span class="n">tree</span><span class="p">[</span><span class="n">nd</span><span class="p">]);</span>
+            <span class="k">if</span><span class="p">(</span><span class="n">tag</span><span class="p">)</span> <span class="p">{</span>
+                <span class="n">apply</span><span class="p">(</span><span class="n">nd</span><span class="p">,</span> <span class="o">*</span><span class="n">tag</span><span class="p">);</span>
+                <span class="k">return</span><span class="p">;</span>
+            <span class="p">}</span>
+        <span class="p">}</span>
+        <span class="n">assert</span><span class="p">(</span><span class="n">l</span> <span class="o">!=</span> <span class="n">r</span><span class="p">);</span> <span class="c1">// conversion must succeed at a leaf</span>
+        <span class="n">push</span><span class="p">(</span><span class="n">nd</span><span class="p">);</span>
+        <span class="kt">int</span> <span class="n">m</span> <span class="o">=</span> <span class="p">(</span><span class="n">l</span> <span class="o">+</span> <span class="n">r</span><span class="p">)</span> <span class="o">&gt;&gt;</span> <span class="mi">1</span><span class="p">;</span>
+        <span class="n">update</span><span class="p">(</span><span class="n">nd</span> <span class="o">&lt;&lt;</span> <span class="mi">1</span><span class="p">,</span> <span class="n">l</span><span class="p">,</span> <span class="n">m</span><span class="p">,</span> <span class="n">ql</span><span class="p">,</span> <span class="n">qr</span><span class="p">,</span> <span class="n">op</span><span class="p">);</span>
+        <span class="n">update</span><span class="p">(</span><span class="n">nd</span> <span class="o">&lt;&lt;</span> <span class="mi">1</span> <span class="o">|</span> <span class="mi">1</span><span class="p">,</span> <span class="n">m</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="n">r</span><span class="p">,</span> <span class="n">ql</span><span class="p">,</span> <span class="n">qr</span><span class="p">,</span> <span class="n">op</span><span class="p">);</span>
+        <span class="n">pull</span><span class="p">(</span><span class="n">nd</span><span class="p">);</span>
+    <span class="p">}</span>
+
+    <span class="n">Node</span> <span class="n">query</span><span class="p">(</span><span class="kt">int</span> <span class="n">nd</span><span class="p">,</span> <span class="kt">int</span> <span class="n">l</span><span class="p">,</span> <span class="kt">int</span> <span class="n">r</span><span class="p">,</span> <span class="kt">int</span> <span class="n">ql</span><span class="p">,</span> <span class="kt">int</span> <span class="n">qr</span><span class="p">)</span> <span class="p">{</span>
+        <span class="k">if</span><span class="p">(</span><span class="n">qr</span> <span class="o">&lt;</span> <span class="n">l</span> <span class="o">||</span> <span class="n">r</span> <span class="o">&lt;</span> <span class="n">ql</span><span class="p">)</span> <span class="k">return</span> <span class="n">Node</span><span class="o">::</span><span class="n">identity</span><span class="p">();</span>
+        <span class="k">if</span><span class="p">(</span><span class="n">ql</span> <span class="o">&lt;=</span> <span class="n">l</span> <span class="o">&amp;&amp;</span> <span class="n">r</span> <span class="o">&lt;=</span> <span class="n">qr</span><span class="p">)</span> <span class="k">return</span> <span class="n">tree</span><span class="p">[</span><span class="n">nd</span><span class="p">];</span>
+        <span class="n">push</span><span class="p">(</span><span class="n">nd</span><span class="p">);</span>
+        <span class="kt">int</span> <span class="n">m</span> <span class="o">=</span> <span class="p">(</span><span class="n">l</span> <span class="o">+</span> <span class="n">r</span><span class="p">)</span> <span class="o">&gt;&gt;</span> <span class="mi">1</span><span class="p">;</span>
+        <span class="k">return</span> <span class="n">Node</span><span class="o">::</span><span class="n">merge</span><span class="p">(</span>
+            <span class="n">query</span><span class="p">(</span><span class="n">nd</span> <span class="o">&lt;&lt;</span> <span class="mi">1</span><span class="p">,</span> <span class="n">l</span><span class="p">,</span> <span class="n">m</span><span class="p">,</span> <span class="n">ql</span><span class="p">,</span> <span class="n">qr</span><span class="p">),</span>
+            <span class="n">query</span><span class="p">(</span><span class="n">nd</span> <span class="o">&lt;&lt;</span> <span class="mi">1</span> <span class="o">|</span> <span class="mi">1</span><span class="p">,</span> <span class="n">m</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="n">r</span><span class="p">,</span> <span class="n">ql</span><span class="p">,</span> <span class="n">qr</span><span class="p">)</span>
+        <span class="p">);</span>
+    <span class="p">}</span>
+
+    <span class="kt">void</span> <span class="n">update</span><span class="p">(</span><span class="kt">int</span> <span class="n">l</span><span class="p">,</span> <span class="kt">int</span> <span class="n">r</span><span class="p">,</span> <span class="k">const</span> <span class="n">Update</span><span class="o">&amp;</span> <span class="n">op</span><span class="p">)</span> <span class="p">{</span>
+        <span class="n">update</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="n">l</span><span class="p">,</span> <span class="n">r</span><span class="p">,</span> <span class="n">op</span><span class="p">);</span>
+    <span class="p">}</span>
+
+    <span class="n">Node</span> <span class="n">query</span><span class="p">(</span><span class="kt">int</span> <span class="n">l</span><span class="p">,</span> <span class="kt">int</span> <span class="n">r</span><span class="p">)</span> <span class="p">{</span>
+        <span class="k">return</span> <span class="n">query</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="n">l</span><span class="p">,</span> <span class="n">r</span><span class="p">);</span>
+    <span class="p">}</span>
+<span class="p">};</span>
+</code></pre></div></div>
+
+<p>The template only handles traversal and propagation.
+The summary, tag representation, conversion test, and potential must be constructed for the particular problem.</p>
+
+<h2 id="applications">Applications</h2>
+
+<ul>
+  <li>Range chmin with maximum and sum queries</li>
+  <li>Range addition and floor division</li>
+  <li>Range bitwise AND/OR with maximum queries</li>
+  <li>Range addition and integer square root</li>
+  <li>Range clamps with change counts or historical extrema</li>
+</ul>
+
+<p>We discuss these constructions in <a href="/computer-science/PS-segbeats.html"><strong>PS: Segment Tree Beats</strong></a>.</p>
 
   
 </article>
@@ -454,7 +919,7 @@ Please check my <a href="/resume/">Resume</a> to find out more about me!<br></p>
     
 
 
-                                          <!--<aside class="other-projects related mb0" role="complementary">  <h2>Related Posts</h2>  <div class="columns">          <div class="column column-1-2">                  <article class="project-card">  <a href="/computer-science/sos-dp.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/computer-science/sos-dp.html" class="flip-title">Sum over Subsets(SOS) DP</a>  </h3>      <a class="fill-card no-hover" href="/computer-science/sos-dp.html" tabindex="-1"><span class="sr-only">Continue reading Sum over Subsets(SOS) DP</span></a></article>              </div>          <div class="column column-1-2">                  <article class="project-card">  <a href="/computer-science/convex-hull-trick.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/computer-science/convex-hull-trick.html" class="flip-title">Convex Hull Trick</a>  </h3>      <a class="fill-card no-hover" href="/computer-science/convex-hull-trick.html" tabindex="-1"><span class="sr-only">Continue reading Convex Hull Trick</span></a></article>              </div>      </div></aside>--><aside class="related mb4" role="complementary">  <h2 class="hr-bottom">Related Posts</h2>  <ul class="related-posts">          <li class="h4">  <a href="/computer-science/sos-dp.html" class="flip-title">    <span>            Sum over Subsets(SOS) DP    </span>  </a>      <time class="faded fine" datetime="2026-08-12T00:00:00+09:00">      12 Aug 2026    </time>        <span class="clap-count" data-url="http://localhost:4000/computer-science/sos-dp.html"></span>  </li>          <li class="h4">  <a href="/computer-science/convex-hull-trick.html" class="flip-title">    <span>            Convex Hull Trick    </span>  </a>      <time class="faded fine" datetime="2026-06-30T00:00:00+09:00">      30 Jun 2026    </time>        <span class="clap-count" data-url="http://localhost:4000/computer-science/convex-hull-trick.html"></span>  </li>          <li class="h4">  <a href="/computer-science/multidimensional-segment-tree.html" class="flip-title">    <span>            Multidimensional Segment Tree    </span>  </a>      <time class="faded fine" datetime="2026-04-13T00:00:00+09:00">      13 Apr 2026    </time>        <span class="clap-count" data-url="http://localhost:4000/computer-science/multidimensional-segment-tree.html"></span>  </li>          <li class="h4">  <a href="/computer-science/fenwick-tree.html" class="flip-title">    <span>            Fenwick Tree    </span>  </a>      <time class="faded fine" datetime="2026-04-11T00:00:00+09:00">      11 Apr 2026    </time>        <span class="clap-count" data-url="http://localhost:4000/computer-science/fenwick-tree.html"></span>  </li>      </ul></aside>
+                              <!--<aside class="other-projects related mb0" role="complementary">  <h2>Related Posts</h2>  <div class="columns">          <div class="column column-1-2">                  <article class="project-card">  <a href="/computer-science/sos-dp.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/computer-science/sos-dp.html" class="flip-title">Sum over Subsets(SOS) DP</a>  </h3>      <a class="fill-card no-hover" href="/computer-science/sos-dp.html" tabindex="-1"><span class="sr-only">Continue reading Sum over Subsets(SOS) DP</span></a></article>              </div>          <div class="column column-1-2">                  <article class="project-card">  <a href="/computer-science/convex-hull-trick.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/computer-science/convex-hull-trick.html" class="flip-title">Convex Hull Trick</a>  </h3>      <a class="fill-card no-hover" href="/computer-science/convex-hull-trick.html" tabindex="-1"><span class="sr-only">Continue reading Convex Hull Trick</span></a></article>              </div>      </div></aside>--><aside class="related mb4" role="complementary">  <h2 class="hr-bottom">Related Posts</h2>  <ul class="related-posts">          <li class="h4">  <a href="/computer-science/sos-dp.html" class="flip-title">    <span>            Sum over Subsets(SOS) DP    </span>  </a>      <time class="faded fine" datetime="2026-08-12T00:00:00+09:00">      12 Aug 2026    </time>        <span class="clap-count" data-url="http://localhost:4000/computer-science/sos-dp.html"></span>  </li>          <li class="h4">  <a href="/computer-science/convex-hull-trick.html" class="flip-title">    <span>            Convex Hull Trick    </span>  </a>      <time class="faded fine" datetime="2026-06-30T00:00:00+09:00">      30 Jun 2026    </time>        <span class="clap-count" data-url="http://localhost:4000/computer-science/convex-hull-trick.html"></span>  </li>      </ul></aside>
 
   
 

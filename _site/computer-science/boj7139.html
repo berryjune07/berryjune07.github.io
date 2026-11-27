@@ -1,0 +1,2085 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+
+
+
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+
+
+
+
+
+
+  
+    
+<!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>[BOJ 7139] Toll | Jiho’s Blog</title>
+<meta name="generator" content="Jekyll v3.9.2">
+<meta property="og:title" content="[BOJ 7139] Toll">
+<meta name="author" content="Jiho Jun">
+<meta property="og:locale" content="en">
+<meta name="description" content="[BOJ 7139] Toll">
+<meta property="og:description" content="[BOJ 7139] Toll">
+<link rel="canonical" href="http://localhost:4000/computer-science/boj7139.html">
+<meta property="og:url" content="http://localhost:4000/computer-science/boj7139.html">
+<meta property="og:site_name" content="Jiho’s Blog">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2025-12-04T00:00:00+09:00">
+<meta name="twitter:card" content="summary">
+<meta property="twitter:title" content="[BOJ 7139] Toll">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Jiho Jun"},"dateModified":"2025-12-04T00:00:00+09:00","datePublished":"2025-12-04T00:00:00+09:00","description":"[BOJ 7139] Toll","headline":"[BOJ 7139] Toll","mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/computer-science/boj7139.html"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/berry.jpg"},"name":"Jiho Jun"},"url":"http://localhost:4000/computer-science/boj7139.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  
+
+  
+    <meta name="keywords" content="Development,C++,Rust,Jekyll">
+  
+
+
+
+  <meta name="theme-color" content="rgb(31,55,75)">
+
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+
+<meta name="mobile-web-app-capable" content="yes">
+
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Jiho's Blog">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+<meta name="application-name" content="Jiho's Blog">
+
+<meta name="generator" content="Hydejack v9.1.6">
+
+
+
+<link rel="alternate" href="http://localhost:4000/computer-science/boj7139.html" hreflang="en">
+
+<link type="application/atom+xml" rel="alternate" href="http://localhost:4000/feed.xml" title="Jiho's Blog">
+
+
+<link rel="shortcut icon" href="/assets/icons/favicon.ico">
+<link rel="apple-touch-icon" href="/assets/icons/icon-192x192.png">
+
+<link rel="manifest" href="/assets/site.webmanifest">
+
+<link rel="dns-prefetch" href="https://fonts.googleapis.com">
+<link rel="dns-prefetch" href="https://fonts.gstatic.com">
+
+
+  <link rel="dns-prefetch" href="https://www.google-analytics.com">
+
+
+<link rel="preload" href="/assets/img/swipe.svg" as="image" id="_hrefSwipeSVG">
+
+  <link rel="dns-prefetch" href="/assets/js/search-worker-9.1.6.js" as="worker" id="_hrefSearch">
+
+
+
+
+
+  <link rel="stylesheet" href="https://unpkg.com/applause-button/dist/applause-button.css">
+  <script src="https://unpkg.com/applause-button/dist/applause-button.js"></script>
+
+
+<!-- For sidebar folder -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+
+
+  <link rel="stylesheet" href="/assets/css/lightbox.css">
+
+
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script defer src="https://www.googletagmanager.com/gtag/js?id=G-VMBTN8BX5P"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", function(event) {
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+
+        gtag('js', new Date());
+        gtag('config', 'G-VMBTN8BX5P');
+    });
+</script>
+
+<script>!function(r,c){"use strict";function a(e,t,n,o){e.addEventListener?e.addEventListener(t,n,o):e.attachEvent?e.attachEvent("on"+t,n):e["on"+t]=n}r.loadJS=function(e,t){var n=c.createElement("script"),e=(n.src=e,t&&a(n,"load",t,{once:!0}),c.scripts[0]);return e.parentNode.insertBefore(n,e),n},r._loaded=!1,r.loadJSDeferred=function(e,t){var n=c.createElement("script");function o(){r._loaded=!0,t&&a(n,"load",t,{once:!0});var e=c.scripts[0];e.parentNode.insertBefore(n,e)}return n.src=e,r._loaded?o():a(r,"load",o,{once:!0}),n},r.setRel=r.setRelStylesheet=function(e){a(c.getElementById(e),"load",function(){this.rel="stylesheet"},{once:!0})}}(window,document);
+!function(a){"use strict";var b=function(b,c,d){function e(a){return h.body?a():void setTimeout(function(){e(a)})}function f(){i.addEventListener&&i.removeEventListener("load",f),i.media=d||"all"}var g,h=a.document,i=h.createElement("link");if(c)g=c;else{var j=(h.body||h.getElementsByTagName("head")[0]).childNodes;g=j[j.length-1]}var k=h.styleSheets;i.rel="stylesheet",i.href=b,i.media="only x",e(function(){g.parentNode.insertBefore(i,c?g:g.nextSibling)});var l=function(a){for(var b=i.href,c=k.length;c--;)if(k[c].href===b)return a();setTimeout(function(){l(a)})};return i.addEventListener&&i.addEventListener("load",f),i.onloadcssdefined=l,l(f),i};"undefined"!=typeof exports?exports.loadCSS=b:a.loadCSS=b}("undefined"!=typeof global?global:this);
+!function(a){if(a.loadCSS){var b=loadCSS.relpreload={};if(b.support=function(){try{return a.document.createElement("link").relList.supports("preload")}catch(b){return!1}},b.poly=function(){for(var b=a.document.getElementsByTagName("link"),c=0;c<b.length;c++){var d=b[c];"preload"===d.rel&&"style"===d.getAttribute("as")&&(a.loadCSS(d.href,d,d.getAttribute("media")),d.rel=null)}},!b.support()){b.poly();var c=a.setInterval(b.poly,300);a.addEventListener&&a.addEventListener("load",function(){b.poly(),a.clearInterval(c)}),a.attachEvent&&a.attachEvent("onload",function(){a.clearInterval(c)})}}}(this);
+!function(w) {
+  w._baseURL = '/';
+  w._publicPath = '/assets/js/';
+  w._noPushState = false;
+  w._noDrawer = false;
+  w._noNavbar = false;
+  w._noToc = false;
+  w._noSearch = false;
+  w._advertise = false;
+  w._search = {
+    DATA_URL: '/assets/sitedata.json?no-cache',
+    STORAGE_KEY: 'mini-search/',
+    INDEX_KEY: 'index--2026-11-27T19:40:23+09:00',
+  };
+}(window);</script>
+
+<!-- font awesome -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.1/css/all.min.css">
+
+<!-- KATEX -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/contrib/auto-render.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/contrib/copy-tex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/contrib/mhchem.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/contrib/mathtex-script-type.min.js"></script>
+
+<script src="/assets/js/katex.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    render_KaTeX();
+  });
+</script>
+
+<!--[if gt IE 8]><!---->
+
+  
+
+
+
+
+<link rel="stylesheet" href="/assets/css/hydejack-9.1.6.css" id="_stylePreload">
+<link rel="stylesheet" href="/assets/icomoon/style.css" id="_iconsPreload">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab:700%7CNoto+Sans+KR%7CJetBrains+Mono%7CNanum+Gothic+Coding&amp;display=swap" id="_fontsPreload">
+
+
+
+
+<!--<![endif]-->
+
+
+
+
+
+</head>
+
+<body class="no-break-layout no-large-headings">
+  
+<script>
+  window._sunrise = 6;
+  window._sunset =  18;
+  !function(e,s){var d="light-mode",o="dark-mode",a=(new Date).getHours();"matchMedia"in e&&e.matchMedia("(prefers-color-scheme)")||(e=(a=a<=e._sunrise||a>=e._sunset?o:d)==o?d:o,s.body.classList.add(a),s.body.classList.remove(e))}(window,document);
+
+</script>
+
+
+
+<hy-push-state id="_pushState" replace-selector="#_main" link-selector="a[href]:not([href^='/assets/']):not(.external):not(.no-push-state)" script-selector="script" duration="500" hashchange>
+  
+  
+  <div id="_navbar" class="navbar fixed-top">
+  <div class="content">
+    <span class="sr-only">Jump to:</span>
+    <div class="nav-btn-bar">
+      <a id="_menu" class="nav-btn no-hover" href="#_drawer--opened">
+        <span class="sr-only">Navigation</span>
+        <span class="icon-menu"></span>
+      </a>
+      <div class="nav-span"></div>
+    </div>
+  </div>
+</div>
+<hr class="sr-only" hidden>
+
+  <main id="_main" class="content layout-post" role="main">
+  <nav id="breadcrumbs" class="screen-only"><ul>
+  
+  
+    <li><a href="/">home</a></li>
+    
+      <li>
+        
+          <span>/</span>
+          
+          
+          <a href="/computer-science/">computer-science</a>
+        
+      </li>
+    
+      <li>
+        
+          <span>/</span>
+          <span>boj7139.html</span>
+        
+      </li>
+    
+  
+</ul></nav>
+
+  
+
+
+
+
+
+
+
+
+
+
+<article id="post-computer-science-boj7139" class="page post mb6" role="article">
+  <header>
+    <h1 class="post-title flip-project-title">
+      
+        [BOJ 7139] Toll
+        
+      
+    </h1>
+
+    <div class="post-date">
+      
+      <span class="ellipsis mr1">
+        <time datetime="2025-12-04T00:00:00+09:00">04 Dec 2025</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-problem-solving/" class="flip-title">Problem Solving</a>
+      </span>
+      
+        
+      
+
+      <span class="additional-info" style="font-size:1rem">
+          <!--
+        <span class="page-pv">
+          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/boj7139.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
+        </span>
+          -->
+        ·
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<!-- return element -->
+<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="1793 words">
+  <i class="fa-regular fa-hourglass-half"></i>
+   29 min
+</span>
+
+      </span>
+    </div>
+
+    
+    
+
+    
+
+
+
+  <div class="hr pb0"></div>
+
+
+  </header>
+
+  
+    <p><a href="https://www.acmicpc.net/problem/7139">[BOJ 7139] Toll</a></p>
+
+<!--more-->
+<ul id="markdown-toc">
+  <li><a href="#task" id="markdown-toc-task">Task</a></li>
+  <li><a href="#solution" id="markdown-toc-solution">Solution</a></li>
+</ul>
+
+<h2 id="task">Task</h2>
+
+<p>Let’s define the following notation:</p>
+<ul>
+  <li>$\mathcal{G}(V) := \Set{ (V,E) | E \subseteq \dbinom{V}{2} }$</li>
+  <li>$\mathcal{G}_C(V) := \Set{ G \in \mathcal{G}(V) | G \text{ is connected} }$</li>
+  <li>$\mathcal{F}(V) := \Set{ G \in \mathcal{G}(V) | G \text{ is a forest} }$</li>
+  <li>$\mathcal{T}(V) := \mathcal{F}(V) \cap \mathcal{G}_C(V)$</li>
+  <li>$\mathcal{ST}(G) := \Set{ (V(G),F) \in \mathcal{T}(V(G)) | F \subseteq E(G) }$</li>
+  <li>A path from $u$ to $v$ in a graph $G$ is a vertex-edge sequence
+$P=(v_0,e_1,v_1,\ldots,e_\ell,v_\ell)$ such that
+$v_0=u$, $v_\ell=v$, $e_j=\set{v_{j-1},v_j}\in E(G)$, and
+$v_0,\ldots,v_\ell$ are distinct. We also allow the length-zero path $(u)$.</li>
+  <li>$\mathcal{P}_G(u,v)$: the set of all paths from $u$ to $v$ in $G$.</li>
+  <li>For a path $P=(v_0,e_1,v_1,\ldots,e_\ell,v_\ell)$,
+$E(P):=\set{e_1,\ldots,e_\ell}$.</li>
+  <li>$u\simeq_G v \iff \mathcal{P}_G(u,v)\neq\emptyset$.</li>
+  <li>If $T$ is a tree, $P_T(u,v)$ denotes the unique element of $\mathcal{P}_T(u,v)$.</li>
+</ul>
+
+<p>That is, $\mathcal{T}(V)$ is a set of trees on $V$, and $\mathcal{ST}(G)$ is a set of spanning trees of $G$.</p>
+
+<hr>
+
+<p>An undirected connected graph $G_0=(V,E_0)\in \mathcal{G}_C(V)$ is given with $V=\set{1,\cdots,N}$ and $\card{E_0}=M$.
+A new set of edges $E_1 = \Set{ e_1, \cdots, e_K }$ is given so that we are going to make a
+spanning tree $T\in \mathcal{ST}(G_1)$, where $G_1=(V,E_0\sqcup E_1)$.
+Every edge $e\in E_0$ has a distinct fixed cost $c_e$,
+and we should assign a cost $f_i$ to each edge $e_i\in E_1$.
+Then we can think of a weight function $w_{\b{f}}: E_0\sqcup E_1 \to \mathbb{R}_{&gt;0} $,
+where $ w_{\b{f}} \big|_{E_0}$ is one-to-one mapping.
+Let’s define the set of <a href="/computer-science/minimum-spanning-tree.html"><strong>MST(Minimum spanning tree)</strong></a>
+of $G_1$ with a given cost $\b{f}$.</p>
+
+<p>\[
+\mathcal{M}(\b{f}):= \argmin_{T\in \mathcal{ST}(G_1)} \sum_{e\in E(T)} w_{\b{f}}(e)
+\]</p>
+
+<p>Also, at each vertex $v\in V$, a weight $p_v \in \mathbb{R}_{&gt;0}$ is assigned to it.
+The goal is to choose a proper $\b{f}$ so that we can maximize the following objective function:</p>
+
+<p>\[
+J(\b{f}) = \max_{ T\in \mathcal{M}(\b{f}) } \sum_{v\in V} p_v \sum_{e\in E(P_T(v,1)) \cap E_1 } w_{\b{f}}(e)
+\]</p>
+
+<h2 id="solution">Solution</h2>
+
+<p>First, we can observe that $e\in E(T)$ in a MST $T \in \mathcal{ST}(G_1)$ divides $T$
+into two parts: $T-e$ is composed of one tree with the root (vertex $1$) and another tree without the root.
+Let $D_T(e)$ be the tree without the root, then we can rewrite the objective function as follows:</p>
+
+<p>\[
+\begin{align*}
+J(\b{f}) &amp;= \max_{ T\in \mathcal{M}(\b{f}) } \sum_{e\in E(T)\cap E_1} w_{\b{f}}(e) \sum_{v\in V(D_T(e))} p_v \nl
+&amp;= \max_{ T\in \mathcal{M}(\b{f}) } \sum_{e\in E(T)\cap E_1} w_{\b{f}}(e) q_T(e)
+\end{align*}
+\]</p>
+
+<p>by defining the following quantity:</p>
+
+<p>\[
+q_T(e) := \sum_{v\in V(D_T(e))} p_v
+\]</p>
+
+<p>Now, for a fixed $T \in \mathcal{ST}(G_1)$, let’s define $S_T:=E(T)\cap E_1$.
+Since $T$ is a tree, $S_T$ forms a forest: $(V,S_T)\in \mathcal{F}(V)$.
+Next, define the following set:</p>
+
+<p>\[
+\mathcal{S}:=\Set{S\subseteq E_1 | (V,S)\in\mathcal{F}(V)}
+\]</p>
+
+<p>For a fixed $S\in\mathcal{S}$,
+let $T_S$ be the unique spanning tree obtained by joining all edges in $S$ first
+and then applying <a href="/computer-science/minimum-spanning-tree.html#kruskals-algorithm"><strong>Kruskal’s algorithm</strong></a> to $E_0$.
+Equivalently,</p>
+
+<p>\[
+\Set{T_S} := \argmin_{\substack{
+T\in\mathcal{ST}(G_1) \nl
+S_T = S }}
+\sum_{e\in E(T)\cap E_0} c_e
+\]</p>
+
+<p>Indeed, after contracting every edge in $S$, this is an MST problem whose
+remaining edge weights $c_e$ are pairwise distinct, so its minimizer is unique.
+If $T\in\mathcal{M}(\b{f})$ and $S_T=S$, then</p>
+
+<p>\[
+\begin{align*}
+\sum_{e\in E(T)} w_{\b{f}}(e)
+&amp;= \sum_{e_i\in S} f_i +
+\sum_{e\in E(T)\cap E_0} c_e,
+\end{align*}
+\]</p>
+
+<p>where the first term is fixed for a fixed $S$. Therefore,</p>
+
+<p>\[
+T\in\mathcal{M}(\b{f}) \ \land\ 
+S_T=S
+\quad\Longrightarrow\quad
+T=T_S
+\]</p>
+
+<p>For $e\in E(T_S)$, let $\delta_{T_S}(e)$ be the cut induced by $T_S-e$:</p>
+
+<p>\[
+\delta_{T_S}(e)
+=
+\Big\{
+g \in E_0\sqcup E_1
+\;\Big|\;
+\card{g \cap V(D_{T_S}(e))}=1
+\Big\}.
+\]</p>
+
+<p>For $e_i\in S$, define</p>
+
+<p>\[
+\lambda_S(e_i) = \min_{e\in E_0\cap\delta_{T_S}(e_i)} c_e.
+\]</p>
+
+<p>If $f_i&gt;\lambda_S(e_i)$, then there exists $e\in E_0\cap\delta_{T_S}(e_i)$ such that
+$c_e=\lambda_S(e_i)&lt;f_i$. Since</p>
+
+<p>\[
+T^\prime=T_S-e_i+e\in\mathcal{ST}(G_1),
+\]</p>
+
+<p>we have</p>
+
+<p>\[
+\sum_{g\in E(T^\prime)} w_{\b{f}}(g) =
+\sum_{g\in E(T_S)} w_{\b{f}}(g)-f_i+c_e &lt;
+\sum_{g\in E(T_S)} w_{\b{f}}(g)
+\]</p>
+
+<p>Thus,</p>
+
+<p>\[
+T_S\in\mathcal{M}(\b{f})
+\quad\Longrightarrow\quad
+f_i\leq\lambda_S(e_i)
+\qquad
+(e_i\in S)
+\]</p>
+
+<p>On the other hand, let’s choose $\b{f}$ as</p>
+
+<p>\[
+f_i= \begin{cases}
+\lambda_S(e_i) &amp;; e_i\in S \nl
+L &amp;; e_i\in E_1\setminus S
+\end{cases}
+\]</p>
+
+<p>where $\dps L&gt;\max_{e\in E_0} c_e$.
+Recall that a spanning tree $T$ is an MST if and only if every $e\in E(T)$ is a minimum-weight edge of the cut induced by $T-e$, i.e.,</p>
+
+<p>\[
+T\in\mathcal{M}(\b{f})
+\iff
+\forall e\in E(T),\;
+\forall g\in\delta_T(e) \; : \;
+w_{\b{f}}(e)\leq w_{\b{f}}(g)
+\]</p>
+
+<p>For $e_i\in S$,</p>
+
+<p>\[
+w_{\b{f}}(e_i) = \lambda_S(e_i) =
+\min_{e\in E_0\cap\delta_{T_S}(e_i)} c_e.
+\]</p>
+
+<p>Also, no other edge of $T_S$ crosses $\delta_{T_S}(e_i)$, so</p>
+
+<p>\[
+(S\setminus\Set{e_i})\cap\delta_{T_S}(e_i)=\emptyset
+\]</p>
+
+<p>Every edge in $E_1\setminus S$ has weight $L&gt;\max_{e\in E_0}c_e\geq
+\lambda_S(e_i)$. Hence, $e_i$ is a minimum-weight edge of
+$\delta_{T_S}(e_i)$.</p>
+
+<p>For $e\in E(T_S)\cap E_0$, consider the weight function</p>
+
+<p>\[
+w^\prime(g) =
+\begin{cases}
+0 &amp;; g\in S,\nl
+c_g &amp;; g\in E_0,\nl
+L &amp;; g\in E_1\setminus S
+\end{cases}
+\]</p>
+
+<p>By the definition of $T_S$, Kruskal’s algorithm selects $T_S$ with respect to $w^\prime$, so $T_S$ is a MST under $w^\prime$.
+Since no other edge of $T_S$ crosses $\delta_{T_S}(e)$,</p>
+
+<p>\[
+S\cap\delta_{T_S}(e)=\emptyset
+\]</p>
+
+<p>and hence</p>
+
+<p>\[
+c_e \leq c_g \qquad
+\left(
+g\in E_0\cap\delta_{T_S}(e)
+\right)
+\]</p>
+
+<p>Therefore, after replacing $w^\prime(e_i)=0$ with $w_{\b{f}}(e_i)=\lambda_S(e_i)$ for every $e_i\in S$, every edge in $T_S$ is still a minimum-weight edge of its induced cut, and thus</p>
+
+<p>\[
+T_S\in\mathcal{M}(\b{f}).
+\]</p>
+
+<p>The same argument works whenever $0&lt;f_i\leq\lambda_S(e_i)$ for every
+$e_i\in S$, after setting $f_j=L$ for every $e_j\in E_1\setminus S$.
+Since $q_{T_S}(e_i)&gt;0$, for a fixed $S$ we obtain</p>
+
+<p>\[
+\begin{align*}
+\max_{\substack{\b{f} \nl
+T_S\in \mathcal{M}(\b{f})} } \sum_{e_i\in S} f_i q_{T_S}(e_i) &amp;=
+\max_{\substack{
+0&lt;f_i\leq\lambda_S(e_i)\nl
+e_i\in S} } \sum_{e_i\in S} f_i q_{T_S}(e_i) \nl
+&amp;= \sum_{e_i\in S} \lambda_S(e_i)q_{T_S}(e_i).
+\end{align*}
+\]</p>
+
+<p>Hence,</p>
+
+<p>\[
+\begin{align*}
+\max_{\b{f}} J(\b{f}) &amp;=
+\max_{\b{f}} \max_{ T\in \mathcal{M}(\b{f}) } \sum_{e_i\in S_T} f_i q_T(e_i) \nl
+&amp;= \max_{S\in\mathcal{S}}
+\max_{\substack{\b{f}\nl T_S\in\mathcal{M}(\b{f})}}
+\sum_{e_i\in S} f_i q_{T_S}(e_i) \nl
+&amp;= \max_{S\in\mathcal{S}} \sum_{e_i\in S} \lambda_S(e_i)q_{T_S}(e_i)
+\end{align*}
+\]</p>
+
+<p>Now, let</p>
+
+<p>\[
+\Set{T_0} := \argmin_{T\in\mathcal{ST}(G_0)}
+\sum_{e\in E(T)} c_e.
+\]</p>
+
+<p>$T_0$ is unique since all $c_e$ are distinct.
+For $e\in E_0$, define</p>
+
+<p>\[
+E_{&lt;e} := \Set{ g\in E_0 \mid c_g&lt;c_e }
+\]</p>
+
+<p>Then the Kruskal characterization gives:</p>
+
+<p>\[
+E(T_0) = \Big\{
+e=\{u,v\}\in E_0 \;\Big|\; u\not\simeq_{(V,E_{&lt;e})} v
+\Big\}
+\]</p>
+
+<p>Now define</p>
+
+<p>\[
+B := \Big\{
+e=\{u,v\}\in E_0 \;\Big|\; u\not\simeq_{(V,E_1\cup E_{&lt;e})} v
+\Big\}
+\]</p>
+
+<p>Thus, $B$ is exactly the set of edges selected by Kruskal’s algorithm after joining every edge in $E_1$ beforehand.
+Since $E_{&lt;e}\subseteq E_1\cup E_{&lt;e}$, we have $B\subseteq E(T_0)$.
+Moreover, for any $S\subseteq E_1$ with $(V,S)\in\mathcal{F}(V)$,
+$S\cup E_{&lt;e} \subseteq E_1\cup E_{&lt;e}$, and similarly,</p>
+
+<p>\[
+E(T_S) = S \sqcup \Big\{
+e=\{u,v\}\in E_0 \;\Big|\; u\not\simeq_{(V,S\cup E_{&lt;e})} v
+\Big\}
+\]</p>
+
+<p>Hence, $B\subseteq E(T_S)\cap E_0 \subseteq E(T_0)$.</p>
+
+<p>We’ll contract every connected component of $(V,B)$ into one vertex.
+For $v\in V$, the connected component containing $v$ is written as:</p>
+
+<p>\[
+[v]_G = \Set{ u \in V(G) \mid u\simeq_G v }
+\]</p>
+
+<p>Then, define the corresponding mapping as:</p>
+
+<p>\[
+\pi_G: V \to V/\simeq_G : v \mapsto [v]_G
+\]</p>
+
+<p>where we’ll denote as $\overline{V}:=V/\simeq_{(V,B)} =\Set{ [v]_{(V,B)} \mid v\in V }$.
+From now on, write $\pi:=\pi_{(V,B)}$. We extend $\pi$ to subsets of $V$
+by</p>
+
+<p>\[
+\pi(X):=\Set{\pi(x)\mid x\in X}\qquad(X\subseteq V).
+\]</p>
+
+<p>In particular, for an edge $e=\set{a,b}$, we write
+$\pi(e)=\set{\pi(a),\pi(b)}$. For an edge set $F$, we also write
+$\pi(F):=\Set{\pi(e)\mid e\in F}$ whenever these images are edges.
+Recall the definition of the graph theoretic rank:</p>
+
+<p>\[
+\rank(G) = \max\Big\{ \card{F}
+\;\Big|\;
+F \subseteq E(G),\;
+(V(G),F) \in\mathcal{F}(V(G))
+\Big\} = \card{V(G)}-\card{V(G)/ \simeq_G}
+\]</p>
+
+<p>Let’s denote as $\rank_V(E):= \rank(V,E)$ and $r:= \rank_V(E_1)$.
+Then we have $r\leq\card{E_1}=K$.
+Order the edges of $B$ as $b_1,\ldots,b_t$ by increasing cost.
+Immediately before Kruskal’s algorithm selects $b_j$, the connected components
+formed by the already selected edges are the same as those of</p>
+
+<p>\[
+\left(V,E_1\cup E_{&lt;b_j}\right).
+\]</p>
+
+<p>Since $b_j\in B$, its endpoints lie in different components, so adjoining
+$b_j$ increases the rank by exactly one. Consequently,</p>
+
+<p>\[
+\rank_V(E_1\cup B)=\rank_V(E_1)+\card{B}.
+\]</p>
+
+<p>After every edge of $E_0$ has been processed, Kruskal’s algorithm connects the
+graph because $G_0$ is connected. Hence $(V,E_1\cup B)\in\mathcal{G}_C(V)$.
+Moreover, $B\subseteq E(T_0)$ implies that $B$ is a forest and therefore
+$\rank_V(B)=\card{B}$. It follows that</p>
+
+<p>\[
+\begin{align*}
+N-1 &amp;= \rank_V(E_1\cup B) \nl
+&amp;= \rank_V(E_1)+\card{B} \nl
+&amp;= r+\rank_V(B)
+\end{align*}
+\]</p>
+
+<p>Therefore,</p>
+
+<p>\[
+\begin{align*}
+\card{\overline{V}} &amp;= \card{V}-\rank_V(B) \nl
+&amp;= N-(N-1-r) = r+1 \nl
+&amp;\leq K+1.
+\end{align*}
+\]</p>
+
+<p>Since $B\subseteq E(T_0)$, define $A:=E(T_0)\setminus B$ then</p>
+
+<p>\[
+\begin{align*}
+\card{A} &amp;= \card{E(T_0)}-\card{B} \nl
+&amp;= (N-1)-(N-1-r) = r \nl
+&amp;\leq K
+\end{align*}
+\]</p>
+
+<p>Whenever a tree $R$ contains $B$, contraction induces a bijection</p>
+
+<p>\[
+E(R)\setminus B\longrightarrow E(R/B),
+\qquad e\longmapsto\pi(e).
+\]</p>
+
+<p>Indeed, an edge outside $B$ cannot have both endpoints in the same
+$B$-component, and two different such edges cannot have the same image;
+either situation would create a cycle in $R$. Applying this observation to
+$T_0$, the set</p>
+
+<p>\[
+\overline{A}:=\pi(A)
+\]</p>
+
+<p>forms a tree on $\overline{V}$:</p>
+
+<p>\[
+\left( \overline{V},\overline{A} \right) \in \mathcal{T}\left(\overline{V}\right)
+\]</p>
+
+<p>Together with $B\subseteq E(T_S) \cap E_0 \subseteq E(T_0) = B\sqcup A$, we have</p>
+
+<p>\[
+E(T_S)\setminus B
+\subseteq
+S\sqcup A.
+\]</p>
+
+<p>Hence, after contracting $B$, every edge of $T_S$ belongs to
+$\pi(S)\sqcup\overline A$, regarded as a family of edges retaining their
+original labels. Edges from $S$ and $A$ may have the same pair of contracted
+endpoints, so this candidate family should temporarily be regarded as a
+multigraph. In fact, $\overline T_S$ can be reconstructed by
+first joining every edge of $\pi(S)$ and then processing the edges of
+$\overline A$ in increasing order of their original costs. Let
+$\overline{T}_S$ denote this contracted tree, rooted at $\pi(1)$.</p>
+
+<p>\[
+\overline{T}_S = \left( \overline{V}, \pi(E(T_S)\setminus B) \right)
+\in \mathcal{T}\left(\overline{V}\right)
+\]</p>
+
+<p>For $v\in\overline{V}\setminus\{\pi(1)\}$,
+let $\operatorname{par}_{\overline{T}_S}(v)$ be its parent in $\overline{T}_S$ and define</p>
+
+<p>\[
+\tau_v:=\Set{v,\operatorname{par}_{\overline{T}_S}(v)}, \quad
+C_v:=V\left(D_{\overline{T}_S}(\tau_v)\right)
+\]</p>
+
+<p>and for $X\in\overline{V}$, define</p>
+
+<p>\[
+\overline{p}_X:= \sum_{v\in X} p_v
+\]</p>
+
+<p>For $e_i=\set{x_i,y_i}\in S$, define its contracted image by</p>
+
+<p>\[
+\overline e_i:=\pi(e_i)=\set{\pi(x_i),\pi(y_i)}.
+\]</p>
+
+<p>Let $d_i$ be the endpoint of $\overline e_i$ farther from the root $\pi(1)$
+in $\overline T_S$. Then</p>
+
+<p>\[
+\overline e_i = \set{d_i,\operatorname{par}_{\overline{T}_S}(d_i)}
+= \tau_{d_i}.
+\]</p>
+
+<p>The vertices in $\pi^{-1}(C_{d_i})$ are exactly the vertices in the
+root-free component of $T_S-e_i$. Therefore,</p>
+
+<p>\[
+V(D_{T_S}(e_i))=\pi^{-1}(C_{d_i})
+\]</p>
+
+<p>and hence</p>
+
+<p>\[
+q_{T_S}(e_i) = \sum_{X\in C_{d_i}}\overline{p}_X.
+\]</p>
+
+<p>The definition of $\lambda_S(e_i)$ gives</p>
+
+<p>\[
+\lambda_S(e_i)
+=
+\min_{\substack{
+e=\set{a,b}\in E_0 \nl
+\card{\set{a,b}\cap\pi^{-1}\left(C_{d_i}\right)}=1
+}}
+c_e
+\]</p>
+
+<p>Let $e_i^\star$ be the unique edge attaining this minimum. By the cut property,
+$e_i^\star\in E(T_0)$. Every edge in $B$ has both endpoints in one
+$B$-component, whereas $\pi^{-1}\left(C_{d_i}\right)$ is a union of $B$-components.
+Thus no edge of $B$ crosses this cut, and hence $e_i^\star\in A$. Consequently,</p>
+
+<p>\[
+\lambda_S(e_i)
+=
+\min_{\substack{
+e=\set{a,b}\in A \nl
+\card{\set{a,b}\cap\pi^{-1}\left(C_{d_i}\right)}=1
+}}
+c_e
+\]</p>
+
+<p>For $e=\set{a,b}\in A$, the endpoints $\pi(a)$ and $\pi(b)$ are distinct.
+Since $\overline T_S$ is a tree,</p>
+
+<p>\[
+\begin{align*}
+\card{\set{a,b}\cap\pi^{-1}(C_{d_i})}=1
+&amp;\iff
+\card{\set{\pi(a),\pi(b)}\cap C_{d_i}}=1 \nl
+&amp;\iff
+\overline e_i\in E\left(P_{\overline T_S}(\pi(a),\pi(b))\right)
+\end{align*}
+\]</p>
+
+<p>It follows that</p>
+
+<p>\[
+\lambda_S(e_i)
+=
+\min_{\substack{
+e=\set{a,b}\in A \nl
+\overline e_i\in E\left(P_{\overline T_S}(\pi(a),\pi(b))\right)
+}}
+c_e
+\]</p>
+
+<p>Substituting them into the objective function,</p>
+
+<p>\[
+\max_{\b{f}}J(\b{f}) = \max_{S\in\mathcal{S}}
+\sum_{e_i\in S} \left(
+\min_{\substack{
+e=\{a,b\}\in A \nl
+\overline e_i\in E\left(P_{\overline T_S}(\pi(a),\pi(b))\right)
+}}
+c_e
+\right)
+\left(
+\sum_{X\in C_{d_i}}\overline{p}_X
+\right)
+\]</p>
+
+<p>$T_0$, $B$, and $A$ can be obtained by Kruskal’s algorithm in</p>
+
+<p>\[
+O(M\log M)
+\]</p>
+
+<p>time.
+Since</p>
+
+<p>\[
+\card{\overline{V}}=r+1\leq K+1
+,\qquad
+\card{A}=r\leq K
+\]</p>
+
+<p>after enumerating every $S\subseteq E_1$, each $\overline{T}_S$ and the corresponding objective value can be evaluated in $O(K^2)$ time by tree traversal and path processing.
+Therefore, the total time complexity is</p>
+
+<p>\[
+O\left(M\log M+2^K K^2\right)
+\]</p>
+
+  
+</article>
+
+
+
+<applause-button class="mb6" color="rgb(0,174,239)" url="http://localhost:4000/computer-science/boj7139.html">
+  </applause-button>
+
+
+
+
+
+
+  
+     
+
+
+  <aside class="about related mt4 mb4" role="complementary">
+    
+    
+
+<div class="author mt4">
+  
+
+  
+    
+
+
+<img src="/assets/img/piano.png" alt="Jiho Jun" class="avatar" width="120" height="120" loading="lazy">
+
+  
+
+  
+  
+  <h2 class="page-title hr-bottom">
+    About
+  </h2>
+
+  <p>Hello. <br>
+Please check my <a href="/resume/">Resume</a> to find out more about me!<br></p>
+
+
+
+  <div class="sidebar-social">
+    <span class="sr-only">Social:</span>
+<ul>
+  
+    
+      
+
+
+
+
+    
+      
+
+
+
+  
+
+  
+  
+  
+  
+
+  
+
+  
+
+  <li>
+    <a href="https://github.com/phylosopher07" title="GitHub" class="no-mark-external">
+      <span class="icon-github"></span>
+      <span class="sr-only">GitHub</span>
+    </a>
+  </li>
+
+
+    
+      
+
+
+
+
+    
+      
+
+
+
+  
+
+  
+  
+  
+  
+
+  
+
+  
+
+  <li>
+    <a href="mailto:pianoforte0203@gmail.com" title="Email" class="no-mark-external">
+      <span class="icon-mail"></span>
+      <span class="sr-only">Email</span>
+    </a>
+  </li>
+
+
+    
+      
+
+
+
+  
+
+  
+  
+  
+  
+
+  
+
+  
+
+  <li>
+    <a href="https://facebook.com/100078342350761" title="Facebook" class="no-mark-external">
+      <span class="icon-facebook"></span>
+      <span class="sr-only">Facebook</span>
+    </a>
+  </li>
+
+
+    
+  
+</ul>
+
+  </div>
+</div>
+
+  </aside>
+
+
+  
+
+  
+    
+
+
+  
+
+  
+    
+
+
+                                                <!--<aside class="other-projects related mb0" role="complementary">  <h2>Related Posts</h2>  <div class="columns">          <div class="column column-1-2">                  <article class="project-card">  <a href="/computer-science/boj23205.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/computer-science/boj23205.html" class="flip-title">[BOJ 23205] What’s Our Vector, Victor?</a>  </h3>      <a class="fill-card no-hover" href="/computer-science/boj23205.html" tabindex="-1"><span class="sr-only">Continue reading [BOJ 23205] What’s Our Vector, Victor?</span></a></article>              </div>          <div class="column column-1-2">                  <article class="project-card">  <a href="/computer-science/boj26194.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/computer-science/boj26194.html" class="flip-title">[BOJ 26194] Money Laundering</a>  </h3>      <a class="fill-card no-hover" href="/computer-science/boj26194.html" tabindex="-1"><span class="sr-only">Continue reading [BOJ 26194] Money Laundering</span></a></article>              </div>      </div></aside>--><aside class="related mb4" role="complementary">  <h2 class="hr-bottom">Related Posts</h2>  <ul class="related-posts">          <li class="h4">  <a href="/computer-science/boj23205.html" class="flip-title">    <span>            [BOJ 23205] What’s Our Vector, Victor?    </span>  </a>      <time class="faded fine" datetime="2025-12-09T00:00:00+09:00">      09 Dec 2025    </time>        <span class="clap-count" data-url="http://localhost:4000/computer-science/boj23205.html"></span>  </li>          <li class="h4">  <a href="/computer-science/boj26194.html" class="flip-title">    <span>            [BOJ 26194] Money Laundering    </span>  </a>      <time class="faded fine" datetime="2025-12-06T00:00:00+09:00">      06 Dec 2025    </time>        <span class="clap-count" data-url="http://localhost:4000/computer-science/boj26194.html"></span>  </li>          <li class="h4">  <a href="/computer-science/PS-mertens-trick.html" class="flip-title">    <span>            PS: Mertens Trick    </span>  </a>      <time class="faded fine" datetime="2025-11-11T00:00:00+09:00">      11 Nov 2025    </time>        <span class="clap-count" data-url="http://localhost:4000/computer-science/PS-mertens-trick.html"></span>  </li>          <li class="h4">  <a href="/computer-science/boj1792.html" class="flip-title">    <span>            [BOJ 1792] 공약수    </span>  </a>      <time class="faded fine" datetime="2025-11-03T00:00:00+09:00">      03 Nov 2025    </time>        <span class="clap-count" data-url="http://localhost:4000/computer-science/boj1792.html"></span>  </li>      </ul></aside>
+
+  
+
+  
+    
+<aside class="comments related" role="complementary">
+  <h2 class="hr-bottom">Comments</h2>
+  
+
+  
+  
+    <!--
+    <script type="text/javascript">
+      $(function () {
+        const origin = "https://giscus.app";
+        const iframe = "iframe.giscus-frame";
+        const lightTheme = "light";
+        const darkTheme = "dark_dimmed";
+
+        let giscusAttributes = {
+          "src": "https://giscus.app/client.js",
+          "data-repo": "berryjune07/berryjune07.github.io",
+          "data-repo-id": "R_kgDOIzH5VQ",
+          "data-category": "General",
+          "data-category-id": "DIC_kwDOIzH5Vc4CUUyX",
+          "data-mapping": "pathname",
+          "data-strict": "0",
+          "data-reactions-enabled": "1",
+          "data-emit-metadata": "0",
+          "data-input-position": "top",
+          "data-theme": "light",
+          "data-lang": "en",
+          "data-loading": "lazy",
+          "crossorigin": "anonymous",
+          "async": ""
+        };
+        let giscusScript = document.createElement("script");
+        Object.entries(giscusAttributes).forEach(([key, value]) => giscusScript.setAttribute(key, value));
+        document.getElementById("tail-wrapper").appendChild(giscusScript);
+        addEventListener("message", (event) => {
+          if (event.source === window && event.data &&
+                  event.data.direction === ModeToggle.ID) {
+            /* global theme mode changed */
+            const mode = event.data.message;
+            const theme = (mode === ModeToggle.DARK_MODE ? darkTheme : lightTheme);
+            const message = {
+              setConfig: {
+                theme: theme
+              }
+            };
+            const giscus = document.querySelector(iframe).contentWindow;
+            giscus.postMessage({ giscus: message }, origin);
+          }
+        });
+      });
+    </script>
+    -->
+
+    <script src="https://giscus.app/client.js" data-repo="berryjune07/berryjune07.github.io" data-repo-id="R_kgDOIzH5VQ" data-category="General" data-category-id="DIC_kwDOIzH5Vc4CUUyX" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="en" data-loading="lazy" crossorigin="anonymous" async>
+    </script>
+  
+
+
+</aside>
+
+
+  
+
+  
+<footer class="content" role="contentinfo">
+  <hr>
+  
+    <p><small class="copyright">© 2026. All rights reserved.
+</small></p>
+  
+  
+    <nav class="legal"><small>
+    
+      
+      <a class="heading flip-title" href="/licenses/">LICENSES</a>
+      |
+    
+      
+      <a class="heading flip-title" href="/cookies-policy/">COOKIES POLICY</a>
+      
+    
+    </small></nav>
+  
+  
+  <hr class="sr-only">
+</footer>
+
+
+</main>
+
+  <hy-drawer id="_drawer" class="" side="left" threshold="10" noscroll>
+  <header id="_sidebar" class="sidebar" role="banner">
+    
+
+
+
+
+<div class="sidebar-bg " style="background:center / cover url(/assets/img/note.jpg)"></div>
+
+    <div class="sidebar-sticky no-fouc">
+  <div class="sidebar-about">
+    
+      <a class="no-hover" href="/" tabindex="-1">
+        <img src="/assets/img/berry.jpg" class="avatar" alt="Jiho's Blog" width="120" height="120" loading="lazy">
+      </a>
+    
+    <a class="sidebar-title" href="/"><h2 class="h1">Jiho's Blog</h2></a>
+    
+    
+      <p class="">
+        <em>Appassionato</em>
+
+      </p>
+    
+  </div>
+
+  <nav class="sidebar-nav heading" role="navigation">
+    <span class="sr-only">Navigation:</span>
+<ul>
+  
+  
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+          <div class="list-wrapper">
+            <a href="/about/" class="sidebar-nav-item">About</a>
+            
+          </div>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+            <input type="checkbox" id="folder-checkbox-10">
+          
+          <div class="list-wrapper">
+            <a href="/mathematics/" class="sidebar-nav-item">Mathematics</a>
+            
+              <button class="spread-btn" onclick="javascript:spread(10)">
+                <label id="spread-icon-10" class="material-icons">arrow_right</label>
+              </button>
+            
+          </div>
+          
+            <ul class="list-body">
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-statistics/">Statistics</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-number-theory/">Number Theory</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-linear-algebra/">Linear Algebra</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-calculus/">Calculus</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-topology/">Topology</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-differential-geometry/">Differential Geometry</a>
+                </li>
+            </ul>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+            <input type="checkbox" id="folder-checkbox-11">
+          
+          <div class="list-wrapper">
+            <a href="/physics/" class="sidebar-nav-item">Physics</a>
+            
+              <button class="spread-btn" onclick="javascript:spread(11)">
+                <label id="spread-icon-11" class="material-icons">arrow_right</label>
+              </button>
+            
+          </div>
+          
+            <ul class="list-body">
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-classical-electromagnetism/">Classical Electromagnetism</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-quantum-mechanics/">Quantum Mechanics</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-fluid-mechanics/">Fluid Mechanics</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-classical-mechanics/">Classical Mechanics</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-elementary-physics/">Elementary Physics</a>
+                </li>
+            </ul>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+            <input type="checkbox" id="folder-checkbox-12">
+          
+          <div class="list-wrapper">
+            <a href="/computer-science/" class="sidebar-nav-item">Computer Science</a>
+            
+              <button class="spread-btn" onclick="javascript:spread(12)">
+                <label id="spread-icon-12" class="material-icons">arrow_right</label>
+              </button>
+            
+          </div>
+          
+            <ul class="list-body">
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-problem-solving/">Problem Solving</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-algorithms/">Algorithms</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-artificial-intelligence/">Artificial Intelligence</a>
+                </li>
+            </ul>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+            <input type="checkbox" id="folder-checkbox-13">
+          
+          <div class="list-wrapper">
+            <a href="/classical-music/" class="sidebar-nav-item">Classical Music</a>
+            
+              <button class="spread-btn" onclick="javascript:spread(13)">
+                <label id="spread-icon-13" class="material-icons">arrow_right</label>
+              </button>
+            
+          </div>
+          
+            <ul class="list-body">
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-ravel/">Ravel</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-rachmaninoff/">Rachmaninoff</a>
+                </li>
+            </ul>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+          <div class="list-wrapper">
+            <a href="/posts.html" class="sidebar-nav-item">Posts</a>
+            
+          </div>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+          <div class="list-wrapper">
+            <a href="/tags/" class="sidebar-nav-item">Tags</a>
+            
+          </div>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+          <div class="list-wrapper">
+            <a href="/gallery.html" class="sidebar-nav-item">Gallery</a>
+            
+          </div>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+          <div class="list-wrapper">
+            <a href="/resume/" class="sidebar-nav-item">Resume</a>
+            
+          </div>
+          
+        </li>
+      
+    
+  
+</ul>
+
+  </nav>
+
+  
+  <div class="sidebar-social">
+    <span class="sr-only">Social:</span>
+<ul>
+  
+    
+      
+
+
+
+
+    
+      
+
+
+
+  
+
+  
+  
+  
+  
+
+  
+
+  
+
+  <li>
+    <a href="https://github.com/phylosopher07" title="GitHub" class="no-mark-external">
+      <span class="icon-github"></span>
+      <span class="sr-only">GitHub</span>
+    </a>
+  </li>
+
+
+    
+      
+
+
+
+
+    
+      
+
+
+
+  
+
+  
+  
+  
+  
+
+  
+
+  
+
+  <li>
+    <a href="mailto:pianoforte0203@gmail.com" title="Email" class="no-mark-external">
+      <span class="icon-mail"></span>
+      <span class="sr-only">Email</span>
+    </a>
+  </li>
+
+
+    
+      
+
+
+
+  
+
+  
+  
+  
+  
+
+  
+
+  
+
+  <li>
+    <a href="https://facebook.com/100078342350761" title="Facebook" class="no-mark-external">
+      <span class="icon-facebook"></span>
+      <span class="sr-only">Facebook</span>
+    </a>
+  </li>
+
+
+    
+  
+</ul>
+
+  </div>
+
+  <!--
+  <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Visitors&edge_flat=false"/>
+  -->
+
+</div>
+
+  </header>
+</hy-drawer>
+<hr class="sr-only" hidden>
+
+</hy-push-state>
+
+
+  <!--[if gt IE 10]><!---->
+<script nomodule>!function(){var t,n=document.createElement("script");!("noModule"in n)&&"onbeforeload"in n&&(t=!1,document.addEventListener("beforeload",function(e){if(e.target===n)t=!0;else if(!e.target.hasAttribute("nomodule")||!t)return;e.preventDefault()},!0),n.type="module",n.src=".",document.head.appendChild(n),n.remove())}();
+</script>
+<script src="/assets/js/hydejack-9.1.6.js" type="module"></script>
+<script src="/assets/js/LEGACY-hydejack-9.1.6.js" nomodule defer></script>
+<script src="/assets/js/sidebar-folder.js"></script>
+<script src="/assets/js/clap-button.js"></script>
+<script src="/assets/js/katex.js"></script>
+
+  <script src="/assets/js/lightbox.js"></script>
+
+
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+  let config = {
+    startOnLoad: true,
+    fontFamily: "JetBrains Mono",
+    theme: "neutral"
+  };
+  mermaid.initialize(config);
+  mermaid.run({ querySelector: ".language-mermaid" });
+  document
+    .getElementById("_pushState")
+    .addEventListener("hy-push-state-after", function () {
+      mermaid.run({ querySelector: ".language-mermaid" });
+    });
+</script>
+
+<script>
+  document
+    .getElementById("_pushState")
+    .addEventListener("hy-push-state-load", function () {
+      get_clap_count();
+      apply_lightbox();
+    });
+  document
+    .getElementById("_pushState")
+    .addEventListener("hy-push-state-after", function () {
+      render_KaTeX();
+    });
+</script>
+
+
+  <script>!function(w, d) {
+    w.ga=w.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
+
+    /**/
+      if (navigator.CookiesOK) {
+        ga('create', 'G-VMBTN8BX5P', 'auto');
+      } else if (d.cookie.indexOf("hy--cookies-ok=true") > -1) {
+        ga('create', 'G-VMBTN8BX5P', {
+          'storage': 'none',
+          'clientId': localStorage ? localStorage.getItem('ga--client-id') : undefined
+        });
+      } else {
+        ga('create', 'G-VMBTN8BX5P', {
+          'storage': 'none'
+        });
+        ga('set', 'forceSSL', true);
+        ga('set', 'anonymizeIp', true);
+      }
+    /**/
+
+    var pushStateEl = d.getElementById('_pushState');
+    var timeoutId;
+    pushStateEl.addEventListener('hy-push-state-load', function() {
+      w.clearTimeout(timeoutId);
+      timeoutId = w.setTimeout(function() {
+        ga('set', 'page', w.location.pathname);
+        ga('send', 'pageview');
+      }, 500);
+    });
+
+    d.addEventListener('hy--cookies-ok', function () {
+      w.ga(function(tracker) {
+        w.ga("set", "anonymizeIp", undefined);
+        localStorage && localStorage.setItem("ga--client-id", tracker.get("clientId"));
+      });
+    });
+
+    w.loadJSDeferred('https://www.google-analytics.com/analytics.js');
+  }(window, document);</script>
+
+
+<script type="module">
+  if ('serviceWorker' in navigator) {
+    /**/
+    navigator.serviceWorker.getRegistration()
+      .then(r => r.unregister())
+      .catch(() => {});
+    /**/
+  }
+</script>
+<!--<![endif]-->
+
+  <!--
+<style>
+:root {
+  --cat-eye-x: 0px;
+  --cat-eye-y: 0px;
+}
+
+#floating-cat {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 130px;
+  height: 130px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+#floating-cat .cat,
+#floating-cat .cat * {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#floating-cat .cat,
+#floating-cat .ears,
+#floating-cat .eyes,
+#floating-cat .muzzle,
+#floating-cat .body,
+#floating-cat .paw,
+#floating-cat .tail,
+#floating-cat .tail-segment {
+  position: relative;
+}
+
+#floating-cat .head,
+#floating-cat .body,
+#floating-cat .paw,
+#floating-cat .tail-segment {
+  background-color: #000;
+}
+
+#floating-cat .left { float: left; }
+#floating-cat .right { float: right; }
+
+#floating-cat .cat {
+  margin-top: 8px;
+  transform: scale(0.45);
+  transform-origin: top right;
+  animation: cat-purr 5s infinite cubic-bezier(0,.75,1,.25);
+}
+
+/* ---------- HEAD ---------- */
+#floating-cat .head {
+  width: 100px;
+  height: 90px;
+  border-radius: 50%;
+  z-index: 100;
+  animation: cat-head-bob 5s infinite ease-in-out;
+}
+
+/* ---------- EARS ---------- */
+#floating-cat .ears {
+  top: -20px;
+  z-index: -100;
+}
+
+#floating-cat .ear {
+  width: 0;
+  height: 0;
+  border-left: 25px solid transparent;
+  border-right: 25px solid transparent;
+  border-bottom: 50px solid #000;
+}
+
+#floating-cat .ear.left {
+  transform: rotate(-20deg) translateX(-10px);
+}
+
+#floating-cat .ear.right {
+  transform: rotate(20deg) translateX(10px);
+}
+
+/* ---------- EYES ---------- */
+#floating-cat .eyes {
+  top: -18px;
+  width: 60%;
+}
+
+#floating-cat .eye {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: #FFD700;
+  animation: cat-eye-blink 5s infinite;
+  position: relative;
+  overflow: hidden;
+}
+
+#floating-cat .pupil {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #000;
+  top: 50%;
+  left: 50%;
+  transform: translate(
+    calc(-50% + var(--cat-eye-x)),
+    calc(-50% + var(--cat-eye-y))
+  );
+  transition: transform 0.05s linear;
+}
+
+/* ---------- MUZZLE ---------- */
+#floating-cat .muzzle {
+  top: 50px;
+}
+
+#floating-cat .nose {
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-top: 10px solid #666;
+}
+
+/* ---------- BODY ---------- */
+#floating-cat .body {
+  width: 200px;
+  height: 120px;
+  border-top-left-radius: 200px;
+  border-top-right-radius: 200px;
+  border-bottom-right-radius: 20px;
+  top: -75px;
+  left: 90px;
+  z-index: -10;
+}
+
+#floating-cat .paw {
+  height: 30px;
+  width: 50px;
+  border-radius: 25px;
+  left: -100px;
+  top: 90px;
+}
+
+/* ---------- TAIL ---------- */
+#floating-cat .tail {
+  left: 178.5px;
+  top: -100px;
+  transform: rotate(90deg);
+}
+
+#floating-cat .tail-segment {
+  height: 20px;
+  width: 30px;
+  border-radius: 25px;
+  top: 0;
+  left: 10px;
+  animation: cat-tail-swish 5s infinite cubic-bezier(.8,0,.2,1);
+}
+
+/* ---------- ANIMATIONS ---------- */
+@keyframes cat-tail-swish {
+  0%,10% {transform: rotate(12deg);}
+  40% {transform: rotate(-5deg);}
+  50% {transform: rotate(5deg);}
+  60% {transform: rotate(-5deg);}
+  100% {transform: rotate(12deg);}
+}
+
+@keyframes cat-head-bob {
+  0%,10% {transform: translate(-15px, 45px);}
+  30%,75% {transform: translate(0, 0);}
+  90%,100% {transform: translate(-15px, 45px);}
+}
+
+@keyframes cat-eye-blink {
+  0%,10%,95%,100% {transform: scaleY(0);}
+  15%,48%,52%,90% {transform: scaleY(1);}
+  50% {transform: scaleY(0);}
+}
+
+@keyframes cat-purr {
+  0%,2%,4%,6%,8%,10%,12%,14%,16%,18%,20%,95%,97%,99% {left: -1px;}
+  1%,3%,5%,7%,9%,11%,13%,15%,17%,19%,21%,94%,96%,98%,100% {left: 0;}
+}
+</style>
+
+<div id="floating-cat" aria-hidden="true">
+  <div class="cat">
+    <div class="head">
+      <div class="ears">
+        <div class="ear left"></div>
+        <div class="ear right"></div>
+      </div>
+
+      <div class="eyes">
+        <div class="eye left"><div class="pupil"></div></div>
+        <div class="eye right"><div class="pupil"></div></div>
+      </div>
+
+      <div class="muzzle">
+        <div class="nose"></div>
+      </div>
+    </div>
+
+    <div class="body">
+      <div class="paw"></div>
+    </div>
+
+    <div class="tail">
+      <div class="tail-segment">
+        <div class="tail-segment">
+          <div class="tail-segment">
+            <div class="tail-segment">
+              <div class="tail-segment">
+                <div class="tail-segment">
+                  <div class="tail-segment">
+                    <div class="tail-segment">
+                      <div class="tail-segment">
+                        <div class="tail-segment">
+                          <div class="tail-segment">
+                            <div class="tail-segment">
+                              <div class="tail-segment">
+                                <div class="tail-segment"></div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var box = document.getElementById('floating-cat');
+  var toc = document.getElementById('markdown-toc');
+  if (!box) return;
+
+  var MAX_OFFSET = 4;
+  var GAP = 12;
+  var MIN_EDGE = 12;
+
+  function hideCat() {
+    box.style.display = 'none';
+  }
+
+  function placeCat() {
+    if (!toc) {
+      hideCat();
+      return;
+    }
+
+    var tocRect = toc.getBoundingClientRect();
+    var width = box.offsetWidth || 0;
+    var height = box.offsetHeight || 0;
+    var scrollX = window.pageXOffset || document.documentElement.scrollLeft || 0;
+    var scrollY = window.pageYOffset || document.documentElement.scrollTop || 0;
+
+    if (!tocRect.width || !tocRect.height || !width || !height) {
+      hideCat();
+      return;
+    }
+
+    var left = tocRect.left + scrollX + (tocRect.width - width) / 2;
+    var maxLeft = scrollX + window.innerWidth - width - MIN_EDGE;
+    var minLeft = scrollX + MIN_EDGE;
+    left = Math.min(Math.max(left, minLeft), maxLeft);
+
+    var top = tocRect.top + scrollY - height - GAP;
+    var minTop = scrollY + MIN_EDGE;
+    top = Math.max(top, minTop);
+
+    box.style.display = 'block';
+    box.style.left = left + 'px';
+    box.style.top = top + 'px';
+  }
+
+  function updateEyes(e) {
+    var rect = box.getBoundingClientRect();
+    var x = e.clientX - rect.left;
+    var y = e.clientY - rect.top;
+
+    var centerX = rect.width / 2;
+    var centerY = rect.height / 2;
+
+    var dx = x - centerX;
+    var dy = y - centerY;
+
+    var dist = Math.hypot(dx, dy) || 1;
+    dx /= dist;
+    dy /= dist;
+
+    root.style.setProperty('--cat-eye-x', dx * MAX_OFFSET + 'px');
+    root.style.setProperty('--cat-eye-y', dy * MAX_OFFSET + 'px');
+  }
+
+  function resetEyes() {
+    root.style.setProperty('--cat-eye-x', '0px');
+    root.style.setProperty('--cat-eye-y', '0px');
+  }
+
+  window.addEventListener('mousemove', updateEyes);
+  window.addEventListener('mouseleave', resetEyes);
+  window.addEventListener('scroll', placeCat, { passive: true });
+  window.addEventListener('resize', placeCat);
+  window.addEventListener('load', placeCat);
+  placeCat();
+  requestAnimationFrame(placeCat);
+})();
+</script>
+-->
+
+
+<div hidden>
+  
+  <h2 class="sr-only">Templates (for web app):</h2>
+
+  <template id="_animation-template">
+  <div class="animation-main fixed-top">
+    <nav id="breadcrumbs" class="screen-only"><ul>
+  
+  
+</ul></nav>
+
+    <div class="content">
+      <div class="page"></div>
+    </div>
+  </div>
+</template>
+
+  <template id="_loading-template">
+  <div class="loading nav-btn fr">
+    <span class="sr-only">Loading…</span>
+    <span class="icon-cog"></span>
+  </div>
+</template>
+
+  <template id="_error-template">
+  <div class="page">
+    <h1 class="page-title">Error</h1>
+    
+    
+    <p class="lead">
+      Sorry, an error occurred while loading <a class="this-link" href=""></a>.
+
+    </p>
+  </div>
+</template>
+
+  <template id="_permalink-template">
+  <a href="#" class="permalink">
+    <span class="sr-only">Permalink</span>
+    <span class="content-hash"></span>
+  </a>
+</template>
+
+  
+    <template id="_cookies-banner-template">
+  <div id="_cookies-banner" class="navbar fixed-bottom CookiesOK">
+    <div class="content">
+      <div class="nav-btn-bar">
+        <small class="faded">
+          <span>This site uses cookies. <a href="/cookies-policy/">Cookies Policy</a>.
+</span>
+          <button id="_cookies-ok" class="btn btn-primary btn-sm">Okay</button>
+        </small>
+      </div>
+    </div>
+  </div>
+</template>
+
+  
+  
+    <template id="_dark-mode-template">
+  <button id="_dark-mode" class="nav-btn no-hover">
+    <span class="sr-only">Dark Mode</span>
+    <span class="icon-brightness-contrast"></span>
+  </button>
+</template>
+
+  
+  
+    <template id="_search-template">
+  <button id="_search" class="nav-btn no-hover">
+    <label class="sr-only" for="_search-input">Search</label>
+    <span class="icon-search"></span>
+  </button>
+  <div id="_search-box">
+    <div class="nav-btn">
+      <span class="icon-search"></span>
+    </div>
+    <input id="_search-input" type="search" class="form-control form-control-lg nav-btn" placeholder="Type something…">
+    <button type="reset" class="nav-btn no-hover">
+      <span class="sr-only">Close</span>
+      <span class="icon-cross"></span>
+    </button>
+  </div>
+  <div id="_hits"></div>
+</template>
+
+  
+</div>
+
+<script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer></script>
+<div class="elfsight-app-72805aa7-c85a-4e3d-ac49-24dba36d6185" data-elfsight-app-lazy></div>
+</body>
+</html>
