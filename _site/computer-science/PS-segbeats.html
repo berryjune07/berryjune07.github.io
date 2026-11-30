@@ -129,7 +129,7 @@
   w._search = {
     DATA_URL: '/assets/sitedata.json?no-cache',
     STORAGE_KEY: 'mini-search/',
-    INDEX_KEY: 'index--2026-11-27T21:17:55+09:00',
+    INDEX_KEY: 'index--2026-11-30T13:09:16+09:00',
   };
 }(window);</script>
 
@@ -278,9 +278,9 @@
 
 
 <!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="3657 words">
+<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="3775 words">
   <i class="fa-regular fa-hourglass-half"></i>
-   60 min
+   62 min
 </span>
 
       </span>
@@ -345,8 +345,32 @@
   </li>
 </ul>
 
+<p>\[
+\operatorname{Beats}=
+\Big( X, (\mathcal{S}, \oplus, e_\mathcal{S}), \Phi, \mathcal{T},
+(\mathcal{L}, \odot, e_\mathcal{L}), \rho, C, \Psi \Big)
+\]</p>
+
 <p>We use the notation of <a href="/computer-science/segment-tree-beats.html"><strong>segment tree beats</strong></a>.
 Let $N$ be the array size, $M$ the total number of operations, and $h=\max(1,\lceil\log_2N\rceil)$.
+The action and converted update are written as:</p>
+
+<p>\[
+\rho:\mathcal{L}\to\operatorname{End}(\mathcal{S}),\qquad
+\lambda_l=\rho(l),\qquad
+\widehat{\mathcal{T}}(T,s)=\lambda_{C(T,s)}(s)
+\]</p>
+
+<p>The empty-sequence conventions are:</p>
+
+<p>\[
+\Phi(\varepsilon)=e_\mathcal{S},\qquad
+\sum\emptyset=0,\qquad
+\min\emptyset=+\infty,\qquad \max\emptyset=-\infty
+\]</p>
+
+<p>Write $a_i$ for the current numerical value of the $i$-th point state and $I_v=[l_v:r_v]$ for the interval of node $v$.
+A superscript $(t)$ denotes the state after $t$ operations, including the initial state $t=0$.
 All potentials below refer to the logical values after pending updates.
 In every construction, put $C(T,e_\mathcal{S})=e_\mathcal{L}$.
 When an absorbing state $\bot$ is used, conversion at $\bot$ is undefined.</p>
@@ -365,25 +389,35 @@ When an absorbing state $\bot$ is used, conversion at $\bot$ is undefined.</p>
 
 <h3 id="solution">Solution</h3>
 
-<p>Let’s denote the update by $U_y(a)=\min(a,y)$.
-For a sequence, store:</p>
+<p>Take:</p>
 
 <p>\[
-\Phi(A)=(n,\Sigma,M_2,M_1,c_M),\qquad
-n=\abs{A},\quad \Sigma=\sum_i A_i,\quad
-M_1=\max_i A_i,\quad c_M=\card{\Set{i\mid A_i=M_1}}
+X=\mathbb{Z},\qquad
+U_y(a)=\min(a,y),\qquad
+\mathcal{T}=\Set{U_y\mid y\in\mathbb{Z}}
 \]</p>
 
-<p>Here $M_2$ is the strict second maximum; put $M_2=-\infty$ if every value is equal.
-The empty summary is $e_\mathcal{S}=(0,0,-\infty,-\infty,0)$.
-For two nonempty summaries $s,t$, their merge is determined by:</p>
+<p>For a nonempty sequence $A\in X^\ast$, define:</p>
 
 <p>\[
 \begin{align*}
-n^\prime&amp;=n_s+n_t,\qquad \Sigma^\prime=\Sigma_s+\Sigma_t,\qquad M_1^\prime=\max(M_{1,s},M_{1,t}), \nl
-c_M^\prime&amp;=[M_{1,s}=M_1^\prime]c_{M,s}+[M_{1,t}=M_1^\prime]c_{M,t}, \nl
-M_2^\prime&amp;=\max\left(\{M_{2,s},M_{2,t}\}\cup
-\Set{M_{1,z}\mid z\in\{s,t\},\ M_{1,z}&lt;M_1^\prime}\right).
+\Phi(A)&amp;=(n,\Sigma,M_2,M_1,c_M), \nl
+n&amp;=\abs{A},\qquad \Sigma=\sum_{i=1}^n A_i,\qquad M_1=\max_{1\le i\le n}A_i, \nl
+M_2&amp;=\max\left(\Set{A_i\mid 1\le i\le n,\ A_i&lt;M_1}\cup\{-\infty\}\right), \nl
+c_M&amp;=\card{\Set{i\in[1:n]\mid A_i=M_1}}.
+\end{align*}
+\]</p>
+
+<p>The empty summary is $e_\mathcal{S}=(0,0,-\infty,-\infty,0)$.
+Set $\Phi(\varepsilon)=e_\mathcal{S}$.
+For nonempty regular summaries $E,F$, write $E\oplus F=(n,\Sigma,M_2,M_1,c_M)$, where:</p>
+
+<p>\[
+\begin{align*}
+n&amp;=n(E)+n(F),\qquad \Sigma=\Sigma(E)+\Sigma(F),\qquad M_1=\max(M_1(E),M_1(F)), \nl
+c_M&amp;=\sum_{G\in\{E,F\}}[M_1(G)=M_1]c_M(G), \nl
+M_2&amp;=\max\left(\{M_2(E),M_2(F)\}\cup
+\Set{M_1(G)\mid G\in\{E,F\},\ M_1(G)&lt;M_1}\right).
 \end{align*}
 \]</p>
 
@@ -491,10 +525,10 @@ The query answers are simply $M_1$ and $\Sigma$.</p>
 
 <h3 id="complexity">Complexity</h3>
 
-<p>Let $d_v$ be the number of distinct values in the interval of node $v$.
-Define:</p>
+<p>Define:</p>
 
 <p>\[
+d_v=\card{\Set{a_i\mid i\in I_v}},\qquad
 \Psi=\sum_v(d_v-1)
 \]</p>
 
@@ -530,6 +564,16 @@ The distinct counts are only used in the proof.</p>
 
 <h3 id="solution-1">Solution</h3>
 
+<p>Take:</p>
+
+<p>\[
+\begin{align*}
+X&amp;=\mathbb{Z},\qquad A_x(a)=a+x,\qquad F_d(a)=\left\lfloor\frac{a}{d}\right\rfloor, \nl
+\mathcal{T}&amp;=\Set{A_x\mid x\in\mathbb{Z}}
+\cup\Set{F_d\mid d\in\mathbb{Z},\ d\ge2}.
+\end{align*}
+\]</p>
+
 <p>We store:</p>
 
 <p>\[
@@ -544,11 +588,11 @@ e_\mathcal{S}=(0,0,+\infty,-\infty)
 \]</p>
 
 <p>\[
-(n,\Sigma,m_1,M_1)\oplus(n^\prime,\Sigma^\prime,m_1^\prime,M_1^\prime)
-=(n+n^\prime,\Sigma+\Sigma^\prime,\min(m_1,m_1^\prime),\max(M_1,M_1^\prime))
+E\oplus F=
+\left(n(E)+n(F),\Sigma(E)+\Sigma(F),\min(m_1(E),m_1(F)),\max(M_1(E),M_1(F))\right)
 \]</p>
 
-<p>Let’s use affine tags $l=(p,q)$, where $p\in\{0,1\}$ and $q\in\mathbb{Z}$.
+<p>Use the tag set $\mathcal{L}=\{0,1\}\times\mathbb{Z}$, with $l=(p,q)$.
 The cases $p=0$ and $p=1$ represent assignment and addition, respectively.
 Their composition and summary action are:</p>
 
@@ -561,11 +605,12 @@ Their composition and summary action are:</p>
 =(n,p\Sigma+nq,pm_1+q,pM_1+q)
 \]</p>
 
-<p>The empty summary is fixed separately, so we never evaluate $0\cdot(\pm\infty)$.
+<p>For the empty summary, put $\lambda_{(p,q)}(e_\mathcal{S})=e_\mathcal{S}$.
+Thus we never evaluate $0\cdot(\pm\infty)$.
 Since $p\ge0$, the action distributes over minimum and maximum as well as the length-weighted sum.
 Thus these are total endomorphisms.</p>
 
-<p>Addition is directly converted to $(1,x)$.
+<p>Addition is converted by $C(A_x,s)=(1,x)$.
 For division, define:</p>
 
 <p>\[
@@ -604,12 +649,14 @@ For $d&gt;0$, the required quotient is the C++ quotient minus $[a&lt;0\text{ and
 
 <h3 id="complexity-1">Complexity</h3>
 
-<p>Let $w_v=M_1(v)-m_1(v)$, and let $W_\ast$ be the largest width attained by any node during execution.
-Define:</p>
+<p>Define:</p>
 
 <p>\[
-B=1+\log_{4/3}(W_\ast+1),\qquad
+\begin{align*}
+w_v&amp;=M_1(v)-m_1(v),\qquad W_\ast=\max_{\substack{0\le t\le M\nl v}}w_v^{(t)}, \nl
+B&amp;=1+\log_{4/3}(W_\ast+1),\qquad
 \Psi=\sum_v\log_{4/3}(w_v+1)
+\end{align*}
 \]</p>
 
 <p>Then $\Psi_0=O(NB)$.
@@ -660,6 +707,16 @@ If initial absolute values are at most $V$ and additions have magnitude at most 
 
 <h3 id="solution-2">Solution</h3>
 
+<p>Take:</p>
+
+<p>\[
+\begin{align*}
+X&amp;=[0:\Omega],\qquad
+T_x^\wedge(a)=a\mathbin{\&amp;}x,\qquad T_x^\vee(a)=a\mathbin{\vert}x, \nl
+\mathcal{T}&amp;=\Set{T_x^\wedge\mid x\in X}\cup\Set{T_x^\vee\mid x\in X}.
+\end{align*}
+\]</p>
+
 <p>Applying the bitwise operation to the stored maximum is not generally correct.
 For example, $\max(1,2)\mathbin{\&amp;}1=0$, but $\max(1\mathbin{\&amp;}1,2\mathbin{\&amp;}1)=1$.
 We should determine which bits are uniform throughout the node.</p>
@@ -676,8 +733,8 @@ We should determine which bits are uniform throughout the node.</p>
 <p>\[
 \begin{align*}
 e_\mathcal{S}&amp;=(0,-\infty,\Omega,0), \nl
-(n,M_1,B,O)\oplus(n^\prime,M_1^\prime,B^\prime,O^\prime)
-&amp;=(n+n^\prime,\max(M_1,M_1^\prime),B\mathbin{\&amp;}B^\prime,O\mathbin{\vert}O^\prime).
+E\oplus F
+&amp;=\left(n(E)+n(F),\max(M_1(E),M_1(F)),B(E)\mathbin{\&amp;}B(F),O(E)\mathbin{\vert}O(F)\right).
 \end{align*}
 \]</p>
 
@@ -686,10 +743,17 @@ An OR update forces the bits of $x$ to one; an AND update forces the bits of $\n
 If every forced bit is uniform, every element changes by the same numerical offset.
 Thus the maximum can also be updated by that offset.</p>
 
-<p>More precisely, use a tag $l=(F,U,V)$ with:</p>
+<p>The lazy tag set is:</p>
 
 <p>\[
-U\mathbin{\&amp;}\neg F=V\mathbin{\&amp;}\neg F=0,\qquad
+\mathcal{L}=
+\Set{(F,U,V)\in X^3\mid U\mathbin{\&amp;}\neg F=V\mathbin{\&amp;}\neg F=0}
+\sqcup\{z_\mathcal{L}\}
+\]</p>
+
+<p>For $l=(F,U,V)$, define:</p>
+
+<p>\[
 Y_l=\Set{a\in[0:\Omega]\mid a\mathbin{\&amp;}F=U},\qquad
 f_l(a)=(a\mathbin{\&amp;}\neg F)\mathbin{\vert}V
 \]</p>
@@ -701,7 +765,7 @@ For every allowed $a$:</p>
 f_l(a)=a+V-U
 \]</p>
 
-<p>Put $\mathcal{S}=\Phi([0:\Omega]^\ast)\sqcup\{\bot\}$.
+<p>Put $\mathcal{S}_0=\Phi(X^\ast)$ and $\mathcal{S}=\mathcal{S}_0\sqcup\{\bot\}$.
 For a nonempty regular summary:</p>
 
 <p>\[
@@ -718,9 +782,15 @@ For a nonempty regular summary:</p>
 The test accepts exactly when all represented points belong to $Y_l$,
 so the absorbing extension proves the endomorphism law.</p>
 
-<p>The identity tag is $(0,0,0)$.
-Include an empty-domain tag $z_\mathcal{L}$, which sends every nonempty regular summary to $\bot$.
-For $l_1=(F_1,U_1,V_1)$ followed by $l_2=(F_2,U_2,V_2)$, composition fails exactly when:</p>
+<p>The identity and empty-domain action are:</p>
+
+<p>\[
+e_\mathcal{L}=(0,0,0),\qquad
+\lambda_{z_\mathcal{L}}(s)=\bot
+\quad(s\in\mathcal{S}_0\setminus\{e_\mathcal{S}\})
+\]</p>
+
+<p>For $l_1=(F_1,U_1,V_1)$ followed by $l_2=(F_2,U_2,V_2)$, composition fails exactly when:</p>
 
 <p>\[
 (V_1\mathbin{\operatorname{xor}}U_2)\mathbin{\&amp;}F_1\mathbin{\&amp;}F_2\ne0
@@ -730,9 +800,9 @@ For $l_1=(F_1,U_1,V_1)$ followed by $l_2=(F_2,U_2,V_2)$, composition fails exact
 Otherwise:</p>
 
 <p>\[
-l_2\odot l_1=
-\left(F_1\mathbin{\vert}F_2,<br>
-U_1\mathbin{\vert}(U_2\mathbin{\&amp;}\neg F_1),<br>
+l_2\odot l_1 =
+\left(F_1\mathbin{\vert}F_2,\nl
+U_1\mathbin{\vert}(U_2\mathbin{\&amp;}\neg F_1),\nl
 V_2\mathbin{\vert}(V_1\mathbin{\&amp;}\neg F_2)\right)
 \]</p>
 
@@ -762,7 +832,7 @@ C(T_x^\wedge,s)&amp;=
 <p>Define:</p>
 
 <p>\[
-\Psi=\sum_v\operatorname{popcount}(O_v\mathbin{\operatorname{xor}}B_v),
+\Psi=\sum_v\operatorname{popcount}(O(v)\mathbin{\operatorname{xor}}B(v)),
 \qquad \Psi_0\le(2N-1)W
 \]</p>
 
@@ -787,42 +857,81 @@ Here all masks fit in one machine word.</p>
 
 <ul>
   <li>$A_i\gets A_i+x$, where $x&gt;0$.</li>
-  <li>$A_i\gets\lfloor\sqrt{A_i}\rfloor$.</li>
+  <li>$A_i\gets\left\lfloor\sqrt{A_i}\right\rfloor$.</li>
   <li>Compute $\sum_{i=l}^r A_i$.</li>
 </ul>
 
 <h3 id="solution-3">Solution</h3>
 
-<p>We can use the same summary $(n,\Sigma,m_1,M_1)$ and affine tags $(p,q)$ as in BOJ 14899.
-Actual point values lie in $X=\mathbb{Z}_{\ge0}$, but we take the summary monoid over all integer sequences.
-This makes addition tags with negative $q$ total endomorphisms,
-even though converted updates preserve nonnegative values.</p>
+<p>Take:</p>
+
+<p>\[
+\begin{align*}
+X&amp;=\mathbb{N}_0,\qquad A_x(a)=a+x,\qquad R(a)=\left\lfloor\sqrt{a}\right\rfloor, \nl
+\mathcal{T}&amp;=\Set{A_x\mid x\in\mathbb{Z},\ x&gt;0}\cup\{R\}.
+\end{align*}
+\]</p>
+
+<p>The summary is:</p>
+
+<p>\[
+\Phi(A)=(n,\Sigma,m_1,M_1)
+=\left(\abs{A},\sum_i A_i,\min_i A_i,\max_i A_i\right)
+\]</p>
+
+<p>Let $\Phi_{\mathbb{Z}}$ denote the same formula on integer sequences.
+Use:</p>
+
+<p>\[
+\begin{align*}
+\mathcal{S}&amp;=\Phi_{\mathbb{Z}}(\mathbb{Z}^\ast),\qquad
+e_\mathcal{S}=(0,0,+\infty,-\infty), \nl
+E\oplus F
+&amp;=\left(n(E)+n(F),\Sigma(E)+\Sigma(F),\min(m_1(E),m_1(F)),\max(M_1(E),M_1(F))\right).
+\end{align*}
+\]</p>
+
+<p>This extension permits negative translation coefficients while keeping the lazy action total.
+The tag monoid and action are:</p>
+
+<p>\[
+\mathcal{L}=\{0,1\}\times\mathbb{Z},\qquad
+e_\mathcal{L}=(1,0),\qquad
+(p_2,q_2)\odot(p_1,q_1)=(p_2p_1,p_2q_1+q_2)
+\]</p>
+
+<p>\[
+\begin{align*}
+\lambda_{(p,q)}(n,\Sigma,m_1,M_1)&amp;=(n,p\Sigma+nq,pm_1+q,pM_1+q), \nl
+\lambda_{(p,q)}(e_\mathcal{S})&amp;=e_\mathcal{S}.
+\end{align*}
+\]</p>
 
 <p>Put:</p>
 
 <p>\[
-r(a)=\lfloor\sqrt a\rfloor,\qquad \delta(a)=r(a)-a
+\delta(a)=R(a)-a
 \]</p>
 
 <p>Since:</p>
 
 <p>\[
-r(a+1)-r(a)\in\{0,1\},
+R(a+1)-R(a)\in\{0,1\},
 \]</p>
 
-<p>$r$ is nondecreasing and $\delta$ is nonincreasing.
+<p>$R$ is nondecreasing and $\delta$ is nonincreasing.
 Thus equal endpoint values give an assignment, and equal endpoint displacements give an addition:</p>
 
 <p>\[
 C(R,s)=
 \begin{cases}
-(0,r(m_1)) &amp;; r(m_1)=r(M_1) \nl
-(1,\delta(m_1)) &amp;; r(m_1)\ne r(M_1),\ \delta(m_1)=\delta(M_1) \nl
+(0,R(m_1)) &amp;; R(m_1)=R(M_1) \nl
+(1,\delta(m_1)) &amp;; R(m_1)\ne R(M_1),\ \delta(m_1)=\delta(M_1) \nl
 \text{undefined} &amp;; \text{otherwise}
 \end{cases}
 \]</p>
 
-<p>Addition is converted to $(1,x)$.
+<p>Addition is converted by $C(A_x,s)=(1,x)$.
 For example, $[8,9]\gets[2,3]$ is addition by $-6$.
 This is why checking only equal square roots would omit an easy case.
 Square-root conversion is left undefined on negative algebraic summaries, which never occur during execution.</p>
@@ -832,15 +941,17 @@ If a floating-point square root is used for an initial estimate, correct it with
 
 <h3 id="complexity-3">Complexity</h3>
 
-<p>Let $w_v=M_1(v)-m_1(v)$ and let $W_\ast$ be the largest width attained during execution.
-Define:</p>
+<p>Define:</p>
 
 <p>\[
-B=1+\log_{3/2}(W_\ast+1),\qquad
+\begin{align*}
+w_v&amp;=M_1(v)-m_1(v),\qquad W_\ast=\max_{\substack{0\le t\le M\nl v}}w_v^{(t)}, \nl
+B&amp;=1+\log_{3/2}(W_\ast+1),\qquad
 \Psi=\sum_v\log_{3/2}(w_v+1)
+\end{align*}
 \]</p>
 
-<p>Consider a hard square-root node, and put $k=r(M_1)-r(m_1)=w^\prime$.
+<p>Consider a hard square-root node, and put $k=R(M_1)-R(m_1)=w^\prime$.
 If $k=0$, assignment would apply.
 If $k=1$ and $w=1$, translation would apply.
 Hence a hard node with $k=1$ has $w\ge2$, giving:</p>
@@ -849,7 +960,7 @@ Hence a hard node with $k=1$ has $w\ge2$, giving:</p>
 \frac{w^\prime+1}{w+1}\le\frac23
 \]</p>
 
-<p>For $k\ge2$, write $t=r(m_1)$.
+<p>For $k\ge2$, write $t=R(m_1)$.
 Then:</p>
 
 <p>\[
@@ -890,8 +1001,12 @@ Perform the following operations on $[l:r]$:</p>
   <li>Compute $\sum_{i=l}^r B_i$.</li>
 </ul>
 
-<p>Whenever an update changes $A_i$, increase $B_i$ by one.
-An update which leaves $A_i$ unchanged does not increase $B_i$.</p>
+<p>The change counts are:</p>
+
+<p>\[
+B_i^{(0)}=0,\qquad
+B_i^{(t)}=\sum_{u=1}^t[a_i^{(u)}\ne a_i^{(u-1)}]
+\]</p>
 
 <h3 id="solution-4">Solution</h3>
 
@@ -899,7 +1014,8 @@ An update which leaves $A_i$ unchanged does not increase $B_i$.</p>
 For example, adding $x\ne0$ and then $-x$ restores the current value, but increases the count by two.
 Thus a lazy tag must store both displacement and change count.</p>
 
-<p>Take $X=\mathbb{Z}\times\mathbb{Z}_{\ge0}$, with point updates:</p>
+<p>The point state includes its value and change count.
+Take $X=\mathbb{Z}\times\mathbb{N}_0$, with point updates:</p>
 
 <p>\[
 \begin{align*}
@@ -909,18 +1025,31 @@ U_y(a,b)&amp;=(\min(a,y),b+[a&gt;y]).
 \end{align*}
 \]</p>
 
-<p>For the current values, store both first and strict second extrema:</p>
+<p>The update family is:</p>
 
 <p>\[
-E=(n,m_1,m_2,c_m,M_2,M_1,c_M)
+\mathcal{T}=\Set{A_x\mid x\in\mathbb{Z}}
+\cup\Set{L_y\mid y\in\mathbb{Z}}
+\cup\Set{U_y\mid y\in\mathbb{Z}}
 \]</p>
 
-<p>Here $c_m,c_M$ are the multiplicities of the minimum and maximum,
-and missing second extrema are $m_2=+\infty$, $M_2=-\infty$.
-The full summary is:</p>
+<p>For a nonempty numerical sequence $A=(a_1,\ldots,a_n)$, define:</p>
 
 <p>\[
-\Phi((a_i,b_i)_i)=(E,Q),\qquad Q=\sum_i b_i
+\begin{align*}
+E(A)&amp;=(n,m_1,m_2,c_m,M_2,M_1,c_M), \nl
+n&amp;=\abs{A},\qquad m_1=\min_{1\le i\le n}a_i,\qquad M_1=\max_{1\le i\le n}a_i, \nl
+m_2&amp;=\min\left(\Set{a_i\mid 1\le i\le n,\ a_i&gt;m_1}\cup\{+\infty\}\right), \nl
+M_2&amp;=\max\left(\Set{a_i\mid 1\le i\le n,\ a_i&lt;M_1}\cup\{-\infty\}\right), \nl
+c_m&amp;=\card{\Set{i\in[1:n]\mid a_i=m_1}},\qquad
+c_M=\card{\Set{i\in[1:n]\mid a_i=M_1}}.
+\end{align*}
+\]</p>
+
+<p>The full summary map is:</p>
+
+<p>\[
+\Phi((a_i,b_i)_i)=\left(E((a_i)_i),Q\right),\qquad Q=\sum_i b_i
 \]</p>
 
 <p>For two nonempty extrema summaries $E,F$, define $E\boxplus F=(n,u,u_2,c_u,v_2,v,c_v)$ by:</p>
@@ -938,18 +1067,18 @@ v_2&amp;=\max\left(\{M_2(E),M_2(F)\}\cup
 \end{align*}
 \]</p>
 
-<p>The empty extrema summary is:</p>
+<p>For the empty sequence, put:</p>
 
 <p>\[
-E_\varepsilon=(0,+\infty,+\infty,0,-\infty,-\infty,0)
+E(\varepsilon)=E_\varepsilon=(0,+\infty,+\infty,0,-\infty,-\infty,0)
 \]</p>
 
 <p>It is the identity for $\boxplus$.
 Thus, with $\mathcal{S}_0=\Phi(X^\ast)$:</p>
 
 <p>\[
-\mathcal{S}=\mathcal{S}<em>0\sqcup\{\bot\},\qquad
-e</em>\mathcal{S}=(E_\varepsilon,0),\qquad
+\mathcal{S}=\mathcal{S}_0\sqcup\{\bot\},\qquad
+e_\mathcal{S}=(E_\varepsilon,0),\qquad
 (E,Q)\oplus(F,R)=(E\boxplus F,Q+R)
 \]</p>
 
@@ -961,7 +1090,7 @@ The counts increase by $c_m$ and $c_M$, respectively.
 Addition increases $Q$ by $n[x\ne0]$.
 To compose these actions, we should distinguish the extreme classes by their input values.</p>
 
-<p>Let a coefficient $k=(d,r)\in K=\mathbb{Z}\times\mathbb{Z}_{\ge0}$ mean:</p>
+<p>Let a coefficient $k=(d,r)\in K=\mathbb{Z}\times\mathbb{N}_0$ mean:</p>
 
 <p>\[
 (a,b)\longmapsto(a+d,b+r)
@@ -983,13 +1112,25 @@ J&lt;J^\prime\iff
 \forall a\in J\ \forall b\in J^\prime,\ a&lt;b
 \]</p>
 
-<p>Let $\mathscr{I}$ be the set of all integer intervals, including empty, singleton, and unbounded intervals, and put:</p>
+<p>Let $\mathscr{I}$ be the family of integer intervals, including the empty set and unbounded intervals.
+Let $\mathscr{P}$ be the family of sets containing at most one integer.
+Explicitly:</p>
 
 <p>\[
-\mathscr{P}=\{\emptyset\}\cup\Set{\{a\}\mid a\in\mathbb{Z}}
+\begin{align*}
+\mathscr{I}&amp;=\{\emptyset\}\cup
+\Set{[\ell:r]\cap\mathbb{Z}\mid
+\ell,r\in\overline{\mathbb{Z}},\ \ell\le r}, \nl
+\mathscr{P}&amp;=\{\emptyset\}\cup\Set{\{a\}\mid a\in\mathbb{Z}}.
+\end{align*}
 \]</p>
 
-<p>For a coefficient $k\in K$, let $d(k)$ be its first coordinate.
+<p>Thus $J\in\mathscr{I}$ means that every integer between two members of $J$ also belongs to $J$,
+while $J\in\mathscr{P}\iff J\subseteq\mathbb{Z}\ \land\ \card{J}\le1$.
+For example, $[2:5]\cap\mathbb{Z}$ and $\Set{a\in\mathbb{Z}\mid a\le3}$ belong to $\mathscr{I}$,
+whereas $\emptyset$ and $\{3\}$ belong to both families.</p>
+
+<p>Write $d((d,r))=d$ for the displacement coordinate.
 Using the graph notation $(J,k)=J\times\{k\}$, define:</p>
 
 <p>\[
@@ -1014,8 +1155,8 @@ For this problem, take:</p>
 
 <p>\[
 \mathcal{L}=\mathcal{L}(K),\qquad
-e_\mathcal{L}=(\mathbb{Z},0<em>K),\qquad
-0</em>\mathcal{L}=\emptyset
+e_\mathcal{L}=(\mathbb{Z},0_K),\qquad
+0_\mathcal{L}=\emptyset
 \]</p>
 
 <p>Composition records exactly the inputs admitted at both stages:</p>
@@ -1068,7 +1209,7 @@ Associativity follows from the graph formula and associativity of $\diamond$.</p
 </details>
 
 <p>Now we should compute the action from the summary alone.
-Choose a representation of $l$ with central interval $I$ and isolated-point set $P$.
+Choose a representation $l=\bigcup_{j\in\{-,0,+\}}(J_j,k_j)$ and put $I=J_0$, $P=J_-\cup J_+$.
 Their counts are:</p>
 
 <p>\[
@@ -1114,11 +1255,30 @@ Conversely, if an allowed isolated point lies strictly between the node’s extr
 one of those extrema is outside the whole allowed set, and the interval test fails.</p>
 
 <p>If invalid, set $\lambda_l(E,Q)=\bot$.
-Otherwise, let $n_j$ be the count of the occupied group in piece $J_j$:
-$c(w)$ for an isolated point, and $n_I$ for the interval.
-Obtain $E^\prime$ by replacing every finite extremum $t\in J_j$ by $t+d_j$, keeping multiplicities and infinite sentinels.
-Strict increase ensures that the order of distinct values is preserved.
-Then:</p>
+Otherwise, the group data and current-value map are:</p>
+
+<p>\[
+(n_j,u_j,v_j)=
+\begin{cases}
+(n_I,u_I,v_I) &amp;; J_j=I \nl
+(c(w),w,w) &amp;; J_j=\{w\},\ w\in P
+\end{cases}
+\]</p>
+
+<p>\[
+g_l(t)=
+\begin{cases}
+t+d_j &amp;; t\in J_j \nl
+t &amp;; t\in\{-\infty,+\infty\}
+\end{cases}
+\]</p>
+
+<p>\[
+E^\prime=\left(n,g_l(m_1),g_l(m_2),c_m,g_l(M_2),g_l(M_1),c_M\right)
+\]</p>
+
+<p>Strict increase preserves the order of distinct values and their multiplicities.
+Thus:</p>
 
 <p>\[
 \lambda_l(E,Q)=\left(E^\prime,Q+\sum_{j:n_j&gt;0}n_jr_j\right)
@@ -1176,11 +1336,16 @@ For example, a regular $s$ with $Q(s)=1$ would give:</p>
 
 <p>The distinct-value potential used for BOJ 17474 is insufficient here:
 a partial addition can create many distinct values at an ancestor.
-Instead, let $p(v)$ be the parent of a nonroot node $v$ and $d(v)$ its depth, with root depth zero.
+Index the nodes as in the algorithm post, with root $1$.
 Define:</p>
 
 <p>\[
-\Psi=\sum_{v\ne\mathrm{root}}d(v)
+p(v)=\left\lfloor\frac v2\right\rfloor\quad(v\ne1),\qquad
+d(v)=\left\lfloor\log_2v\right\rfloor
+\]</p>
+
+<p>\[
+\Psi=\sum_{v\ne1}d(v)
 \left([M_1(v)&lt;M_1(p(v))]+[m_1(v)&gt;m_1(p(v))]\right)
 \]</p>
 
@@ -1231,7 +1396,12 @@ B_i\gets\min(B_i,A_i),\qquad C_i\gets\max(C_i,A_i)
 \max_{l\le i\le r}C_i
 \]</p>
 
-<p>Thus $B_i,C_i$ are the historical minimum and maximum at position $i$, including its initial value.</p>
+<p>Equivalently:</p>
+
+<p>\[
+B_i^{(t)}=\min_{0\le u\le t}a_i^{(u)},\qquad
+C_i^{(t)}=\max_{0\le u\le t}a_i^{(u)}
+\]</p>
 
 <h3 id="solution-5">Solution</h3>
 
@@ -1253,11 +1423,19 @@ U_y(a,b,c)&amp;=(\min(a,y),\min(b,y),c).
 \end{align*}
 \]</p>
 
+<p>Thus:</p>
+
+<p>\[
+\mathcal{T}=\Set{A_x\mid x\in\mathbb{Z}}
+\cup\Set{L_y\mid y\in\mathbb{Z}}
+\cup\Set{U_y\mid y\in\mathbb{Z}}
+\]</p>
+
 <p>For example, chmax cannot lower the historical minimum, and chmin cannot raise the historical maximum.
 Store:</p>
 
 <p>\[
-\Phi((a_i,b_i,c_i)_i)=(E,\beta,\gamma),\qquad
+\Phi((a_i,b_i,c_i)_i)=\left(E((a_i)_i),\beta,\gamma\right),\qquad
 \beta=\min_i b_i,\qquad \gamma=\max_i c_i
 \]</p>
 
@@ -1274,10 +1452,14 @@ e_\mathcal{S}=(E_\varepsilon,+\infty,-\infty), \nl
 
 <p>As before, $\bot$ is absorbing.</p>
 
-<p>Let’s first consider a group of points which receives the same sequence of displacements.
-Let $d$ be its final displacement, and $p,q$ the minimum and maximum cumulative displacements,
-including the initial displacement zero.
-Then the entire history acts as:</p>
+<p>For a group receiving displacements $(\Delta_1,\ldots,\Delta_k)$, put:</p>
+
+<p>\[
+D_0=0,\qquad D_j=\sum_{t=1}^j\Delta_t,\qquad
+d=D_k,\qquad p=\min_{0\le j\le k}D_j,\qquad q=\max_{0\le j\le k}D_j
+\]</p>
+
+<p>The entire history acts as:</p>
 
 <p>\[
 (a,b,c)\longmapsto
@@ -1301,6 +1483,7 @@ k_2\diamond k_1
 \]</p>
 
 <p>The product preserves the defining inequalities of $K$, is associative, and has identity $0_K$.
+Its displacement coordinate is $d((d,p,q))=d$.
 For example, adding $5$ and then $-5$ gives $(d,p,q)=(0,0,5)$.
 The final value is unchanged, but the intermediate maximum is retained.</p>
 
@@ -1312,25 +1495,20 @@ e_\mathcal{L}=(\mathbb{Z},(0,0,0)),\qquad
 0_\mathcal{L}=\emptyset
 \]</p>
 
-<p>Use the same graph composition formula, with this history product $\diamond$.
-Thus a pair of pieces contributes:</p>
+<p>With this history product $\diamond$, graph composition is:</p>
 
 <p>\[
-\left(
-J_1\cap(J_2-d_1),
-\left(d_1+d_2,\min(p_1,d_1+p_2),\max(q_1,d_1+q_2)\right)
-\right)
+l_2\odot l_1
+=\Set{(a,k_2\diamond k_1)\mid
+(a,k_1)\in l_1,\ (a+d(k_1),k_2)\in l_2}
 \]</p>
 
 <p>The closure proof depends only on the current translations.
 Hence the product still has at most three pieces, while its coefficients retain every intermediate historical extremum.</p>
 
-<p>Apply the same validity test from BOJ 17477.
-For each occupied piece, let $u_j,v_j$ be its current minimum and maximum:
-both are $w$ for an isolated value $w$, and they are $u_I,v_I$ for the central interval.
-If the test fails, return $\bot$.
-Otherwise, transform the finite extrema of $E$ by the corresponding displacements $d_j$ to get $E^\prime$.
-Then:</p>
+<p>Use the validity test and the formulas for $n_j,u_j,v_j,g_l,E^\prime$ from BOJ 17477.
+For invalid summaries, put $\lambda_l(s)=\bot$.
+For valid nonempty summaries:</p>
 
 <p>\[
 \lambda_l(E,\beta,\gamma)=
@@ -1401,7 +1579,7 @@ Historical fields do not affect which nodes are visited.
 Thus we use the same weighted edge potential:</p>
 
 <p>\[
-\Psi=\sum_{v\ne\mathrm{root}}d(v)
+\Psi=\sum_{v\ne1}d(v)
 \left([M_1(v)&lt;M_1(p(v))]+[m_1(v)&gt;m_1(p(v))]\right)
 \]</p>
 
@@ -1563,7 +1741,7 @@ Please check my <a href="/resume/">Resume</a> to find out more about me!<br></p>
     
 
 
-                              <!--<aside class="other-projects related mb0" role="complementary">  <h2>Related Posts</h2>  <div class="columns">          <div class="column column-1-2">                  <article class="project-card">  <a href="/computer-science/boj23205.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/computer-science/boj23205.html" class="flip-title">[BOJ 23205] What’s Our Vector, Victor?</a>  </h3>      <a class="fill-card no-hover" href="/computer-science/boj23205.html" tabindex="-1"><span class="sr-only">Continue reading [BOJ 23205] What’s Our Vector, Victor?</span></a></article>              </div>          <div class="column column-1-2">                  <article class="project-card">  <a href="/computer-science/boj26194.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/computer-science/boj26194.html" class="flip-title">[BOJ 26194] Money Laundering</a>  </h3>      <a class="fill-card no-hover" href="/computer-science/boj26194.html" tabindex="-1"><span class="sr-only">Continue reading [BOJ 26194] Money Laundering</span></a></article>              </div>      </div></aside>--><aside class="related mb4" role="complementary">  <h2 class="hr-bottom">Related Posts</h2>  <ul class="related-posts">          <li class="h4">  <a href="/computer-science/boj23205.html" class="flip-title">    <span>            [BOJ 23205] What’s Our Vector, Victor?    </span>  </a>      <time class="faded fine" datetime="2025-12-09T00:00:00+09:00">      09 Dec 2025    </time>        <span class="clap-count" data-url="http://localhost:4000/computer-science/boj23205.html"></span>  </li>          <li class="h4">  <a href="/computer-science/boj26194.html" class="flip-title">    <span>            [BOJ 26194] Money Laundering    </span>  </a>      <time class="faded fine" datetime="2025-12-06T00:00:00+09:00">      06 Dec 2025    </time>        <span class="clap-count" data-url="http://localhost:4000/computer-science/boj26194.html"></span>  </li>      </ul></aside>
+                                    <!--<aside class="other-projects related mb0" role="complementary">  <h2>Related Posts</h2>  <div class="columns">          <div class="column column-1-2">                  <article class="project-card">  <a href="/computer-science/ps-fwht.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/computer-science/ps-fwht.html" class="flip-title">PS: Fast Walsh–Hadamard Transform</a>  </h3>      <a class="fill-card no-hover" href="/computer-science/ps-fwht.html" tabindex="-1"><span class="sr-only">Continue reading PS: Fast Walsh–Hadamard Transform</span></a></article>              </div>          <div class="column column-1-2">                  <article class="project-card">  <a href="/computer-science/boj23205.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/computer-science/boj23205.html" class="flip-title">[BOJ 23205] What’s Our Vector, Victor?</a>  </h3>      <a class="fill-card no-hover" href="/computer-science/boj23205.html" tabindex="-1"><span class="sr-only">Continue reading [BOJ 23205] What’s Our Vector, Victor?</span></a></article>              </div>      </div></aside>--><aside class="related mb4" role="complementary">  <h2 class="hr-bottom">Related Posts</h2>  <ul class="related-posts">          <li class="h4">  <a href="/computer-science/ps-fwht.html" class="flip-title">    <span>            PS: Fast Walsh–Hadamard Transform    </span>  </a>      <time class="faded fine" datetime="2026-11-29T00:00:00+09:00">      29 Nov 2026    </time>        <span class="clap-count" data-url="http://localhost:4000/computer-science/ps-fwht.html"></span>  </li>          <li class="h4">  <a href="/computer-science/boj23205.html" class="flip-title">    <span>            [BOJ 23205] What’s Our Vector, Victor?    </span>  </a>      <time class="faded fine" datetime="2025-12-09T00:00:00+09:00">      09 Dec 2025    </time>        <span class="clap-count" data-url="http://localhost:4000/computer-science/boj23205.html"></span>  </li>          <li class="h4">  <a href="/computer-science/boj26194.html" class="flip-title">    <span>            [BOJ 26194] Money Laundering    </span>  </a>      <time class="faded fine" datetime="2025-12-06T00:00:00+09:00">      06 Dec 2025    </time>        <span class="clap-count" data-url="http://localhost:4000/computer-science/boj26194.html"></span>  </li>      </ul></aside>
 
   
 

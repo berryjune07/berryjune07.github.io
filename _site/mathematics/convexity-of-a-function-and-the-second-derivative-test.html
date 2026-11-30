@@ -129,7 +129,7 @@
   w._search = {
     DATA_URL: '/assets/sitedata.json?no-cache',
     STORAGE_KEY: 'mini-search/',
-    INDEX_KEY: 'index--2026-11-27T19:40:23+09:00',
+    INDEX_KEY: 'index--2026-11-30T13:09:16+09:00',
   };
 }(window);</script>
 
@@ -281,9 +281,9 @@
 
 
 <!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="8 words">
+<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="700 words">
   <i class="fa-regular fa-hourglass-half"></i>
-   1 min
+   11 min
 </span>
 
       </span>
@@ -304,10 +304,190 @@
   
     <!--more-->
 <ul id="markdown-toc">
-  <li><a href="#convex-and-concave-functions" id="markdown-toc-convex-and-concave-functions">Convex and Concave Functions</a></li>
+  <li>
+<a href="#convex-and-concave-functions" id="markdown-toc-convex-and-concave-functions">Convex and Concave Functions</a>    <ul>
+      <li><a href="#convexity-and-the-first-derivative" id="markdown-toc-convexity-and-the-first-derivative">Convexity and the First Derivative</a></li>
+    </ul>
+  </li>
+  <li><a href="#concavity-and-the-second-derivative" id="markdown-toc-concavity-and-the-second-derivative">Concavity and the Second Derivative</a></li>
+  <li><a href="#inflection-points" id="markdown-toc-inflection-points">Inflection Points</a></li>
+  <li>
+<a href="#second-derivative-test-for-local-extrema" id="markdown-toc-second-derivative-test-for-local-extrema">Second Derivative Test for Local Extrema</a>    <ul>
+      <li><a href="#example" id="markdown-toc-example">Example</a></li>
+    </ul>
+  </li>
 </ul>
 
 <h2 id="convex-and-concave-functions">Convex and Concave Functions</h2>
+
+<p>Let $I\subseteq\mathbb{R}$ be an interval.
+A function $f:I\to\mathbb{R}$ is <strong>convex</strong>, or <strong>concave up</strong>, if:</p>
+
+<p>\[
+f((1-t)x+ty)\le(1-t)f(x)+tf(y)
+\qquad(x,y\in I,\ 0\le t\le1)
+\]</p>
+
+<p>Thus the graph lies on or below every chord joining two of its points.
+The function is <strong>concave</strong>, or <strong>concave down</strong>, if the inequality is reversed.
+Equivalently, $f$ is concave if and only if $-f$ is convex.
+If the convexity inequality is strict whenever $x\ne y$ and $0&lt;t&lt;1$, then $f$ is <strong>strictly convex</strong>.
+Strict concavity is defined similarly.</p>
+
+<p>For $x&lt;z&lt;y$, the convexity inequality can also be written as:</p>
+
+<p>\[
+\frac{f(z)-f(x)}{z-x}
+\le\frac{f(y)-f(x)}{y-x}
+\le\frac{f(y)-f(z)}{y-z}
+\]</p>
+
+<p>These inequalities compare the slopes of the chords.
+Affine functions $f(x)=mx+b$ are both convex and concave.</p>
+
+<h3 id="convexity-and-the-first-derivative">Convexity and the First Derivative</h3>
+
+<p>Suppose that $I$ is open and $f$ is differentiable on $I$.
+Then:</p>
+
+<p>\[
+f\text{ is convex on }I
+\iff
+f^\prime\text{ is nondecreasing on }I
+\]</p>
+
+<p>Similarly, $f$ is concave if and only if $f^\prime$ is nonincreasing.</p>
+
+<p><em>Proof.</em>
+If $f$ is convex, taking limits of the chord slopes gives, for $x&lt;y$:</p>
+
+<p>\[
+f^\prime(x)\le
+\frac{f(y)-f(x)}{y-x}
+\le f^\prime(y)
+\]</p>
+
+<p>Thus $f^\prime$ is nondecreasing.
+Conversely, suppose that $f^\prime$ is nondecreasing.
+For $x&lt;z&lt;y$, the <a href="/mathematics/the-mean-value-theorem.html#mean-value-theorem">Mean Value Theorem</a> gives $u\in(x,z)$ and $v\in(z,y)$ such that:</p>
+
+<p>\[
+\frac{f(z)-f(x)}{z-x}
+=f^\prime(u)\le f^\prime(v)
+=\frac{f(y)-f(z)}{y-z}
+\]</p>
+
+<p>Rearranging gives:</p>
+
+<p>\[
+f(z)\le
+\frac{y-z}{y-x}f(x)+\frac{z-x}{y-x}f(y)
+\]</p>
+
+<p>which is the convexity inequality.
+Applying the result to $-f$ gives the concave case.</p>
+
+<hr>
+
+<p>For a differentiable convex function, the chord inequalities also give:</p>
+
+<p>\[
+f(y)\ge f(x)+f^\prime(x)(y-x)
+\qquad(x,y\in I)
+\]</p>
+
+<p>Thus the graph lies on or above every tangent line.
+For concave functions, the graph lies on or below every tangent line.</p>
+
+<h2 id="concavity-and-the-second-derivative">Concavity and the Second Derivative</h2>
+
+<p>Suppose that $f$ is twice differentiable on an open interval $I$.
+Applying the derivative test for monotonicity to $f^\prime$ gives:</p>
+
+<p>\[
+\begin{align*}
+f^{\prime\prime}(x)\ge0\text{ for all }x\in I
+&amp;\iff f\text{ is convex on }I, \nl
+f^{\prime\prime}(x)\le0\text{ for all }x\in I
+&amp;\iff f\text{ is concave on }I.
+\end{align*}
+\]</p>
+
+<p>In particular, $f^{\prime\prime}&gt;0$ implies strict convexity, and $f^{\prime\prime}&lt;0$ implies strict concavity.
+These strict sign conditions are sufficient, but not necessary.
+For example, $x^4$ is strictly convex on $\mathbb{R}$ although its second derivative is zero at $0$.</p>
+
+<h2 id="inflection-points">Inflection Points</h2>
+
+<p>A point $(c,f(c))$ is an <strong>inflection point</strong> if the graph has a tangent line there and its concavity changes across $c$.
+The tangent may be vertical.
+We require $f$ to be continuous at $c$.</p>
+
+<p>If $f^{\prime\prime}$ exists on either side of $c$, a change from positive to negative, or from negative to positive, establishes a change of concavity.
+If $f^{\prime\prime}(c)$ also exists, then:</p>
+
+<p>\[
+f^{\prime\prime}(c)=0
+\]</p>
+
+<p>Indeed, $f^\prime$ has a local extremum at $c$ in this case.
+However, $f^{\prime\prime}(c)=0$ alone does not imply an inflection point.
+The concavity must actually change.</p>
+
+<p>For example:</p>
+
+<ul>
+  <li>$f(x)=x^3$ has $f^{\prime\prime}(x)=6x$, so $(0,0)$ is an inflection point.</li>
+  <li>$f(x)=x^4$ has $f^{\prime\prime}(x)=12x^2$, so its concavity does not change at $0$.</li>
+  <li>$f(x)=\sqrt[3]{x}$ has:</li>
+</ul>
+
+<p>\[
+f^{\prime\prime}(x)=-\frac{2}{9x^{5/3}}
+\qquad(x\ne0)
+\]</p>
+
+<p>In the last example, $f^{\prime\prime}&gt;0$ for $x&lt;0$ and $f^{\prime\prime}&lt;0$ for $x&gt;0$.
+The graph has a vertical tangent at $0$, so $(0,0)$ is an inflection point even though neither derivative exists there.</p>
+
+<h2 id="second-derivative-test-for-local-extrema">Second Derivative Test for Local Extrema</h2>
+
+<p>Suppose that $f$ is differentiable on a neighborhood of $c$, $f^\prime(c)=0$, and $f^{\prime\prime}(c)$ exists.</p>
+
+<ol>
+  <li>If $f^{\prime\prime}(c)&gt;0$, then $f$ has a strict local minimum at $c$.</li>
+  <li>If $f^{\prime\prime}(c)&lt;0$, then $f$ has a strict local maximum at $c$.</li>
+  <li>If $f^{\prime\prime}(c)=0$, the test is inconclusive.</li>
+</ol>
+
+<p><em>Proof.</em>
+Suppose that $f^{\prime\prime}(c)&gt;0$.
+By the definition of the second derivative:</p>
+
+<p>\[
+\lim_{h\to0}\frac{f^\prime(c+h)}h
+=\lim_{h\to0}\frac{f^\prime(c+h)-f^\prime(c)}h
+=f^{\prime\prime}(c)&gt;0
+\]</p>
+
+<p>Thus $f^\prime(c+h)$ is negative for sufficiently small $h&lt;0$ and positive for sufficiently small $h&gt;0$.
+The <a href="/mathematics/monotonic-functions-and-the-first-derivative-test.html#first-derivative-test-for-local-extrema">first derivative test</a> gives a strict local minimum.
+Applying this argument to $-f$ proves the second case.</p>
+
+<p>For the inconclusive case, $x^4$, $-x^4$, and $x^3$ all have first and second derivatives equal to zero at $0$.
+They have a local minimum, a local maximum, and no local extremum there, respectively.</p>
+
+<h3 id="example">Example</h3>
+
+<p>For $f(x)=x^3-3x$:</p>
+
+<p>\[
+f^\prime(x)=3(x^2-1),\qquad f^{\prime\prime}(x)=6x
+\]</p>
+
+<p>The critical points are $-1$ and $1$.
+Since $f^{\prime\prime}(-1)&lt;0$ and $f^{\prime\prime}(1)&gt;0$, the function has a local maximum $f(-1)=2$ and a local minimum $f(1)=-2$.
+It is concave down on $(-\infty,0)$ and concave up on $(0,\infty)$, with an inflection point at $(0,0)$.</p>
 
   
 </article>
@@ -462,7 +642,7 @@ Please check my <a href="/resume/">Resume</a> to find out more about me!<br></p>
     
 
 
-                                          <!--<aside class="other-projects related mb0" role="complementary">  <h2>Related Posts</h2>  <div class="columns">          <div class="column column-1-2">                  <article class="project-card">  <a href="/mathematics/riemann-sums-and-definite-integrals.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/mathematics/riemann-sums-and-definite-integrals.html" class="flip-title">Riemann Sums and Definite Integrals</a>  </h3>      <a class="fill-card no-hover" href="/mathematics/riemann-sums-and-definite-integrals.html" tabindex="-1"><span class="sr-only">Continue reading Riemann Sums and Definite Integrals</span></a></article>              </div>          <div class="column column-1-2">                  <article class="project-card">  <a href="/mathematics/antiderivatives-and-indefinite-integrals.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/mathematics/antiderivatives-and-indefinite-integrals.html" class="flip-title">Antiderivatives and Indefinite Integrals</a>  </h3>      <a class="fill-card no-hover" href="/mathematics/antiderivatives-and-indefinite-integrals.html" tabindex="-1"><span class="sr-only">Continue reading Antiderivatives and Indefinite Integrals</span></a></article>              </div>      </div></aside>--><aside class="related mb4" role="complementary">  <h2 class="hr-bottom">Related Posts</h2>  <ul class="related-posts">          <li class="h4">  <a href="/mathematics/riemann-sums-and-definite-integrals.html" class="flip-title">    <span>              [Calculus 4.1]            Riemann Sums and Definite Integrals    </span>  </a>      <time class="faded fine" datetime="2025-12-17T00:00:00+09:00">      17 Dec 2025    </time>        <span class="clap-count" data-url="http://localhost:4000/mathematics/riemann-sums-and-definite-integrals.html"></span>  </li>          <li class="h4">  <a href="/mathematics/antiderivatives-and-indefinite-integrals.html" class="flip-title">    <span>              [Calculus 3.8]            Antiderivatives and Indefinite Integrals    </span>  </a>      <time class="faded fine" datetime="2025-11-30T00:00:00+09:00">      30 Nov 2025    </time>        <span class="clap-count" data-url="http://localhost:4000/mathematics/antiderivatives-and-indefinite-integrals.html"></span>  </li>          <li class="h4">  <a href="/mathematics/monotonic-functions-and-the-first-derivative-test.html" class="flip-title">    <span>              [Calculus 3.6]            Monotonic Functions and the First Derivative Test    </span>  </a>      <time class="faded fine" datetime="2025-11-28T00:00:00+09:00">      28 Nov 2025    </time>        <span class="clap-count" data-url="http://localhost:4000/mathematics/monotonic-functions-and-the-first-derivative-test.html"></span>  </li>          <li class="h4">  <a href="/mathematics/the-mean-value-theorem.html" class="flip-title">    <span>              [Calculus 3.5]            The Mean Value Theorem    </span>  </a>      <time class="faded fine" datetime="2025-11-27T00:00:00+09:00">      27 Nov 2025    </time>        <span class="clap-count" data-url="http://localhost:4000/mathematics/the-mean-value-theorem.html"></span>  </li>      </ul></aside>
+                                                <!--<aside class="other-projects related mb0" role="complementary">  <h2>Related Posts</h2>  <div class="columns">          <div class="column column-1-2">                  <article class="project-card">  <a href="/mathematics/riemann-sums-and-definite-integrals.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/mathematics/riemann-sums-and-definite-integrals.html" class="flip-title">Riemann Sums and Definite Integrals</a>  </h3>      <a class="fill-card no-hover" href="/mathematics/riemann-sums-and-definite-integrals.html" tabindex="-1"><span class="sr-only">Continue reading Riemann Sums and Definite Integrals</span></a></article>              </div>          <div class="column column-1-2">                  <article class="project-card">  <a href="/mathematics/antiderivatives-and-indefinite-integrals.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/mathematics/antiderivatives-and-indefinite-integrals.html" class="flip-title">Antiderivatives and Indefinite Integrals</a>  </h3>      <a class="fill-card no-hover" href="/mathematics/antiderivatives-and-indefinite-integrals.html" tabindex="-1"><span class="sr-only">Continue reading Antiderivatives and Indefinite Integrals</span></a></article>              </div>      </div></aside>--><aside class="related mb4" role="complementary">  <h2 class="hr-bottom">Related Posts</h2>  <ul class="related-posts">          <li class="h4">  <a href="/mathematics/riemann-sums-and-definite-integrals.html" class="flip-title">    <span>              [Calculus 4.1]            Riemann Sums and Definite Integrals    </span>  </a>      <time class="faded fine" datetime="2025-12-17T00:00:00+09:00">      17 Dec 2025    </time>        <span class="clap-count" data-url="http://localhost:4000/mathematics/riemann-sums-and-definite-integrals.html"></span>  </li>          <li class="h4">  <a href="/mathematics/antiderivatives-and-indefinite-integrals.html" class="flip-title">    <span>              [Calculus 3.8]            Antiderivatives and Indefinite Integrals    </span>  </a>      <time class="faded fine" datetime="2025-11-30T00:00:00+09:00">      30 Nov 2025    </time>        <span class="clap-count" data-url="http://localhost:4000/mathematics/antiderivatives-and-indefinite-integrals.html"></span>  </li>          <li class="h4">  <a href="/mathematics/monotonic-functions-and-the-first-derivative-test.html" class="flip-title">    <span>              [Calculus 3.6]            Monotonic Functions and the First Derivative Test    </span>  </a>      <time class="faded fine" datetime="2025-11-28T00:00:00+09:00">      28 Nov 2025    </time>        <span class="clap-count" data-url="http://localhost:4000/mathematics/monotonic-functions-and-the-first-derivative-test.html"></span>  </li>          <li class="h4">  <a href="/mathematics/the-mean-value-theorem.html" class="flip-title">    <span>              [Calculus 3.5]            The Mean Value Theorem    </span>  </a>      <time class="faded fine" datetime="2025-11-27T00:00:00+09:00">      27 Nov 2025    </time>        <span class="clap-count" data-url="http://localhost:4000/mathematics/the-mean-value-theorem.html"></span>  </li>      </ul></aside>
 
   
 

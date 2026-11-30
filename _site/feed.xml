@@ -1,10 +1,1244 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="3.9.2">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-11-27T22:20:07+09:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">Jiho’s Blog</title><subtitle>noting down my thoughts and experiences
-</subtitle><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><entry><title type="html">PS: Segment Tree Beats</title><link href="http://localhost:4000/computer-science/PS-segbeats.html" rel="alternate" type="text/html" title="PS: Segment Tree Beats" /><published>2026-11-26T00:00:00+09:00</published><updated>2026-11-26T00:00:00+09:00</updated><id>http://localhost:4000/computer-science/PS-segbeats</id><content type="html" xml:base="http://localhost:4000/computer-science/PS-segbeats.html">&lt;!--more--&gt;
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="3.9.2">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-11-30T21:10:06+09:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">Jiho’s Blog</title><subtitle>noting down my thoughts and experiences
+</subtitle><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><entry><title type="html">The Fundamental Theorem of Calculus</title><link href="http://localhost:4000/mathematics/the-fundamental-theorem-of-calculus.html" rel="alternate" type="text/html" title="The Fundamental Theorem of Calculus" /><published>2026-11-30T00:00:00+09:00</published><updated>2026-11-30T00:00:00+09:00</updated><id>http://localhost:4000/mathematics/the-fundamental-theorem-of-calculus</id><content type="html" xml:base="http://localhost:4000/mathematics/the-fundamental-theorem-of-calculus.html">&lt;!--more--&gt;
 * this unordered seed list will be replaced by the toc
 {:toc}
 
+## Mean Value Theorem for Definite Integrals
+
+Let $f$ be integrable on $[a,b]$, where $a&lt;b$.
+The **average value** of $f$ on this interval is:
+
+\\[
+f\_{\mathrm{avg}}=\frac1{b-a}\int\_a^b f(x)\dd{x}
+\\]
+
+If $f$ is continuous, there exists $c\in[a,b]$ such that:
+
+\\[
+f(c)=f\_{\mathrm{avg}},
+\qquad
+\int\_a^b f(x)\dd{x}=f(c)(b-a)
+\\]
+
+This is the **Mean Value Theorem for Definite Integrals**.
+
+_Proof._
+By the Extreme Value Theorem, $m=\min\_{[a,b]}f$ and $M=\max\_{[a,b]}f$ exist.
+The [integral comparison properties](/mathematics/riemann-sums-and-definite-integrals.html#properties-of-definite-integrals) give:
+
+\\[
+m\le\frac1{b-a}\int\_a^b f(x)\dd{x}\le M
+\\]
+
+The Intermediate Value Theorem guarantees that $f$ attains this average value.
+
+## Fundamental Theorem of Calculus, Part 1
+
+Suppose that $f$ is continuous on $[a,b]$.
+Define the **accumulation function**:
+
+\\[
+A(x)=\int\_a^x f(t)\dd{t}
+\qquad(a\le x\le b)
+\\]
+
+Then $A$ is continuous on $[a,b]$, differentiable on $(a,b)$, and:
+
+\\[
+A^\prime(x)=\odv{}{x}\int\_a^x f(t)\dd{t}=f(x)
+\\]
+
+At the endpoints, the corresponding one-sided derivatives are $f(a)$ and $f(b)$.
+Thus integration produces an antiderivative of every continuous function.
+
+_Proof._
+Choose $M\ge0$ such that $\abs{f(t)}\le M$ on $[a,b]$.
+Such a bound exists by the Extreme Value Theorem.
+For $x,y\in[a,b]$, additivity and the integral bounds give:
+
+\\[
+\abs{A(y)-A(x)}
+=\abs{\int\_x^y f(t)\dd{t}}
+\le M\abs{y-x}
+\\]
+
+Thus $A$ is continuous.
+For an interior point $x$ and sufficiently small $h\ne0$:
+
+\\[
+\frac{A(x+h)-A(x)}h
+=\frac1h\int\_x^{x+h}f(t)\dd{t}
+\\]
+
+Let $I\_h$ be the closed interval with endpoints $x$ and $x+h$.
+For either sign of $h$:
+
+\\[
+\begin{align\*}
+\abs{\frac{A(x+h)-A(x)}h-f(x)}
+&amp;=\abs{\frac1h\int\_x^{x+h}(f(t)-f(x))\dd{t}} \nl
+&amp;\le\sup\_{t\in I\_h}\abs{f(t)-f(x)}
+\longrightarrow0.
+\end{align\*}
+\\]
+
+The last limit follows from continuity at $x$.
+The same argument with one-sided limits applies at $a$ and $b$.
+
+---
+
+More generally, if $f$ is Riemann integrable, its accumulation function is continuous and is differentiable with derivative $f(x)$ at every interior point where $f$ is continuous.
+The proof above uses continuity only at the point being differentiated.
+
+## Fundamental Theorem of Calculus, Part 2
+
+Suppose that $f$ is continuous on $[a,b]$.
+If $F$ is continuous on $[a,b]$ and $F^\prime=f$ on $(a,b)$, then:
+
+\\[
+\int\_a^b f(x)\dd{x}=F(b)-F(a)
+\\]
+
+We also write the right-hand side as $\eval{F(x)}\_a^b$.
+This evaluates a definite integral using any antiderivative.
+The arbitrary constant in the antiderivative cancels.
+
+_Proof._
+For any partition $a=x\_0&lt;\cdots&lt;x\_n=b$, the Mean Value Theorem gives $\xi\_i\in(x\_{i-1},x\_i)$ such that:
+
+\\[
+F(x\_i)-F(x\_{i-1})
+=F^\prime(\xi\_i)\Delta x\_i
+=f(\xi\_i)\Delta x\_i
+\\]
+
+Summing gives a telescoping sum:
+
+\\[
+F(b)-F(a)=\sum\_{i=1}^n f(\xi\_i)\Delta x\_i
+\\]
+
+As the mesh tends to zero, the right-hand side tends to $\int\_a^b f(x)\dd{x}$.
+This proves the formula.
+The same proof works for a Riemann integrable $f$ whenever such an $F$ exists.
+
+### Example
+
+An antiderivative of $3x^2-2x+1$ is $x^3-x^2+x$.
+Therefore:
+
+\\[
+\int\_0^2(3x^2-2x+1)\dd{x}
+=\eval{x^3-x^2+x}\_0^2
+=6
+\\]
+
+Together, the two parts give:
+
+\\[
+\odv{}{x}\int\_a^x f(t)\dd{t}=f(x),
+\qquad
+\int\_a^b F^\prime(x)\dd{x}=F(b)-F(a)
+\\]
+
+under the stated hypotheses.
+Differentiation recovers the integrand, while integration recovers the change in an antiderivative.
+
+## Variable Limits of Integration
+
+Suppose that $f$ is continuous on an interval $I$, and that $u$ and $v$ are differentiable functions with values in $I$.
+Fix $a\in I$ and put $A(y)=\int\_a^y f(t)\dd{t}$.
+Then:
+
+\\[
+\int\_{u(x)}^{v(x)}f(t)\dd{t}=A(v(x))-A(u(x))
+\\]
+
+By Part 1 and the [chain rule](/mathematics/the-chain-rule-univariate.html):
+
+\\[
+\odv{}{x}\int\_{u(x)}^{v(x)}f(t)\dd{t}
+=f(v(x))v^\prime(x)-f(u(x))u^\prime(x)
+\\]
+
+No ordering between $u(x)$ and $v(x)$ is required because of the convention for reversed limits.
+For example:
+
+\\[
+\odv{}{x}\int\_{\sin x}^{x^2}\sqrt{1+t^2}\dd{t}
+=2x\sqrt{1+x^4}-\cos x\sqrt{1+\sin^2x}
+\\]
+
+The derivative can be computed without first finding an explicit antiderivative of the integrand.
+
+## Net Change
+
+Under the hypotheses of Part 2, $F^\prime(t)=f(t)$ gives:
+
+\\[
+F(b)-F(a)=\int\_a^b f(t)\dd{t}
+\\]
+
+Thus the integral of a continuous rate of change is the net change in the original quantity.
+For a particle moving along a line with continuous velocity $v(t)=s^\prime(t)$:
+
+\\[
+\begin{align\*}
+\text{displacement}&amp;=s(b)-s(a)=\int\_a^b v(t)\dd{t}, \nl
+\text{distance traveled}&amp;=\int\_a^b\abs{v(t)}\dd{t}.
+\end{align\*}
+\\]
+
+Intervals of positive and negative velocity contribute with opposite signs to displacement, and with the same sign to distance.</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="mathematics" /><category term="calculus" /><summary type="html"></summary></entry><entry><title type="html">PS: Fast Walsh–Hadamard Transform</title><link href="http://localhost:4000/computer-science/ps-fwht.html" rel="alternate" type="text/html" title="PS: Fast Walsh–Hadamard Transform" /><published>2026-11-29T00:00:00+09:00</published><updated>2026-11-29T00:00:00+09:00</updated><id>http://localhost:4000/computer-science/ps-fwht</id><content type="html" xml:base="http://localhost:4000/computer-science/ps-fwht.html">&lt;!--more--&gt;
+* this unordered seed list will be replaced by the toc
+{:toc}
+
+## [[BOJ 13758] RNG 2](https://www.acmicpc.net/problem/13758)
+
+### Task
+
+For given integers $1\le N\le20000$ and $1\le K\le50000$, compute:
+
+\\[
+\card{\Set{(x\_1,\ldots,x\_N)\in[0:K]^N\mid
+x\_1\oplus\cdots\oplus x\_N\ne0}}
+\pmod{30011}
+\\]
+
+### Solution
+
+Put $b=\lceil\log\_2(K+1)\rceil$, $B=2^b$, $V\_b=[0:B-1]$, and $P=30011$.
+Define:
+
+\\[
+a(x)=
+\begin{cases}
+1 &amp;; 0\le x\le K \nl
+0 &amp;; K&lt;x&lt;B
+\end{cases}
+\\]
+
+Let $c\_n(z)$ count length-$n$ arrays whose XOR is $z$.
+Appending one element gives an XOR convolution:
+
+\\[
+c\_{n+1}(z)=\sum\_{x\oplus y=z}c\_n(x)a(y),
+\qquad c\_1=a
+\\]
+
+Thus $c\_N=a^{\ast\_\oplus N}$, the $N$-fold XOR convolution of $a$.
+Write $\mathcal{H}\_b$ for the unnormalized Walsh transform and $\widehat a=\mathcal{H}\_ba$.
+Convolution becomes pointwise multiplication, so:
+
+\\[
+(\mathcal{H}\_bc\_N)(s)=\widehat a(s)^N
+\\]
+
+Only $c\_N(0)$ is needed.
+The zero-coordinate row of the inverse transform is constant, giving:
+
+\\[
+c\_N(0)=B^{-1}\sum\_{s\in V\_b}\widehat a(s)^N
+\pmod P
+\\]
+
+The inverse $B^{-1}$ exists because $B$ is a power of two and $P$ is odd.
+Subtracting the zero-XOR arrays from all arrays gives:
+
+\\[
+\boxed{(K+1)^N-B^{-1}\sum\_{s\in V\_b}\widehat a(s)^N}
+\pmod P
+\\]
+
+Compute $\widehat a$ by one FWHT and each power by binary exponentiation.
+A complete inverse transform is unnecessary.
+All transform and exponentiation arithmetic is modulo $P$.
+
+### Complexity
+
+The FWHT takes $O(B\log B)$ time and the $B$ exponentiations take $O(B\log N)$ time.
+Thus:
+
+\\[
+O\left(B(\log B+\log N)\right)\text{ time},
+\qquad O(B)\text{ memory}
+\\]
+
+## [[BOJ 14878] 부분 수열 XOR합](https://www.acmicpc.net/problem/14878)
+
+### Task
+
+An array $a\_0,\ldots,a\_{N-1}$ is given, where $N\le10^5$ and $1\le a\_i&lt;2^{16}$.
+For $k\in[0:2^{16}-1]$, let:
+
+\\[
+C(k)=\card{\Set{(l,r)\mid
+0\le l&lt;r\le N,\quad
+\bigoplus\_{i=l}^{r-1}a\_i=k}}
+\\]
+
+Find $k\_\ast=\min\argmax\_k C(k)$ and output $(k\_\ast,C(k\_\ast))$.
+
+### Solution
+
+Put $b=16$, $V\_b=[0:2^b-1]$, and define the prefix XORs and their frequency function by:
+
+\\[
+p\_0=0,\qquad p\_{i+1}=p\_i\oplus a\_i,\qquad
+f(x)=\card{\Set{i\in[0:N]\mid p\_i=x}}
+\\]
+
+Since $\bigoplus\_{i=l}^{r-1}a\_i=p\_l\oplus p\_r$, consider:
+
+\\[
+\begin{align\*}
+R(k)&amp;=(f\ast\_\oplus f)(k) \nl
+&amp;=\sum\_{x\in V\_b}f(x)f(x\oplus k) \nl
+&amp;=\card{\Set{(l,r)\in[0:N]^2\mid p\_l\oplus p\_r=k}}.
+\end{align\*}
+\\]
+
+This counts ordered pairs of prefix positions.
+The $N+1$ diagonal pairs contribute only to $R(0)$.
+Every remaining pair occurs in both orders, and exactly one order has $l&lt;r$.
+Thus:
+
+\\[
+C(k)=
+\begin{cases}
+\dfrac{R(0)-(N+1)}2 &amp;; k=0 \nl
+\dfrac{R(k)}2 &amp;; k\ne0
+\end{cases}
+\\]
+
+Compute all $R(k)$ by:
+
+\\[
+R=\mathcal{H}\_b^{-1}\left((\mathcal{H}\_bf)^2\right)
+\\]
+
+Then scan $k$ in increasing order, replacing the answer only when the frequency strictly increases.
+As a check:
+
+\\[
+\sum\_{k\in V\_b}C(k)=\binom{N+1}{2}
+\\]
+
+All calculations can be done with signed 64-bit integers.
+Indeed, $\abs{(\mathcal{H}\_bf)(s)}\le N+1$, and every intermediate value in the unnormalized inverse is bounded by $2^b(N+1)^2&lt;2^{63}$.
+
+### Complexity
+
+Computing the prefix frequencies takes $O(N)$ time.
+The two transforms and final scan take $O(b2^b)$ time, so the total is:
+
+\\[
+O(N+b2^b)\text{ time},\qquad O(2^b)\text{ memory}
+\\]
+
+The prefix XORs can be processed without storing the array.
+
+## [[BOJ 21066] Game on a Tree](https://www.acmicpc.net/problem/21066)
+
+### Task
+
+There are $M$ players, $C\le20$ colors, and a tree $T=(V,E)$ with $N$ vertices.
+Color $c$ has an integer value $p\_c\in[0:10^9]$.
+A deck is a mask $d\in V\_C=(\mathbb{F}\_2)^C$, with score:
+
+\\[
+g(d)=
+\begin{cases}
+0 &amp;; d=0 \nl
+\gcd\Set{p\_c\mid d\_c=1} &amp;; d\ne0
+\end{cases}
+\\]
+
+Each vertex $v$ has a color $c\_v$.
+In round $r$, two distinct vertices $u\_r,v\_r$ are chosen.
+Every player toggles every color encountered on the path between them, including both endpoints.
+The player for that round receives the sum of all deck scores.
+Then one vertex is recolored.
+
+Given the initial decks and all rounds, compute the $M$ scores modulo $P=10^9+7$.
+Here $N,M\le10^5$.
+
+### Solution
+
+Let $d\_j$ be player $j$&apos;s initial deck and define:
+
+\\[
+f(x)=\card{\Set{j\in[0:M-1]\mid d\_j=x}}
+\\]
+
+For a round, the common change to every deck is:
+
+\\[
+q\_r=\bigoplus\_{v\in P\_T(u\_r,v\_r)}2^{c\_v}
+\\]
+
+where $P\_T(u,v)$ is the vertex set of the unique path.
+Thus, after the path operation in round $r$:
+
+\\[
+\tau\_0=0,\qquad \tau\_r=\tau\_{r-1}\oplus q\_r,\qquad
+d\_j^{(r)}=d\_j\oplus\tau\_r
+\\]
+
+The total score depends only on $\tau\_r$.
+For every $\tau\in V\_C$, put:
+
+\\[
+\begin{align\*}
+A(\tau)&amp;=\sum\_{j=0}^{M-1}g(d\_j\oplus\tau) \nl
+&amp;=\sum\_{x\in V\_C}f(x)g(x\oplus\tau) \nl
+&amp;=(f\ast\_\oplus g)(\tau).
+\end{align\*}
+\\]
+
+Therefore all possible total scores can be precomputed at once:
+
+\\[
+A=\mathcal{H}\_C^{-1}
+\left((\mathcal{H}\_Cf)\cdot(\mathcal{H}\_Cg)\right)
+\pmod P
+\\]
+
+To compute $g$, choose any set bit $c$ of a nonzero mask $d$:
+
+\\[
+g(d)=\gcd\left(g(d\oplus2^c),p\_c\right),\qquad g(0)=0
+\\]
+
+The gcds are computed over the integers; their residues are used in the transform.
+
+---
+
+It remains to maintain the path XORs under vertex recoloring.
+Root the tree at $o$ and write:
+
+\\[
+R(v)=\bigoplus\_{w\in P\_T(o,v)}2^{c\_w}
+\\]
+
+For $a=\operatorname{LCA}(u,v)$, the common root path cancels twice, giving:
+
+\\[
+q(u,v)=R(u)\oplus R(v)\oplus2^{c\_a}
+\\]
+
+Suppose vertex $w$ changes from color $c$ to color $c^\prime$.
+Put $\Delta=2^c\oplus2^{c^\prime}$.
+Then $R(v)$ changes by XOR with $\Delta$ exactly when $v$ belongs to the subtree of $w$.
+
+An [Euler tour](/computer-science/euler-tour-technique.html) maps this subtree to
+$[\operatorname{tin}(w):\operatorname{tout}(w)]$.
+Let $R\_0(v)$ be the initial root-path XOR.
+Maintain the changes in a [Fenwick tree](/computer-science/fenwick-tree.html) over XOR differences:
+
+\\[
+\begin{align\*}
+D(\operatorname{tin}(w))&amp;\gets
+D(\operatorname{tin}(w))\oplus\Delta, \nl
+D(\operatorname{tout}(w)+1)&amp;\gets
+D(\operatorname{tout}(w)+1)\oplus\Delta, \nl
+R(v)&amp;=R\_0(v)\oplus
+\bigoplus\_{t\le\operatorname{tin}(v)}D(t).
+\end{align\*}
+\\]
+
+The second update is omitted if its index exceeds $N$.
+Precompute binary-lifting ancestors for LCA queries.
+For each round, compute $q\_r$, update $\tau\_r$, and return $A(\tau\_r)$.
+Apply the vertex recoloring afterward, so that it affects subsequent rounds.
+
+### Complexity
+
+Let $L$ be the total number of cards in the initial decks and
+$W=\max(2,p\_0,\ldots,p\_{C-1})$.
+Building $f$ takes $O(L+M)$ time.
+The gcd recurrence takes $O(2^C\log W)$ time, and the transforms take $O(C2^C)$ time.
+
+LCA preprocessing takes $O(N\log N)$ time.
+Each round uses $O(\log N)$ time for the path query and recoloring.
+Thus:
+
+\\[
+O\left(L+(N+M)\log N+2^C(C+\log W)\right)\text{ time},
+\qquad
+O(2^C+N\log N)\text{ memory}
+\\]
+
+## [[BOJ 18536] Tritwise Mex](https://www.acmicpc.net/problem/18536)
+
+### Task
+
+Put $\mu(a,b)=\min(\mathbb{N}\_0\setminus\\{a,b\\})$.
+For $x,y\in[0:3^k-1]$ with ternary digits $x\_t,y\_t$, define:
+
+\\[
+\mu\_k(x,y)=\sum\_{t=0}^{k-1}\mu(x\_t,y\_t)3^t
+\\]
+
+Two arrays $A,B\in[0:10^3]^{3^k}$ are given, where $1\le k\le12$.
+Compute:
+
+\\[
+C\_z=\sum\_{\mu\_k(x,y)=z}A\_xB\_y
+\qquad(0\le z&lt;3^k)
+\\]
+
+### Solution
+
+This is a related digitwise convolution.
+The mex operation is not associative, so the XOR convolution theorem does not apply directly.
+Instead, factor its one-digit bilinear map.
+
+The one-digit operation table is:
+
+\\[
+\left(\mu(a,b)\right)\_{a,b=0}^2=
+\begin{pmatrix}
+1&amp;2&amp;1 \nl
+2&amp;0&amp;0 \nl
+1&amp;0&amp;0
+\end{pmatrix}
+\\]
+
+Let $\star\_k$ denote convolution under $\mu\_k$.
+Split the arrays according to the highest ternary digit:
+
+\\[
+A\_i=(A\_{i3^{k-1}+t})\_{0\le t&lt;3^{k-1}},
+\qquad
+B\_i=(B\_{i3^{k-1}+t})\_{0\le t&lt;3^{k-1}}
+\qquad(i=0,1,2)
+\\]
+
+Write $\star=\star\_{k-1}$.
+The three output blocks satisfy:
+
+\\[
+\begin{align\*}
+C\_0&amp;=A\_1\star B\_1+A\_1\star B\_2+A\_2\star B\_1+A\_2\star B\_2, \nl
+C\_1&amp;=A\_0\star B\_0+A\_0\star B\_2+A\_2\star B\_0, \nl
+C\_2&amp;=A\_0\star B\_1+A\_1\star B\_0.
+\end{align\*}
+\\]
+
+Direct recursion would make nine recursive calls.
+By bilinearity, only four are needed:
+
+\\[
+\begin{align\*}
+U&amp;=(A\_1+A\_2)\star(B\_1+B\_2), \nl
+V&amp;=(A\_0+A\_1+A\_2)\star(B\_0+B\_1+B\_2), \nl
+W&amp;=A\_0\star B\_1,\qquad Z=A\_1\star B\_0.
+\end{align\*}
+\\]
+
+Then:
+
+\\[
+C\_0=U,\qquad C\_1=V-U-W-Z,\qquad C\_2=W+Z
+\\]
+
+Indeed, $V$ contains all nine block products, while $U$ and $W+Z$ contain exactly the products for outputs $0$ and $2$.
+The recursion ends at $k=0$, where $\star\_0$ is scalar multiplication.
+
+Thus we replace the Hadamard factorization for one XOR bit by a four-product factorization for one mex digit, and apply it recursively to all digits.
+
+### Complexity
+
+The running time satisfies:
+
+\\[
+T(k)=4T(k-1)+O(3^k)=O(4^k)
+\\]
+
+Evaluating the four recursive calls sequentially and releasing temporary arrays gives:
+
+\\[
+S(k)=S(k-1)+O(3^k)=O(3^k)
+\\]
+
+memory.
+In particular, the method avoids enumerating all $9^k$ pairs of indices.
+Signed 64-bit integers suffice since every recursive input sum is at most $10^3\cdot3^k$, and every output or partial sum is bounded by:
+
+\\[
+\left(\sum\_xA\_x\right)\left(\sum\_yB\_y\right)
+\le10^6\cdot9^{12}&lt;2^{63}
+\\]
+
+## [[BOJ 34176] 이 대회에 원이 등장할 수 없는 이유는?](https://www.acmicpc.net/problem/34176)
+
+### Task
+
+Let $V=(\mathbb{F}\_2)^N$, where $N\le20$, and let $f:V\to\mathbb{F}\_2$ be given by its truth table.
+For a coordinate permutation $\sigma$, write $P\_\sigma$ for its permutation matrix, with:
+
+\\[
+(P\_\sigma x)\_i=x\_{\sigma(i)},\qquad
+g\_{\sigma,v}(x)=P\_\sigma x+v
+\\]
+
+All vector and matrix operations in this section are over $\mathbb{F}\_2$.
+The affine symmetries form a group:
+
+\\[
+G\_f=\Set{(P\_\sigma,v)\mid f(P\_\sigma x+v)=f(x)\text{ for all }x\in V}
+\\]
+
+There is a generating list $(P\_{\sigma^1},v\_1),\ldots,(P\_{\sigma^M},v\_M)$ of $G\_f$, where $M\le20$.
+Only the permutations $\sigma^i$ remain known.
+For each of $Q\le1000$ queries $(k,\pi)$, compute:
+
+\\[
+\card{\Set{v\in V\mid f\circ g\_{\pi,v}^{\,k}=f}}
+\pmod{998244353},
+\qquad 0\le k\le10^{18}
+\\]
+
+### Solution
+
+First, project the symmetry group onto its permutation part:
+
+\\[
+B=\Set{A\mid \exists u,\ (A,u)\in G\_f}
+=\langle P\_{\sigma^1},\ldots,P\_{\sigma^M}\rangle
+\\]
+
+The equality follows because projection is a group homomorphism and the given affine maps generate all of $G\_f$.
+Build a Schreier–Sims stabilizer chain for $B$.
+This permits membership tests without enumerating the group.
+
+For a query, put $\Pi=P\_\pi$.
+Repeated composition gives:
+
+\\[
+g\_{\pi,v}^{\,k}(x)=Ax+Lv,\qquad
+A=\Pi^k,\qquad L=\sum\_{j=0}^{k-1}\Pi^j
+\\]
+
+For $k=0$, use $A=I$ and $L=0$.
+If $A\notin B$, the answer is zero.
+We may therefore assume that $A\in B$, so at least one shift $u$ satisfies $(A,u)\in G\_f$.
+
+---
+
+Put $F(x)=(-1)^{f(x)}$ and compute its integer Walsh transform $\widehat F=\mathcal{H}\_NF$.
+A change of variables in the transform gives:
+
+\\[
+F(Ax+u)=F(x)\text{ for all }x
+\iff
+\widehat F(A^{\mathsf T}s)=(-1)^{\langle s,u\rangle}\widehat F(s)
+\text{ for all }s
+\\]
+
+Let:
+
+\\[
+\mathcal{S}=\Set{s\in V\mid\widehat F(s)\ne0},\qquad
+W=\operatorname{span}\_{\mathbb{F}\_2}\mathcal{S}
+\\]
+
+In particular, the translation symmetries are exactly:
+
+\\[
+K=\Set{u\in V\mid F(x+u)=F(x)\text{ for all }x}
+=W^\perp
+\\]
+
+Choose a basis $s\_1,\ldots,s\_r$ of $W$ consisting of masks from $\mathcal{S}$.
+Retain these original support masks when selecting the basis.
+For $A\in B$, existence of a valid shift guarantees:
+
+\\[
+\widehat F(A^{\mathsf T}s\_i)
+=(-1)^{\beta\_i(A)}\widehat F(s\_i),
+\qquad \beta\_i(A)\in\mathbb{F}\_2
+\\]
+
+Thus $\beta\_i(A)$ is determined by whether the two nonzero coefficients have the same or opposite signs.
+Moreover:
+
+\\[
+(A,u)\in G\_f
+\iff
+\langle s\_i,u\rangle=\beta\_i(A)
+\quad(1\le i\le r)
+\\]
+
+_Proof._
+Fix one valid shift $u\_0$ for $A$.
+The basis equations hold for $u$ precisely when $u+u\_0\in W^\perp=K$.
+Translation by $u+u\_0$ preserves $F$, so:
+
+\\[
+F(Ax+u)=F(Ax+u\_0)=F(x)
+\\]
+
+The converse follows from the Fourier identity above.
+
+---
+
+Substitute $u=Lv$.
+The query becomes a linear system with at most $N$ equations:
+
+\\[
+\langle L^{\mathsf T}s\_i,v\rangle=\beta\_i(A)
+\qquad(1\le i\le r)
+\\]
+
+Let $D$ have rows $(L^{\mathsf T}s\_i)^{\mathsf T}$, and let
+$\beta=(\beta\_i(A))\_{i=1}^r$.
+Gaussian elimination over $\mathbb{F}\_2$ gives:
+
+\\[
+\text{answer}=
+\begin{cases}
+0 &amp;; \operatorname{rank}[D\mid\beta]&gt;\operatorname{rank}D \nl
+2^{N-\operatorname{rank}D} &amp;; \text{otherwise}
+\end{cases}
+\pmod{998244353}
+\\]
+
+Only the selected Fourier coefficients are needed for each query.
+The other coefficients need not be inspected again.
+
+We can also compute $A$ and $L$ without iterating $k$ times.
+On a cycle of $\pi$ of length $d$, write $k=qd+t$, where $0\le t&lt;d$.
+If $\Pi\_d$ is the permutation matrix restricted to this cycle and $J\_d$ is the all-ones matrix, then:
+
+\\[
+A\big|\_d=\Pi\_d^t,\qquad
+L\big|\_d=(q\bmod2)J\_d+\sum\_{j=0}^{t-1}\Pi\_d^j
+\\]
+
+Indeed, every complete cycle contributes $\sum\_{j=0}^{d-1}\Pi\_d^j=J\_d$, and two identical contributions cancel over $\mathbb{F}\_2$.
+For $k=0$, $D=0$ and $\beta=0$, giving $2^N$ as required.
+
+### Complexity
+
+The integer FWHT and support-basis selection take $O(N2^N)$ time.
+Using [Knuth&apos;s deterministic Schreier–Sims variant](https://arxiv.org/abs/math/9201304), group preprocessing takes
+$O(N^5+MN^2)$ time and $O(N^3)$ memory.
+A membership test takes $O(N^2)$ time.
+
+Since $N\le20$, a binary row fits in one machine word.
+Cycle decomposition, construction of the query equations, and elimination take $O(N^2)$ word operations per query.
+Thus:
+
+\\[
+O\left(N2^N+N^5+(M+Q)N^2\right)\text{ time},
+\qquad O(2^N+N^3)\text{ memory}
+\\]
+
+The Fourier coefficients must be kept as exact integers so that their zeros and signs remain available.</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="computer-science" /><category term="problem-solving" /><summary type="html"></summary></entry><entry><title type="html">Sum over Subsets(SOS) DP</title><link href="http://localhost:4000/computer-science/sos-dp.html" rel="alternate" type="text/html" title="Sum over Subsets(SOS) DP" /><published>2026-11-28T00:00:00+09:00</published><updated>2026-11-28T00:00:00+09:00</updated><id>http://localhost:4000/computer-science/sos-dp</id><content type="html" xml:base="http://localhost:4000/computer-science/sos-dp.html">&lt;!--more--&gt;
+* this unordered seed list will be replaced by the toc
+{:toc}
+
+## Introduction
+
+**Sum over Subsets(SOS) DP** computes an aggregate over every subset of every set.
+Let $n\in\mathbb{N}_0$, $U=[0:n-1]$, and let $(M,\oplus,e)$ be a commutative monoid.
+For a given function $f:\mathcal{P}(U)\to M$, compute:
+
+\\[
+F(S)=\bigoplus_{T\subseteq S}f(T)
+\qquad(S\subseteq U)
+\\]
+
+For ordinary sums, $\oplus$ is addition.
+The same construction applies to minimum, maximum, gcd, or any other commutative monoid.
+In additive notation, this is the **subset zeta transform**.
+
+## Explanation
+
+### Direct Enumeration
+
+Represent subsets of $U$ by $n$-bit masks.
+Then:
+
+\\[
+T\subseteq S\iff (T\mathbin{\&amp;}S)=T
+\\]
+
+For every $S$, inspect every possible $T$ and merge $f(T)$ when $T\subseteq S$.
+There are $2^n$ choices for each mask, so this takes:
+
+\\[
+2^n\cdot2^n=4^n
+\\]
+
+subset tests, giving $O(4^n)$ time under constant-time mask operations and merges.
+
+### Submask Enumeration
+
+We can avoid testing masks outside $S$.
+Starting from $T=S$, enumerate only its submasks by:
+
+\\[
+T\gets(T-1)\mathbin{\&amp;}S
+\\]
+
+This clears the lowest set bit of $T$ and sets every lower bit permitted by $S$.
+It produces the next smaller submask.
+Process $T=0$ once and stop before applying the transition again.
+
+```cpp
+for(int s=0; s&lt;(1&lt;&lt;n); s++) {
+    F[s] = e;
+    for(int t=s; ; t=(t-1)&amp;s) {
+        F[s] = merge(F[s], f[t]);
+        if(t == 0) break;
+    }
+}
+```
+
+For a set of size $k$, there are $2^k$ submasks.
+Thus the total number of merges is:
+
+\\[
+\sum_{S\subseteq U}2^{\card{S}}
+=\sum_{k=0}^n\binom nk2^k
+=3^n
+\\]
+
+Equivalently, every element is outside $S$, in $S\setminus T$, or in $T$.
+This gives $O(3^n)$ time.
+
+### SOS DP
+
+The same partial aggregates occur in many different sets.
+We can reuse them by freeing one bit at a time.
+Put:
+
+\\[
+B_i=[0:i-1],\qquad
+F_i(S)=
+\bigoplus_{\substack{T\subseteq S\nl
+T\setminus B_i=S\setminus B_i}}f(T)
+\qquad(0\le i\le n)
+\\]
+
+Bits in $B_i$ may be omitted from $T$; all other bits must agree with $S$.
+Therefore:
+
+\\[
+F_0(S)=f(S),\qquad F_n(S)=F(S)
+\\]
+
+For the next bit $i$, the recurrence is:
+
+\\[
+F_{i+1}(S)=
+\begin{cases}
+F_i(S) &amp;; i\notin S \nl
+F_i(S)\oplus F_i(S\setminus\\{i\\}) &amp;; i\in S
+\end{cases}
+\\]
+
+The second case partitions the contributing subsets according to whether they contain $i$.
+For example:
+
+\\[
+F_2(\\{0,1,2\\})
+=f(\\{0,1,2\\})\oplus f(\\{1,2\\})
+\oplus f(\\{0,2\\})\oplus f(\\{2\\})
+\\]
+
+We can perform each stage in place.
+The source $S\setminus\\{i\\}$ does not contain $i$, so its value is unchanged during stage $i$.
+The bit loop must enclose the mask loop.
+
+## Proof of Correctness
+
+We prove that stage $i$ stores the displayed definition of $F_i$.
+
+_Proof._
+For $i=0$, $B_0=\emptyset$.
+The condition $T\setminus B_0=S\setminus B_0$ forces $T=S$, so initialization with $f(S)$ is correct.
+
+Assume the invariant holds for $i$.
+If $i\notin S$, no contributing subset can contain $i$, and freeing this bit changes nothing.
+If $i\in S$, partition the subsets contributing to $F_{i+1}(S)$ into:
+
+\\[
+\begin{align\*}
+\mathcal{A}&amp;=\Set{T\subseteq S\mid
+T\setminus B_i=S\setminus B_i}, \nl
+\mathcal{B}&amp;=\Set{T\subseteq S\setminus\\{i\\}\mid
+T\setminus B_i=(S\setminus\\{i\\})\setminus B_i}.
+\end{align\*}
+\\]
+
+Every member of $\mathcal{A}$ contains $i$, and no member of $\mathcal{B}$ does.
+Their disjoint union is exactly the required family.
+By the induction hypothesis, their aggregates are $F_i(S)$ and $F_i(S\setminus\\{i\\})$.
+Associativity and commutativity give the recurrence.
+
+At $i=n$, $B_n=U$, so every $T\subseteq S$ is included.
+Thus the final array stores $F(S)$ for every $S$.
+
+## Complexity
+
+Assume one merge takes $O(1)$ time.
+For each of the $n$ bits, exactly $2^{n-1}$ masks contain it.
+Thus, for $n\ge1$, the algorithm performs:
+
+\\[
+n2^{n-1}=O(n2^n)
+\\]
+
+merges and uses $O(2^n)$ memory.
+For $n=0$, the result is simply $f(\emptyset)$.
+The three approaches therefore take:
+
+\\[
+O(4^n)\quad\longrightarrow\quad O(3^n)
+\quad\longrightarrow\quad O(n2^n)
+\\]
+
+time, respectively.
+
+## Code
+
+Assume $0\le n&lt;31$ and that `a` stores $f(S)$ for all masks $S$.
+
+```cpp
+template &lt;class T, class Merge&gt;
+vector&lt;T&gt; sos_dp(vector&lt;T&gt; a, int n, Merge merge) {
+    assert(0 &lt;= n &amp;&amp; n &lt; 31);
+    int N = 1 &lt;&lt; n;
+    assert(a.size() == (size_t)N);
+
+    for(int bit=0; bit&lt;n; bit++) {
+        for(int s=0; s&lt;N; s++) {
+            if(s &amp; (1 &lt;&lt; bit)) {
+                a[s] = merge(a[s], a[s ^ (1 &lt;&lt; bit)]);
+            }
+        }
+    }
+    return a;
+}
+```
+
+For ordinary sums:
+
+```cpp
+vector&lt;long long&gt; F = sos_dp(f, n, [](long long x, long long y) {
+    return x + y;
+});
+```
+
+The input values and all intermediate aggregates must fit the chosen type.
+
+## Applications
+
+Superset aggregation follows by complementing the masks.
+For $g(T)=f(U\setminus T)$:
+
+\\[
+\bigoplus_{T\supseteq S}f(T)
+=\bigoplus_{R\subseteq U\setminus S}g(R)
+\\]
+
+If $(M,+,0)$ is an abelian group, the transform is invertible:
+
+\\[
+f(S)=\sum_{T\subseteq S}(-1)^{\card{S\setminus T}}F(T)
+\\]
+
+The inverse is computed by replacing addition with subtraction at each bit stage.
+This transform and inversion are used in [fast subset-convolution algorithms](https://arxiv.org/abs/cs/0611101).
+
+* Counting input masks contained in a query mask
+* Minimum, maximum, or gcd over all submasks
+* Superset queries by complementation
+* Bitwise OR convolution over a ring, using zeta transforms and inversion</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="computer-science" /><category term="algorithms" /><summary type="html"></summary></entry><entry><title type="html">Convex Hull Trick</title><link href="http://localhost:4000/computer-science/convex-hull-trick.html" rel="alternate" type="text/html" title="Convex Hull Trick" /><published>2026-11-27T00:00:00+09:00</published><updated>2026-11-27T00:00:00+09:00</updated><id>http://localhost:4000/computer-science/convex-hull-trick</id><content type="html" xml:base="http://localhost:4000/computer-science/convex-hull-trick.html">&lt;!--more--&gt;
+* this unordered seed list will be replaced by the toc
+{:toc}
+
+## Introduction
+
+The **convex hull trick(CHT)** maintains a finite family of affine functions and answers minimum-value queries.
+For a finite index set $J$ and $m_j,b_j\in\mathbb{R}$, put:
+
+\\[
+\mathcal{F}=\Set{\ell_j\mid j\in J},\qquad \ell_j(x)=m_jx+b_j
+\\]
+
+For $\mathcal{F}\ne\emptyset$, a query returns:
+
+\\[
+Q_{\mathcal{F}}(x)=\min_{\ell\in\mathcal{F}}\ell(x)\qquad(x\in\mathbb{R})
+\\]
+
+A typical dynamic programming transition is:
+
+\\[
+D_i=c_i+\min_{0\le j&lt;i}(m_jx_i+b_j)
+\\]
+
+The coefficients $m_j,b_j$ may depend on the already computed state $D_j$.
+Query at $x_i$ before inserting the line for state $i$.
+
+## Explanation
+
+### Lower Envelope
+
+Let $P=\Set{(m_j,b_j)\mid \ell_j\in\mathcal{F}}$.
+Since a linear functional has the same minimum over a finite set and its convex hull:
+
+\\[
+Q_{\mathcal{F}}(x)
+=\min_{(m,b)\in P}\langle(m,b),(x,1)\rangle
+=\min_{(m,b)\in\operatorname{conv}(P)}\langle(m,b),(x,1)\rangle
+\\]
+
+Thus only the relevant boundary of the coefficient hull is needed.
+In the original $(x,y)$-plane, we maintain the **lower envelope** of the lines, a concave piecewise-linear function.
+Maximum queries follow by negating the functions and the answer.
+
+Assume that slopes arrive in nonincreasing order:
+
+\\[
+m_0\ge m_1\ge\cdots
+\\]
+
+For equal slopes, retain only the smaller intercept.
+Hence the retained slopes are strictly decreasing.
+For two retained lines $\ell_a,\ell_b$ with $m_a&gt;m_b$, put:
+
+\\[
+t(a,b)=\frac{b_b-b_a}{m_a-m_b},\qquad
+\ell_b(x)\le\ell_a(x)\iff x\ge t(a,b)
+\\]
+
+### Insertion
+
+Let three consecutive lines have $m_a&gt;m_b&gt;m_c$.
+The middle line can be useful only between the adjacent intersections.
+When only the minimum value is required, discard it if:
+
+\\[
+t(a,b)\ge t(b,c)
+\\]
+
+Since both denominators are positive, this is equivalent to:
+
+\\[
+(b_b-b_a)(m_b-m_c)\ge(b_c-b_b)(m_a-m_b)
+\\]
+
+Thus we can compare intersections without division.
+When inserting $\ell_c$, repeatedly remove the last line while this condition holds, then append $\ell_c$.
+The intersections between consecutive retained lines are strictly increasing.
+
+### Query
+
+Write the retained lines as $H=(\ell_{h_0},\ldots,\ell_{h_{k-1}})$.
+For fixed $x$, their values decrease and then increase.
+Therefore binary search using adjacent comparisons finds:
+
+\\[
+Q_{\mathcal{F}}(x)=\min_{0\le r&lt;k}\ell_{h_r}(x)
+\\]
+
+If query coordinates are also nondecreasing, maintain a pointer $p$.
+Advance it while:
+
+\\[
+\ell_{h_{p+1}}(x)\le\ell_{h_p}(x)
+\\]
+
+Once the next line is better, it remains better at every larger query coordinate.
+If an insertion removes the pointed-to line, move $p$ to the last remaining index after insertion.
+
+The visualizer below accepts lines in any slope order and rebuilds the hull after each insertion.
+Queries use binary search, so their coordinates may also be arbitrary.
+
+{% include_relative includes/convex-hull-trick.html %}
+
+If all lines are known in advance, they may first be sorted by slope.
+In an online DP, this sorting is valid only if it preserves which states are available at each query.
+Arbitrary slope insertion can also be handled by a dynamic hull or a Li Chao tree.
+
+## Proof of Correctness
+
+First, we justify the removal condition.
+
+_Proof._
+Suppose $t(a,b)\ge t(b,c)$.
+If $x&lt;t(a,b)$, then $\ell_a(x)&lt;\ell_b(x)$.
+If $x\ge t(a,b)$, then $x\ge t(b,c)$, so $\ell_c(x)\le\ell_b(x)$.
+Thus:
+
+\\[
+\min(\ell_a(x),\ell_c(x))\le\ell_b(x)\qquad(x\in\mathbb{R})
+\\]
+
+Deleting $\ell_b$ preserves the lower envelope, including at ties.
+The same remains true after inserting more lines.
+Repeated removal leaves strictly increasing adjacent intersections and preserves the minimum of every inserted line.
+
+---
+
+Let $t_r=t(h_r,h_{r+1})$.
+Then:
+
+\\[
+\ell_{h_{r+1}}(x)-\ell_{h_r}(x)
+=(m_{h_{r+1}}-m_{h_r})(x-t_r)
+\\]
+
+Since $t_r$ increases with $r$ and $m_{h_{r+1}}-m_{h_r}&lt;0$,
+the differences are nonpositive before the minimum and positive afterward.
+Hence the binary search returns a minimum.
+
+For nondecreasing queries, a line passed by the pointer cannot become better than its successor later.
+New lines have smaller slopes and are appended at the right end.
+If an insertion deletes the current pointer position, its replacement at the last index is a valid starting position:
+the deleted suffix is pointwise dominated by the retained hull and the new line.
+Thus advancing the pointer again gives the minimum.
+
+## Complexity
+
+Let $N$ be the number of insertions and $Q$ the number of queries.
+Every line is appended once and removed from the back at most once, so all insertions take $O(N)$ time.
+The memory usage is $O(N)$.
+
+Binary search takes $O(\log N)$ time per query, giving:
+
+\\[
+O(N+Q\log N)
+\\]
+
+For nondecreasing queries, pointer advances are amortized $O(1)$.
+Each backward adjustment is caused by deleted lines and is charged to those deletions.
+Thus all pointer movements and insertions take:
+
+\\[
+O(N+Q)
+\\]
+
+If offline slope sorting is needed, add $O(N\log N)$ time.
+These bounds assume constant-time arithmetic.
+
+## Code
+
+The following implementation accepts nonincreasing slopes.
+`query` permits arbitrary query coordinates; `query_monotone` requires nondecreasing coordinates across its calls.
+The cross products and evaluations are assumed to fit signed 128-bit integers.
+
+```cpp
+using ll = long long;
+using i128 = __int128;
+
+struct Line {
+    ll m, b;
+
+    i128 eval(ll x) const {
+        return (i128)m * x + b;
+    }
+};
+
+struct CHT {
+    vector&lt;Line&gt; hull;
+    int ptr = 0;
+
+    static bool redundant(const Line&amp; a, const Line&amp; b, const Line&amp; c) {
+        return ((i128)b.b - a.b) * ((i128)b.m - c.m)
+            &gt;= ((i128)c.b - b.b) * ((i128)a.m - b.m);
+    }
+
+    void add(ll m, ll b) {
+        assert(hull.empty() || hull.back().m &gt;= m);
+        Line line{m, b};
+        if(!hull.empty() &amp;&amp; hull.back().m == m) {
+            if(hull.back().b &lt;= b) return;
+            hull.pop_back();
+        }
+        while(hull.size() &gt;= 2 &amp;&amp;
+              redundant(hull[hull.size() - 2], hull.back(), line)) {
+            hull.pop_back();
+        }
+        hull.push_back(line);
+        ptr = min(ptr, (int)hull.size() - 1);
+    }
+
+    i128 query(ll x) const {
+        assert(!hull.empty());
+        int l = 0, r = (int)hull.size() - 1;
+        while(l &lt; r) {
+            int m = (l + r) &gt;&gt; 1;
+            if(hull[m + 1].eval(x) &lt;= hull[m].eval(x)) l = m + 1;
+            else r = m;
+        }
+        return hull[l].eval(x);
+    }
+
+    i128 query_monotone(ll x) {
+        assert(!hull.empty());
+        while(ptr + 1 &lt; (int)hull.size() &amp;&amp;
+              hull[ptr + 1].eval(x) &lt;= hull[ptr].eval(x)) {
+            ptr++;
+        }
+        return hull[ptr].eval(x);
+    }
+};
+```
+
+## Applications
+
+For example:
+
+\\[
+\begin{align\*}
+D_i&amp;=\min_{0\le j&lt;i}\left(D_j+(a_i-a_j)^2+C\right) \nl
+&amp;=a_i^2+C+\min_{0\le j&lt;i}\left((-2a_j)a_i+D_j+a_j^2\right).
+\end{align\*}
+\\]
+
+Use $m_j=-2a_j$, $b_j=D_j+a_j^2$, and $x_i=a_i$.
+If $a_i$ is nondecreasing, slopes are nonincreasing and queries are nondecreasing, so all states can be computed in $O(N)$ time.
+An application with both monotonicities also appears in the [mBIT official editorial](https://mbit.mbhs.edu/archive/2021s/advanced_editorial.pdf).
+
+* DP transitions of the form $A_i+\min_j(B_jC_i+D_j)$
+* Lower-envelope queries on affine functions
+* Quadratic-cost transitions after expansion</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="computer-science" /><category term="algorithms" /><summary type="html"></summary></entry><entry><title type="html">PS: Segment Tree Beats</title><link href="http://localhost:4000/computer-science/PS-segbeats.html" rel="alternate" type="text/html" title="PS: Segment Tree Beats" /><published>2026-11-26T00:00:00+09:00</published><updated>2026-11-26T00:00:00+09:00</updated><id>http://localhost:4000/computer-science/PS-segbeats</id><content type="html" xml:base="http://localhost:4000/computer-science/PS-segbeats.html">&lt;!--more--&gt;
+* this unordered seed list will be replaced by the toc
+{:toc}
+
+\\[
+\operatorname{Beats}=
+\Big( X, (\mathcal{S}, \oplus, e_\mathcal{S}), \Phi, \mathcal{T},
+(\mathcal{L}, \odot, e_\mathcal{L}), \rho, C, \Psi \Big)
+\\]
+
 We use the notation of [**segment tree beats**](/computer-science/segment-tree-beats.html).
 Let $N$ be the array size, $M$ the total number of operations, and $h=\max(1,\lceil\log_2N\rceil)$.
+The action and converted update are written as:
+
+\\[
+\rho:\mathcal{L}\to\operatorname{End}(\mathcal{S}),\qquad
+\lambda_l=\rho(l),\qquad
+\widehat{\mathcal{T}}(T,s)=\lambda_{C(T,s)}(s)
+\\]
+
+The empty-sequence conventions are:
+
+\\[
+\Phi(\varepsilon)=e_\mathcal{S},\qquad
+\sum\emptyset=0,\qquad
+\min\emptyset=+\infty,\qquad \max\emptyset=-\infty
+\\]
+
+Write $a_i$ for the current numerical value of the $i$-th point state and $I_v=[l_v:r_v]$ for the interval of node $v$.
+A superscript $(t)$ denotes the state after $t$ operations, including the initial state $t=0$.
 All potentials below refer to the logical values after pending updates.
 In every construction, put $C(T,e_\mathcal{S})=e_\mathcal{L}$.
 When an absorbing state $\bot$ is used, conversion at $\bot$ is undefined.
@@ -21,25 +1255,35 @@ For a given integer array $A$, perform the following operations on $[l:r]$:
 
 ### Solution
 
-Let&apos;s denote the update by $U_y(a)=\min(a,y)$.
-For a sequence, store:
+Take:
 
 \\[
-\Phi(A)=(n,\Sigma,M_2,M_1,c_M),\qquad
-n=\abs{A},\quad \Sigma=\sum_i A_i,\quad
-M_1=\max_i A_i,\quad c_M=\card{\Set{i\mid A_i=M_1}}
+X=\mathbb{Z},\qquad
+U_y(a)=\min(a,y),\qquad
+\mathcal{T}=\Set{U_y\mid y\in\mathbb{Z}}
 \\]
 
-Here $M_2$ is the strict second maximum; put $M_2=-\infty$ if every value is equal.
-The empty summary is $e_\mathcal{S}=(0,0,-\infty,-\infty,0)$.
-For two nonempty summaries $s,t$, their merge is determined by:
+For a nonempty sequence $A\in X^\ast$, define:
 
 \\[
 \begin{align\*}
-n^\prime&amp;=n_s+n_t,\qquad \Sigma^\prime=\Sigma_s+\Sigma_t,\qquad M_1^\prime=\max(M_{1,s},M_{1,t}), \nl
-c_M^\prime&amp;=\[M_{1,s}=M_1^\prime\]c_{M,s}+\[M_{1,t}=M_1^\prime\]c_{M,t}, \nl
-M_2^\prime&amp;=\max\left(\\{M_{2,s},M_{2,t}\\}\cup
-\Set{M_{1,z}\mid z\in\\{s,t\\},\ M_{1,z}&lt;M_1^\prime}\right).
+\Phi(A)&amp;=(n,\Sigma,M_2,M_1,c_M), \nl
+n&amp;=\abs{A},\qquad \Sigma=\sum_{i=1}^n A_i,\qquad M_1=\max_{1\le i\le n}A_i, \nl
+M_2&amp;=\max\left(\Set{A_i\mid 1\le i\le n,\ A_i&lt;M_1}\cup\\{-\infty\\}\right), \nl
+c_M&amp;=\card{\Set{i\in[1:n]\mid A_i=M_1}}.
+\end{align\*}
+\\]
+
+The empty summary is $e_\mathcal{S}=(0,0,-\infty,-\infty,0)$.
+Set $\Phi(\varepsilon)=e_\mathcal{S}$.
+For nonempty regular summaries $E,F$, write $E\oplus F=(n,\Sigma,M_2,M_1,c_M)$, where:
+
+\\[
+\begin{align\*}
+n&amp;=n(E)+n(F),\qquad \Sigma=\Sigma(E)+\Sigma(F),\qquad M_1=\max(M_1(E),M_1(F)), \nl
+c_M&amp;=\sum_{G\in\\{E,F\\}}\[M_1(G)=M_1\]c_M(G), \nl
+M_2&amp;=\max\left(\\{M_2(E),M_2(F)\\}\cup
+\Set{M_1(G)\mid G\in\\{E,F\\},\ M_1(G)&lt;M_1}\right).
 \end{align\*}
 \\]
 
@@ -147,10 +1391,10 @@ The query answers are simply $M_1$ and $\Sigma$.
 
 ### Complexity
 
-Let $d_v$ be the number of distinct values in the interval of node $v$.
 Define:
 
 \\[
+d_v=\card{\Set{a_i\mid i\in I_v}},\qquad
 \Psi=\sum_v(d_v-1)
 \\]
 
@@ -184,6 +1428,16 @@ Division is mathematical floor, including for negative values.
 
 ### Solution
 
+Take:
+
+\\[
+\begin{align\*}
+X&amp;=\mathbb{Z},\qquad A_x(a)=a+x,\qquad F_d(a)=\left\lfloor\frac{a}{d}\right\rfloor, \nl
+\mathcal{T}&amp;=\Set{A_x\mid x\in\mathbb{Z}}
+\cup\Set{F_d\mid d\in\mathbb{Z},\ d\ge2}.
+\end{align\*}
+\\]
+
 We store:
 
 \\[
@@ -198,11 +1452,11 @@ e_\mathcal{S}=(0,0,+\infty,-\infty)
 \\]
 
 \\[
-(n,\Sigma,m_1,M_1)\oplus(n^\prime,\Sigma^\prime,m_1^\prime,M_1^\prime)
-=(n+n^\prime,\Sigma+\Sigma^\prime,\min(m_1,m_1^\prime),\max(M_1,M_1^\prime))
+E\oplus F=
+\left(n(E)+n(F),\Sigma(E)+\Sigma(F),\min(m_1(E),m_1(F)),\max(M_1(E),M_1(F))\right)
 \\]
 
-Let&apos;s use affine tags $l=(p,q)$, where $p\in\\{0,1\\}$ and $q\in\mathbb{Z}$.
+Use the tag set $\mathcal{L}=\\{0,1\\}\times\mathbb{Z}$, with $l=(p,q)$.
 The cases $p=0$ and $p=1$ represent assignment and addition, respectively.
 Their composition and summary action are:
 
@@ -215,11 +1469,12 @@ Their composition and summary action are:
 =(n,p\Sigma+nq,pm_1+q,pM_1+q)
 \\]
 
-The empty summary is fixed separately, so we never evaluate $0\cdot(\pm\infty)$.
+For the empty summary, put $\lambda_{(p,q)}(e_\mathcal{S})=e_\mathcal{S}$.
+Thus we never evaluate $0\cdot(\pm\infty)$.
 Since $p\ge0$, the action distributes over minimum and maximum as well as the length-weighted sum.
 Thus these are total endomorphisms.
 
-Addition is directly converted to $(1,x)$.
+Addition is converted by $C(A_x,s)=(1,x)$.
 For division, define:
 
 \\[
@@ -258,12 +1513,14 @@ For $d&gt;0$, the required quotient is the C++ quotient minus $\[a&lt;0\text{ an
 
 ### Complexity
 
-Let $w_v=M_1(v)-m_1(v)$, and let $W_\ast$ be the largest width attained by any node during execution.
 Define:
 
 \\[
-B=1+\log_{4/3}(W_\ast+1),\qquad
+\begin{align\*}
+w_v&amp;=M_1(v)-m_1(v),\qquad W_\ast=\max_{\substack{0\le t\le M\nl v}}w_v^{(t)}, \nl
+B&amp;=1+\log_{4/3}(W_\ast+1),\qquad
 \Psi=\sum_v\log_{4/3}(w_v+1)
+\end{align\*}
 \\]
 
 Then $\Psi_0=O(NB)$.
@@ -312,6 +1569,16 @@ Here $W=20$. Put $\Omega=2^W-1$, and take every bitwise complement within these 
 
 ### Solution
 
+Take:
+
+\\[
+\begin{align\*}
+X&amp;=[0:\Omega],\qquad
+T_x^\wedge(a)=a\mathbin{\&amp;}x,\qquad T_x^\vee(a)=a\mathbin{\vert}x, \nl
+\mathcal{T}&amp;=\Set{T_x^\wedge\mid x\in X}\cup\Set{T_x^\vee\mid x\in X}.
+\end{align\*}
+\\]
+
 Applying the bitwise operation to the stored maximum is not generally correct.
 For example, $\max(1,2)\mathbin{\&amp;}1=0$, but $\max(1\mathbin{\&amp;}1,2\mathbin{\&amp;}1)=1$.
 We should determine which bits are uniform throughout the node.
@@ -328,8 +1595,8 @@ Then:
 \\[
 \begin{align\*}
 e_\mathcal{S}&amp;=(0,-\infty,\Omega,0), \nl
-(n,M_1,B,O)\oplus(n^\prime,M_1^\prime,B^\prime,O^\prime)
-&amp;=(n+n^\prime,\max(M_1,M_1^\prime),B\mathbin{\&amp;}B^\prime,O\mathbin{\vert}O^\prime).
+E\oplus F
+&amp;=\left(n(E)+n(F),\max(M_1(E),M_1(F)),B(E)\mathbin{\&amp;}B(F),O(E)\mathbin{\vert}O(F)\right).
 \end{align\*}
 \\]
 
@@ -338,10 +1605,17 @@ An OR update forces the bits of $x$ to one; an AND update forces the bits of $\n
 If every forced bit is uniform, every element changes by the same numerical offset.
 Thus the maximum can also be updated by that offset.
 
-More precisely, use a tag $l=(F,U,V)$ with:
+The lazy tag set is:
 
 \\[
-U\mathbin{\&amp;}\neg F=V\mathbin{\&amp;}\neg F=0,\qquad
+\mathcal{L}=
+\Set{(F,U,V)\in X^3\mid U\mathbin{\&amp;}\neg F=V\mathbin{\&amp;}\neg F=0}
+\sqcup\\{z_\mathcal{L}\\}
+\\]
+
+For $l=(F,U,V)$, define:
+
+\\[
 Y_l=\Set{a\in[0:\Omega]\mid a\mathbin{\&amp;}F=U},\qquad
 f_l(a)=(a\mathbin{\&amp;}\neg F)\mathbin{\vert}V
 \\]
@@ -353,7 +1627,7 @@ For every allowed $a$:
 f_l(a)=a+V-U
 \\]
 
-Put $\mathcal{S}=\Phi([0:\Omega]^\ast)\sqcup\\{\bot\\}$.
+Put $\mathcal{S}_0=\Phi(X^\ast)$ and $\mathcal{S}=\mathcal{S}_0\sqcup\\{\bot\\}$.
 For a nonempty regular summary:
 
 \\[
@@ -370,8 +1644,14 @@ As before, $e_\mathcal{S}$ and $\bot$ are fixed.
 The test accepts exactly when all represented points belong to $Y_l$,
 so the absorbing extension proves the endomorphism law.
 
-The identity tag is $(0,0,0)$.
-Include an empty-domain tag $z_\mathcal{L}$, which sends every nonempty regular summary to $\bot$.
+The identity and empty-domain action are:
+
+\\[
+e_\mathcal{L}=(0,0,0),\qquad
+\lambda_{z_\mathcal{L}}(s)=\bot
+\quad(s\in\mathcal{S}\_0\setminus\\{e_\mathcal{S}\\})
+\\]
+
 For $l_1=(F_1,U_1,V_1)$ followed by $l_2=(F_2,U_2,V_2)$, composition fails exactly when:
 
 \\[
@@ -382,9 +1662,9 @@ In this case, $l_2\odot l_1=z_\mathcal{L}$.
 Otherwise:
 
 \\[
-l_2\odot l_1=
-\left(F_1\mathbin{\vert}F_2,\
-U_1\mathbin{\vert}(U_2\mathbin{\&amp;}\neg F_1),\
+l_2\odot l_1 =
+\left(F_1\mathbin{\vert}F_2,\nl
+U_1\mathbin{\vert}(U_2\mathbin{\&amp;}\neg F_1),\nl
 V_2\mathbin{\vert}(V_1\mathbin{\&amp;}\neg F_2)\right)
 \\]
 
@@ -414,7 +1694,7 @@ Every leaf has $R=0$, so conversion always succeeds there.
 Define:
 
 \\[
-\Psi=\sum_v\operatorname{popcount}(O_v\mathbin{\operatorname{xor}}B_v),
+\Psi=\sum_v\operatorname{popcount}(O(v)\mathbin{\operatorname{xor}}B(v)),
 \qquad \Psi_0\le(2N-1)W
 \\]
 
@@ -438,41 +1718,80 @@ Here all masks fit in one machine word.
 For a positive integer array $A$, perform the following operations on $[l:r]$:
 
 - $A_i\gets A_i+x$, where $x&gt;0$.
-- $A_i\gets\lfloor\sqrt{A_i}\rfloor$.
+- $A_i\gets\left\lfloor\sqrt{A_i}\right\rfloor$.
 - Compute $\sum_{i=l}^r A_i$.
 
 ### Solution
 
-We can use the same summary $(n,\Sigma,m_1,M_1)$ and affine tags $(p,q)$ as in BOJ 14899.
-Actual point values lie in $X=\mathbb{Z}_{\ge0}$, but we take the summary monoid over all integer sequences.
-This makes addition tags with negative $q$ total endomorphisms,
-even though converted updates preserve nonnegative values.
+Take:
+
+\\[
+\begin{align\*}
+X&amp;=\mathbb{N}_0,\qquad A_x(a)=a+x,\qquad R(a)=\left\lfloor\sqrt{a}\right\rfloor, \nl
+\mathcal{T}&amp;=\Set{A_x\mid x\in\mathbb{Z},\ x&gt;0}\cup\\{R\\}.
+\end{align\*}
+\\]
+
+The summary is:
+
+\\[
+\Phi(A)=(n,\Sigma,m_1,M_1)
+=\left(\abs{A},\sum_i A_i,\min_i A_i,\max_i A_i\right)
+\\]
+
+Let $\Phi_{\mathbb{Z}}$ denote the same formula on integer sequences.
+Use:
+
+\\[
+\begin{align\*}
+\mathcal{S}&amp;=\Phi_{\mathbb{Z}}(\mathbb{Z}^\ast),\qquad
+e_\mathcal{S}=(0,0,+\infty,-\infty), \nl
+E\oplus F
+&amp;=\left(n(E)+n(F),\Sigma(E)+\Sigma(F),\min(m_1(E),m_1(F)),\max(M_1(E),M_1(F))\right).
+\end{align\*}
+\\]
+
+This extension permits negative translation coefficients while keeping the lazy action total.
+The tag monoid and action are:
+
+\\[
+\mathcal{L}=\\{0,1\\}\times\mathbb{Z},\qquad
+e_\mathcal{L}=(1,0),\qquad
+(p_2,q_2)\odot(p_1,q_1)=(p_2p_1,p_2q_1+q_2)
+\\]
+
+\\[
+\begin{align\*}
+\lambda_{(p,q)}(n,\Sigma,m_1,M_1)&amp;=(n,p\Sigma+nq,pm_1+q,pM_1+q), \nl
+\lambda_{(p,q)}(e_\mathcal{S})&amp;=e_\mathcal{S}.
+\end{align\*}
+\\]
 
 Put:
 
 \\[
-r(a)=\lfloor\sqrt a\rfloor,\qquad \delta(a)=r(a)-a
+\delta(a)=R(a)-a
 \\]
 
 Since:
 
 \\[
-r(a+1)-r(a)\in\\{0,1\\},
+R(a+1)-R(a)\in\\{0,1\\},
 \\]
 
-$r$ is nondecreasing and $\delta$ is nonincreasing.
+$R$ is nondecreasing and $\delta$ is nonincreasing.
 Thus equal endpoint values give an assignment, and equal endpoint displacements give an addition:
 
 \\[
 C(R,s)=
 \begin{cases}
-(0,r(m_1)) &amp;; r(m_1)=r(M_1) \nl
-(1,\delta(m_1)) &amp;; r(m_1)\ne r(M_1),\ \delta(m_1)=\delta(M_1) \nl
+(0,R(m_1)) &amp;; R(m_1)=R(M_1) \nl
+(1,\delta(m_1)) &amp;; R(m_1)\ne R(M_1),\ \delta(m_1)=\delta(M_1) \nl
 \text{undefined} &amp;; \text{otherwise}
 \end{cases}
 \\]
 
-Addition is converted to $(1,x)$.
+Addition is converted by $C(A_x,s)=(1,x)$.
 For example, $\[8,9\]\gets\[2,3\]$ is addition by $-6$.
 This is why checking only equal square roots would omit an easy case.
 Square-root conversion is left undefined on negative algebraic summaries, which never occur during execution.
@@ -482,15 +1801,17 @@ If a floating-point square root is used for an initial estimate, correct it with
 
 ### Complexity
 
-Let $w_v=M_1(v)-m_1(v)$ and let $W_\ast$ be the largest width attained during execution.
 Define:
 
 \\[
-B=1+\log_{3/2}(W_\ast+1),\qquad
+\begin{align\*}
+w_v&amp;=M_1(v)-m_1(v),\qquad W_\ast=\max_{\substack{0\le t\le M\nl v}}w_v^{(t)}, \nl
+B&amp;=1+\log_{3/2}(W_\ast+1),\qquad
 \Psi=\sum_v\log_{3/2}(w_v+1)
+\end{align\*}
 \\]
 
-Consider a hard square-root node, and put $k=r(M_1)-r(m_1)=w^\prime$.
+Consider a hard square-root node, and put $k=R(M_1)-R(m_1)=w^\prime$.
 If $k=0$, assignment would apply.
 If $k=1$ and $w=1$, translation would apply.
 Hence a hard node with $k=1$ has $w\ge2$, giving:
@@ -499,7 +1820,7 @@ Hence a hard node with $k=1$ has $w\ge2$, giving:
 \frac{w^\prime+1}{w+1}\le\frac23
 \\]
 
-For $k\ge2$, write $t=r(m_1)$.
+For $k\ge2$, write $t=R(m_1)$.
 Then:
 
 \\[
@@ -538,8 +1859,12 @@ Perform the following operations on $[l:r]$:
 - $A_i\gets\min(A_i,y)$.
 - Compute $\sum_{i=l}^r B_i$.
 
-Whenever an update changes $A_i$, increase $B_i$ by one.
-An update which leaves $A_i$ unchanged does not increase $B_i$.
+The change counts are:
+
+\\[
+B_i^{(0)}=0,\qquad
+B_i^{(t)}=\sum_{u=1}^t\[a_i^{(u)}\ne a_i^{(u-1)}\]
+\\]
 
 ### Solution
 
@@ -547,7 +1872,8 @@ We should retain the number of changes even when several updates cancel.
 For example, adding $x\ne0$ and then $-x$ restores the current value, but increases the count by two.
 Thus a lazy tag must store both displacement and change count.
 
-Take $X=\mathbb{Z}\times\mathbb{Z}_{\ge0}$, with point updates:
+The point state includes its value and change count.
+Take $X=\mathbb{Z}\times\mathbb{N}_0$, with point updates:
 
 \\[
 \begin{align\*}
@@ -557,18 +1883,31 @@ U_y(a,b)&amp;=(\min(a,y),b+\[a&gt;y\]).
 \end{align\*}
 \\]
 
-For the current values, store both first and strict second extrema:
+The update family is:
 
 \\[
-E=(n,m_1,m_2,c_m,M_2,M_1,c_M)
+\mathcal{T}=\Set{A_x\mid x\in\mathbb{Z}}
+\cup\Set{L_y\mid y\in\mathbb{Z}}
+\cup\Set{U_y\mid y\in\mathbb{Z}}
 \\]
 
-Here $c_m,c_M$ are the multiplicities of the minimum and maximum,
-and missing second extrema are $m_2=+\infty$, $M_2=-\infty$.
-The full summary is:
+For a nonempty numerical sequence $A=(a_1,\ldots,a_n)$, define:
 
 \\[
-\Phi((a_i,b_i)_i)=(E,Q),\qquad Q=\sum_i b_i
+\begin{align\*}
+E(A)&amp;=(n,m_1,m_2,c_m,M_2,M_1,c_M), \nl
+n&amp;=\abs{A},\qquad m_1=\min_{1\le i\le n}a_i,\qquad M_1=\max_{1\le i\le n}a_i, \nl
+m_2&amp;=\min\left(\Set{a_i\mid 1\le i\le n,\ a_i&gt;m_1}\cup\\{+\infty\\}\right), \nl
+M_2&amp;=\max\left(\Set{a_i\mid 1\le i\le n,\ a_i&lt;M_1}\cup\\{-\infty\\}\right), \nl
+c_m&amp;=\card{\Set{i\in[1:n]\mid a_i=m_1}},\qquad
+c_M=\card{\Set{i\in[1:n]\mid a_i=M_1}}.
+\end{align\*}
+\\]
+
+The full summary map is:
+
+\\[
+\Phi((a_i,b_i)_i)=\left(E((a_i)_i),Q\right),\qquad Q=\sum_i b_i
 \\]
 
 For two nonempty extrema summaries $E,F$, define $E\boxplus F=(n,u,u_2,c_u,v_2,v,c_v)$ by:
@@ -586,17 +1925,17 @@ v_2&amp;=\max\left(\\{M_2(E),M_2(F)\\}\cup
 \end{align\*}
 \\]
 
-The empty extrema summary is:
+For the empty sequence, put:
 
 \\[
-E_\varepsilon=(0,+\infty,+\infty,0,-\infty,-\infty,0)
+E(\varepsilon)=E_\varepsilon=(0,+\infty,+\infty,0,-\infty,-\infty,0)
 \\]
 
 It is the identity for $\boxplus$.
 Thus, with $\mathcal{S}_0=\Phi(X^\ast)$:
 
 \\[
-\mathcal{S}=\mathcal{S}_0\sqcup\\{\bot\\},\qquad
+\mathcal{S}=\mathcal{S}\_0\sqcup\\{\bot\\},\qquad
 e_\mathcal{S}=(E_\varepsilon,0),\qquad
 (E,Q)\oplus(F,R)=(E\boxplus F,Q+R)
 \\]
@@ -609,7 +1948,7 @@ The counts increase by $c_m$ and $c_M$, respectively.
 Addition increases $Q$ by $n\[x\ne0\]$.
 To compose these actions, we should distinguish the extreme classes by their input values.
 
-Let a coefficient $k=(d,r)\in K=\mathbb{Z}\times\mathbb{Z}_{\ge0}$ mean:
+Let a coefficient $k=(d,r)\in K=\mathbb{Z}\times\mathbb{N}_0$ mean:
 
 \\[
 (a,b)\longmapsto(a+d,b+r)
@@ -631,13 +1970,25 @@ J&lt;J^\prime\iff
 \forall a\in J\ \forall b\in J^\prime,\ a&lt;b
 \\]
 
-Let $\mathscr{I}$ be the set of all integer intervals, including empty, singleton, and unbounded intervals, and put:
+Let $\mathscr{I}$ be the family of integer intervals, including the empty set and unbounded intervals.
+Let $\mathscr{P}$ be the family of sets containing at most one integer.
+Explicitly:
 
 \\[
-\mathscr{P}=\\{\emptyset\\}\cup\Set{\\{a\\}\mid a\in\mathbb{Z}}
+\begin{align\*}
+\mathscr{I}&amp;=\\{\emptyset\\}\cup
+\Set{[\ell:r]\cap\mathbb{Z}\mid
+\ell,r\in\overline{\mathbb{Z}},\ \ell\le r}, \nl
+\mathscr{P}&amp;=\\{\emptyset\\}\cup\Set{\\{a\\}\mid a\in\mathbb{Z}}.
+\end{align\*}
 \\]
 
-For a coefficient $k\in K$, let $d(k)$ be its first coordinate.
+Thus $J\in\mathscr{I}$ means that every integer between two members of $J$ also belongs to $J$,
+while $J\in\mathscr{P}\iff J\subseteq\mathbb{Z}\ \land\ \card{J}\le1$.
+For example, $[2:5]\cap\mathbb{Z}$ and $\Set{a\in\mathbb{Z}\mid a\le3}$ belong to $\mathscr{I}$,
+whereas $\emptyset$ and $\\{3\\}$ belong to both families.
+
+Write $d((d,r))=d$ for the displacement coordinate.
 Using the graph notation $(J,k)=J\times\\{k\\}$, define:
 
 \\[
@@ -662,7 +2013,7 @@ For this problem, take:
 
 \\[
 \mathcal{L}=\mathcal{L}(K),\qquad
-e_\mathcal{L}=(\mathbb{Z},0_K),\qquad
+e_\mathcal{L}=(\mathbb{Z},0\_K),\qquad
 0_\mathcal{L}=\emptyset
 \\]
 
@@ -715,7 +2066,7 @@ Associativity follows from the graph formula and associativity of $\diamond$.
 &lt;/details&gt;
 
 Now we should compute the action from the summary alone.
-Choose a representation of $l$ with central interval $I$ and isolated-point set $P$.
+Choose a representation $l=\bigcup_{j\in\\{-,0,+\\}}(J_j,k_j)$ and put $I=J_0$, $P=J_-\cup J_+$.
 Their counts are:
 
 \\[
@@ -761,11 +2112,30 @@ Conversely, if an allowed isolated point lies strictly between the node&apos;s e
 one of those extrema is outside the whole allowed set, and the interval test fails.
 
 If invalid, set $\lambda_l(E,Q)=\bot$.
-Otherwise, let $n_j$ be the count of the occupied group in piece $J_j$:
-$c(w)$ for an isolated point, and $n_I$ for the interval.
-Obtain $E^\prime$ by replacing every finite extremum $t\in J_j$ by $t+d_j$, keeping multiplicities and infinite sentinels.
-Strict increase ensures that the order of distinct values is preserved.
-Then:
+Otherwise, the group data and current-value map are:
+
+\\[
+(n_j,u_j,v_j)=
+\begin{cases}
+(n_I,u_I,v_I) &amp;; J_j=I \nl
+(c(w),w,w) &amp;; J_j=\\{w\\},\ w\in P
+\end{cases}
+\\]
+
+\\[
+g_l(t)=
+\begin{cases}
+t+d_j &amp;; t\in J_j \nl
+t &amp;; t\in\\{-\infty,+\infty\\}
+\end{cases}
+\\]
+
+\\[
+E^\prime=\left(n,g_l(m_1),g_l(m_2),c_m,g_l(M_2),g_l(M_1),c_M\right)
+\\]
+
+Strict increase preserves the order of distinct values and their multiplicities.
+Thus:
 
 \\[
 \lambda_l(E,Q)=\left(E^\prime,Q+\sum_{j:n_j&gt;0}n_jr_j\right)
@@ -823,11 +2193,16 @@ This is why allowing algebraic states outside $\Phi(X^\ast)$ matters for this co
 
 The distinct-value potential used for BOJ 17474 is insufficient here:
 a partial addition can create many distinct values at an ancestor.
-Instead, let $p(v)$ be the parent of a nonroot node $v$ and $d(v)$ its depth, with root depth zero.
+Index the nodes as in the algorithm post, with root $1$.
 Define:
 
 \\[
-\Psi=\sum_{v\ne\mathrm{root}}d(v)
+p(v)=\left\lfloor\frac v2\right\rfloor\quad(v\ne1),\qquad
+d(v)=\left\lfloor\log_2v\right\rfloor
+\\]
+
+\\[
+\Psi=\sum_{v\ne1}d(v)
 \left(\[M_1(v)&lt;M_1(p(v))\]+\[m_1(v)&gt;m_1(p(v))\]\right)
 \\]
 
@@ -878,7 +2253,12 @@ For a range $[l:r]$, answer:
 \max_{l\le i\le r}C_i
 \\]
 
-Thus $B_i,C_i$ are the historical minimum and maximum at position $i$, including its initial value.
+Equivalently:
+
+\\[
+B_i^{(t)}=\min_{0\le u\le t}a_i^{(u)},\qquad
+C_i^{(t)}=\max_{0\le u\le t}a_i^{(u)}
+\\]
 
 ### Solution
 
@@ -900,11 +2280,19 @@ U_y(a,b,c)&amp;=(\min(a,y),\min(b,y),c).
 \end{align\*}
 \\]
 
+Thus:
+
+\\[
+\mathcal{T}=\Set{A_x\mid x\in\mathbb{Z}}
+\cup\Set{L_y\mid y\in\mathbb{Z}}
+\cup\Set{U_y\mid y\in\mathbb{Z}}
+\\]
+
 For example, chmax cannot lower the historical minimum, and chmin cannot raise the historical maximum.
 Store:
 
 \\[
-\Phi((a_i,b_i,c_i)_i)=(E,\beta,\gamma),\qquad
+\Phi((a_i,b_i,c_i)_i)=\left(E((a_i)_i),\beta,\gamma\right),\qquad
 \beta=\min_i b_i,\qquad \gamma=\max_i c_i
 \\]
 
@@ -921,10 +2309,14 @@ e_\mathcal{S}=(E_\varepsilon,+\infty,-\infty), \nl
 
 As before, $\bot$ is absorbing.
 
-Let&apos;s first consider a group of points which receives the same sequence of displacements.
-Let $d$ be its final displacement, and $p,q$ the minimum and maximum cumulative displacements,
-including the initial displacement zero.
-Then the entire history acts as:
+For a group receiving displacements $(\Delta_1,\ldots,\Delta_k)$, put:
+
+\\[
+D_0=0,\qquad D_j=\sum_{t=1}^j\Delta_t,\qquad
+d=D_k,\qquad p=\min_{0\le j\le k}D_j,\qquad q=\max_{0\le j\le k}D_j
+\\]
+
+The entire history acts as:
 
 \\[
 (a,b,c)\longmapsto
@@ -948,6 +2340,7 @@ k_2\diamond k_1
 \\]
 
 The product preserves the defining inequalities of $K$, is associative, and has identity $0_K$.
+Its displacement coordinate is $d((d,p,q))=d$.
 For example, adding $5$ and then $-5$ gives $(d,p,q)=(0,0,5)$.
 The final value is unchanged, but the intermediate maximum is retained.
 
@@ -959,25 +2352,20 @@ e_\mathcal{L}=(\mathbb{Z},(0,0,0)),\qquad
 0_\mathcal{L}=\emptyset
 \\]
 
-Use the same graph composition formula, with this history product $\diamond$.
-Thus a pair of pieces contributes:
+With this history product $\diamond$, graph composition is:
 
 \\[
-\left(
-J_1\cap(J_2-d_1),
-\left(d_1+d_2,\min(p_1,d_1+p_2),\max(q_1,d_1+q_2)\right)
-\right)
+l_2\odot l_1
+=\Set{(a,k_2\diamond k_1)\mid
+(a,k_1)\in l_1,\ (a+d(k_1),k_2)\in l_2}
 \\]
 
 The closure proof depends only on the current translations.
 Hence the product still has at most three pieces, while its coefficients retain every intermediate historical extremum.
 
-Apply the same validity test from BOJ 17477.
-For each occupied piece, let $u_j,v_j$ be its current minimum and maximum:
-both are $w$ for an isolated value $w$, and they are $u_I,v_I$ for the central interval.
-If the test fails, return $\bot$.
-Otherwise, transform the finite extrema of $E$ by the corresponding displacements $d_j$ to get $E^\prime$.
-Then:
+Use the validity test and the formulas for $n_j,u_j,v_j,g_l,E^\prime$ from BOJ 17477.
+For invalid summaries, put $\lambda_l(s)=\bot$.
+For valid nonempty summaries:
 
 \\[
 \lambda_l(E,\beta,\gamma)=
@@ -1048,7 +2436,7 @@ Historical fields do not affect which nodes are visited.
 Thus we use the same weighted edge potential:
 
 \\[
-\Psi=\sum_{v\ne\mathrm{root}}d(v)
+\Psi=\sum_{v\ne1}d(v)
 \left(\[M_1(v)&lt;M_1(p(v))\]+\[m_1(v)&gt;m_1(p(v))\]\right)
 \\]
 
@@ -1103,14 +2491,19 @@ so it can be mapped to a function $\lambda_l: \mathcal{S} \to \mathcal{S}$, whic
 - $\lambda_l(s_1 \oplus s_2) = \lambda_l(s_1) \oplus \lambda_l(s_2)$
 
 Here $l_2\odot l_1$ means that $l_1$ is applied first, and $l_2$ afterward.
-Therefore, if we define $\Lambda \coloneqq \Set{\lambda_l \| l \in \mathcal{L}}$, then the monoid
-$(\Lambda, \circ, \text{id}_{\mathcal{S}})$ is a submonoid of the endomorphism monoid $\text{End}(\mathcal{S})$.
-Also, the function defined by $\rho: \mathcal{L} \to \Lambda: l \mapsto \lambda_l$ becomes a monoid homomorphism.
-Thus, we can summarize the above discussion as follows:
+Thus the action is specified by a monoid homomorphism:
+
+\\[
+\rho:\mathcal{L}\to\operatorname{End}(\mathcal{S}),\qquad
+\rho(l)=\lambda_l
+\\]
+
+The two homomorphisms are:
 
 \\[
 (X^\ast, \Vert, \varepsilon) \xrightarrow{\Phi} (\mathcal{S}, \oplus, e_\mathcal{S}), \qquad
-(\mathcal{L}, \odot, e_\mathcal{L}) \xrightarrow{\rho} (\Lambda, \circ, \text{id}\_{\mathcal{S}}) \quad (\Lambda \subseteq \text{End}(\mathcal{S}))
+(\mathcal{L}, \odot, e_\mathcal{L}) \xrightarrow{\rho}
+(\operatorname{End}(\mathcal{S}), \circ, \operatorname{id}_{\mathcal{S}})
 \\]
 
 Now we should map the update functions $T \in \mathcal{T}$ to lazy tags $l \in \mathcal{L}$.
@@ -1161,9 +2554,20 @@ It is used only for the complexity proof and need not be stored in the tree.
 Summarizing the above discussion, the data structure is expressed as follows:
 
 \\[
-\Big( X, (\mathcal{S}, \oplus, e_\mathcal{S}), \Phi, \mathcal{T}, (\mathcal{L}, \odot, e_\mathcal{L}),
-\Lambda, \rho, C, \widehat{\mathcal{T}}, \Psi \Big)
+\operatorname{Beats}=
+\Big( X, (\mathcal{S}, \oplus, e_\mathcal{S}), \Phi, \mathcal{T},
+(\mathcal{L}, \odot, e_\mathcal{L}), \rho, C, \Psi \Big)
 \\]
+
+The remaining notation is derived:
+
+\\[
+\lambda_l=\rho(l),\qquad D=\operatorname{dom}C,\qquad
+\widehat{\mathcal{T}}(T,s)=\lambda_{C(T,s)}(s)
+\\]
+
+Thus the tuple retains the point space, the two monoids, the summary map, the update family,
+the lazy action, the conversion map, and the potential.
 
 ### Lazy Propagation
 
@@ -1499,11 +2903,7 @@ The summary, tag representation, conversion test, and potential must be construc
 * Range addition and integer square root
 * Range clamps with change counts or historical extrema
 
-We discuss these constructions in [**PS: Segment Tree Beats**](/computer-science/PS-segbeats.html).</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="computer-science" /><category term="algorithms" /><summary type="html"></summary></entry><entry><title type="html">Sum over Subsets(SOS) DP</title><link href="http://localhost:4000/computer-science/sos-dp.html" rel="alternate" type="text/html" title="Sum over Subsets(SOS) DP" /><published>2026-08-12T00:00:00+09:00</published><updated>2026-08-12T00:00:00+09:00</updated><id>http://localhost:4000/computer-science/sos-dp</id><content type="html" xml:base="http://localhost:4000/computer-science/sos-dp.html">&lt;!--more--&gt;
-* this unordered seed list will be replaced by the toc
-{:toc}</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="computer-science" /><category term="algorithms" /><summary type="html"></summary></entry><entry><title type="html">Convex Hull Trick</title><link href="http://localhost:4000/computer-science/convex-hull-trick.html" rel="alternate" type="text/html" title="Convex Hull Trick" /><published>2026-06-30T00:00:00+09:00</published><updated>2026-06-30T00:00:00+09:00</updated><id>http://localhost:4000/computer-science/convex-hull-trick</id><content type="html" xml:base="http://localhost:4000/computer-science/convex-hull-trick.html">&lt;!--more--&gt;
-* this unordered seed list will be replaced by the toc
-{:toc}</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="computer-science" /><category term="algorithms" /><summary type="html"></summary></entry><entry><title type="html">Transition to Turbulence by Period Doubling</title><link href="http://localhost:4000/physics/transition-to-turbulence-by-period-doubling.html" rel="alternate" type="text/html" title="Transition to Turbulence by Period Doubling" /><published>2026-04-17T00:00:00+09:00</published><updated>2026-04-17T00:00:00+09:00</updated><id>http://localhost:4000/physics/transition-to-turbulence-by-period-doubling</id><content type="html" xml:base="http://localhost:4000/physics/transition-to-turbulence-by-period-doubling.html">&lt;!--more--&gt;
+We discuss these constructions in [**PS: Segment Tree Beats**](/computer-science/PS-segbeats.html).</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="computer-science" /><category term="algorithms" /><summary type="html"></summary></entry><entry><title type="html">Transition to Turbulence by Period Doubling</title><link href="http://localhost:4000/physics/transition-to-turbulence-by-period-doubling.html" rel="alternate" type="text/html" title="Transition to Turbulence by Period Doubling" /><published>2026-04-17T00:00:00+09:00</published><updated>2026-04-17T00:00:00+09:00</updated><id>http://localhost:4000/physics/transition-to-turbulence-by-period-doubling</id><content type="html" xml:base="http://localhost:4000/physics/transition-to-turbulence-by-period-doubling.html">&lt;!--more--&gt;
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -2122,613 +3522,7 @@ turbulence. First, frequency locking can reduce the number of independent
 frequencies by forcing rational relations. Second, nonlinear dynamics can
 destroy invariant tori and produce a strange attractor. Thus quasi-periodic
 motion is one possible route away from laminar flow, but it is not the only
-route to turbulence.</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="physics" /><category term="fluid-mechanics" /><summary type="html"></summary></entry><entry><title type="html">Stability of Flows</title><link href="http://localhost:4000/physics/stability-of-flows.html" rel="alternate" type="text/html" title="Stability of Flows" /><published>2026-04-13T00:00:00+09:00</published><updated>2026-04-13T00:00:00+09:00</updated><id>http://localhost:4000/physics/stability-of-flows</id><content type="html" xml:base="http://localhost:4000/physics/stability-of-flows.html">&lt;!--more--&gt;
-* this unordered seed list will be replaced by the toc 
-{:toc}
-
-## Stability of Steady Flow
-
-For a prescribed steady viscous-flow problem, an exact steady solution of the
-Navier-Stokes equation may exist formally for every $\mathrm{Re}$. Such a
-solution is physically observed only if it is stable. That is, every
-sufficiently small perturbation must decay in time.
-
-Let the steady solution be $\b{v}_0(\b{r})$, $p_0(\b{r})$, and write
-
-\\[
-\b{v}=\b{v}_0+\b{v}_1,\qquad
-p=p_0+p_1.
-\\]
-
-The full equations are
-
-\\[
-\pdv{\b{v}}{t}+(\b{v}\cdot\grad)\b{v}
-=-\frac{1}{\rho}\grad p+\nu\laplacian\b{v},
-\qquad
-\div\b{v}=0.
-\\]
-
-The unperturbed flow satisfies
-
-\\[
-(\b{v}_0\cdot\grad)\b{v}_0
-=-\frac{1}{\rho}\grad p_0+\nu\laplacian\b{v}_0,
-\qquad
-\div\b{v}_0=0.
-\\]
-
-Keeping only terms of first order in $\b{v}_1$, we obtain the linearized
-equations
-
-\\[
-\pdv{\b{v}_1}{t}
-+(\b{v}_0\cdot\grad)\b{v}_1
-+(\b{v}_1\cdot\grad)\b{v}_0
-=-\frac{1}{\rho}\grad p_1+\nu\laplacian\b{v}_1,
-\qquad
-\div\b{v}_1=0.
-\\]
-
-On fixed solid boundaries,
-
-\\[
-\b{v}_1=0.
-\\]
-
-Since the coefficients in the linearized problem are independent of time, the
-perturbations may be decomposed into normal modes
-
-\\[
-\b{v}_1(\b{r},t)=\b{f}(\b{r})e^{-i\omega t}.
-\\]
-
-The frequency $\omega$ is in general complex. With this convention,
-
-\\[
-e^{-i\omega t}=e^{-i\Re( \omega) \,t}
-e^{\Im( \omega)\,t}.
-\\]
-
-Thus a mode grows if $\Im( \omega)&gt;0$. Stability requires
-
-\\[
-\Im( \omega)&lt;0
-\\]
-
-for every admissible perturbation mode.
-
-For sufficiently small $\mathrm{Re}$ the steady flow is stable. As
-$\mathrm{Re}$ increases, one often reaches a critical value $\mathrm{Re}_{\mathrm{cr}}$
-at which the first mode becomes neutral:
-
-\\[
-\Im (\omega)=0.
-\\]
-
-For $\mathrm{Re}&gt;\mathrm{Re}\_{\mathrm{cr}}$, the corresponding perturbation grows and the original
-steady flow can no longer be the observed flow. The number
-$\mathrm{Re}\_{\mathrm{cr}}$ is not universal; it depends on the geometry and on the
-boundary conditions.
-
-Near the first instability, suppose that the unstable mode has
-
-\\[
-\omega=\omega_1+i\gamma_1,
-\qquad
-\gamma_1&gt;0,\qquad
-\gamma_1\ll\omega_1.
-\\]
-
-Then initially
-
-\\[
-\b{v}_1=A(t)\b{f}(\b{r}),
-\qquad
-A(t)=A_0e^{\gamma_1t}e^{-i\omega_1t}.
-\\]
-
-This linear formula cannot remain valid indefinitely. The amplitude must be
-limited by nonlinear terms. Averaging over times long compared with
-$2\pi/\omega_1$ but short compared with $1/\gamma_1$, the amplitude equation
-has the form
-
-\\[
-\odv{|A|^2}{t}
-=2\gamma_1|A|^2-\alpha |A|^4+\cdots .
-\\]
-
-Here $\alpha$ is the Landau constant. If $\alpha&gt;0$, the perturbation saturates
-at
-
-\\[
-|A|_{\max}^2=\frac{2\gamma_1}{\alpha}.
-\\]
-
-Since
-
-\\[
-\gamma_1=C(\mathrm{Re}-\mathrm{Re}\_{\mathrm{cr}})
-+O((\mathrm{Re}-\mathrm{Re}_{\mathrm{cr}})^2),
-\\]
-
-we get
-
-\\[
-|A|\_{\max}\propto \sqrt{\mathrm{Re}-\mathrm{Re}_{\mathrm{cr}}}.
-\\]
-
-This is a continuous, or soft, transition. If $\alpha&lt;0$, the fourth-order term
-is destabilizing and a stabilizing higher-order term is needed. Writing
-
-\\[
-\odv{|A|^2}{t}
-=2\gamma_1|A|^2+|\alpha||A|^4-\beta |A|^6,
-\qquad
-\beta&gt;0,
-\\]
-
-and putting $q=\|A\|^2$, the non-zero steady amplitudes satisfy
-
-\\[
-\beta q^2-|\alpha|q-2\gamma_1=0.
-\\]
-
-Thus
-
-\\[
-q
-=\frac{|\alpha|}{2\beta}
-\pm
-\sqrt{\frac{\alpha^2}{4\beta^2}+\frac{2\gamma_1}{\beta}}.
-\\]
-
-In this case the transition is subcritical. There may be a range below
-$\mathrm{Re}_{\mathrm{cr}}$ where the steady flow is stable to infinitesimal
-perturbations but unstable to finite perturbations.
-
-## Energy Estimate
-
-The preceding discussion is spectral. A useful complementary estimate is
-obtained by retaining the nonlinear term in the perturbation equation. In
-dimensionless variables,
-
-\\[
-\pdv{\b{v}_1}{t}
-+(\b{v}_0\cdot\grad)\b{v}_1
-+(\b{v}_1\cdot\grad)\b{v}_0
-+(\b{v}_1\cdot\grad)\b{v}_1
-=-\grad p_1+\frac{1}{\mathrm{Re}}\laplacian\b{v}_1.
-\\]
-
-Taking the scalar product with $\b{v}_1$, using
-$\div\b{v}_0=\div\b{v}_1=0$, and integrating over the fluid region gives
-
-\\[
-\dot E_1=T-\frac{D}{\mathrm{Re}},
-\\]
-
-where
-
-\\[
-E_1=\int\frac{1}{2}v_1^2\,dV,
-\\]
-
-\\[
-T=-\int v_{1i}v_{1k}\pdv{v_{0i}}{x_k}\,dV,
-\qquad
-D=\int
-\left(\pdv{v_{1i}}{x_k}\right)^2\,dV.
-\\]
-
-The surface terms vanish because $\b{v}_1=0$ on fixed walls, or because the
-perturbation vanishes at infinity. The functional $D$ is positive, while $T$
-may have either sign. If
-
-\\[
-\mathrm{Re}&lt;\mathrm{Re}_E,\qquad
-\mathrm{Re}_E=\min\frac{D}{T},
-\\]
-
-where the minimum is taken over admissible solenoidal perturbations with
-$T&gt;0$, then $\dot E_1&lt;0$ for all perturbations. Hence the flow is stable in
-the energy sense. This gives a rigorous lower bound for the critical
-$\mathrm{Re}$, although the bound is usually much smaller than the observed value.
-
-## Stability of Rotary Flow
-
-Consider the flow between two coaxial cylinders of radii $R_1&lt;R_2$, rotating
-with angular velocities $\Omega_1$ and $\Omega_2$. For small viscosity and
-large $\mathrm{Re}$, the stability criterion can be obtained by Rayleigh&apos;s
-displacement argument.
-
-Let
-
-\\[
-\mu=r^2\Omega(r)
-\\]
-
-be the angular momentum per unit mass, up to a constant factor. If a fluid
-element is displaced from $r_0$ to $r&gt;r_0$ while keeping its angular momentum,
-the centrifugal force acting on it is determined by $\mu(r_0)$. For the
-displacement to be restored, this force must be smaller than the equilibrium
-centrifugal force at $r$. Thus the inviscid stability condition is
-
-\\[
-\mu\odv{\mu}{r}&gt;0.
-\\]
-
-Equivalently,
-
-\\[
-\frac{\d}{\d r}(r^2\Omega)^2&gt;0.
-\\]
-
-This is Rayleigh&apos;s criterion.
-
-For Couette flow between the cylinders,
-
-\\[
-\Omega(r)
-=\frac{\Omega_2R_2^2-\Omega_1R_1^2}{R_2^2-R_1^2}
-+\frac{(\Omega_1-\Omega_2)R_1^2R_2^2}{R_2^2-R_1^2}\frac{1}{r^2}.
-\\]
-
-Substitution into Rayleigh&apos;s criterion gives
-
-\\[
-(\Omega_2R_2^2-\Omega_1R_1^2)\Omega(r)&gt;0.
-\\]
-
-If the cylinders rotate in opposite directions, this condition cannot hold
-throughout the whole annulus, and the flow is unstable. If they rotate in the
-same direction, $\Omega(r)&gt;0$, and the condition becomes
-
-\\[
-\Omega_2R_2^2&gt;\Omega_1R_1^2.
-\\]
-
-Thus, if the outer cylinder is at rest and the inner cylinder rotates, the
-inviscid criterion predicts instability. If the inner cylinder is at rest and
-the outer cylinder rotates, the flow is stable.
-
-For finite viscosity the full linearized problem must be used. Since the
-unperturbed flow depends only on $r$, perturbations may be written as
-
-\\[
-\b{v}_1(r,\phi,z,t)
-=e^{i(n\phi+kz-\omega t)}\b{f}(r),
-\\]
-
-where $n$ is an integer and $k$ is a continuous axial wave number. For given
-$n$ and $k$, the boundary conditions at $r=R_1,R_2$ determine a discrete set
-of eigenfrequencies. The first instability is usually axisymmetric
-$(n=0)$.
-
-At the threshold, the frequency of the critical Taylor-Couette mode is purely
-imaginary and actually vanishes. Hence the first new flow is steady. It
-consists of toroidal Taylor vortices arranged periodically along the axis.
-The period is
-
-\\[
-\frac{2\pi}{k_{\mathrm{cr}}},
-\\]
-
-and each period contains two vortices rotating in opposite directions.
-
-For a narrow gap
-
-\\[
-h=R_2-R_1\ll R_m=\frac{R_1+R_2}{2},
-\\]
-
-and with the outer cylinder at rest, the critical $\mathrm{Re}$ may be
-written as
-
-\\[
-\mathrm{Re}=\frac{h\Omega_1R_1}{\nu},
-\qquad
-\mathrm{Re}_{\mathrm{cr}}=41.2\sqrt{\frac{R_m}{h}}.
-\\]
-
-Viscosity has a stabilizing effect in this problem. A flow that is unstable in
-the inviscid Rayleigh criterion may become stable when viscous diffusion is
-included.
-
-The limiting case $h\to0$ gives plane Couette flow, namely flow between two
-parallel planes in relative motion. This flow is linearly stable to
-infinitesimal perturbations for every $\mathrm{Re}$, although finite
-amplitude perturbations can still produce transition at large $\mathrm{Re}$.
-
-## Stability of Flow in a Pipe
-
-For a parallel flow in the $x$ direction, the unperturbed velocity is
-independent of $x$. Perturbations may be written as wave packets composed of
-normal modes
-
-\\[
-\b{v}_1=e^{i(kx-\omega t)}\b{f}(y,z).
-\\]
-
-The growth rate is
-
-\\[
-\gamma(k)=\Im( \omega(k) ).
-\\]
-
-If $\gamma(k)&gt;0$ for a range of wave numbers, the corresponding packet is
-amplified. It is also transported downstream with group velocity
-
-\\[
-v_g=\odv{\Re( \omega )}{k}.
-\\]
-
-This introduces a distinction absent in the simplest bounded problems. An
-instability is absolute if the perturbation grows at a fixed spatial point. It
-is convected if the perturbation grows while being carried downstream, but
-decays at each fixed point after the packet passes.
-
-For a disturbance imposed with real frequency $\omega$ at a fixed point, the
-wave number $k$ is generally complex. The neutral stability curve is the curve
-in the $(\omega,\mathrm{Re})$ plane for which
-
-\\[
-\Im( k(\omega,\mathrm{Re}) )=0.
-\\]
-
-It separates perturbations that grow downstream from perturbations that decay
-downstream.
-
-For plane Poiseuille flow, between two parallel planes, one may write
-
-\\[
-\b{v}_1
-=e^{i(k_xx+k_zz-\omega t)}\b{f}(y).
-\\]
-
-The first neutral mode is two-dimensional:
-
-\\[
-k_z=0.
-\\]
-
-This is the content of Squire&apos;s theorem in this setting: for a fixed wave
-number, the first unstable mode of a parallel shear flow may be taken
-two-dimensional. Thus it is enough to study disturbances in the plane of the
-base flow.
-
-For plane Poiseuille flow the critical $\mathrm{Re}$ is
-
-\\[
-\mathrm{Re}_{\mathrm{cr}}=5772,
-\\]
-
-where
-
-\\[
-\mathrm{Re}=\frac{U_{\max}h}{2\nu},
-\\]
-
-$U_{\max}$ is the maximum velocity and $h$ is the distance between the planes.
-The critical wave number is approximately
-
-\\[
-k_{\mathrm{cr}}\simeq \frac{2.04}{h}.
-\\]
-
-For flow in a circular pipe, the classical linear problem gives no unstable
-infinitesimal modes. Axisymmetric perturbations are damped, and no unstable
-non-axisymmetric mode is found. Nevertheless, pipe flow undergoes transition
-in experiments. The transition is therefore subcritical: sufficiently large
-finite perturbations can trigger turbulence even though infinitesimal
-perturbations decay.
-
-With
-
-\\[
-\mathrm{Re}=\frac{U_{\max}d}{2\nu}=\frac{\overline U d}{\nu},
-\\]
-
-where $d$ is the pipe diameter, carefully prepared laminar pipe flow may be
-maintained up to very large $\mathrm{Re}$. In ordinary experiments, however, finite
-disturbances often trigger turbulence for
-
-\\[
-\mathrm{Re}\simeq 1800
-\\]
-
-or above. For plane channel flow, finite-amplitude turbulent regions may
-appear for $\mathrm{Re}$ of order $1000$. This is a hard transition: the drag changes
-discontinuously between the laminar and turbulent states.
-
-## Orr-Sommerfeld Formulation
-
-For a plane parallel base flow
-
-\\[
-\b{v}_0=U(y)\b{e}_x,
-\\]
-
-a two-dimensional incompressible perturbation can be written with a stream
-function
-
-\\[
-\psi(y)e^{i(kx-\omega t)}.
-\\]
-
-Let
-
-\\[
-c=\frac{\omega}{k}.
-\\]
-
-The linearized Navier-Stokes equations reduce to the Orr-Sommerfeld equation
-
-\\[
-(U-c)(\psi^{\prime\prime}-k^2\psi)-U^{\prime\prime}\psi
-=\frac{1}{ik\mathrm{Re}}
-(\psi^{\prime\prime\prime\prime}-2k^2\psi^{\prime\prime}+k^4\psi).
-\\]
-
-For no-slip walls,
-
-\\[
-\psi=0,\qquad \psi^\prime=0.
-\\]
-
-In the inviscid limit $\mathrm{Re}\to\infty$, this becomes Rayleigh&apos;s equation
-
-\\[
-(U-c)(\psi^{\prime\prime}-k^2\psi)-U^{\prime\prime}\psi=0.
-\\]
-
-Rayleigh&apos;s inflection-point theorem says that inviscid instability of a
-smooth parallel shear flow requires an inflection point:
-
-\\[
-U^{\prime\prime}(y)=0
-\\]
-
-somewhere in the flow. This condition is necessary, not sufficient. It is one
-reason why shear layers with inflectional velocity profiles are much more
-unstable than plane Couette flow.
-
-## Instability of Tangential Discontinuities
-
-Consider two layers of inviscid incompressible fluid moving tangentially past
-one another. The separating surface is a surface of tangential discontinuity.
-Let the interface be $z=0$. In a frame where the lower fluid is at rest, take
-
-\\[
-\b{U}_1=U\b{e}_x,\qquad
-\b{U}_2=0,
-\\]
-
-with densities $\rho_1$ and $\rho_2$. We neglect gravity and surface tension
-first.
-
-Let the interface displacement be
-
-\\[
-\zeta=\zeta_0e^{i(kx-\omega t)}.
-\\]
-
-In each fluid, the perturbation pressure satisfies Laplace&apos;s equation,
-
-\\[
-\laplacian p^\prime=0.
-\\]
-
-For the upper fluid $z&gt;0$ the decaying solution is
-
-\\[
-p_1^\prime=C_1e^{i(kx-\omega t)}e^{-kz}.
-\\]
-
-The linearized Euler equation in the upper fluid is
-
-\\[
-\pdv{\b{v}_1^\prime}{t}
-+U\pdv{\b{v}_1^\prime}{x}
-=-\frac{1}{\rho_1}\grad p_1^\prime.
-\\]
-
-Its $z$-component gives, at $z=0$,
-
-\\[
-v_{1z}^\prime=\frac{k p_1^\prime}{i\rho_1(kU-\omega)}.
-\\]
-
-The kinematic condition at the moving interface is
-
-\\[
-\pdv{\zeta}{t}
-=v_{1z}^\prime-U\pdv{\zeta}{x}.
-\\]
-
-Therefore
-
-\\[
-v_{1z}^\prime=i\zeta(kU-\omega),
-\\]
-
-and hence
-
-\\[
-p_1^\prime=-\frac{\rho_1\zeta}{k}(kU-\omega)^2.
-\\]
-
-For the lower fluid $z&lt;0$,
-
-\\[
-p_2^\prime=C_2e^{i(kx-\omega t)}e^{kz},
-\\]
-
-and the same calculation, now with $U_2=0$, gives
-
-\\[
-p_2^\prime=\frac{\rho_2\zeta}{k}\omega^2.
-\\]
-
-Continuity of pressure at the interface gives
-
-\\[
-\rho_1(kU-\omega)^2=-\rho_2\omega^2.
-\\]
-
-Solving for $\omega$,
-
-\\[
-\omega
-=kU\frac{\rho_1\pm i\sqrt{\rho_1\rho_2}}{\rho_1+\rho_2}.
-\\]
-
-There is always a root with positive imaginary part. Therefore an ideal
-tangential discontinuity is unstable to infinitesimal perturbations. This is
-the Kelvin-Helmholtz instability.
-
-For arbitrary tangential velocities $U_1$ and $U_2$, the same result is
-
-\\[
-\omega
-=k\frac{\rho_1U_1+\rho_2U_2}{\rho_1+\rho_2}
-\pm i k(U_1-U_2)
-\frac{\sqrt{\rho_1\rho_2}}{\rho_1+\rho_2},
-\\]
-
-where the sign is chosen so that one mode grows. The growth rate is
-
-\\[
-\gamma
-=k|U_1-U_2|\frac{\sqrt{\rho_1\rho_2}}{\rho_1+\rho_2}.
-\\]
-
-The ideal discontinuity has no intrinsic length scale, so the growth rate
-increases without bound as $k\to\infty$. This is not physical. In a real fluid
-the velocity changes over a finite shear-layer thickness, and viscosity
-regularizes the shortest wavelengths.
-
-If gravity and surface tension are included, the dispersion relation becomes
-
-\\[
-\omega
-=k\frac{\rho_1U_1+\rho_2U_2}{\rho_1+\rho_2}
-\pm
-\left\[
-\frac{gk(\rho_2-\rho_1)+\sigma k^3}{\rho_1+\rho_2}
--\frac{\rho_1\rho_2k^2(U_1-U_2)^2}{(\rho_1+\rho_2)^2}
-\right\]^{1/2},
-\\]
-
-where the lower fluid has density $\rho_2$ and the upper fluid has density
-$\rho_1$. The interface is unstable when the expression under the square root
-is negative. Thus gravity and surface tension are stabilizing when
-
-\\[
-gk(\rho_2-\rho_1)+\sigma k^3&gt;0,
-\\]
-
-while the velocity jump is destabilizing.</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="physics" /><category term="fluid-mechanics" /><summary type="html"></summary></entry><entry><title type="html">Multidimensional Segment Tree</title><link href="http://localhost:4000/computer-science/multidimensional-segment-tree.html" rel="alternate" type="text/html" title="Multidimensional Segment Tree" /><published>2026-04-13T00:00:00+09:00</published><updated>2026-04-13T00:00:00+09:00</updated><id>http://localhost:4000/computer-science/multidimensional-segment-tree</id><content type="html" xml:base="http://localhost:4000/computer-science/multidimensional-segment-tree.html">&lt;!--more--&gt;
+route to turbulence.</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="physics" /><category term="fluid-mechanics" /><summary type="html"></summary></entry><entry><title type="html">Multidimensional Segment Tree</title><link href="http://localhost:4000/computer-science/multidimensional-segment-tree.html" rel="alternate" type="text/html" title="Multidimensional Segment Tree" /><published>2026-04-13T00:00:00+09:00</published><updated>2026-04-13T00:00:00+09:00</updated><id>http://localhost:4000/computer-science/multidimensional-segment-tree</id><content type="html" xml:base="http://localhost:4000/computer-science/multidimensional-segment-tree.html">&lt;!--more--&gt;
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -2956,193 +3750,4 @@ This gives the usual segment-tree-of-vectors implementation.
 * Dynamic orthogonal range queries
 * Offline geometry with coordinate compression
 * Two-dimensional sweep-line data structures
-* Higher-dimensional range aggregation</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="computer-science" /><category term="algorithms" /><summary type="html"></summary></entry><entry><title type="html">Fenwick Tree</title><link href="http://localhost:4000/computer-science/fenwick-tree.html" rel="alternate" type="text/html" title="Fenwick Tree" /><published>2026-04-11T00:00:00+09:00</published><updated>2026-04-11T00:00:00+09:00</updated><id>http://localhost:4000/computer-science/fenwick-tree</id><content type="html" xml:base="http://localhost:4000/computer-science/fenwick-tree.html">&lt;!--more--&gt;
-* this unordered seed list will be replaced by the toc
-{:toc}
-
-## Introduction
-
-A **Fenwick tree**, or **binary indexed tree**, is a data structure for prefix queries and point updates.
-It is more compact than a segment tree and is especially convenient when every query is reducible to prefix aggregates.
-
-Let $(G,\ast,e)$ be an abelian group.
-Given an array
-
-\\[
-A=[a_1,\ldots,a_N],
-\\]
-
-Fenwick tree supports:
-
-1. point update: multiply one position by a value;
-2. prefix query: compute $a_1\ast\cdots\ast a_i$;
-3. range query: compute $a_l\ast\cdots\ast a_r$ using inverses.
-
-For ordinary sums, $\ast$ is addition and the inverse is negation.
-
-## Explanation
-
-For a positive integer $i$, define
-
-\\[
-\operatorname{lowbit}(i)=i\&amp;(-i).
-\\]
-
-This is the largest power of two dividing $i$.
-The Fenwick tree array `bit` is defined by the invariant
-
-\\[
-\operatorname{bit}[i]
-=a_{i-\operatorname{lowbit}(i)+1}
-\ast\cdots\ast a_i.
-\\]
-
-Thus `bit[i]` stores the aggregate of the interval
-
-\\[
-[i-\operatorname{lowbit}(i)+1:i].
-\\]
-
-To compute a prefix query at $i$, take `bit[i]`, then remove the interval it covers by setting
-
-\\[
-i\gets i-\operatorname{lowbit}(i).
-\\]
-
-Repeating this decomposes $[1:i]$ into disjoint power-of-two suffix intervals.
-Merging their stored values gives the prefix aggregate.
-
-To update position $p$, every `bit[i]` whose interval contains $p$ must be updated.
-These indices are obtained by
-
-\\[
-i\gets i+\operatorname{lowbit}(i)
-\\]
-
-starting from $p$.
-This walks through the Fenwick intervals that cover $p$.
-
-The visualizer below shows both the prefix decomposition and the update path.
-
-{% include_relative includes/fenwick-tree.html %}
-
-## Proof of Correctness
-
-The definition of `bit[i]` is the main invariant.
-For prefix query, the update
-
-\\[
-i\gets i-\operatorname{lowbit}(i)
-\\]
-
-removes exactly the interval represented by the current `bit[i]`.
-These removed intervals are disjoint and their union is $[1:i]$ from the original query.
-Thus the merged value is the prefix aggregate.
-
-For point update at $p$, the loop
-
-\\[
-i\gets i+\operatorname{lowbit}(i)
-\\]
-
-visits exactly the Fenwick nodes whose stored intervals contain $p$.
-Updating those nodes and no others preserves the invariant.
-Therefore prefix and range queries are correct.
-
-## Complexity
-
-Each step changes at least one binary digit of the index.
-Hence both prefix query and point update take
-
-\\[
-O(\log N)
-\\]
-
-time.
-The memory usage is
-
-\\[
-O(N).
-\\]
-
-If the array is known in advance, the tree can be built by calling update for every position in $O(N\log N)$ time, or by a linear build in $O(N)$ time.
-
-## Code
-
-The following code uses the same abstract style as the segment tree posts.
-The type `Node` represents an abelian group.
-
-```cpp
-struct Node {
-    ...
-    static Node merge(const Node&amp; a, const Node&amp; b);
-    static Node inverse(const Node&amp; x);
-    static Node identity();
-};
-
-template &lt;class Node&gt;
-struct Fenwick {
-    int n;
-    vector&lt;Node&gt; bit;
-
-    Fenwick(int n=0) {
-        init(n);
-    }
-
-    void init(int n_) {
-        n = n_;
-        bit.assign(n + 1, Node::identity());
-    }
-
-    void update(int idx, const Node&amp; delta) {
-        for(int i=idx; i&lt;=n; i+=i&amp;-i) {
-            bit[i] = Node::merge(bit[i], delta);
-        }
-    }
-
-    Node prefix(int idx) const {
-        Node res = Node::identity();
-        for(int i=idx; i&gt;0; i-=i&amp;-i) {
-            res = Node::merge(res, bit[i]);
-        }
-        return res;
-    }
-
-    Node query(int l, int r) const {
-        return Node::merge(prefix(r), Node::inverse(prefix(l - 1)));
-    }
-};
-```
-
-For range sums, define:
-
-```cpp
-using ll = long long;
-
-struct Node {
-    ll v;
-
-    static Node merge(const Node&amp; a, const Node&amp; b) {
-        return {a.v + b.v};
-    }
-
-    static Node inverse(const Node&amp; x) {
-        return {-x.v};
-    }
-
-    static Node identity() {
-        return {0};
-    }
-};
-```
-
-Fenwick tree can also support range update and point query by applying the difference-array idea.
-Range update and range query can be done with two Fenwick trees.
-
-## Applications
-
-* Prefix sums
-* Range sums with point updates
-* Inversion counting
-* Order statistics with binary lifting on frequencies
-* Difference-array range updates</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="computer-science" /><category term="algorithms" /><summary type="html"></summary></entry></feed>
+* Higher-dimensional range aggregation</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="computer-science" /><category term="algorithms" /><summary type="html"></summary></entry></feed>

@@ -54,14 +54,19 @@ so it can be mapped to a function $\lambda_l: \mathcal{S} \to \mathcal{S}$, whic
 - $\lambda_l(s_1 \oplus s_2) = \lambda_l(s_1) \oplus \lambda_l(s_2)$
 
 Here $l_2\odot l_1$ means that $l_1$ is applied first, and $l_2$ afterward.
-Therefore, if we define $\Lambda \coloneqq \Set{\lambda_l \| l \in \mathcal{L}}$, then the monoid
-$(\Lambda, \circ, \text{id}_{\mathcal{S}})$ is a submonoid of the endomorphism monoid $\text{End}(\mathcal{S})$.
-Also, the function defined by $\rho: \mathcal{L} \to \Lambda: l \mapsto \lambda_l$ becomes a monoid homomorphism.
-Thus, we can summarize the above discussion as follows:
+Thus the action is specified by a monoid homomorphism:
+
+\\[
+\rho:\mathcal{L}\to\operatorname{End}(\mathcal{S}),\qquad
+\rho(l)=\lambda_l
+\\]
+
+The two homomorphisms are:
 
 \\[
 (X^\ast, \Vert, \varepsilon) \xrightarrow{\Phi} (\mathcal{S}, \oplus, e_\mathcal{S}), \qquad
-(\mathcal{L}, \odot, e_\mathcal{L}) \xrightarrow{\rho} (\Lambda, \circ, \text{id}\_{\mathcal{S}}) \quad (\Lambda \subseteq \text{End}(\mathcal{S}))
+(\mathcal{L}, \odot, e_\mathcal{L}) \xrightarrow{\rho}
+(\operatorname{End}(\mathcal{S}), \circ, \operatorname{id}_{\mathcal{S}})
 \\]
 
 Now we should map the update functions $T \in \mathcal{T}$ to lazy tags $l \in \mathcal{L}$.
@@ -112,9 +117,20 @@ It is used only for the complexity proof and need not be stored in the tree.
 Summarizing the above discussion, the data structure is expressed as follows:
 
 \\[
-\Big( X, (\mathcal{S}, \oplus, e_\mathcal{S}), \Phi, \mathcal{T}, (\mathcal{L}, \odot, e_\mathcal{L}),
-\Lambda, \rho, C, \widehat{\mathcal{T}}, \Psi \Big)
+\operatorname{Beats}=
+\Big( X, (\mathcal{S}, \oplus, e_\mathcal{S}), \Phi, \mathcal{T},
+(\mathcal{L}, \odot, e_\mathcal{L}), \rho, C, \Psi \Big)
 \\]
+
+The remaining notation is derived:
+
+\\[
+\lambda_l=\rho(l),\qquad D=\operatorname{dom}C,\qquad
+\widehat{\mathcal{T}}(T,s)=\lambda_{C(T,s)}(s)
+\\]
+
+Thus the tuple retains the point space, the two monoids, the summary map, the update family,
+the lazy action, the conversion map, and the potential.
 
 ### Lazy Propagation
 

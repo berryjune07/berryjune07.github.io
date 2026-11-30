@@ -129,7 +129,7 @@
   w._search = {
     DATA_URL: '/assets/sitedata.json?no-cache',
     STORAGE_KEY: 'mini-search/',
-    INDEX_KEY: 'index--2026-11-27T19:40:23+09:00',
+    INDEX_KEY: 'index--2026-11-30T13:09:16+09:00',
   };
 }(window);</script>
 
@@ -281,9 +281,9 @@
 
 
 <!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="0 words">
+<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="613 words">
   <i class="fa-regular fa-hourglass-half"></i>
-   1 min
+   10 min
 </span>
 
       </span>
@@ -303,6 +303,229 @@
 
   
     <!--more-->
+<ul id="markdown-toc">
+  <li>
+<a href="#riemann-sums" id="markdown-toc-riemann-sums">Riemann Sums</a>    <ul>
+      <li><a href="#uniform-partitions" id="markdown-toc-uniform-partitions">Uniform Partitions</a></li>
+    </ul>
+  </li>
+  <li>
+<a href="#definite-integrals" id="markdown-toc-definite-integrals">Definite Integrals</a>    <ul>
+      <li><a href="#integrability" id="markdown-toc-integrability">Integrability</a></li>
+    </ul>
+  </li>
+  <li><a href="#properties-of-definite-integrals" id="markdown-toc-properties-of-definite-integrals">Properties of Definite Integrals</a></li>
+  <li><a href="#signed-area" id="markdown-toc-signed-area">Signed Area</a></li>
+  <li><a href="#example" id="markdown-toc-example">Example</a></li>
+</ul>
+
+<h2 id="riemann-sums">Riemann Sums</h2>
+
+<p>Let $f:[a,b]\to\mathbb{R}$ be bounded, where $a&lt;b$.
+A <strong>partition</strong> of $[a,b]$ is a finite increasing sequence:</p>
+
+<p>\[
+P=(x_0,\ldots,x_n),\qquad
+a=x_0&lt;x_1&lt;\cdots&lt;x_n=b
+\]</p>
+
+<p>Put $\Delta x_i=x_i-x_{i-1}$.
+The <strong>norm</strong>, or <strong>mesh</strong>, of the partition is:</p>
+
+<p>\[
+\norm{P}=\max_{1\le i\le n}\Delta x_i
+\]</p>
+
+<p>Choose a sample point $\xi_i\in[x_{i-1},x_i]$ in each subinterval.
+The corresponding <strong>Riemann sum</strong> is:</p>
+
+<p>\[
+S(f;P,\xi)=\sum_{i=1}^n f(\xi_i)\Delta x_i
+\]</p>
+
+<p>Geometrically, each term is the signed area of a rectangle.
+Rectangles below the $x$-axis contribute negatively.</p>
+
+<h3 id="uniform-partitions">Uniform Partitions</h3>
+
+<p>For a uniform partition, $\Delta x=(b-a)/n$ and $x_i=a+i\Delta x$.
+Common choices of sample points give the left-endpoint, right-endpoint, and midpoint sums:</p>
+
+<p>\[
+\begin{align*}
+S_n^{\mathrm{left}}&amp;=\Delta x\sum_{i=1}^n f(a+(i-1)\Delta x), \nl
+S_n^{\mathrm{right}}&amp;=\Delta x\sum_{i=1}^n f(a+i\Delta x), \nl
+S_n^{\mathrm{mid}}&amp;=\Delta x\sum_{i=1}^n
+f\left(a+\left(i-\frac12\right)\Delta x\right).
+\end{align*}
+\]</p>
+
+<h2 id="definite-integrals">Definite Integrals</h2>
+
+<p>The function $f$ is <strong>Riemann integrable</strong> on $[a,b]$ if all tagged Riemann sums approach one number as the mesh approaches zero.
+This number is the <strong>definite integral</strong>:</p>
+
+<p>\[
+\int_a^b f(x)\dd{x}
+=\lim_{\norm{P}\to0}S(f;P,\xi)
+\]</p>
+
+<p>Precisely, $I=\int_a^b f(x)\dd{x}$ means:</p>
+
+<p>\[
+\forall\varepsilon&gt;0,\ \exists\delta&gt;0,\quad
+\norm{P}&lt;\delta
+\implies
+\abs{S(f;P,\xi)-I}&lt;\varepsilon
+\]</p>
+
+<p>for every partition $P$ and every allowed choice of sample points $\xi$.
+The limit must be independent of both choices.
+Merely increasing the number of subintervals is insufficient unless their maximum width tends to zero.</p>
+
+<p>The variable of integration is a dummy variable:</p>
+
+<p>\[
+\int_a^b f(x)\dd{x}=\int_a^b f(t)\dd{t}
+\]</p>
+
+<p>Here $a$ and $b$ are the lower and upper limits of integration.
+The definite integral is a number, whereas an <a href="/mathematics/antiderivatives-and-indefinite-integrals.html#indefinite-integrals">indefinite integral</a> is a family of antiderivatives.</p>
+
+<h3 id="integrability">Integrability</h3>
+
+<p>For a bounded function, define:</p>
+
+<p>\[
+\begin{align*}
+m_i&amp;=\inf_{x\in[x_{i-1},x_i]}f(x),&amp;
+M_i&amp;=\sup_{x\in[x_{i-1},x_i]}f(x), \nl
+L(f,P)&amp;=\sum_{i=1}^n m_i\Delta x_i,&amp;
+U(f,P)&amp;=\sum_{i=1}^n M_i\Delta x_i.
+\end{align*}
+\]</p>
+
+<p>Then every tagged sum satisfies $L(f,P)\le S(f;P,\xi)\le U(f,P)$.
+The <strong>Riemann integrability criterion</strong> is:</p>
+
+<p>\[
+f\text{ is integrable}
+\iff
+\forall\varepsilon&gt;0,\ \exists P,\quad U(f,P)-L(f,P)&lt;\varepsilon
+\]</p>
+
+<p>In particular, each of the following is sufficient for integrability on $[a,b]$:</p>
+
+<ul>
+  <li>$f$ is continuous.</li>
+  <li>$f$ is bounded and has only finitely many discontinuities.</li>
+  <li>$f$ is monotone.</li>
+</ul>
+
+<p>Boundedness alone is insufficient.
+For example, consider the function equal to $1$ at rational points and $0$ at irrational points on $[0,1]$.
+Every subinterval contains both kinds of points, so:</p>
+
+<p>\[
+L(f,P)=0,\qquad U(f,P)=1
+\]</p>
+
+<p>for every partition, so it is not Riemann integrable.</p>
+
+<h2 id="properties-of-definite-integrals">Properties of Definite Integrals</h2>
+
+<p>Suppose that $f$ and $g$ are integrable on $[a,b]$, and let $\alpha,\beta\in\mathbb{R}$.
+Taking limits of the corresponding identities for finite sums gives <strong>linearity</strong>:</p>
+
+<p>\[
+\int_a^b(\alpha f(x)+\beta g(x))\dd{x}
+=\alpha\int_a^b f(x)\dd{x}
++\beta\int_a^b g(x)\dd{x}
+\]</p>
+
+<p>For $c\in[a,b]$, splitting partitions at $c$ gives <strong>additivity</strong>:</p>
+
+<p>\[
+\int_a^b f(x)\dd{x}
+=\int_a^c f(x)\dd{x}+\int_c^b f(x)\dd{x}
+\]</p>
+
+<p>We extend the notation to equal and reversed endpoints by:</p>
+
+<p>\[
+\int_a^a f(x)\dd{x}=0,\qquad
+\int_b^a f(x)\dd{x}=-\int_a^b f(x)\dd{x}
+\]</p>
+
+<p>With these conventions, interval additivity also holds for any ordering of $a,b,c$, provided $f$ is integrable on an interval containing them.</p>
+
+<p>The order properties of Riemann sums give:</p>
+
+<p>\[
+f(x)\le g(x)\text{ on }[a,b]
+\implies
+\int_a^b f(x)\dd{x}\le\int_a^b g(x)\dd{x}
+\]</p>
+
+<p>Consequently:</p>
+
+<p>\[
+m\le f(x)\le M
+\implies
+m(b-a)\le\int_a^b f(x)\dd{x}\le M(b-a)
+\]</p>
+
+<p>Also, $\abs{f}$ is integrable, and:</p>
+
+<p>\[
+\abs{\int_a^b f(x)\dd{x}}
+\le\int_a^b\abs{f(x)}\dd{x}
+\]</p>
+
+<p>This follows by integrating $-\abs{f(x)}\le f(x)\le\abs{f(x)}$.</p>
+
+<h2 id="signed-area">Signed Area</h2>
+
+<p>Define the positive and negative parts of $f$ by:</p>
+
+<p>\[
+f_+(x)=\max(f(x),0),\qquad
+f_-(x)=\max(-f(x),0)
+\]</p>
+
+<p>Then $f=f_+-f_-$ and $\abs{f}=f_++f_-$.
+If $A_+=\int_a^b f_+(x)\dd{x}$ and $A_-=\int_a^b f_-(x)\dd{x}$, then:</p>
+
+<p>\[
+\int_a^b f(x)\dd{x}=A_+-A_-,
+\qquad
+\int_a^b\abs{f(x)}\dd{x}=A_++A_-
+\]</p>
+
+<p>Thus the definite integral gives signed area.
+The total area between the graph and the $x$-axis is the integral of the absolute value.
+For example, the two triangles bounded by $y=x$ and the $x$-axis on $[-1,1]$ each have area $1/2$, so:</p>
+
+<p>\[
+\int_{-1}^1x\dd{x}=0,\qquad
+\int_{-1}^1\abs{x}\dd{x}=1
+\]</p>
+
+<h2 id="example">Example</h2>
+
+<p>Since $f(x)=x^2$ is continuous on $[0,1]$, it is integrable.
+Using uniform partitions and right endpoints:</p>
+
+<p>\[
+\begin{align*}
+\int_0^1x^2\dd{x}
+&amp;=\lim_{n\to\infty}\frac1n\sum_{i=1}^n\left(\frac in\right)^2 \nl
+&amp;=\lim_{n\to\infty}\frac{n(n+1)(2n+1)}{6n^3} \nl
+&amp;=\frac13.
+\end{align*}
+\]</p>
+
+<p>Once integrability is known, any sequence of tagged partitions whose mesh tends to zero gives the same value.</p>
 
   
 </article>
@@ -457,7 +680,7 @@ Please check my <a href="/resume/">Resume</a> to find out more about me!<br></p>
     
 
 
-                              <!--<aside class="other-projects related mb0" role="complementary">  <h2>Related Posts</h2>  <div class="columns">          <div class="column column-1-2">                  <article class="project-card">  <a href="/mathematics/antiderivatives-and-indefinite-integrals.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/mathematics/antiderivatives-and-indefinite-integrals.html" class="flip-title">Antiderivatives and Indefinite Integrals</a>  </h3>      <a class="fill-card no-hover" href="/mathematics/antiderivatives-and-indefinite-integrals.html" tabindex="-1"><span class="sr-only">Continue reading Antiderivatives and Indefinite Integrals</span></a></article>              </div>          <div class="column column-1-2">                  <article class="project-card">  <a href="/mathematics/convexity-of-a-function-and-the-second-derivative-test.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/mathematics/convexity-of-a-function-and-the-second-derivative-test.html" class="flip-title">Convexity of a Function and the Second Derivative Test</a>  </h3>      <a class="fill-card no-hover" href="/mathematics/convexity-of-a-function-and-the-second-derivative-test.html" tabindex="-1"><span class="sr-only">Continue reading Convexity of a Function and the Second Derivative Test</span></a></article>              </div>      </div></aside>--><aside class="related mb4" role="complementary">  <h2 class="hr-bottom">Related Posts</h2>  <ul class="related-posts">          <li class="h4">  <a href="/mathematics/antiderivatives-and-indefinite-integrals.html" class="flip-title">    <span>              [Calculus 3.8]            Antiderivatives and Indefinite Integrals    </span>  </a>      <time class="faded fine" datetime="2025-11-30T00:00:00+09:00">      30 Nov 2025    </time>        <span class="clap-count" data-url="http://localhost:4000/mathematics/antiderivatives-and-indefinite-integrals.html"></span>  </li>          <li class="h4">  <a href="/mathematics/convexity-of-a-function-and-the-second-derivative-test.html" class="flip-title">    <span>              [Calculus 3.7]            Convexity of a Function and the Second Derivative Test    </span>  </a>      <time class="faded fine" datetime="2025-11-29T00:00:00+09:00">      29 Nov 2025    </time>        <span class="clap-count" data-url="http://localhost:4000/mathematics/convexity-of-a-function-and-the-second-derivative-test.html"></span>  </li>      </ul></aside>
+                                    <!--<aside class="other-projects related mb0" role="complementary">  <h2>Related Posts</h2>  <div class="columns">          <div class="column column-1-2">                  <article class="project-card">  <a href="/mathematics/the-fundamental-theorem-of-calculus.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/mathematics/the-fundamental-theorem-of-calculus.html" class="flip-title">The Fundamental Theorem of Calculus</a>  </h3>      <a class="fill-card no-hover" href="/mathematics/the-fundamental-theorem-of-calculus.html" tabindex="-1"><span class="sr-only">Continue reading The Fundamental Theorem of Calculus</span></a></article>              </div>          <div class="column column-1-2">                  <article class="project-card">  <a href="/mathematics/antiderivatives-and-indefinite-integrals.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/mathematics/antiderivatives-and-indefinite-integrals.html" class="flip-title">Antiderivatives and Indefinite Integrals</a>  </h3>      <a class="fill-card no-hover" href="/mathematics/antiderivatives-and-indefinite-integrals.html" tabindex="-1"><span class="sr-only">Continue reading Antiderivatives and Indefinite Integrals</span></a></article>              </div>      </div></aside>--><aside class="related mb4" role="complementary">  <h2 class="hr-bottom">Related Posts</h2>  <ul class="related-posts">          <li class="h4">  <a href="/mathematics/the-fundamental-theorem-of-calculus.html" class="flip-title">    <span>              [Calculus 4.2]            The Fundamental Theorem of Calculus    </span>  </a>      <time class="faded fine" datetime="2026-11-30T00:00:00+09:00">      30 Nov 2026    </time>        <span class="clap-count" data-url="http://localhost:4000/mathematics/the-fundamental-theorem-of-calculus.html"></span>  </li>          <li class="h4">  <a href="/mathematics/antiderivatives-and-indefinite-integrals.html" class="flip-title">    <span>              [Calculus 3.8]            Antiderivatives and Indefinite Integrals    </span>  </a>      <time class="faded fine" datetime="2025-11-30T00:00:00+09:00">      30 Nov 2025    </time>        <span class="clap-count" data-url="http://localhost:4000/mathematics/antiderivatives-and-indefinite-integrals.html"></span>  </li>          <li class="h4">  <a href="/mathematics/convexity-of-a-function-and-the-second-derivative-test.html" class="flip-title">    <span>              [Calculus 3.7]            Convexity of a Function and the Second Derivative Test    </span>  </a>      <time class="faded fine" datetime="2025-11-29T00:00:00+09:00">      29 Nov 2025    </time>        <span class="clap-count" data-url="http://localhost:4000/mathematics/convexity-of-a-function-and-the-second-derivative-test.html"></span>  </li>      </ul></aside>
 
   
 

@@ -10,8 +10,32 @@ tags: problem-solving
 * this unordered seed list will be replaced by the toc
 {:toc}
 
+\\[
+\operatorname{Beats}=
+\Big( X, (\mathcal{S}, \oplus, e_\mathcal{S}), \Phi, \mathcal{T},
+(\mathcal{L}, \odot, e_\mathcal{L}), \rho, C, \Psi \Big)
+\\]
+
 We use the notation of [**segment tree beats**](/computer-science/segment-tree-beats.html).
 Let $N$ be the array size, $M$ the total number of operations, and $h=\max(1,\lceil\log_2N\rceil)$.
+The action and converted update are written as:
+
+\\[
+\rho:\mathcal{L}\to\operatorname{End}(\mathcal{S}),\qquad
+\lambda_l=\rho(l),\qquad
+\widehat{\mathcal{T}}(T,s)=\lambda_{C(T,s)}(s)
+\\]
+
+The empty-sequence conventions are:
+
+\\[
+\Phi(\varepsilon)=e_\mathcal{S},\qquad
+\sum\emptyset=0,\qquad
+\min\emptyset=+\infty,\qquad \max\emptyset=-\infty
+\\]
+
+Write $a_i$ for the current numerical value of the $i$-th point state and $I_v=[l_v:r_v]$ for the interval of node $v$.
+A superscript $(t)$ denotes the state after $t$ operations, including the initial state $t=0$.
 All potentials below refer to the logical values after pending updates.
 In every construction, put $C(T,e_\mathcal{S})=e_\mathcal{L}$.
 When an absorbing state $\bot$ is used, conversion at $\bot$ is undefined.
@@ -28,25 +52,35 @@ For a given integer array $A$, perform the following operations on $[l:r]$:
 
 ### Solution
 
-Let's denote the update by $U_y(a)=\min(a,y)$.
-For a sequence, store:
+Take:
 
 \\[
-\Phi(A)=(n,\Sigma,M_2,M_1,c_M),\qquad
-n=\abs{A},\quad \Sigma=\sum_i A_i,\quad
-M_1=\max_i A_i,\quad c_M=\card{\Set{i\mid A_i=M_1}}
+X=\mathbb{Z},\qquad
+U_y(a)=\min(a,y),\qquad
+\mathcal{T}=\Set{U_y\mid y\in\mathbb{Z}}
 \\]
 
-Here $M_2$ is the strict second maximum; put $M_2=-\infty$ if every value is equal.
-The empty summary is $e_\mathcal{S}=(0,0,-\infty,-\infty,0)$.
-For two nonempty summaries $s,t$, their merge is determined by:
+For a nonempty sequence $A\in X^\ast$, define:
 
 \\[
 \begin{align\*}
-n^\prime&=n_s+n_t,\qquad \Sigma^\prime=\Sigma_s+\Sigma_t,\qquad M_1^\prime=\max(M_{1,s},M_{1,t}), \nl
-c_M^\prime&=\[M_{1,s}=M_1^\prime\]c_{M,s}+\[M_{1,t}=M_1^\prime\]c_{M,t}, \nl
-M_2^\prime&=\max\left(\\{M_{2,s},M_{2,t}\\}\cup
-\Set{M_{1,z}\mid z\in\\{s,t\\},\ M_{1,z}<M_1^\prime}\right).
+\Phi(A)&=(n,\Sigma,M_2,M_1,c_M), \nl
+n&=\abs{A},\qquad \Sigma=\sum_{i=1}^n A_i,\qquad M_1=\max_{1\le i\le n}A_i, \nl
+M_2&=\max\left(\Set{A_i\mid 1\le i\le n,\ A_i<M_1}\cup\\{-\infty\\}\right), \nl
+c_M&=\card{\Set{i\in[1:n]\mid A_i=M_1}}.
+\end{align\*}
+\\]
+
+The empty summary is $e_\mathcal{S}=(0,0,-\infty,-\infty,0)$.
+Set $\Phi(\varepsilon)=e_\mathcal{S}$.
+For nonempty regular summaries $E,F$, write $E\oplus F=(n,\Sigma,M_2,M_1,c_M)$, where:
+
+\\[
+\begin{align\*}
+n&=n(E)+n(F),\qquad \Sigma=\Sigma(E)+\Sigma(F),\qquad M_1=\max(M_1(E),M_1(F)), \nl
+c_M&=\sum_{G\in\\{E,F\\}}\[M_1(G)=M_1\]c_M(G), \nl
+M_2&=\max\left(\\{M_2(E),M_2(F)\\}\cup
+\Set{M_1(G)\mid G\in\\{E,F\\},\ M_1(G)<M_1}\right).
 \end{align\*}
 \\]
 
@@ -154,10 +188,10 @@ The query answers are simply $M_1$ and $\Sigma$.
 
 ### Complexity
 
-Let $d_v$ be the number of distinct values in the interval of node $v$.
 Define:
 
 \\[
+d_v=\card{\Set{a_i\mid i\in I_v}},\qquad
 \Psi=\sum_v(d_v-1)
 \\]
 
@@ -191,6 +225,16 @@ Division is mathematical floor, including for negative values.
 
 ### Solution
 
+Take:
+
+\\[
+\begin{align\*}
+X&=\mathbb{Z},\qquad A_x(a)=a+x,\qquad F_d(a)=\left\lfloor\frac{a}{d}\right\rfloor, \nl
+\mathcal{T}&=\Set{A_x\mid x\in\mathbb{Z}}
+\cup\Set{F_d\mid d\in\mathbb{Z},\ d\ge2}.
+\end{align\*}
+\\]
+
 We store:
 
 \\[
@@ -205,11 +249,11 @@ e_\mathcal{S}=(0,0,+\infty,-\infty)
 \\]
 
 \\[
-(n,\Sigma,m_1,M_1)\oplus(n^\prime,\Sigma^\prime,m_1^\prime,M_1^\prime)
-=(n+n^\prime,\Sigma+\Sigma^\prime,\min(m_1,m_1^\prime),\max(M_1,M_1^\prime))
+E\oplus F=
+\left(n(E)+n(F),\Sigma(E)+\Sigma(F),\min(m_1(E),m_1(F)),\max(M_1(E),M_1(F))\right)
 \\]
 
-Let's use affine tags $l=(p,q)$, where $p\in\\{0,1\\}$ and $q\in\mathbb{Z}$.
+Use the tag set $\mathcal{L}=\\{0,1\\}\times\mathbb{Z}$, with $l=(p,q)$.
 The cases $p=0$ and $p=1$ represent assignment and addition, respectively.
 Their composition and summary action are:
 
@@ -222,11 +266,12 @@ Their composition and summary action are:
 =(n,p\Sigma+nq,pm_1+q,pM_1+q)
 \\]
 
-The empty summary is fixed separately, so we never evaluate $0\cdot(\pm\infty)$.
+For the empty summary, put $\lambda_{(p,q)}(e_\mathcal{S})=e_\mathcal{S}$.
+Thus we never evaluate $0\cdot(\pm\infty)$.
 Since $p\ge0$, the action distributes over minimum and maximum as well as the length-weighted sum.
 Thus these are total endomorphisms.
 
-Addition is directly converted to $(1,x)$.
+Addition is converted by $C(A_x,s)=(1,x)$.
 For division, define:
 
 \\[
@@ -265,12 +310,14 @@ For $d>0$, the required quotient is the C++ quotient minus $\[a<0\text{ and }d\n
 
 ### Complexity
 
-Let $w_v=M_1(v)-m_1(v)$, and let $W_\ast$ be the largest width attained by any node during execution.
 Define:
 
 \\[
-B=1+\log_{4/3}(W_\ast+1),\qquad
+\begin{align\*}
+w_v&=M_1(v)-m_1(v),\qquad W_\ast=\max_{\substack{0\le t\le M\nl v}}w_v^{(t)}, \nl
+B&=1+\log_{4/3}(W_\ast+1),\qquad
 \Psi=\sum_v\log_{4/3}(w_v+1)
+\end{align\*}
 \\]
 
 Then $\Psi_0=O(NB)$.
@@ -319,6 +366,16 @@ Here $W=20$. Put $\Omega=2^W-1$, and take every bitwise complement within these 
 
 ### Solution
 
+Take:
+
+\\[
+\begin{align\*}
+X&=[0:\Omega],\qquad
+T_x^\wedge(a)=a\mathbin{\&}x,\qquad T_x^\vee(a)=a\mathbin{\vert}x, \nl
+\mathcal{T}&=\Set{T_x^\wedge\mid x\in X}\cup\Set{T_x^\vee\mid x\in X}.
+\end{align\*}
+\\]
+
 Applying the bitwise operation to the stored maximum is not generally correct.
 For example, $\max(1,2)\mathbin{\&}1=0$, but $\max(1\mathbin{\&}1,2\mathbin{\&}1)=1$.
 We should determine which bits are uniform throughout the node.
@@ -335,8 +392,8 @@ Then:
 \\[
 \begin{align\*}
 e_\mathcal{S}&=(0,-\infty,\Omega,0), \nl
-(n,M_1,B,O)\oplus(n^\prime,M_1^\prime,B^\prime,O^\prime)
-&=(n+n^\prime,\max(M_1,M_1^\prime),B\mathbin{\&}B^\prime,O\mathbin{\vert}O^\prime).
+E\oplus F
+&=\left(n(E)+n(F),\max(M_1(E),M_1(F)),B(E)\mathbin{\&}B(F),O(E)\mathbin{\vert}O(F)\right).
 \end{align\*}
 \\]
 
@@ -345,10 +402,17 @@ An OR update forces the bits of $x$ to one; an AND update forces the bits of $\n
 If every forced bit is uniform, every element changes by the same numerical offset.
 Thus the maximum can also be updated by that offset.
 
-More precisely, use a tag $l=(F,U,V)$ with:
+The lazy tag set is:
 
 \\[
-U\mathbin{\&}\neg F=V\mathbin{\&}\neg F=0,\qquad
+\mathcal{L}=
+\Set{(F,U,V)\in X^3\mid U\mathbin{\&}\neg F=V\mathbin{\&}\neg F=0}
+\sqcup\\{z_\mathcal{L}\\}
+\\]
+
+For $l=(F,U,V)$, define:
+
+\\[
 Y_l=\Set{a\in[0:\Omega]\mid a\mathbin{\&}F=U},\qquad
 f_l(a)=(a\mathbin{\&}\neg F)\mathbin{\vert}V
 \\]
@@ -360,7 +424,7 @@ For every allowed $a$:
 f_l(a)=a+V-U
 \\]
 
-Put $\mathcal{S}=\Phi([0:\Omega]^\ast)\sqcup\\{\bot\\}$.
+Put $\mathcal{S}_0=\Phi(X^\ast)$ and $\mathcal{S}=\mathcal{S}_0\sqcup\\{\bot\\}$.
 For a nonempty regular summary:
 
 \\[
@@ -377,8 +441,14 @@ As before, $e_\mathcal{S}$ and $\bot$ are fixed.
 The test accepts exactly when all represented points belong to $Y_l$,
 so the absorbing extension proves the endomorphism law.
 
-The identity tag is $(0,0,0)$.
-Include an empty-domain tag $z_\mathcal{L}$, which sends every nonempty regular summary to $\bot$.
+The identity and empty-domain action are:
+
+\\[
+e_\mathcal{L}=(0,0,0),\qquad
+\lambda_{z_\mathcal{L}}(s)=\bot
+\quad(s\in\mathcal{S}\_0\setminus\\{e_\mathcal{S}\\})
+\\]
+
 For $l_1=(F_1,U_1,V_1)$ followed by $l_2=(F_2,U_2,V_2)$, composition fails exactly when:
 
 \\[
@@ -389,9 +459,9 @@ In this case, $l_2\odot l_1=z_\mathcal{L}$.
 Otherwise:
 
 \\[
-l_2\odot l_1=
-\left(F_1\mathbin{\vert}F_2,\
-U_1\mathbin{\vert}(U_2\mathbin{\&}\neg F_1),\
+l_2\odot l_1 =
+\left(F_1\mathbin{\vert}F_2,\nl
+U_1\mathbin{\vert}(U_2\mathbin{\&}\neg F_1),\nl
 V_2\mathbin{\vert}(V_1\mathbin{\&}\neg F_2)\right)
 \\]
 
@@ -421,7 +491,7 @@ Every leaf has $R=0$, so conversion always succeeds there.
 Define:
 
 \\[
-\Psi=\sum_v\operatorname{popcount}(O_v\mathbin{\operatorname{xor}}B_v),
+\Psi=\sum_v\operatorname{popcount}(O(v)\mathbin{\operatorname{xor}}B(v)),
 \qquad \Psi_0\le(2N-1)W
 \\]
 
@@ -445,41 +515,80 @@ Here all masks fit in one machine word.
 For a positive integer array $A$, perform the following operations on $[l:r]$:
 
 - $A_i\gets A_i+x$, where $x>0$.
-- $A_i\gets\lfloor\sqrt{A_i}\rfloor$.
+- $A_i\gets\left\lfloor\sqrt{A_i}\right\rfloor$.
 - Compute $\sum_{i=l}^r A_i$.
 
 ### Solution
 
-We can use the same summary $(n,\Sigma,m_1,M_1)$ and affine tags $(p,q)$ as in BOJ 14899.
-Actual point values lie in $X=\mathbb{Z}_{\ge0}$, but we take the summary monoid over all integer sequences.
-This makes addition tags with negative $q$ total endomorphisms,
-even though converted updates preserve nonnegative values.
+Take:
+
+\\[
+\begin{align\*}
+X&=\mathbb{N}_0,\qquad A_x(a)=a+x,\qquad R(a)=\left\lfloor\sqrt{a}\right\rfloor, \nl
+\mathcal{T}&=\Set{A_x\mid x\in\mathbb{Z},\ x>0}\cup\\{R\\}.
+\end{align\*}
+\\]
+
+The summary is:
+
+\\[
+\Phi(A)=(n,\Sigma,m_1,M_1)
+=\left(\abs{A},\sum_i A_i,\min_i A_i,\max_i A_i\right)
+\\]
+
+Let $\Phi_{\mathbb{Z}}$ denote the same formula on integer sequences.
+Use:
+
+\\[
+\begin{align\*}
+\mathcal{S}&=\Phi_{\mathbb{Z}}(\mathbb{Z}^\ast),\qquad
+e_\mathcal{S}=(0,0,+\infty,-\infty), \nl
+E\oplus F
+&=\left(n(E)+n(F),\Sigma(E)+\Sigma(F),\min(m_1(E),m_1(F)),\max(M_1(E),M_1(F))\right).
+\end{align\*}
+\\]
+
+This extension permits negative translation coefficients while keeping the lazy action total.
+The tag monoid and action are:
+
+\\[
+\mathcal{L}=\\{0,1\\}\times\mathbb{Z},\qquad
+e_\mathcal{L}=(1,0),\qquad
+(p_2,q_2)\odot(p_1,q_1)=(p_2p_1,p_2q_1+q_2)
+\\]
+
+\\[
+\begin{align\*}
+\lambda_{(p,q)}(n,\Sigma,m_1,M_1)&=(n,p\Sigma+nq,pm_1+q,pM_1+q), \nl
+\lambda_{(p,q)}(e_\mathcal{S})&=e_\mathcal{S}.
+\end{align\*}
+\\]
 
 Put:
 
 \\[
-r(a)=\lfloor\sqrt a\rfloor,\qquad \delta(a)=r(a)-a
+\delta(a)=R(a)-a
 \\]
 
 Since:
 
 \\[
-r(a+1)-r(a)\in\\{0,1\\},
+R(a+1)-R(a)\in\\{0,1\\},
 \\]
 
-$r$ is nondecreasing and $\delta$ is nonincreasing.
+$R$ is nondecreasing and $\delta$ is nonincreasing.
 Thus equal endpoint values give an assignment, and equal endpoint displacements give an addition:
 
 \\[
 C(R,s)=
 \begin{cases}
-(0,r(m_1)) &; r(m_1)=r(M_1) \nl
-(1,\delta(m_1)) &; r(m_1)\ne r(M_1),\ \delta(m_1)=\delta(M_1) \nl
+(0,R(m_1)) &; R(m_1)=R(M_1) \nl
+(1,\delta(m_1)) &; R(m_1)\ne R(M_1),\ \delta(m_1)=\delta(M_1) \nl
 \text{undefined} &; \text{otherwise}
 \end{cases}
 \\]
 
-Addition is converted to $(1,x)$.
+Addition is converted by $C(A_x,s)=(1,x)$.
 For example, $\[8,9\]\gets\[2,3\]$ is addition by $-6$.
 This is why checking only equal square roots would omit an easy case.
 Square-root conversion is left undefined on negative algebraic summaries, which never occur during execution.
@@ -489,15 +598,17 @@ If a floating-point square root is used for an initial estimate, correct it with
 
 ### Complexity
 
-Let $w_v=M_1(v)-m_1(v)$ and let $W_\ast$ be the largest width attained during execution.
 Define:
 
 \\[
-B=1+\log_{3/2}(W_\ast+1),\qquad
+\begin{align\*}
+w_v&=M_1(v)-m_1(v),\qquad W_\ast=\max_{\substack{0\le t\le M\nl v}}w_v^{(t)}, \nl
+B&=1+\log_{3/2}(W_\ast+1),\qquad
 \Psi=\sum_v\log_{3/2}(w_v+1)
+\end{align\*}
 \\]
 
-Consider a hard square-root node, and put $k=r(M_1)-r(m_1)=w^\prime$.
+Consider a hard square-root node, and put $k=R(M_1)-R(m_1)=w^\prime$.
 If $k=0$, assignment would apply.
 If $k=1$ and $w=1$, translation would apply.
 Hence a hard node with $k=1$ has $w\ge2$, giving:
@@ -506,7 +617,7 @@ Hence a hard node with $k=1$ has $w\ge2$, giving:
 \frac{w^\prime+1}{w+1}\le\frac23
 \\]
 
-For $k\ge2$, write $t=r(m_1)$.
+For $k\ge2$, write $t=R(m_1)$.
 Then:
 
 \\[
@@ -545,8 +656,12 @@ Perform the following operations on $[l:r]$:
 - $A_i\gets\min(A_i,y)$.
 - Compute $\sum_{i=l}^r B_i$.
 
-Whenever an update changes $A_i$, increase $B_i$ by one.
-An update which leaves $A_i$ unchanged does not increase $B_i$.
+The change counts are:
+
+\\[
+B_i^{(0)}=0,\qquad
+B_i^{(t)}=\sum_{u=1}^t\[a_i^{(u)}\ne a_i^{(u-1)}\]
+\\]
 
 ### Solution
 
@@ -554,7 +669,8 @@ We should retain the number of changes even when several updates cancel.
 For example, adding $x\ne0$ and then $-x$ restores the current value, but increases the count by two.
 Thus a lazy tag must store both displacement and change count.
 
-Take $X=\mathbb{Z}\times\mathbb{Z}_{\ge0}$, with point updates:
+The point state includes its value and change count.
+Take $X=\mathbb{Z}\times\mathbb{N}_0$, with point updates:
 
 \\[
 \begin{align\*}
@@ -564,18 +680,31 @@ U_y(a,b)&=(\min(a,y),b+\[a>y\]).
 \end{align\*}
 \\]
 
-For the current values, store both first and strict second extrema:
+The update family is:
 
 \\[
-E=(n,m_1,m_2,c_m,M_2,M_1,c_M)
+\mathcal{T}=\Set{A_x\mid x\in\mathbb{Z}}
+\cup\Set{L_y\mid y\in\mathbb{Z}}
+\cup\Set{U_y\mid y\in\mathbb{Z}}
 \\]
 
-Here $c_m,c_M$ are the multiplicities of the minimum and maximum,
-and missing second extrema are $m_2=+\infty$, $M_2=-\infty$.
-The full summary is:
+For a nonempty numerical sequence $A=(a_1,\ldots,a_n)$, define:
 
 \\[
-\Phi((a_i,b_i)_i)=(E,Q),\qquad Q=\sum_i b_i
+\begin{align\*}
+E(A)&=(n,m_1,m_2,c_m,M_2,M_1,c_M), \nl
+n&=\abs{A},\qquad m_1=\min_{1\le i\le n}a_i,\qquad M_1=\max_{1\le i\le n}a_i, \nl
+m_2&=\min\left(\Set{a_i\mid 1\le i\le n,\ a_i>m_1}\cup\\{+\infty\\}\right), \nl
+M_2&=\max\left(\Set{a_i\mid 1\le i\le n,\ a_i<M_1}\cup\\{-\infty\\}\right), \nl
+c_m&=\card{\Set{i\in[1:n]\mid a_i=m_1}},\qquad
+c_M=\card{\Set{i\in[1:n]\mid a_i=M_1}}.
+\end{align\*}
+\\]
+
+The full summary map is:
+
+\\[
+\Phi((a_i,b_i)_i)=\left(E((a_i)_i),Q\right),\qquad Q=\sum_i b_i
 \\]
 
 For two nonempty extrema summaries $E,F$, define $E\boxplus F=(n,u,u_2,c_u,v_2,v,c_v)$ by:
@@ -593,17 +722,17 @@ v_2&=\max\left(\\{M_2(E),M_2(F)\\}\cup
 \end{align\*}
 \\]
 
-The empty extrema summary is:
+For the empty sequence, put:
 
 \\[
-E_\varepsilon=(0,+\infty,+\infty,0,-\infty,-\infty,0)
+E(\varepsilon)=E_\varepsilon=(0,+\infty,+\infty,0,-\infty,-\infty,0)
 \\]
 
 It is the identity for $\boxplus$.
 Thus, with $\mathcal{S}_0=\Phi(X^\ast)$:
 
 \\[
-\mathcal{S}=\mathcal{S}_0\sqcup\\{\bot\\},\qquad
+\mathcal{S}=\mathcal{S}\_0\sqcup\\{\bot\\},\qquad
 e_\mathcal{S}=(E_\varepsilon,0),\qquad
 (E,Q)\oplus(F,R)=(E\boxplus F,Q+R)
 \\]
@@ -616,7 +745,7 @@ The counts increase by $c_m$ and $c_M$, respectively.
 Addition increases $Q$ by $n\[x\ne0\]$.
 To compose these actions, we should distinguish the extreme classes by their input values.
 
-Let a coefficient $k=(d,r)\in K=\mathbb{Z}\times\mathbb{Z}_{\ge0}$ mean:
+Let a coefficient $k=(d,r)\in K=\mathbb{Z}\times\mathbb{N}_0$ mean:
 
 \\[
 (a,b)\longmapsto(a+d,b+r)
@@ -638,13 +767,25 @@ J<J^\prime\iff
 \forall a\in J\ \forall b\in J^\prime,\ a<b
 \\]
 
-Let $\mathscr{I}$ be the set of all integer intervals, including empty, singleton, and unbounded intervals, and put:
+Let $\mathscr{I}$ be the family of integer intervals, including the empty set and unbounded intervals.
+Let $\mathscr{P}$ be the family of sets containing at most one integer.
+Explicitly:
 
 \\[
-\mathscr{P}=\\{\emptyset\\}\cup\Set{\\{a\\}\mid a\in\mathbb{Z}}
+\begin{align\*}
+\mathscr{I}&=\\{\emptyset\\}\cup
+\Set{[\ell:r]\cap\mathbb{Z}\mid
+\ell,r\in\overline{\mathbb{Z}},\ \ell\le r}, \nl
+\mathscr{P}&=\\{\emptyset\\}\cup\Set{\\{a\\}\mid a\in\mathbb{Z}}.
+\end{align\*}
 \\]
 
-For a coefficient $k\in K$, let $d(k)$ be its first coordinate.
+Thus $J\in\mathscr{I}$ means that every integer between two members of $J$ also belongs to $J$,
+while $J\in\mathscr{P}\iff J\subseteq\mathbb{Z}\ \land\ \card{J}\le1$.
+For example, $[2:5]\cap\mathbb{Z}$ and $\Set{a\in\mathbb{Z}\mid a\le3}$ belong to $\mathscr{I}$,
+whereas $\emptyset$ and $\\{3\\}$ belong to both families.
+
+Write $d((d,r))=d$ for the displacement coordinate.
 Using the graph notation $(J,k)=J\times\\{k\\}$, define:
 
 \\[
@@ -669,7 +810,7 @@ For this problem, take:
 
 \\[
 \mathcal{L}=\mathcal{L}(K),\qquad
-e_\mathcal{L}=(\mathbb{Z},0_K),\qquad
+e_\mathcal{L}=(\mathbb{Z},0\_K),\qquad
 0_\mathcal{L}=\emptyset
 \\]
 
@@ -722,7 +863,7 @@ Associativity follows from the graph formula and associativity of $\diamond$.
 </details>
 
 Now we should compute the action from the summary alone.
-Choose a representation of $l$ with central interval $I$ and isolated-point set $P$.
+Choose a representation $l=\bigcup_{j\in\\{-,0,+\\}}(J_j,k_j)$ and put $I=J_0$, $P=J_-\cup J_+$.
 Their counts are:
 
 \\[
@@ -768,11 +909,30 @@ Conversely, if an allowed isolated point lies strictly between the node's extrem
 one of those extrema is outside the whole allowed set, and the interval test fails.
 
 If invalid, set $\lambda_l(E,Q)=\bot$.
-Otherwise, let $n_j$ be the count of the occupied group in piece $J_j$:
-$c(w)$ for an isolated point, and $n_I$ for the interval.
-Obtain $E^\prime$ by replacing every finite extremum $t\in J_j$ by $t+d_j$, keeping multiplicities and infinite sentinels.
-Strict increase ensures that the order of distinct values is preserved.
-Then:
+Otherwise, the group data and current-value map are:
+
+\\[
+(n_j,u_j,v_j)=
+\begin{cases}
+(n_I,u_I,v_I) &; J_j=I \nl
+(c(w),w,w) &; J_j=\\{w\\},\ w\in P
+\end{cases}
+\\]
+
+\\[
+g_l(t)=
+\begin{cases}
+t+d_j &; t\in J_j \nl
+t &; t\in\\{-\infty,+\infty\\}
+\end{cases}
+\\]
+
+\\[
+E^\prime=\left(n,g_l(m_1),g_l(m_2),c_m,g_l(M_2),g_l(M_1),c_M\right)
+\\]
+
+Strict increase preserves the order of distinct values and their multiplicities.
+Thus:
 
 \\[
 \lambda_l(E,Q)=\left(E^\prime,Q+\sum_{j:n_j>0}n_jr_j\right)
@@ -830,11 +990,16 @@ This is why allowing algebraic states outside $\Phi(X^\ast)$ matters for this co
 
 The distinct-value potential used for BOJ 17474 is insufficient here:
 a partial addition can create many distinct values at an ancestor.
-Instead, let $p(v)$ be the parent of a nonroot node $v$ and $d(v)$ its depth, with root depth zero.
+Index the nodes as in the algorithm post, with root $1$.
 Define:
 
 \\[
-\Psi=\sum_{v\ne\mathrm{root}}d(v)
+p(v)=\left\lfloor\frac v2\right\rfloor\quad(v\ne1),\qquad
+d(v)=\left\lfloor\log_2v\right\rfloor
+\\]
+
+\\[
+\Psi=\sum_{v\ne1}d(v)
 \left(\[M_1(v)<M_1(p(v))\]+\[m_1(v)>m_1(p(v))\]\right)
 \\]
 
@@ -885,7 +1050,12 @@ For a range $[l:r]$, answer:
 \max_{l\le i\le r}C_i
 \\]
 
-Thus $B_i,C_i$ are the historical minimum and maximum at position $i$, including its initial value.
+Equivalently:
+
+\\[
+B_i^{(t)}=\min_{0\le u\le t}a_i^{(u)},\qquad
+C_i^{(t)}=\max_{0\le u\le t}a_i^{(u)}
+\\]
 
 ### Solution
 
@@ -907,11 +1077,19 @@ U_y(a,b,c)&=(\min(a,y),\min(b,y),c).
 \end{align\*}
 \\]
 
+Thus:
+
+\\[
+\mathcal{T}=\Set{A_x\mid x\in\mathbb{Z}}
+\cup\Set{L_y\mid y\in\mathbb{Z}}
+\cup\Set{U_y\mid y\in\mathbb{Z}}
+\\]
+
 For example, chmax cannot lower the historical minimum, and chmin cannot raise the historical maximum.
 Store:
 
 \\[
-\Phi((a_i,b_i,c_i)_i)=(E,\beta,\gamma),\qquad
+\Phi((a_i,b_i,c_i)_i)=\left(E((a_i)_i),\beta,\gamma\right),\qquad
 \beta=\min_i b_i,\qquad \gamma=\max_i c_i
 \\]
 
@@ -928,10 +1106,14 @@ e_\mathcal{S}=(E_\varepsilon,+\infty,-\infty), \nl
 
 As before, $\bot$ is absorbing.
 
-Let's first consider a group of points which receives the same sequence of displacements.
-Let $d$ be its final displacement, and $p,q$ the minimum and maximum cumulative displacements,
-including the initial displacement zero.
-Then the entire history acts as:
+For a group receiving displacements $(\Delta_1,\ldots,\Delta_k)$, put:
+
+\\[
+D_0=0,\qquad D_j=\sum_{t=1}^j\Delta_t,\qquad
+d=D_k,\qquad p=\min_{0\le j\le k}D_j,\qquad q=\max_{0\le j\le k}D_j
+\\]
+
+The entire history acts as:
 
 \\[
 (a,b,c)\longmapsto
@@ -955,6 +1137,7 @@ k_2\diamond k_1
 \\]
 
 The product preserves the defining inequalities of $K$, is associative, and has identity $0_K$.
+Its displacement coordinate is $d((d,p,q))=d$.
 For example, adding $5$ and then $-5$ gives $(d,p,q)=(0,0,5)$.
 The final value is unchanged, but the intermediate maximum is retained.
 
@@ -966,25 +1149,20 @@ e_\mathcal{L}=(\mathbb{Z},(0,0,0)),\qquad
 0_\mathcal{L}=\emptyset
 \\]
 
-Use the same graph composition formula, with this history product $\diamond$.
-Thus a pair of pieces contributes:
+With this history product $\diamond$, graph composition is:
 
 \\[
-\left(
-J_1\cap(J_2-d_1),
-\left(d_1+d_2,\min(p_1,d_1+p_2),\max(q_1,d_1+q_2)\right)
-\right)
+l_2\odot l_1
+=\Set{(a,k_2\diamond k_1)\mid
+(a,k_1)\in l_1,\ (a+d(k_1),k_2)\in l_2}
 \\]
 
 The closure proof depends only on the current translations.
 Hence the product still has at most three pieces, while its coefficients retain every intermediate historical extremum.
 
-Apply the same validity test from BOJ 17477.
-For each occupied piece, let $u_j,v_j$ be its current minimum and maximum:
-both are $w$ for an isolated value $w$, and they are $u_I,v_I$ for the central interval.
-If the test fails, return $\bot$.
-Otherwise, transform the finite extrema of $E$ by the corresponding displacements $d_j$ to get $E^\prime$.
-Then:
+Use the validity test and the formulas for $n_j,u_j,v_j,g_l,E^\prime$ from BOJ 17477.
+For invalid summaries, put $\lambda_l(s)=\bot$.
+For valid nonempty summaries:
 
 \\[
 \lambda_l(E,\beta,\gamma)=
@@ -1055,7 +1233,7 @@ Historical fields do not affect which nodes are visited.
 Thus we use the same weighted edge potential:
 
 \\[
-\Psi=\sum_{v\ne\mathrm{root}}d(v)
+\Psi=\sum_{v\ne1}d(v)
 \left(\[M_1(v)<M_1(p(v))\]+\[m_1(v)>m_1(p(v))\]\right)
 \\]
 

@@ -30,11 +30,11 @@
 <meta property="og:url" content="http://localhost:4000/computer-science/convex-hull-trick.html">
 <meta property="og:site_name" content="Jiho’s Blog">
 <meta property="og:type" content="article">
-<meta property="article:published_time" content="2026-06-30T00:00:00+09:00">
+<meta property="article:published_time" content="2026-11-27T00:00:00+09:00">
 <meta name="twitter:card" content="summary">
 <meta property="twitter:title" content="Convex Hull Trick">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Jiho Jun"},"dateModified":"2026-06-30T00:00:00+09:00","datePublished":"2026-06-30T00:00:00+09:00","description":"noting down my thoughts and experiences","headline":"Convex Hull Trick","mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/computer-science/convex-hull-trick.html"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/berry.jpg"},"name":"Jiho Jun"},"url":"http://localhost:4000/computer-science/convex-hull-trick.html"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Jiho Jun"},"dateModified":"2026-11-27T00:00:00+09:00","datePublished":"2026-11-27T00:00:00+09:00","description":"noting down my thoughts and experiences","headline":"Convex Hull Trick","mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/computer-science/convex-hull-trick.html"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/berry.jpg"},"name":"Jiho Jun"},"url":"http://localhost:4000/computer-science/convex-hull-trick.html"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -129,7 +129,7 @@
   w._search = {
     DATA_URL: '/assets/sitedata.json?no-cache',
     STORAGE_KEY: 'mini-search/',
-    INDEX_KEY: 'index--2026-11-27T19:40:23+09:00',
+    INDEX_KEY: 'index--2026-11-30T13:09:16+09:00',
   };
 }(window);</script>
 
@@ -249,7 +249,7 @@
     <div class="post-date">
       
       <span class="ellipsis mr1">
-        <time datetime="2026-06-30T00:00:00+09:00">30 Jun 2026</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
+        <time datetime="2026-11-27T00:00:00+09:00">27 Nov 2026</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
       </span>
       
         
@@ -278,9 +278,9 @@
 
 
 <!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="0 words">
+<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="977 words">
   <i class="fa-regular fa-hourglass-half"></i>
-   1 min
+   16 min
 </span>
 
       </span>
@@ -300,6 +300,551 @@
 
   
     <!--more-->
+<ul id="markdown-toc">
+  <li><a href="#introduction" id="markdown-toc-introduction">Introduction</a></li>
+  <li>
+<a href="#explanation" id="markdown-toc-explanation">Explanation</a>    <ul>
+      <li><a href="#lower-envelope" id="markdown-toc-lower-envelope">Lower Envelope</a></li>
+      <li><a href="#insertion" id="markdown-toc-insertion">Insertion</a></li>
+      <li><a href="#query" id="markdown-toc-query">Query</a></li>
+    </ul>
+  </li>
+  <li><a href="#proof-of-correctness" id="markdown-toc-proof-of-correctness">Proof of Correctness</a></li>
+  <li><a href="#complexity" id="markdown-toc-complexity">Complexity</a></li>
+  <li><a href="#code" id="markdown-toc-code">Code</a></li>
+  <li><a href="#applications" id="markdown-toc-applications">Applications</a></li>
+</ul>
+
+<h2 id="introduction">Introduction</h2>
+
+<p>The <strong>convex hull trick(CHT)</strong> maintains a finite family of affine functions and answers minimum-value queries.
+For a finite index set $J$ and $m_j,b_j\in\mathbb{R}$, put:</p>
+
+<p>\[
+\mathcal{F}=\Set{\ell_j\mid j\in J},\qquad \ell_j(x)=m_jx+b_j
+\]</p>
+
+<p>For $\mathcal{F}\ne\emptyset$, a query returns:</p>
+
+<p>\[
+Q_{\mathcal{F}}(x)=\min_{\ell\in\mathcal{F}}\ell(x)\qquad(x\in\mathbb{R})
+\]</p>
+
+<p>A typical dynamic programming transition is:</p>
+
+<p>\[
+D_i=c_i+\min_{0\le j&lt;i}(m_jx_i+b_j)
+\]</p>
+
+<p>The coefficients $m_j,b_j$ may depend on the already computed state $D_j$.
+Query at $x_i$ before inserting the line for state $i$.</p>
+
+<h2 id="explanation">Explanation</h2>
+
+<h3 id="lower-envelope">Lower Envelope</h3>
+
+<p>Let $P=\Set{(m_j,b_j)\mid \ell_j\in\mathcal{F}}$.
+Since a linear functional has the same minimum over a finite set and its convex hull:</p>
+
+<p>\[
+Q_{\mathcal{F}}(x)
+=\min_{(m,b)\in P}\langle(m,b),(x,1)\rangle
+=\min_{(m,b)\in\operatorname{conv}(P)}\langle(m,b),(x,1)\rangle
+\]</p>
+
+<p>Thus only the relevant boundary of the coefficient hull is needed.
+In the original $(x,y)$-plane, we maintain the <strong>lower envelope</strong> of the lines, a concave piecewise-linear function.
+Maximum queries follow by negating the functions and the answer.</p>
+
+<p>Assume that slopes arrive in nonincreasing order:</p>
+
+<p>\[
+m_0\ge m_1\ge\cdots
+\]</p>
+
+<p>For equal slopes, retain only the smaller intercept.
+Hence the retained slopes are strictly decreasing.
+For two retained lines $\ell_a,\ell_b$ with $m_a&gt;m_b$, put:</p>
+
+<p>\[
+t(a,b)=\frac{b_b-b_a}{m_a-m_b},\qquad
+\ell_b(x)\le\ell_a(x)\iff x\ge t(a,b)
+\]</p>
+
+<h3 id="insertion">Insertion</h3>
+
+<p>Let three consecutive lines have $m_a&gt;m_b&gt;m_c$.
+The middle line can be useful only between the adjacent intersections.
+When only the minimum value is required, discard it if:</p>
+
+<p>\[
+t(a,b)\ge t(b,c)
+\]</p>
+
+<p>Since both denominators are positive, this is equivalent to:</p>
+
+<p>\[
+(b_b-b_a)(m_b-m_c)\ge(b_c-b_b)(m_a-m_b)
+\]</p>
+
+<p>Thus we can compare intersections without division.
+When inserting $\ell_c$, repeatedly remove the last line while this condition holds, then append $\ell_c$.
+The intersections between consecutive retained lines are strictly increasing.</p>
+
+<h3 id="query">Query</h3>
+
+<p>Write the retained lines as $H=(\ell_{h_0},\ldots,\ell_{h_{k-1}})$.
+For fixed $x$, their values decrease and then increase.
+Therefore binary search using adjacent comparisons finds:</p>
+
+<p>\[
+Q_{\mathcal{F}}(x)=\min_{0\le r&lt;k}\ell_{h_r}(x)
+\]</p>
+
+<p>If query coordinates are also nondecreasing, maintain a pointer $p$.
+Advance it while:</p>
+
+<p>\[
+\ell_{h_{p+1}}(x)\le\ell_{h_p}(x)
+\]</p>
+
+<p>Once the next line is better, it remains better at every larger query coordinate.
+If an insertion removes the pointed-to line, move $p$ to the last remaining index after insertion.</p>
+
+<p>The visualizer below accepts lines in any slope order and rebuilds the hull after each insertion.
+Queries use binary search, so their coordinates may also be arbitrary.</p>
+
+<div id="convex-hull-trick-visualizer" class="chtv-panel">
+  <div class="chtv-controls">
+    <form data-role="line-form">
+      <label>m <input type="number" step="any" value="-3" data-role="slope" aria-label="Line slope"></label>
+      <label>b <input type="number" step="any" value="40" data-role="intercept" aria-label="Line intercept"></label>
+      <button type="submit">Add Line</button>
+    </form>
+    <form data-role="query-form">
+      <label>x <input type="number" step="any" value="4.5" data-role="query-x" aria-label="Query coordinate"></label>
+      <button type="submit">Query</button>
+    </form>
+    <button type="button" data-action="undo">Undo</button>
+    <button type="button" data-action="clear">Clear</button>
+    <button type="button" data-action="reset">Reset</button>
+    <button type="button" data-action="random">Random</button>
+    <span class="chtv-status" data-role="status"></span>
+  </div>
+  <p class="chtv-help">Add lines in any slope order. Queries use binary search on the rebuilt hull. Click the graph to query x.</p>
+  <canvas role="img" aria-label="Affine lines and their lower envelope; use the query input for an exact coordinate"></canvas>
+  <div class="chtv-hull" data-role="hull" aria-label="Retained lines"></div>
+  <p class="chtv-note" data-role="note" aria-live="polite"></p>
+  <details class="chtv-lines">
+    <summary>Inserted lines</summary>
+    <div data-role="lines"></div>
+  </details>
+</div>
+
+<style>
+  #convex-hull-trick-visualizer { box-sizing: border-box; width: 100%; max-width: 760px; margin: 1.25rem auto; border: 1px solid #d8dee8; border-radius: 8px; background: #f8fafc; color: #334155; overflow: hidden; }
+  #convex-hull-trick-visualizer * { box-sizing: border-box; }
+  #convex-hull-trick-visualizer .chtv-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; padding: 0.65rem; border-bottom: 1px solid #d8dee8; background: #eef3f8; }
+  #convex-hull-trick-visualizer form { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; margin: 0; }
+  #convex-hull-trick-visualizer label { display: inline-flex; align-items: center; gap: 0.25rem; margin: 0; font-size: 0.85rem; }
+  #convex-hull-trick-visualizer button, #convex-hull-trick-visualizer input { min-height: 2rem; min-width: 0; border: 1px solid #b9c5d6; border-radius: 6px; background: #fff; color: #1f2937; font: inherit; font-size: 0.85rem; line-height: 1; }
+  #convex-hull-trick-visualizer input { width: 4.8rem; padding: 0 0.5rem; }
+  #convex-hull-trick-visualizer button { padding: 0.45rem 0.65rem; cursor: pointer; white-space: nowrap; }
+  #convex-hull-trick-visualizer button:hover { background: #e6edf5; }
+  #convex-hull-trick-visualizer button:disabled { opacity: 0.45; cursor: default; }
+  #convex-hull-trick-visualizer :focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; }
+  #convex-hull-trick-visualizer .chtv-status { margin-left: auto; color: #475569; font-size: 0.85rem; }
+  #convex-hull-trick-visualizer .chtv-help { margin: 0; padding: 0.55rem 0.8rem; border-bottom: 1px solid #d8dee8; font-size: 0.8rem; line-height: 1.5; }
+  #convex-hull-trick-visualizer canvas { display: block; width: 100%; aspect-ratio: 16 / 10; background: #fff; cursor: crosshair; }
+  #convex-hull-trick-visualizer .chtv-hull, #convex-hull-trick-visualizer [data-role="lines"] { display: flex; align-items: center; flex-wrap: wrap; gap: 0.35rem; }
+  #convex-hull-trick-visualizer .chtv-hull { padding: 0.65rem 0.8rem 0; font-size: 0.85rem; }
+  #convex-hull-trick-visualizer .chtv-chip { padding: 0.15rem 0.4rem; border: 1px solid #cbd5e1; border-radius: 4px; color: #334155; background: #fff; font: 0.8rem ui-monospace, monospace; }
+  #convex-hull-trick-visualizer .chtv-active { border-color: #059669; color: #065f46; background: #d1fae5; }
+  #convex-hull-trick-visualizer .chtv-added { border-color: #d97706; color: #92400e; background: #fef3c7; }
+  #convex-hull-trick-visualizer .chtv-discarded { color: #64748b; text-decoration: line-through; }
+  #convex-hull-trick-visualizer .chtv-note { margin: 0; min-height: 3.2rem; padding: 0.65rem 0.8rem; font-size: 0.9rem; line-height: 1.5; overflow-wrap: anywhere; }
+  #convex-hull-trick-visualizer .chtv-lines { padding: 0 0.8rem 0.75rem; font-size: 0.8rem; }
+  #convex-hull-trick-visualizer summary { cursor: pointer; }
+  #convex-hull-trick-visualizer [data-role="lines"] { padding-top: 0.4rem; }
+</style>
+
+<script>
+(() => {
+  const root = document.getElementById("convex-hull-trick-visualizer");
+  if (!root || root.dataset.initialized) return;
+  root.dataset.initialized = "true";
+  const canvas = root.querySelector("canvas");
+  const ctx = canvas.getContext("2d");
+  const byRole = name => root.querySelector('[data-role="' + name + '"]');
+  const slopeInput = byRole("slope"), interceptInput = byRole("intercept"), queryInput = byRole("query-x");
+  const defaults = [[4, 0], [3, 4], [2, 3], [1, 10], [0, 12], [-1, 24], [-2, 30]];
+  let state, history = [], plot;
+
+  function initial(pairs) {
+    return {lines: pairs.map((line, id) => ({id, m: line[0], b: line[1]})), query: null, added: null};
+  }
+  function number(x) {
+    if (Object.is(x, -0)) return "0";
+    return String(Number(x.toPrecision(10)));
+  }
+  function axisNumber(x) {
+    const magnitude = Math.abs(x);
+    return magnitude >= 1e5 || (magnitude > 0 && magnitude < 1e-3) ? x.toExponential(1) : number(x);
+  }
+  function formula(line) {
+    if (line.m === 0) return number(line.b);
+    const term = line.m === 1 ? "x" : line.m === -1 ? "−x" : number(line.m) + "x";
+    return term + (line.b > 0 ? " + " + number(line.b) : line.b < 0 ? " − " + number(-line.b) : "");
+  }
+  function value(line, x) { return line.m * x + line.b; }
+  function intersection(a, b) { return (b.b - a.b) / (a.m - b.m); }
+  function redundant(a, b, c) {
+    return (b.b - a.b) * (b.m - c.m) >= (c.b - b.b) * (a.m - b.m);
+  }
+  function buildHull(lines) {
+    const sorted = lines.slice().sort((a, b) => b.m - a.m || a.b - b.b || a.id - b.id);
+    const hull = [];
+    for (const line of sorted) {
+      if (hull.length && hull[hull.length - 1].m === line.m) continue;
+      while (hull.length >= 2 && redundant(hull[hull.length - 2], hull[hull.length - 1], line)) hull.pop();
+      hull.push(line);
+    }
+    return hull;
+  }
+  function query(hull, x) {
+    let l = 0, r = hull.length - 1;
+    const comparisons = [];
+    while (l < r) {
+      const mid = Math.floor((l + r) / 2);
+      comparisons.push([hull[mid].id, hull[mid + 1].id]);
+      if (value(hull[mid + 1], x) <= value(hull[mid], x)) l = mid + 1;
+      else r = mid;
+    }
+    return {line: hull[l], comparisons};
+  }
+  function read(input) {
+    const x = input.valueAsNumber;
+    if (!Number.isFinite(x) || Math.abs(x) > 1e9) {
+      byRole("note").textContent = "Enter a finite number between −10⁹ and 10⁹.";
+      input.focus();
+      return null;
+    }
+    return x;
+  }
+  function commit(next) {
+    history.push(state);
+    state = next;
+    draw();
+  }
+  function ask(x) {
+    if (!state.lines.length) {
+      byRole("note").textContent = "Add a line before making a query.";
+      return;
+    }
+    commit({lines: state.lines, query: x, added: null});
+  }
+  function fitCanvas() {
+    const rect = canvas.getBoundingClientRect(), ratio = window.devicePixelRatio || 1;
+    canvas.width = Math.max(1, Math.round(rect.width * ratio));
+    canvas.height = Math.max(1, Math.round(rect.height * ratio));
+    ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    draw();
+  }
+  function text(label, x, y, color, align) {
+    ctx.fillStyle = color || "#64748b";
+    ctx.font = "12px system-ui, sans-serif";
+    ctx.textAlign = align || "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText(label, x, y);
+  }
+  function tickSize(span) {
+    const base = Math.pow(10, Math.floor(Math.log10(span / 4)));
+    const ratio = span / (4 * base);
+    return (ratio <= 1 ? 1 : ratio <= 2 ? 2 : ratio <= 5 ? 5 : 10) * base;
+  }
+  function chip(line, active, retained) {
+    const el = document.createElement("span");
+    el.className = "chtv-chip";
+    if (line.id === active) el.classList.add("chtv-active");
+    else if (line.id === state.added) el.classList.add("chtv-added");
+    if (!retained) el.classList.add("chtv-discarded");
+    el.textContent = "L" + line.id + ": " + formula(line);
+    return el;
+  }
+  function draw() {
+    if (!state) return;
+    const hull = buildHull(state.lines), ids = new Set(hull.map(line => line.id));
+    const result = state.query === null || !hull.length ? null : query(hull, state.query);
+    const active = result ? result.line.id : null;
+    const compared = new Set(result ? result.comparisons.flat() : []);
+    const rect = canvas.getBoundingClientRect();
+    const left = rect.width < 450 ? 54 : 64, right = rect.width - 22, top = 24, bottom = rect.height - 42;
+    let xMin = -2, xMax = 12;
+    if (state.query !== null && (state.query < xMin || state.query > xMax)) {
+      xMin = Math.min(xMin, state.query); xMax = Math.max(xMax, state.query);
+      const pad = (xMax - xMin) * 0.08;
+      xMin -= pad; xMax += pad;
+    }
+    let low = 0, high = 1;
+    for (const line of state.lines) {
+      low = Math.min(low, value(line, xMin), value(line, xMax));
+      high = Math.max(high, value(line, xMin), value(line, xMax));
+    }
+    const yTick = tickSize(high - low);
+    const yMin = Math.floor((low - (high - low) * 0.04) / yTick) * yTick;
+    const yMax = Math.ceil((high + (high - low) * 0.04) / yTick) * yTick;
+    const sx = x => left + (x - xMin) / (xMax - xMin) * (right - left);
+    const sy = y => bottom - (y - yMin) / (yMax - yMin) * (bottom - top);
+    plot = {left, right, xMin, xMax};
+    ctx.clearRect(0, 0, rect.width, rect.height);
+    ctx.lineWidth = 1;
+    const xTick = tickSize(xMax - xMin);
+    for (let i = Math.ceil(xMin / xTick); i <= Math.floor(xMax / xTick); i++) {
+      const x = i * xTick;
+      ctx.strokeStyle = x === 0 ? "#94a3b8" : "#e2e8f0";
+      ctx.beginPath(); ctx.moveTo(sx(x), top); ctx.lineTo(sx(x), bottom); ctx.stroke();
+      text(axisNumber(x), sx(x), bottom + 16);
+    }
+    for (let i = Math.ceil(yMin / yTick); i <= Math.floor(yMax / yTick); i++) {
+      const y = i * yTick;
+      ctx.strokeStyle = y === 0 ? "#94a3b8" : "#e2e8f0";
+      ctx.beginPath(); ctx.moveTo(left, sy(y)); ctx.lineTo(right, sy(y)); ctx.stroke();
+      text(axisNumber(y), left - 7, sy(y), "#64748b", "right");
+    }
+    text("x", right + 10, bottom + 30);
+    text("y", left - 18, top - 12);
+    text("lower envelope", right, top - 12, "#047857", "right");
+    ctx.save(); ctx.beginPath(); ctx.rect(left, top, right - left, bottom - top); ctx.clip();
+    for (const line of state.lines) {
+      ctx.strokeStyle = ids.has(line.id) ? "#64748b" : "#cbd5e1";
+      ctx.lineWidth = ids.has(line.id) ? 1.5 : 1;
+      ctx.setLineDash(ids.has(line.id) ? [] : [4, 4]);
+      if (compared.has(line.id)) { ctx.strokeStyle = "#d97706"; ctx.lineWidth = 2; }
+      if (line.id === state.added) { ctx.strokeStyle = "#d97706"; ctx.lineWidth = 2.5; }
+      ctx.beginPath(); ctx.moveTo(sx(xMin), sy(value(line, xMin))); ctx.lineTo(sx(xMax), sy(value(line, xMax))); ctx.stroke();
+    }
+    ctx.setLineDash([]);
+    if (hull.length) {
+      const breaks = [xMin];
+      for (let j = 0; j + 1 < hull.length; j++) {
+        const x = intersection(hull[j], hull[j + 1]);
+        if (xMin < x && x < xMax) breaks.push(x);
+      }
+      breaks.push(xMax);
+      ctx.strokeStyle = "#059669"; ctx.lineWidth = 3.5; ctx.beginPath();
+      for (let j = 0; j < breaks.length; j++) {
+        const x = breaks[j], y = value(query(hull, x).line, x);
+        if (j === 0) ctx.moveTo(sx(x), sy(y)); else ctx.lineTo(sx(x), sy(y));
+      }
+      ctx.stroke();
+    }
+    if (result) {
+      const x = sx(state.query), y = sy(value(result.line, state.query));
+      ctx.strokeStyle = "#2563eb"; ctx.lineWidth = 1.7; ctx.setLineDash([5, 4]);
+      ctx.beginPath(); ctx.moveTo(x, top); ctx.lineTo(x, bottom); ctx.stroke(); ctx.setLineDash([]);
+      ctx.beginPath(); ctx.arc(x, y, 5, 0, Math.PI * 2); ctx.fillStyle = "#059669"; ctx.fill();
+      ctx.strokeStyle = "#fff"; ctx.stroke();
+    }
+    ctx.restore();
+    byRole("hull").replaceChildren();
+    const label = document.createElement("span"); label.textContent = hull.length ? "Hull:" : "Hull: empty";
+    byRole("hull").appendChild(label);
+    for (const line of hull) byRole("hull").appendChild(chip(line, active, true));
+    byRole("lines").replaceChildren();
+    for (const line of state.lines) byRole("lines").appendChild(chip(line, active, ids.has(line.id)));
+    byRole("status").textContent = state.lines.length + " lines · " + hull.length + " retained";
+    let message = "Enter a line or query a coordinate. Green traces the lower envelope.";
+    if (!state.lines.length) message = "The hull is empty. Add a line to begin.";
+    if (state.added !== null) {
+      const added = state.lines.find(line => line.id === state.added);
+      message = "Added L" + added.id + "(x) = " + formula(added) + ". ";
+      message += ids.has(added.id) ? "The hull was rebuilt in decreasing slope order." : "This line is redundant; the minimum is unchanged.";
+    }
+    if (result) {
+      message = "Q(" + number(state.query) + ") = " + number(value(result.line, state.query)) + ", attained by L" + active + ".";
+      if (result.comparisons.length) message += " Binary search: " + result.comparisons.map(pair => "L" + pair[0] + " / L" + pair[1]).join(" → ") + ".";
+    }
+    byRole("note").textContent = message;
+    root.querySelector('[data-action="undo"]').disabled = history.length === 0;
+  }
+  byRole("line-form").addEventListener("submit", event => {
+    event.preventDefault();
+    const m = read(slopeInput); if (m === null) return;
+    const b = read(interceptInput); if (b === null) return;
+    const id = state.lines.reduce((next, line) => Math.max(next, line.id + 1), 0);
+    commit({lines: state.lines.concat({id, m, b}), query: null, added: id});
+  });
+  byRole("query-form").addEventListener("submit", event => {
+    event.preventDefault();
+    const x = read(queryInput); if (x !== null) ask(x);
+  });
+  canvas.addEventListener("click", event => {
+    const pixel = event.clientX - canvas.getBoundingClientRect().left;
+    if (!plot || pixel < plot.left || pixel > plot.right) return;
+    const x = Number((plot.xMin + (pixel - plot.left) / (plot.right - plot.left) * (plot.xMax - plot.xMin)).toPrecision(6));
+    queryInput.value = String(x); ask(x);
+  });
+  root.querySelectorAll("button[data-action]").forEach(button => button.addEventListener("click", () => {
+    const action = button.dataset.action;
+    if (action === "undo") { if (history.length) state = history.pop(); draw(); }
+    else if (action === "clear") commit(initial([]));
+    else if (action === "reset") { history = []; state = initial(defaults); draw(); }
+    else if (action === "random") commit(initial(Array.from({length: 8}, () => [5 - Math.floor(Math.random() * 10), Math.floor(Math.random() * 36) - 4])));
+  }));
+  state = initial(defaults);
+  new ResizeObserver(fitCanvas).observe(canvas);
+  fitCanvas();
+})();
+</script>
+
+<p>If all lines are known in advance, they may first be sorted by slope.
+In an online DP, this sorting is valid only if it preserves which states are available at each query.
+Arbitrary slope insertion can also be handled by a dynamic hull or a Li Chao tree.</p>
+
+<h2 id="proof-of-correctness">Proof of Correctness</h2>
+
+<p>First, we justify the removal condition.</p>
+
+<p><em>Proof.</em>
+Suppose $t(a,b)\ge t(b,c)$.
+If $x&lt;t(a,b)$, then $\ell_a(x)&lt;\ell_b(x)$.
+If $x\ge t(a,b)$, then $x\ge t(b,c)$, so $\ell_c(x)\le\ell_b(x)$.
+Thus:</p>
+
+<p>\[
+\min(\ell_a(x),\ell_c(x))\le\ell_b(x)\qquad(x\in\mathbb{R})
+\]</p>
+
+<p>Deleting $\ell_b$ preserves the lower envelope, including at ties.
+The same remains true after inserting more lines.
+Repeated removal leaves strictly increasing adjacent intersections and preserves the minimum of every inserted line.</p>
+
+<hr>
+
+<p>Let $t_r=t(h_r,h_{r+1})$.
+Then:</p>
+
+<p>\[
+\ell_{h_{r+1}}(x)-\ell_{h_r}(x)
+=(m_{h_{r+1}}-m_{h_r})(x-t_r)
+\]</p>
+
+<p>Since $t_r$ increases with $r$ and $m_{h_{r+1}}-m_{h_r}&lt;0$,
+the differences are nonpositive before the minimum and positive afterward.
+Hence the binary search returns a minimum.</p>
+
+<p>For nondecreasing queries, a line passed by the pointer cannot become better than its successor later.
+New lines have smaller slopes and are appended at the right end.
+If an insertion deletes the current pointer position, its replacement at the last index is a valid starting position:
+the deleted suffix is pointwise dominated by the retained hull and the new line.
+Thus advancing the pointer again gives the minimum.</p>
+
+<h2 id="complexity">Complexity</h2>
+
+<p>Let $N$ be the number of insertions and $Q$ the number of queries.
+Every line is appended once and removed from the back at most once, so all insertions take $O(N)$ time.
+The memory usage is $O(N)$.</p>
+
+<p>Binary search takes $O(\log N)$ time per query, giving:</p>
+
+<p>\[
+O(N+Q\log N)
+\]</p>
+
+<p>For nondecreasing queries, pointer advances are amortized $O(1)$.
+Each backward adjustment is caused by deleted lines and is charged to those deletions.
+Thus all pointer movements and insertions take:</p>
+
+<p>\[
+O(N+Q)
+\]</p>
+
+<p>If offline slope sorting is needed, add $O(N\log N)$ time.
+These bounds assume constant-time arithmetic.</p>
+
+<h2 id="code">Code</h2>
+
+<p>The following implementation accepts nonincreasing slopes.
+<code class="language-plaintext highlighter-rouge">query</code> permits arbitrary query coordinates; <code class="language-plaintext highlighter-rouge">query_monotone</code> requires nondecreasing coordinates across its calls.
+The cross products and evaluations are assumed to fit signed 128-bit integers.</p>
+
+<div class="language-cpp highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">using</span> <span class="n">ll</span> <span class="o">=</span> <span class="kt">long</span> <span class="kt">long</span><span class="p">;</span>
+<span class="k">using</span> <span class="n">i128</span> <span class="o">=</span> <span class="n">__int128</span><span class="p">;</span>
+
+<span class="k">struct</span> <span class="nc">Line</span> <span class="p">{</span>
+    <span class="n">ll</span> <span class="n">m</span><span class="p">,</span> <span class="n">b</span><span class="p">;</span>
+
+    <span class="n">i128</span> <span class="n">eval</span><span class="p">(</span><span class="n">ll</span> <span class="n">x</span><span class="p">)</span> <span class="k">const</span> <span class="p">{</span>
+        <span class="k">return</span> <span class="p">(</span><span class="n">i128</span><span class="p">)</span><span class="n">m</span> <span class="o">*</span> <span class="n">x</span> <span class="o">+</span> <span class="n">b</span><span class="p">;</span>
+    <span class="p">}</span>
+<span class="p">};</span>
+
+<span class="k">struct</span> <span class="nc">CHT</span> <span class="p">{</span>
+    <span class="n">vector</span><span class="o">&lt;</span><span class="n">Line</span><span class="o">&gt;</span> <span class="n">hull</span><span class="p">;</span>
+    <span class="kt">int</span> <span class="n">ptr</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+
+    <span class="k">static</span> <span class="kt">bool</span> <span class="n">redundant</span><span class="p">(</span><span class="k">const</span> <span class="n">Line</span><span class="o">&amp;</span> <span class="n">a</span><span class="p">,</span> <span class="k">const</span> <span class="n">Line</span><span class="o">&amp;</span> <span class="n">b</span><span class="p">,</span> <span class="k">const</span> <span class="n">Line</span><span class="o">&amp;</span> <span class="n">c</span><span class="p">)</span> <span class="p">{</span>
+        <span class="k">return</span> <span class="p">((</span><span class="n">i128</span><span class="p">)</span><span class="n">b</span><span class="p">.</span><span class="n">b</span> <span class="o">-</span> <span class="n">a</span><span class="p">.</span><span class="n">b</span><span class="p">)</span> <span class="o">*</span> <span class="p">((</span><span class="n">i128</span><span class="p">)</span><span class="n">b</span><span class="p">.</span><span class="n">m</span> <span class="o">-</span> <span class="n">c</span><span class="p">.</span><span class="n">m</span><span class="p">)</span>
+            <span class="o">&gt;=</span> <span class="p">((</span><span class="n">i128</span><span class="p">)</span><span class="n">c</span><span class="p">.</span><span class="n">b</span> <span class="o">-</span> <span class="n">b</span><span class="p">.</span><span class="n">b</span><span class="p">)</span> <span class="o">*</span> <span class="p">((</span><span class="n">i128</span><span class="p">)</span><span class="n">a</span><span class="p">.</span><span class="n">m</span> <span class="o">-</span> <span class="n">b</span><span class="p">.</span><span class="n">m</span><span class="p">);</span>
+    <span class="p">}</span>
+
+    <span class="kt">void</span> <span class="n">add</span><span class="p">(</span><span class="n">ll</span> <span class="n">m</span><span class="p">,</span> <span class="n">ll</span> <span class="n">b</span><span class="p">)</span> <span class="p">{</span>
+        <span class="n">assert</span><span class="p">(</span><span class="n">hull</span><span class="p">.</span><span class="n">empty</span><span class="p">()</span> <span class="o">||</span> <span class="n">hull</span><span class="p">.</span><span class="n">back</span><span class="p">().</span><span class="n">m</span> <span class="o">&gt;=</span> <span class="n">m</span><span class="p">);</span>
+        <span class="n">Line</span> <span class="n">line</span><span class="p">{</span><span class="n">m</span><span class="p">,</span> <span class="n">b</span><span class="p">};</span>
+        <span class="k">if</span><span class="p">(</span><span class="o">!</span><span class="n">hull</span><span class="p">.</span><span class="n">empty</span><span class="p">()</span> <span class="o">&amp;&amp;</span> <span class="n">hull</span><span class="p">.</span><span class="n">back</span><span class="p">().</span><span class="n">m</span> <span class="o">==</span> <span class="n">m</span><span class="p">)</span> <span class="p">{</span>
+            <span class="k">if</span><span class="p">(</span><span class="n">hull</span><span class="p">.</span><span class="n">back</span><span class="p">().</span><span class="n">b</span> <span class="o">&lt;=</span> <span class="n">b</span><span class="p">)</span> <span class="k">return</span><span class="p">;</span>
+            <span class="n">hull</span><span class="p">.</span><span class="n">pop_back</span><span class="p">();</span>
+        <span class="p">}</span>
+        <span class="k">while</span><span class="p">(</span><span class="n">hull</span><span class="p">.</span><span class="n">size</span><span class="p">()</span> <span class="o">&gt;=</span> <span class="mi">2</span> <span class="o">&amp;&amp;</span>
+              <span class="n">redundant</span><span class="p">(</span><span class="n">hull</span><span class="p">[</span><span class="n">hull</span><span class="p">.</span><span class="n">size</span><span class="p">()</span> <span class="o">-</span> <span class="mi">2</span><span class="p">],</span> <span class="n">hull</span><span class="p">.</span><span class="n">back</span><span class="p">(),</span> <span class="n">line</span><span class="p">))</span> <span class="p">{</span>
+            <span class="n">hull</span><span class="p">.</span><span class="n">pop_back</span><span class="p">();</span>
+        <span class="p">}</span>
+        <span class="n">hull</span><span class="p">.</span><span class="n">push_back</span><span class="p">(</span><span class="n">line</span><span class="p">);</span>
+        <span class="n">ptr</span> <span class="o">=</span> <span class="n">min</span><span class="p">(</span><span class="n">ptr</span><span class="p">,</span> <span class="p">(</span><span class="kt">int</span><span class="p">)</span><span class="n">hull</span><span class="p">.</span><span class="n">size</span><span class="p">()</span> <span class="o">-</span> <span class="mi">1</span><span class="p">);</span>
+    <span class="p">}</span>
+
+    <span class="n">i128</span> <span class="n">query</span><span class="p">(</span><span class="n">ll</span> <span class="n">x</span><span class="p">)</span> <span class="k">const</span> <span class="p">{</span>
+        <span class="n">assert</span><span class="p">(</span><span class="o">!</span><span class="n">hull</span><span class="p">.</span><span class="n">empty</span><span class="p">());</span>
+        <span class="kt">int</span> <span class="n">l</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="n">r</span> <span class="o">=</span> <span class="p">(</span><span class="kt">int</span><span class="p">)</span><span class="n">hull</span><span class="p">.</span><span class="n">size</span><span class="p">()</span> <span class="o">-</span> <span class="mi">1</span><span class="p">;</span>
+        <span class="k">while</span><span class="p">(</span><span class="n">l</span> <span class="o">&lt;</span> <span class="n">r</span><span class="p">)</span> <span class="p">{</span>
+            <span class="kt">int</span> <span class="n">m</span> <span class="o">=</span> <span class="p">(</span><span class="n">l</span> <span class="o">+</span> <span class="n">r</span><span class="p">)</span> <span class="o">&gt;&gt;</span> <span class="mi">1</span><span class="p">;</span>
+            <span class="k">if</span><span class="p">(</span><span class="n">hull</span><span class="p">[</span><span class="n">m</span> <span class="o">+</span> <span class="mi">1</span><span class="p">].</span><span class="n">eval</span><span class="p">(</span><span class="n">x</span><span class="p">)</span> <span class="o">&lt;=</span> <span class="n">hull</span><span class="p">[</span><span class="n">m</span><span class="p">].</span><span class="n">eval</span><span class="p">(</span><span class="n">x</span><span class="p">))</span> <span class="n">l</span> <span class="o">=</span> <span class="n">m</span> <span class="o">+</span> <span class="mi">1</span><span class="p">;</span>
+            <span class="k">else</span> <span class="n">r</span> <span class="o">=</span> <span class="n">m</span><span class="p">;</span>
+        <span class="p">}</span>
+        <span class="k">return</span> <span class="n">hull</span><span class="p">[</span><span class="n">l</span><span class="p">].</span><span class="n">eval</span><span class="p">(</span><span class="n">x</span><span class="p">);</span>
+    <span class="p">}</span>
+
+    <span class="n">i128</span> <span class="n">query_monotone</span><span class="p">(</span><span class="n">ll</span> <span class="n">x</span><span class="p">)</span> <span class="p">{</span>
+        <span class="n">assert</span><span class="p">(</span><span class="o">!</span><span class="n">hull</span><span class="p">.</span><span class="n">empty</span><span class="p">());</span>
+        <span class="k">while</span><span class="p">(</span><span class="n">ptr</span> <span class="o">+</span> <span class="mi">1</span> <span class="o">&lt;</span> <span class="p">(</span><span class="kt">int</span><span class="p">)</span><span class="n">hull</span><span class="p">.</span><span class="n">size</span><span class="p">()</span> <span class="o">&amp;&amp;</span>
+              <span class="n">hull</span><span class="p">[</span><span class="n">ptr</span> <span class="o">+</span> <span class="mi">1</span><span class="p">].</span><span class="n">eval</span><span class="p">(</span><span class="n">x</span><span class="p">)</span> <span class="o">&lt;=</span> <span class="n">hull</span><span class="p">[</span><span class="n">ptr</span><span class="p">].</span><span class="n">eval</span><span class="p">(</span><span class="n">x</span><span class="p">))</span> <span class="p">{</span>
+            <span class="n">ptr</span><span class="o">++</span><span class="p">;</span>
+        <span class="p">}</span>
+        <span class="k">return</span> <span class="n">hull</span><span class="p">[</span><span class="n">ptr</span><span class="p">].</span><span class="n">eval</span><span class="p">(</span><span class="n">x</span><span class="p">);</span>
+    <span class="p">}</span>
+<span class="p">};</span>
+</code></pre></div></div>
+
+<h2 id="applications">Applications</h2>
+
+<p>For example:</p>
+
+<p>\[
+\begin{align*}
+D_i&amp;=\min_{0\le j&lt;i}\left(D_j+(a_i-a_j)^2+C\right) \nl
+&amp;=a_i^2+C+\min_{0\le j&lt;i}\left((-2a_j)a_i+D_j+a_j^2\right).
+\end{align*}
+\]</p>
+
+<p>Use $m_j=-2a_j$, $b_j=D_j+a_j^2$, and $x_i=a_i$.
+If $a_i$ is nondecreasing, slopes are nonincreasing and queries are nondecreasing, so all states can be computed in $O(N)$ time.
+An application with both monotonicities also appears in the <a href="https://mbit.mbhs.edu/archive/2021s/advanced_editorial.pdf">mBIT official editorial</a>.</p>
+
+<ul>
+  <li>DP transitions of the form $A_i+\min_j(B_jC_i+D_j)$</li>
+  <li>Lower-envelope queries on affine functions</li>
+  <li>Quadratic-cost transitions after expansion</li>
+</ul>
 
   
 </article>
@@ -454,7 +999,7 @@ Please check my <a href="/resume/">Resume</a> to find out more about me!<br></p>
     
 
 
-                                          <!--<aside class="other-projects related mb0" role="complementary">  <h2>Related Posts</h2>  <div class="columns">          <div class="column column-1-2">                  <article class="project-card">  <a href="/computer-science/segment-tree-beats.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/computer-science/segment-tree-beats.html" class="flip-title">Segment Tree Beats</a>  </h3>      <a class="fill-card no-hover" href="/computer-science/segment-tree-beats.html" tabindex="-1"><span class="sr-only">Continue reading Segment Tree Beats</span></a></article>              </div>          <div class="column column-1-2">                  <article class="project-card">  <a href="/computer-science/sos-dp.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/computer-science/sos-dp.html" class="flip-title">Sum over Subsets(SOS) DP</a>  </h3>      <a class="fill-card no-hover" href="/computer-science/sos-dp.html" tabindex="-1"><span class="sr-only">Continue reading Sum over Subsets(SOS) DP</span></a></article>              </div>      </div></aside>--><aside class="related mb4" role="complementary">  <h2 class="hr-bottom">Related Posts</h2>  <ul class="related-posts">          <li class="h4">  <a href="/computer-science/segment-tree-beats.html" class="flip-title">    <span>            Segment Tree Beats    </span>  </a>      <time class="faded fine" datetime="2026-11-25T00:00:00+09:00">      25 Nov 2026    </time>        <span class="clap-count" data-url="http://localhost:4000/computer-science/segment-tree-beats.html"></span>  </li>          <li class="h4">  <a href="/computer-science/sos-dp.html" class="flip-title">    <span>            Sum over Subsets(SOS) DP    </span>  </a>      <time class="faded fine" datetime="2026-08-12T00:00:00+09:00">      12 Aug 2026    </time>        <span class="clap-count" data-url="http://localhost:4000/computer-science/sos-dp.html"></span>  </li>          <li class="h4">  <a href="/computer-science/multidimensional-segment-tree.html" class="flip-title">    <span>            Multidimensional Segment Tree    </span>  </a>      <time class="faded fine" datetime="2026-04-13T00:00:00+09:00">      13 Apr 2026    </time>        <span class="clap-count" data-url="http://localhost:4000/computer-science/multidimensional-segment-tree.html"></span>  </li>          <li class="h4">  <a href="/computer-science/fenwick-tree.html" class="flip-title">    <span>            Fenwick Tree    </span>  </a>      <time class="faded fine" datetime="2026-04-11T00:00:00+09:00">      11 Apr 2026    </time>        <span class="clap-count" data-url="http://localhost:4000/computer-science/fenwick-tree.html"></span>  </li>      </ul></aside>
+                                    <!--<aside class="other-projects related mb0" role="complementary">  <h2>Related Posts</h2>  <div class="columns">          <div class="column column-1-2">                  <article class="project-card">  <a href="/computer-science/sos-dp.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/computer-science/sos-dp.html" class="flip-title">Sum over Subsets(SOS) DP</a>  </h3>      <a class="fill-card no-hover" href="/computer-science/sos-dp.html" tabindex="-1"><span class="sr-only">Continue reading Sum over Subsets(SOS) DP</span></a></article>              </div>          <div class="column column-1-2">                  <article class="project-card">  <a href="/computer-science/segment-tree-beats.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/computer-science/segment-tree-beats.html" class="flip-title">Segment Tree Beats</a>  </h3>      <a class="fill-card no-hover" href="/computer-science/segment-tree-beats.html" tabindex="-1"><span class="sr-only">Continue reading Segment Tree Beats</span></a></article>              </div>      </div></aside>--><aside class="related mb4" role="complementary">  <h2 class="hr-bottom">Related Posts</h2>  <ul class="related-posts">          <li class="h4">  <a href="/computer-science/sos-dp.html" class="flip-title">    <span>            Sum over Subsets(SOS) DP    </span>  </a>      <time class="faded fine" datetime="2026-11-28T00:00:00+09:00">      28 Nov 2026    </time>        <span class="clap-count" data-url="http://localhost:4000/computer-science/sos-dp.html"></span>  </li>          <li class="h4">  <a href="/computer-science/segment-tree-beats.html" class="flip-title">    <span>            Segment Tree Beats    </span>  </a>      <time class="faded fine" datetime="2026-11-25T00:00:00+09:00">      25 Nov 2026    </time>        <span class="clap-count" data-url="http://localhost:4000/computer-science/segment-tree-beats.html"></span>  </li>          <li class="h4">  <a href="/computer-science/multidimensional-segment-tree.html" class="flip-title">    <span>            Multidimensional Segment Tree    </span>  </a>      <time class="faded fine" datetime="2026-04-13T00:00:00+09:00">      13 Apr 2026    </time>        <span class="clap-count" data-url="http://localhost:4000/computer-science/multidimensional-segment-tree.html"></span>  </li>      </ul></aside>
 
   
 
