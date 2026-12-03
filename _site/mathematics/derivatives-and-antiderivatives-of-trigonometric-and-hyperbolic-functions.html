@@ -1,0 +1,2132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+
+
+
+
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+
+
+
+
+
+
+  
+    
+<!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Derivatives and Antiderivatives of Trigonometric and Hyperbolic Functions | Jiho’s Blog</title>
+<meta name="generator" content="Jekyll v3.9.2">
+<meta property="og:title" content="Derivatives and Antiderivatives of Trigonometric and Hyperbolic Functions">
+<meta name="author" content="Jiho Jun">
+<meta property="og:locale" content="en">
+<meta name="description" content="Trigonometric Functions Trigonometric Functions Each derivative is taken in the interior of the function’s domain. In every antiderivative formula below, $C$ is an arbitrary constant on each connected interval of the integrand’s domain.">
+<meta property="og:description" content="Trigonometric Functions Trigonometric Functions Each derivative is taken in the interior of the function’s domain. In every antiderivative formula below, $C$ is an arbitrary constant on each connected interval of the integrand’s domain.">
+<link rel="canonical" href="http://localhost:4000/mathematics/derivatives-and-antiderivatives-of-trigonometric-and-hyperbolic-functions.html">
+<meta property="og:url" content="http://localhost:4000/mathematics/derivatives-and-antiderivatives-of-trigonometric-and-hyperbolic-functions.html">
+<meta property="og:site_name" content="Jiho’s Blog">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-04T00:00:00+09:00">
+<meta name="twitter:card" content="summary">
+<meta property="twitter:title" content="Derivatives and Antiderivatives of Trigonometric and Hyperbolic Functions">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Jiho Jun"},"dateModified":"2026-12-04T00:00:00+09:00","datePublished":"2026-12-04T00:00:00+09:00","description":"Trigonometric Functions Trigonometric Functions Each derivative is taken in the interior of the function’s domain. In every antiderivative formula below, $C$ is an arbitrary constant on each connected interval of the integrand’s domain.","headline":"Derivatives and Antiderivatives of Trigonometric and Hyperbolic Functions","mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/mathematics/derivatives-and-antiderivatives-of-trigonometric-and-hyperbolic-functions.html"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/notebook-logo.png"},"name":"Jiho Jun"},"url":"http://localhost:4000/mathematics/derivatives-and-antiderivatives-of-trigonometric-and-hyperbolic-functions.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  
+
+  
+    <meta name="keywords" content="Development,C++,Rust,Jekyll">
+  
+
+
+
+  <meta name="theme-color" content="rgb(31,55,75)">
+
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+
+<meta name="mobile-web-app-capable" content="yes">
+
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Jiho's Blog">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+<meta name="application-name" content="Jiho's Blog">
+
+<meta name="generator" content="Hydejack v9.1.6">
+
+
+
+<link rel="alternate" href="http://localhost:4000/mathematics/derivatives-and-antiderivatives-of-trigonometric-and-hyperbolic-functions.html" hreflang="en">
+
+<link type="application/atom+xml" rel="alternate" href="http://localhost:4000/feed.xml" title="Jiho's Blog">
+
+
+<link rel="shortcut icon" href="/assets/icons/notebook.ico">
+<link rel="apple-touch-icon" href="/assets/icons/notebook-192x192.png">
+
+<link rel="manifest" href="/assets/site.webmanifest?v=notebook">
+
+<link rel="dns-prefetch" href="https://fonts.googleapis.com">
+<link rel="dns-prefetch" href="https://fonts.gstatic.com">
+
+
+  <link rel="dns-prefetch" href="https://www.google-analytics.com">
+
+
+<link rel="preload" href="/assets/img/swipe.svg" as="image" id="_hrefSwipeSVG">
+
+
+
+
+
+<!-- For sidebar folder -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+
+
+  <link rel="stylesheet" href="/assets/css/lightbox.css">
+
+
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script defer src="https://www.googletagmanager.com/gtag/js?id=G-VMBTN8BX5P"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", function(event) {
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+
+        gtag('js', new Date());
+        gtag('config', 'G-VMBTN8BX5P');
+    });
+</script>
+
+<script>!function(r,c){"use strict";function a(e,t,n,o){e.addEventListener?e.addEventListener(t,n,o):e.attachEvent?e.attachEvent("on"+t,n):e["on"+t]=n}r.loadJS=function(e,t){var n=c.createElement("script"),e=(n.src=e,t&&a(n,"load",t,{once:!0}),c.scripts[0]);return e.parentNode.insertBefore(n,e),n},r._loaded=!1,r.loadJSDeferred=function(e,t){var n=c.createElement("script");function o(){r._loaded=!0,t&&a(n,"load",t,{once:!0});var e=c.scripts[0];e.parentNode.insertBefore(n,e)}return n.src=e,r._loaded?o():a(r,"load",o,{once:!0}),n},r.setRel=r.setRelStylesheet=function(e){a(c.getElementById(e),"load",function(){this.rel="stylesheet"},{once:!0})}}(window,document);
+!function(a){"use strict";var b=function(b,c,d){function e(a){return h.body?a():void setTimeout(function(){e(a)})}function f(){i.addEventListener&&i.removeEventListener("load",f),i.media=d||"all"}var g,h=a.document,i=h.createElement("link");if(c)g=c;else{var j=(h.body||h.getElementsByTagName("head")[0]).childNodes;g=j[j.length-1]}var k=h.styleSheets;i.rel="stylesheet",i.href=b,i.media="only x",e(function(){g.parentNode.insertBefore(i,c?g:g.nextSibling)});var l=function(a){for(var b=i.href,c=k.length;c--;)if(k[c].href===b)return a();setTimeout(function(){l(a)})};return i.addEventListener&&i.addEventListener("load",f),i.onloadcssdefined=l,l(f),i};"undefined"!=typeof exports?exports.loadCSS=b:a.loadCSS=b}("undefined"!=typeof global?global:this);
+!function(a){if(a.loadCSS){var b=loadCSS.relpreload={};if(b.support=function(){try{return a.document.createElement("link").relList.supports("preload")}catch(b){return!1}},b.poly=function(){for(var b=a.document.getElementsByTagName("link"),c=0;c<b.length;c++){var d=b[c];"preload"===d.rel&&"style"===d.getAttribute("as")&&(a.loadCSS(d.href,d,d.getAttribute("media")),d.rel=null)}},!b.support()){b.poly();var c=a.setInterval(b.poly,300);a.addEventListener&&a.addEventListener("load",function(){b.poly(),a.clearInterval(c)}),a.attachEvent&&a.attachEvent("onload",function(){a.clearInterval(c)})}}}(this);
+!function(w) {
+  w._baseURL = '/';
+  w._publicPath = '/assets/js/';
+  w._noPushState = false;
+  w._noDrawer = false;
+  w._noNavbar = false;
+  w._noToc = false;
+  w._noSearch = true;
+  w._advertise = false;
+}(window);</script>
+
+<!-- font awesome -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.1/css/all.min.css">
+
+<!-- KATEX -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/contrib/auto-render.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/contrib/copy-tex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/contrib/mhchem.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/contrib/mathtex-script-type.min.js"></script>
+
+<script src="/assets/js/katex.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    render_KaTeX();
+  });
+</script>
+
+
+<!--[if gt IE 8]><!---->
+
+  
+
+
+
+
+<link rel="stylesheet" href="/assets/css/hydejack-9.1.6.css?v=1796327936" id="_stylePreload">
+<link rel="stylesheet" href="/assets/icomoon/style.css" id="_iconsPreload">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab:700%7CNoto+Sans+KR%7CJetBrains+Mono%7CNanum+Gothic+Coding&amp;display=swap" id="_fontsPreload">
+
+
+
+
+  <style id="_postSearchStyle">#_navbar.post-search-open{transform:none !important}#_navbar.post-search-open .nav-btn-bar>.nav-btn{visibility:hidden}.post-search{position:absolute;z-index:1;inset:0 0 auto;width:auto;margin:0;max-height:var(--post-search-viewport, 100vh);max-height:var(--post-search-viewport, 100dvh);overflow:hidden;border:1px solid var(--border-color);border-top:0;border-radius:0 0 .4rem .4rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.7rem 1.6rem rgba(0,0,0,0.16);transition:background-color var(--theme-fade-timing, 0s),border-color var(--theme-fade-timing, 0s),color var(--theme-fade-timing, 0s)}.post-search[hidden]{display:none}.post-search:not([hidden]){display:flex;flex-direction:column;animation:post-search-enter 180ms ease-out}.post-search__fields{display:grid;grid-template-columns:minmax(0, 1fr) auto auto;align-items:center;flex:none;gap:.6rem;min-height:calc(var(--post-search-toolbar-height, 5rem) - 1px);margin:0;padding:.5rem 1rem}.post-search__query,.post-search__scope{position:relative;display:block;min-width:0;margin:0;color:var(--body-color)}.post-search__query .icon-search{position:absolute;inset-inline-start:.7rem;top:50%;transform:translateY(-50%);color:var(--gray);pointer-events:none;transition:color var(--theme-fade-timing, 0s)}.post-search__scope{width:9.25rem}.post-search__scope::after{content:"";position:absolute;inset-inline-end:.85rem;top:50%;width:.42rem;height:.42rem;border-right:2px solid var(--body-color);border-bottom:2px solid var(--body-color);transform:translateY(-70%) rotate(45deg);pointer-events:none;transition:border-color var(--theme-fade-timing, 0s)}.post-search__query input,.post-search__scope select{width:100%;min-height:44px;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:inherit;font:inherit;transition:background-color var(--theme-fade-timing, 0s),border-color var(--theme-fade-timing, 0s),color var(--theme-fade-timing, 0s)}.post-search__query input{padding:.38rem .6rem .38rem 2.15rem}.post-search__scope select{appearance:none;height:44px;padding:0 1.9rem 0 .65rem;background:color-mix(in srgb, var(--body-bg) 96%, var(--body-color));cursor:pointer;font-size:.875rem;line-height:normal}.post-search__scope select:hover,.post-search__close:hover{background:color-mix(in srgb, var(--body-bg) 91%, var(--body-color))}.post-search__close{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:.3rem;background:transparent;color:var(--gray);cursor:pointer;transition:background-color var(--theme-fade-timing, 0s),color var(--theme-fade-timing, 0s)}.post-search__fields :focus-visible{outline:2px solid var(--accent-color);outline-offset:2px}.post-search__status{flex:none;margin:0;padding:.38rem 1rem;border-top:1px solid var(--border-color);color:var(--gray);font-size:.85rem;transition:border-color var(--theme-fade-timing, 0s),color var(--theme-fade-timing, 0s)}.post-search__status:empty{display:none}.post-search__results{min-height:0;overflow-y:auto;overscroll-behavior:contain;margin:0;padding:0 1rem;list-style:none}.post-search__results li{padding:.8rem 0;border-top:1px solid var(--border-color);overflow-wrap:anywhere;transition:border-color var(--theme-fade-timing, 0s)}.post-search__results a{color:var(--body-color);text-decoration:underline;text-decoration-color:var(--accent-color);text-underline-offset:.2em}.post-search__results p{margin:.4rem 0 0;color:var(--gray);font-size:.88rem}.post-search__metadata{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.15rem .85rem;margin-top:.2rem;color:var(--gray);font-size:.8rem;line-height:1.4}.post-search__metadata time{margin-inline-start:auto;white-space:nowrap}@supports (appearance: base-select){.post-search__scope select,.post-search__scope select::picker(select){appearance:base-select}.post-search__scope select{display:flex;align-items:center}.post-search__scope select::picker-icon{display:none}.post-search__scope select::picker(select){margin-top:.25rem;padding:.2rem;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.3rem 1rem rgba(0,0,0,0.15);transition:background-color var(--theme-fade-timing, 0s),border-color var(--theme-fade-timing, 0s),color var(--theme-fade-timing, 0s)}.post-search__scope option{padding:.5rem .6rem;border-radius:.2rem;cursor:pointer;transition:background-color var(--theme-fade-timing, 0s)}.post-search__scope option:checked,.post-search__scope option:hover,.post-search__scope option:focus-visible{background:color-mix(in srgb, var(--body-bg) 89%, var(--body-color))}}@media (max-width: 30rem){.post-search__fields{gap:.35rem;padding-inline:.65rem}}@media (max-width: 22.5rem){.post-search__fields{grid-template-columns:minmax(0, 1fr) auto}.post-search__query{grid-column:1 / -1}.post-search__scope{justify-self:start}}@keyframes post-search-enter{from{transform:translateY(-0.75rem);opacity:0}to{transform:translateY(0);opacity:1}}@media (prefers-reduced-motion: reduce){.post-search:not([hidden]){animation:none}}
+
+</style>
+
+
+
+<!--<![endif]-->
+
+
+
+
+
+</head>
+
+<body class="no-break-layout no-large-headings">
+  
+<script>
+  window._sunrise = 6;
+  window._sunset =  18;
+  !function(e,s){var d="light-mode",o="dark-mode",a=(new Date).getHours();"matchMedia"in e&&e.matchMedia("(prefers-color-scheme)")||(e=(a=a<=e._sunrise||a>=e._sunset?o:d)==o?d:o,s.body.classList.add(a),s.body.classList.remove(e))}(window,document);
+
+</script>
+
+
+
+<hy-push-state id="_pushState" replace-selector="#_main" link-selector="a[href]:not([href^='/assets/']):not(.external):not(.no-push-state)" script-selector="script" duration="500" hashchange>
+  
+  
+  <div id="_navbar" class="navbar fixed-top">
+  <div class="content">
+    <span class="sr-only">Jump to:</span>
+    <div class="nav-btn-bar">
+      <a id="_menu" class="nav-btn no-hover" href="#_drawer--opened">
+        <span class="sr-only">Navigation</span>
+        <span class="icon-menu"></span>
+      </a>
+      
+        <button type="button" class="nav-btn no-hover" id="post-search-open" aria-label="Search posts" aria-controls="post-search" aria-expanded="false">
+          <span class="icon-search" aria-hidden="true"></span>
+        </button>
+        <div class="post-search" id="post-search" hidden data-index-url="/assets/sitedata.json?v=1796327936">
+  <form class="post-search__fields" role="search" aria-label="Search posts">
+    <label class="post-search__query" for="post-search-query">
+      <span class="sr-only">Search query</span>
+      <span class="icon-search" aria-hidden="true"></span>
+      <input type="search" id="post-search-query" placeholder="Search…" autocomplete="off">
+    </label>
+    <label class="post-search__scope" for="post-search-scope">
+      <span class="sr-only">Search in</span>
+      <select id="post-search-scope">
+        <option value="both">Title + Content</option>
+        <option value="title">Title</option>
+        <option value="content">Content</option>
+      </select>
+    </label>
+    <button type="button" class="post-search__close" aria-label="Close search">
+      <span class="icon-cross" aria-hidden="true"></span>
+    </button>
+  </form>
+  <p class="post-search__status" role="status"></p>
+  <ul class="post-search__results"></ul>
+</div>
+
+      
+      <div class="nav-span"></div>
+    </div>
+  </div>
+</div>
+<hr class="sr-only" hidden>
+
+  <main id="_main" class="content layout-post" role="main">
+  <nav id="breadcrumbs" class="screen-only"><ul>
+  
+  
+    <li><a href="/">home</a></li>
+    
+      <li>
+        
+          <span>/</span>
+          
+          
+          <a href="/mathematics/">mathematics</a>
+        
+      </li>
+    
+      <li>
+        
+          <span>/</span>
+          <span>derivatives-and-antiderivatives-of-trigonometric-and-hyperbolic-functions.html</span>
+        
+      </li>
+    
+  
+</ul></nav>
+
+  
+
+
+
+
+
+
+
+
+
+
+<article id="post-mathematics-derivatives-and-antiderivatives-of-trigonometric-and-hyperbolic-functions" class="page post post-full">
+  <header>
+    <h1 class="post-title flip-project-title">
+      
+        Derivatives and Antiderivatives of Trigonometric and Hyperbolic Functions
+      
+    </h1>
+    
+      <p class="post-classification">Calculus 5.2</p>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2026-12-04T00:00:00+09:00">04 Dec 2026</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-calculus/" class="flip-title">Calculus</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT12M" title="779 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  12 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  <div class="hr pb0"></div>
+
+
+  </header>
+
+  
+    <ul id="markdown-toc">
+  <li><a href="#trigonometric-functions" id="markdown-toc-trigonometric-functions">Trigonometric Functions</a></li>
+  <li>
+<a href="#inverse-trigonometric-functions" id="markdown-toc-inverse-trigonometric-functions">Inverse Trigonometric Functions</a>    <ul>
+      <li><a href="#branches-and-derivatives" id="markdown-toc-branches-and-derivatives">Branches and Derivatives</a></li>
+      <li><a href="#integrating-inverse-trigonometric-functions" id="markdown-toc-integrating-inverse-trigonometric-functions">Integrating Inverse Trigonometric Functions</a></li>
+      <li><a href="#antiderivatives-given-by-inverse-trigonometric-functions" id="markdown-toc-antiderivatives-given-by-inverse-trigonometric-functions">Antiderivatives Given by Inverse Trigonometric Functions</a></li>
+    </ul>
+  </li>
+  <li>
+<a href="#hyperbolic-functions" id="markdown-toc-hyperbolic-functions">Hyperbolic Functions</a>    <ul>
+      <li><a href="#definitions-and-identities" id="markdown-toc-definitions-and-identities">Definitions and Identities</a></li>
+      <li><a href="#derivatives-and-antiderivatives" id="markdown-toc-derivatives-and-antiderivatives">Derivatives and Antiderivatives</a></li>
+    </ul>
+  </li>
+  <li>
+<a href="#inverse-hyperbolic-functions" id="markdown-toc-inverse-hyperbolic-functions">Inverse Hyperbolic Functions</a>    <ul>
+      <li><a href="#logarithmic-forms-and-derivatives" id="markdown-toc-logarithmic-forms-and-derivatives">Logarithmic Forms and Derivatives</a></li>
+      <li><a href="#integrating-inverse-hyperbolic-functions" id="markdown-toc-integrating-inverse-hyperbolic-functions">Integrating Inverse Hyperbolic Functions</a></li>
+      <li><a href="#antiderivatives-given-by-inverse-hyperbolic-functions" id="markdown-toc-antiderivatives-given-by-inverse-hyperbolic-functions">Antiderivatives Given by Inverse Hyperbolic Functions</a></li>
+    </ul>
+  </li>
+</ul>
+
+<h2 id="trigonometric-functions">Trigonometric Functions</h2>
+
+<p>Each derivative is taken in the interior of the function’s domain. In every antiderivative formula below, $C$ is an arbitrary constant on each connected interval of the integrand’s domain.</p>
+
+<!--more-->
+
+<table class="centered scroll-table" style="width: fit-content; max-width: 100%; margin-inline: auto">
+  <thead>
+    <tr>
+      <th style="text-align: center">$F(x)$</th>
+      <th style="text-align: center">$F^\prime(x)$</th>
+      <th style="text-align: center">$\dps\int F(x)\dd{x}$</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: center">$\sin x$</td>
+      <td style="text-align: center">$\cos x$</td>
+      <td style="text-align: center">$-\cos x+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\cos x$</td>
+      <td style="text-align: center">$-\sin x$</td>
+      <td style="text-align: center">$\sin x+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\tan x$</td>
+      <td style="text-align: center">$\sec^2 x$</td>
+      <td style="text-align: center">$-\ln\abs{\cos x}+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\cot x$</td>
+      <td style="text-align: center">$-\csc^2 x$</td>
+      <td style="text-align: center">$\ln\abs{\sin x}+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\sec x$</td>
+      <td style="text-align: center">$\sec x\tan x$</td>
+      <td style="text-align: center">$\ln\abs{\sec x+\tan x}+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\csc x$</td>
+      <td style="text-align: center">$-\csc x\cot x$</td>
+      <td style="text-align: center">$\ln\abs{\csc x-\cot x}+C$</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The last four antiderivatives follow from the <a href="/mathematics/logarithmic-and-exponential-functions.html#differentiation-and-integration">logarithmic derivative</a>.</p>
+
+<h2 id="inverse-trigonometric-functions">Inverse Trigonometric Functions</h2>
+
+<p>To define the inverses, restrict each trigonometric function to a one-to-one branch.</p>
+
+<h3 id="branches-and-derivatives">Branches and Derivatives</h3>
+
+<p>The range in the table is the chosen branch of the original function. Each derivative is taken in the interior of the inverse domain.</p>
+
+<table class="centered scroll-table" style="width: fit-content; max-width: 100%; margin-inline: auto">
+  <thead>
+    <tr>
+      <th style="text-align: center">Inverse $F(x)$</th>
+      <th style="text-align: center">Domain</th>
+      <th style="text-align: center">Range</th>
+      <th style="text-align: center">$F^\prime(x)$</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: center">$\sin^{-1}x$</td>
+      <td style="text-align: center">$[-1,1]$</td>
+      <td style="text-align: center">$[-\pi/2,\pi/2]$</td>
+      <td style="text-align: center">$\dfrac{1}{\sqrt{1-x^2}}$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\cos^{-1}x$</td>
+      <td style="text-align: center">$[-1,1]$</td>
+      <td style="text-align: center">$[0,\pi]$</td>
+      <td style="text-align: center">$-\dfrac{1}{\sqrt{1-x^2}}$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\tan^{-1}x$</td>
+      <td style="text-align: center">$\mathbb{R}$</td>
+      <td style="text-align: center">$(-\pi/2,\pi/2)$</td>
+      <td style="text-align: center">$\dfrac{1}{1+x^2}$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\cot^{-1}x$</td>
+      <td style="text-align: center">$\mathbb{R}$</td>
+      <td style="text-align: center">$(0,\pi)$</td>
+      <td style="text-align: center">$-\dfrac{1}{1+x^2}$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\sec^{-1}x$</td>
+      <td style="text-align: center">$\abs{x}\ge1$</td>
+      <td style="text-align: center">$[0,\pi/2)\cup(\pi/2,\pi]$</td>
+      <td style="text-align: center">$\dfrac{1}{\abs{x}\sqrt{x^2-1}}$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\csc^{-1}x$</td>
+      <td style="text-align: center">$\abs{x}\ge1$</td>
+      <td style="text-align: center">$[-\pi/2,0)\cup(0,\pi/2]$</td>
+      <td style="text-align: center">$-\dfrac{1}{\abs{x}\sqrt{x^2-1}}$</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Apply the <a href="/mathematics/inverse-functions-and-their-derivatives.html#derivatives-of-inverse-functions">derivative rule for inverse functions</a> on the interior of each branch. For $y=\sin^{-1}x$, we have $\sin y=x$ and $\cos y&gt;0$ there, so</p>
+
+<p>\[
+\odv{y}{x}=\frac{1}{\cos y}=\frac{1}{\sqrt{1-x^2}}.
+\]</p>
+
+<p>For $y=\sec^{-1}x$, the chosen branch gives $\sec y$ and $\tan y$ the same sign wherever $\abs{x}&gt;1$. Thus $\sec y\tan y=\abs{x}\sqrt{x^2-1}$, which accounts for the absolute value in the derivative.</p>
+
+<h3 id="integrating-inverse-trigonometric-functions">Integrating Inverse Trigonometric Functions</h3>
+
+<p>By <a href="/mathematics/integration-by-substitution.html#integration-by-parts">integration by parts</a>, taking $u=F(x)$ and $\d v=\d x$ gives</p>
+
+<p>\[
+\int F(x)\dd{x}=xF(x)-\int xF^\prime(x)\dd{x}.
+\]</p>
+
+<p>For $F(x)=\sin^{-1}x$, the remaining integral is $\int x/\sqrt{1-x^2}\dd{x}=-\sqrt{1-x^2}+C$. For the inverse secant and cosecant, the relevant identity is</p>
+
+<p>\[
+\odv{}{x}\ln\bigl(\abs{x}+\sqrt{x^2-1}\bigr)
+=\frac{x}{\abs{x}\sqrt{x^2-1}}
+\qquad(\abs{x}&gt;1).
+\]</p>
+
+<table class="centered scroll-table" style="width: fit-content; max-width: 100%; margin-inline: auto">
+  <thead>
+    <tr>
+      <th style="text-align: center">$F(x)$</th>
+      <th style="text-align: center">$\dps\int F(x)\dd{x}$</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: center">$\sin^{-1}x$</td>
+      <td style="text-align: center">$x\sin^{-1}x+\sqrt{1-x^2}+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\cos^{-1}x$</td>
+      <td style="text-align: center">$x\cos^{-1}x-\sqrt{1-x^2}+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\tan^{-1}x$</td>
+      <td style="text-align: center">$x\tan^{-1}x-\dfrac12\ln(1+x^2)+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\cot^{-1}x$</td>
+      <td style="text-align: center">$x\cot^{-1}x+\dfrac12\ln(1+x^2)+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\sec^{-1}x$</td>
+      <td style="text-align: center">$x\sec^{-1}x-\ln\bigl(\abs{x}+\sqrt{x^2-1}\bigr)+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\csc^{-1}x$</td>
+      <td style="text-align: center">$x\csc^{-1}x+\ln\bigl(\abs{x}+\sqrt{x^2-1}\bigr)+C$</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="antiderivatives-given-by-inverse-trigonometric-functions">Antiderivatives Given by Inverse Trigonometric Functions</h3>
+
+<p>Reversing the derivative formulas gives $\int F^\prime(x)\dd{x}=F(x)+C$. With $a&gt;0$, substitution gives the following scaled forms. Either entry in the last column is an antiderivative of the same integrand.</p>
+
+<table class="centered scroll-table" style="width: fit-content; max-width: 100%; margin-inline: auto">
+  <thead>
+    <tr>
+      <th style="text-align: center">Integrand</th>
+      <th style="text-align: center">Interval condition</th>
+      <th style="text-align: center">Antiderivatives</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: center">$\dfrac{1}{\sqrt{a^2-x^2}}$</td>
+      <td style="text-align: center">$\abs{x}&lt;a$</td>
+      <td style="text-align: center">$\sin^{-1}(x/a)+C$ or $-\cos^{-1}(x/a)+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\dfrac{1}{a^2+x^2}$</td>
+      <td style="text-align: center">$x\in\mathbb R$</td>
+      <td style="text-align: center">$\dfrac1a\tan^{-1}(x/a)+C$ or $-\dfrac1a\cot^{-1}(x/a)+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\dfrac{1}{\abs{x}\sqrt{x^2-a^2}}$</td>
+      <td style="text-align: center">$\abs{x}&gt;a$</td>
+      <td style="text-align: center">$\dfrac1a\sec^{-1}(x/a)+C$ or $-\dfrac1a\csc^{-1}(x/a)+C$</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>If the last integrand has $x$ in place of $\abs{x}$, an antiderivative is $\sec^{-1}(\abs{x}/a)/a+C$.</p>
+
+<h2 id="hyperbolic-functions">Hyperbolic Functions</h2>
+
+<h3 id="definitions-and-identities">Definitions and Identities</h3>
+
+<p>Define the <strong>hyperbolic sine</strong> and <strong>hyperbolic cosine</strong> by</p>
+
+<p>\[
+\sinh x=\frac{e^x-e^{-x}}{2},\qquad
+\cosh x=\frac{e^x+e^{-x}}{2}.
+\]</p>
+
+<p>The other hyperbolic functions are given by</p>
+
+<p>\[
+\tanh x=\frac{\sinh x}{\cosh x},\qquad
+\sech x=\frac{1}{\cosh x},
+\]</p>
+
+<p>\[
+\coth x=\frac{\cosh x}{\sinh x},\qquad
+\csch x=\frac{1}{\sinh x}\qquad(x\ne0).
+\]</p>
+
+<p>From the exponential definitions,</p>
+
+<p>\[
+\cosh^2 x-\sinh^2 x=1,\qquad
+1-\tanh^2 x=\sech^2 x.
+\]</p>
+
+<p>In particular, $(\cosh t,\sinh t)$ parametrizes the right branch of the unit hyperbola. The exponential law also gives</p>
+
+<p>\[
+\sinh(x+y)=\sinh x\cosh y+\cosh x\sinh y,
+\]</p>
+
+<p>\[
+\cosh(x+y)=\cosh x\cosh y+\sinh x\sinh y.
+\]</p>
+
+<h3 id="derivatives-and-antiderivatives">Derivatives and Antiderivatives</h3>
+
+<p>Differentiating the exponential definitions gives $(\sinh x)^\prime=\cosh x$ and $(\cosh x)^\prime=\sinh x$. The quotient and reciprocal rules give the remaining derivatives.</p>
+
+<table class="centered scroll-table" style="width: fit-content; max-width: 100%; margin-inline: auto">
+  <thead>
+    <tr>
+      <th style="text-align: center">$F(x)$</th>
+      <th style="text-align: center">$F^\prime(x)$</th>
+      <th style="text-align: center">$\displaystyle\int F(x)\dd{x}$</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: center">$\sinh x$</td>
+      <td style="text-align: center">$\cosh x$</td>
+      <td style="text-align: center">$\cosh x+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\cosh x$</td>
+      <td style="text-align: center">$\sinh x$</td>
+      <td style="text-align: center">$\sinh x+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\tanh x$</td>
+      <td style="text-align: center">$\sech^2 x$</td>
+      <td style="text-align: center">$\ln(\cosh x)+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\coth x$</td>
+      <td style="text-align: center">$-\csch^2 x$</td>
+      <td style="text-align: center">$\ln\abs{\sinh x}+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\sech x$</td>
+      <td style="text-align: center">$-\sech x\tanh x$</td>
+      <td style="text-align: center">$\tan^{-1}(\sinh x)+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\csch x$</td>
+      <td style="text-align: center">$-\csch x\coth x$</td>
+      <td style="text-align: center">$\ln\abs{\tanh(x/2)}+C$</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The antiderivatives hold on each interval where the integrand is defined. For the last two, use $1+\sinh^2 x=\cosh^2 x$ and $\tanh(x/2)=\coth x-\csch x$ for $x\ne0$, respectively.</p>
+
+<h2 id="inverse-hyperbolic-functions">Inverse Hyperbolic Functions</h2>
+
+<h3 id="logarithmic-forms-and-derivatives">Logarithmic Forms and Derivatives</h3>
+
+<p>Restrict $\cosh$ and $\sech$ to $[0,\infty)$ before taking their inverses. The other four functions are one-to-one on their full domains. For each inverse $y=F(x)$, solving for $e^y$ gives the logarithmic form in the table. The derivatives hold in the interior of each inverse domain.</p>
+
+<table class="centered scroll-table" style="width: fit-content; max-width: 100%; margin-inline: auto">
+  <thead>
+    <tr>
+      <th style="text-align: center">Inverse $F(x)$</th>
+      <th style="text-align: center">Domain</th>
+      <th style="text-align: center">Logarithmic form</th>
+      <th style="text-align: center">$F^\prime(x)$</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: center">$\sinh^{-1}x$</td>
+      <td style="text-align: center">$\mathbb{R}$</td>
+      <td style="text-align: center">$\ln(x+\sqrt{x^2+1})$</td>
+      <td style="text-align: center">$\dfrac{1}{\sqrt{1+x^2}}$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\cosh^{-1}x$</td>
+      <td style="text-align: center">$[1,\infty)$</td>
+      <td style="text-align: center">$\ln(x+\sqrt{x^2-1})$</td>
+      <td style="text-align: center">$\dfrac{1}{\sqrt{x^2-1}}$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\tanh^{-1}x$</td>
+      <td style="text-align: center">$(-1,1)$</td>
+      <td style="text-align: center">$\dfrac12\ln\left(\dfrac{1+x}{1-x}\right)$</td>
+      <td style="text-align: center">$\dfrac{1}{1-x^2}$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\coth^{-1}x$</td>
+      <td style="text-align: center">$\abs{x}&gt;1$</td>
+      <td style="text-align: center">$\dfrac12\ln\left(\dfrac{x+1}{x-1}\right)$</td>
+      <td style="text-align: center">$\dfrac{1}{1-x^2}$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\sech^{-1}x$</td>
+      <td style="text-align: center">$(0,1]$</td>
+      <td style="text-align: center">$\ln\left(\dfrac{1+\sqrt{1-x^2}}{x}\right)$</td>
+      <td style="text-align: center">$-\dfrac{1}{x\sqrt{1-x^2}}$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\csch^{-1}x$</td>
+      <td style="text-align: center">$x\ne0$</td>
+      <td style="text-align: center">$\ln\left(\dfrac1x+\sqrt{1+x^{-2}}\right)$</td>
+      <td style="text-align: center">$-\dfrac{1}{\abs{x}\sqrt{1+x^2}}$</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>For $y=\sinh^{-1}x$, the equation $e^{2y}-2xe^y-1=0$ gives $e^y=x+\sqrt{x^2+1}$, the positive root. The inverse derivative is $1/\cosh y=1/\sqrt{1+x^2}$. For $\cosh^{-1}$, the nonnegative branch requires $e^y\ge1$. The reciprocal functions can be inverted by first replacing the argument with $1/x$.</p>
+
+<h3 id="integrating-inverse-hyperbolic-functions">Integrating Inverse Hyperbolic Functions</h3>
+
+<p>Use the same integration by parts formula. In particular, for $F(x)=\csch^{-1}x$,</p>
+
+<p>\[
+xF^\prime(x)=-\frac{x}{\abs{x}\sqrt{1+x^2}}
+=-\odv{}{x}\sinh^{-1}(\abs{x})
+\qquad(x\ne0).
+\]</p>
+
+<table class="centered scroll-table" style="width: fit-content; max-width: 100%; margin-inline: auto">
+  <thead>
+    <tr>
+      <th style="text-align: center">$F(x)$</th>
+      <th style="text-align: center">$\dps\int F(x)\dd{x}$</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: center">$\sinh^{-1}x$</td>
+      <td style="text-align: center">$x\sinh^{-1}x-\sqrt{1+x^2}+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\cosh^{-1}x$</td>
+      <td style="text-align: center">$x\cosh^{-1}x-\sqrt{x^2-1}+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\tanh^{-1}x$</td>
+      <td style="text-align: center">$x\tanh^{-1}x+\dfrac12\ln(1-x^2)+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\coth^{-1}x$</td>
+      <td style="text-align: center">$x\coth^{-1}x+\dfrac12\ln(x^2-1)+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\sech^{-1}x$</td>
+      <td style="text-align: center">$x\sech^{-1}x+\sin^{-1}x+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\csch^{-1}x$</td>
+      <td style="text-align: center">$x\csch^{-1}x+\sinh^{-1}(\abs{x})+C$</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="antiderivatives-given-by-inverse-hyperbolic-functions">Antiderivatives Given by Inverse Hyperbolic Functions</h3>
+
+<p>For $a&gt;0$, reversing the derivative formulas and using substitution gives</p>
+
+<table class="centered scroll-table" style="width: fit-content; max-width: 100%; margin-inline: auto">
+  <thead>
+    <tr>
+      <th style="text-align: center">Integrand</th>
+      <th style="text-align: center">Interval condition</th>
+      <th style="text-align: center">Antiderivative</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: center">$\dfrac{1}{\sqrt{x^2+a^2}}$</td>
+      <td style="text-align: center">$x\in\mathbb R$</td>
+      <td style="text-align: center">$\sinh^{-1}(x/a)+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\dfrac{1}{\sqrt{x^2-a^2}}$</td>
+      <td style="text-align: center">$x&gt;a$</td>
+      <td style="text-align: center">$\cosh^{-1}(x/a)+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\dfrac{1}{\sqrt{x^2-a^2}}$</td>
+      <td style="text-align: center">$x&lt;-a$</td>
+      <td style="text-align: center">$-\cosh^{-1}(-x/a)+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\dfrac{1}{a^2-x^2}$</td>
+      <td style="text-align: center">$\abs{x}&lt;a$</td>
+      <td style="text-align: center">$\dfrac1a\tanh^{-1}(x/a)+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\dfrac{1}{a^2-x^2}$</td>
+      <td style="text-align: center">$\abs{x}&gt;a$</td>
+      <td style="text-align: center">$\dfrac1a\coth^{-1}(x/a)+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\dfrac{1}{x\sqrt{a^2-x^2}}$</td>
+      <td style="text-align: center">$0&lt;x&lt;a$</td>
+      <td style="text-align: center">$-\dfrac1a\sech^{-1}(x/a)+C$</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">$\dfrac{1}{\abs{x}\sqrt{x^2+a^2}}$</td>
+      <td style="text-align: center">$x\ne0$</td>
+      <td style="text-align: center">$-\dfrac1a\csch^{-1}(x/a)+C$</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>On both intervals $\abs{x}&gt;a$, the antiderivative of $1/\sqrt{x^2-a^2}$ can also be written as $\ln\abs{x+\sqrt{x^2-a^2}}+C$.
+For $x\ne\pm a$, the two formulas for $1/(a^2-x^2)$ reduce to $\dfrac{1}{2a}\ln\abs{\dfrac{a+x}{a-x}}+C$.</p>
+
+  
+</article>
+
+
+
+  <div class="post-applause" data-applause-api="https://applause.chabouis.fr" data-post-url="http://localhost:4000/mathematics/derivatives-and-antiderivatives-of-trigonometric-and-hyperbolic-functions.html" hidden>
+    <button type="button" class="post-applause__button">
+      <i class="fa-solid fa-hands-clapping" aria-hidden="true"></i>
+      <span>Applaud</span>
+      <span class="post-applause__count" data-applause-count hidden></span>
+    </button>
+    <p class="post-applause__status" role="status"></p>
+  </div>
+
+
+
+
+
+
+  
+     
+
+
+  <aside class="about related mt4 mb4" role="complementary">
+    
+    
+
+<div class="author mt4">
+  
+
+  
+    
+
+
+<img src="/assets/img/piano.png" alt="Jiho Jun" class="avatar" width="120" height="120" loading="lazy">
+
+  
+
+  
+  
+  <h2 class="page-title hr-bottom">
+    About
+  </h2>
+
+  <p>Hello. <br>
+Please check my <a href="/resume/">Resume</a> to find out more about me!<br></p>
+
+
+
+  <div class="sidebar-social">
+    <span class="sr-only">Social:</span>
+<ul>
+  
+    
+      
+
+
+
+
+    
+      
+
+
+
+  
+
+  
+  
+  
+  
+
+  
+
+  
+
+  <li>
+    <a href="https://github.com/pianoforte0203" title="GitHub" class="no-mark-external">
+      <span class="icon-github"></span>
+      <span class="sr-only">GitHub</span>
+    </a>
+  </li>
+
+
+    
+      
+
+
+
+
+    
+      
+
+
+
+  
+
+  
+  
+  
+  
+
+  
+
+  
+
+  <li>
+    <a href="mailto:pianoforte0203@gmail.com" title="Email" class="no-mark-external">
+      <span class="icon-mail"></span>
+      <span class="sr-only">Email</span>
+    </a>
+  </li>
+
+
+    
+      
+
+
+
+  
+
+  
+  
+  
+  
+
+  
+
+  
+
+  <li>
+    <a href="https://facebook.com/100078342350761" title="Facebook" class="no-mark-external">
+      <span class="icon-facebook"></span>
+      <span class="sr-only">Facebook</span>
+    </a>
+  </li>
+
+
+    
+  
+</ul>
+
+  </div>
+</div>
+
+  </aside>
+
+
+  
+
+  
+    
+
+
+  
+
+  
+    
+
+
+                              <!--<aside class="other-projects related mb0" role="complementary">  <h2>Related Posts</h2>  <div class="columns">          <div class="column column-1-2">                  <article class="project-card">  <a href="/mathematics/logarithmic-and-exponential-functions.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/mathematics/logarithmic-and-exponential-functions.html" class="flip-title">Logarithmic and Exponential Functions</a>  </h3>      <a class="fill-card no-hover" href="/mathematics/logarithmic-and-exponential-functions.html" tabindex="-1"><span class="sr-only">Continue reading Logarithmic and Exponential Functions</span></a></article>              </div>          <div class="column column-1-2">                  <article class="project-card">  <a href="/mathematics/volumes-arc-length-and-centroids.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/mathematics/volumes-arc-length-and-centroids.html" class="flip-title">Volumes, Arc Length, and Centroids</a>  </h3>      <a class="fill-card no-hover" href="/mathematics/volumes-arc-length-and-centroids.html" tabindex="-1"><span class="sr-only">Continue reading Volumes, Arc Length, and Centroids</span></a></article>              </div>      </div></aside>--><aside class="related mb4" role="complementary">  <h2 class="hr-bottom">Related Posts</h2>  <ul class="related-posts">          <li class="h4">  <a href="/mathematics/logarithmic-and-exponential-functions.html" class="flip-title">    <span>              [Calculus 5.1]            Logarithmic and Exponential Functions    </span>  </a>      <time class="faded fine" datetime="2026-12-03T00:00:00+09:00">      03 Dec 2026    </time>  </li>          <li class="h4">  <a href="/mathematics/volumes-arc-length-and-centroids.html" class="flip-title">    <span>              [Calculus 4.4]            Volumes, Arc Length, and Centroids    </span>  </a>      <time class="faded fine" datetime="2026-12-02T00:00:00+09:00">      02 Dec 2026    </time>  </li>      </ul></aside>
+
+  
+
+  
+    
+<aside class="comments related" role="complementary">
+  <h2 class="hr-bottom">Comments</h2>
+  
+
+  
+  
+    <!--
+    <script type="text/javascript">
+      $(function () {
+        const origin = "https://giscus.app";
+        const iframe = "iframe.giscus-frame";
+        const lightTheme = "light";
+        const darkTheme = "dark_dimmed";
+
+        let giscusAttributes = {
+          "src": "https://giscus.app/client.js",
+          "data-repo": "pianoforte0203/pianoforte0203.github.io",
+          "data-repo-id": "R_kgDOIzH5VQ",
+          "data-category": "General",
+          "data-category-id": "DIC_kwDOIzH5Vc4CUUyX",
+          "data-mapping": "pathname",
+          "data-strict": "0",
+          "data-reactions-enabled": "1",
+          "data-emit-metadata": "0",
+          "data-input-position": "top",
+          "data-theme": "light",
+          "data-lang": "en",
+          "data-loading": "lazy",
+          "crossorigin": "anonymous",
+          "async": ""
+        };
+        let giscusScript = document.createElement("script");
+        Object.entries(giscusAttributes).forEach(([key, value]) => giscusScript.setAttribute(key, value));
+        document.getElementById("tail-wrapper").appendChild(giscusScript);
+        addEventListener("message", (event) => {
+          if (event.source === window && event.data &&
+                  event.data.direction === ModeToggle.ID) {
+            /* global theme mode changed */
+            const mode = event.data.message;
+            const theme = (mode === ModeToggle.DARK_MODE ? darkTheme : lightTheme);
+            const message = {
+              setConfig: {
+                theme: theme
+              }
+            };
+            const giscus = document.querySelector(iframe).contentWindow;
+            giscus.postMessage({ giscus: message }, origin);
+          }
+        });
+      });
+    </script>
+    -->
+
+    <script src="https://giscus.app/client.js" data-repo="pianoforte0203/pianoforte0203.github.io" data-repo-id="R_kgDOIzH5VQ" data-category="General" data-category-id="DIC_kwDOIzH5Vc4CUUyX" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="en" data-loading="lazy" crossorigin="anonymous" async>
+    </script>
+  
+
+
+</aside>
+
+
+  
+
+  
+<footer class="content" role="contentinfo">
+  <hr>
+  
+    <p><small class="copyright">© 2026. All rights reserved.
+</small></p>
+  
+  
+    <nav class="legal"><small>
+    
+      
+      <a class="heading flip-title" href="/licenses/">LICENSES</a>
+      |
+    
+      
+      <a class="heading flip-title" href="/cookies-policy/">COOKIES POLICY</a>
+      
+    
+    </small></nav>
+  
+  
+  <hr class="sr-only">
+</footer>
+
+
+</main>
+
+  <script>(() => {
+  const navigation = document.getElementById("_pushState");
+  if (!navigation) return;
+
+  function setupTagViews(main) {
+    const views = main.querySelector("[data-tag-post-views]");
+    const controls = views?.querySelector(".post-sort-controls");
+    if (!controls?.hidden) return;
+
+    const book = views.querySelector(".tag-toc");
+    const index = book.querySelector(".tag-toc__entries");
+    const chapterTitles = JSON.parse(book.dataset.chapterTitles || "null") || {};
+    const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: "base" });
+    const series = new Map();
+    const unnumbered = [];
+
+    for (const item of index.children) {
+      const classification = (item.dataset.classification || "").trim();
+      const match = /^(.+?)\s+(\d+(?:\.\d+)*)$/.exec(classification);
+      if (!match) {
+        unnumbered.push({ item, number: "" });
+        continue;
+      }
+
+      const [, seriesName, number] = match;
+      const chapterNumber = Number(number.split(".")[0]);
+      if (!series.has(seriesName)) series.set(seriesName, new Map());
+      const chapters = series.get(seriesName);
+      if (!chapters.has(chapterNumber)) chapters.set(chapterNumber, []);
+      chapters.get(chapterNumber).push({ item, number });
+    }
+
+    function chapter(label, entries, open) {
+      const details = document.createElement("details");
+      details.className = "tag-toc__chapter";
+      details.open = open;
+      const summary = document.createElement("summary");
+      summary.className = "heading";
+      summary.textContent = label;
+      const list = document.createElement("ul");
+      list.className = "tag-toc__entries";
+
+      for (const { item, number } of entries) {
+        if (number.includes(".")) {
+          const sectionNumber = document.createElement("span");
+          sectionNumber.className = "tag-toc__number";
+          sectionNumber.textContent = number;
+          item.prepend(sectionNumber);
+        }
+        list.append(item);
+      }
+      details.append(summary, list);
+      return details;
+    }
+
+    const contents = document.createDocumentFragment();
+    let firstChapter = true;
+    for (const seriesName of [...series.keys()].sort(collator.compare)) {
+      if (series.size > 1 || collator.compare(seriesName, book.dataset.tagTitle) !== 0) {
+        const heading = document.createElement("h2");
+        heading.className = "tag-toc__series";
+        heading.textContent = seriesName;
+        contents.append(heading);
+      }
+      const chapters = series.get(seriesName);
+      for (const chapterNumber of [...chapters.keys()].sort((a, b) => a - b)) {
+        const entries = chapters.get(chapterNumber).sort((a, b) => collator.compare(a.number, b.number));
+        const title = chapterTitles[chapterNumber];
+        const label = typeof title === "string" && title.trim()
+          ? "Chapter " + chapterNumber + " — " + title.trim()
+          : "Chapter " + chapterNumber;
+        contents.append(chapter(label, entries, firstChapter));
+        firstChapter = false;
+      }
+    }
+    if (unnumbered.length) {
+      contents.append(chapter(firstChapter ? "A–Z" : "Other notes", unnumbered, firstChapter));
+    }
+    index.replaceWith(contents);
+
+    controls.addEventListener("click", event => {
+      const button = event.target.closest("button[data-sort]");
+      if (!button) return;
+      for (const item of controls.querySelectorAll("button[data-sort]")) {
+        item.setAttribute("aria-pressed", String(item === button));
+      }
+      for (const panel of views.querySelectorAll("[data-sort-list]")) {
+        panel.hidden = panel.dataset.sortList !== button.dataset.sort;
+      }
+    });
+    controls.hidden = false;
+  }
+
+  setupTagViews(navigation);
+
+  /* Prepare the new archive before Hydejack paints the replacement. */
+  new MutationObserver(records => {
+    for (const record of records) {
+      for (const node of record.addedNodes) {
+        if (node.id === "_main") setupTagViews(node);
+      }
+    }
+  }).observe(navigation, { childList: true });
+})();
+</script>
+  <hy-drawer id="_drawer" class="" side="left" threshold="10" noscroll>
+  <header id="_sidebar" class="sidebar" role="banner">
+    
+
+
+
+
+<div class="sidebar-bg" style="background:center / cover url(/assets/img/note.jpg)"></div>
+
+    <div class="sidebar-sticky no-fouc">
+  <div class="sidebar-about">
+    
+      <a class="no-hover" href="/" tabindex="-1">
+        <img src="/assets/img/notebook-logo.png" class="avatar" alt="Jiho's Blog" width="120" height="120" loading="lazy">
+      </a>
+    
+    <a class="sidebar-title" href="/"><h2 class="h1">Jiho's Blog</h2></a>
+    
+    
+      <p class="">
+        <em>Appassionato</em>
+
+      </p>
+    
+  </div>
+
+  <nav class="sidebar-nav heading" role="navigation">
+    <span class="sr-only">Navigation:</span>
+<ul>
+  
+  
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+          <div class="list-wrapper">
+            <a href="/about/" class="sidebar-nav-item">About</a>
+            
+          </div>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+            <input type="checkbox" id="folder-checkbox-10">
+          
+          <div class="list-wrapper">
+            <a href="/mathematics/" class="sidebar-nav-item">Mathematics</a>
+            
+              <button class="spread-btn" onclick="javascript:spread(10)">
+                <label id="spread-icon-10" class="material-icons">arrow_right</label>
+              </button>
+            
+          </div>
+          
+            <ul class="list-body">
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-statistics/">Statistics</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-number-theory/">Number Theory</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-linear-algebra/">Linear Algebra</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-calculus/">Calculus</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-topology/">Topology</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-differential-geometry/">Differential Geometry</a>
+                </li>
+            </ul>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+            <input type="checkbox" id="folder-checkbox-11">
+          
+          <div class="list-wrapper">
+            <a href="/physics/" class="sidebar-nav-item">Physics</a>
+            
+              <button class="spread-btn" onclick="javascript:spread(11)">
+                <label id="spread-icon-11" class="material-icons">arrow_right</label>
+              </button>
+            
+          </div>
+          
+            <ul class="list-body">
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-classical-electromagnetism/">Classical Electromagnetism</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-quantum-mechanics/">Quantum Mechanics</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-fluid-mechanics/">Fluid Mechanics</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-classical-mechanics/">Classical Mechanics</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-elementary-physics/">Elementary Physics</a>
+                </li>
+            </ul>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+            <input type="checkbox" id="folder-checkbox-12">
+          
+          <div class="list-wrapper">
+            <a href="/computer-science/" class="sidebar-nav-item">Computer Science</a>
+            
+              <button class="spread-btn" onclick="javascript:spread(12)">
+                <label id="spread-icon-12" class="material-icons">arrow_right</label>
+              </button>
+            
+          </div>
+          
+            <ul class="list-body">
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-problem-solving/">Problem Solving</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-algorithms/">Algorithms</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-artificial-intelligence/">Artificial Intelligence</a>
+                </li>
+            </ul>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+            <input type="checkbox" id="folder-checkbox-13">
+          
+          <div class="list-wrapper">
+            <a href="/classical-music/" class="sidebar-nav-item">Classical Music</a>
+            
+              <button class="spread-btn" onclick="javascript:spread(13)">
+                <label id="spread-icon-13" class="material-icons">arrow_right</label>
+              </button>
+            
+          </div>
+          
+            <ul class="list-body">
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-ravel/">Ravel</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-rachmaninoff/">Rachmaninoff</a>
+                </li>
+            </ul>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+          <div class="list-wrapper">
+            <a href="/posts.html" class="sidebar-nav-item">Posts</a>
+            
+          </div>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+          <div class="list-wrapper">
+            <a href="/tags/" class="sidebar-nav-item">Tags</a>
+            
+          </div>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+          <div class="list-wrapper">
+            <a href="/gallery.html" class="sidebar-nav-item">Gallery</a>
+            
+          </div>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+          <div class="list-wrapper">
+            <a href="/resume/" class="sidebar-nav-item">Resume</a>
+            
+          </div>
+          
+        </li>
+      
+    
+  
+</ul>
+
+  </nav>
+
+  
+  <div class="sidebar-social">
+    <span class="sr-only">Social:</span>
+<ul>
+  
+    
+      
+
+
+
+
+    
+      
+
+
+
+  
+
+  
+  
+  
+  
+
+  
+
+  
+
+  <li>
+    <a href="https://github.com/pianoforte0203" title="GitHub" class="no-mark-external">
+      <span class="icon-github"></span>
+      <span class="sr-only">GitHub</span>
+    </a>
+  </li>
+
+
+    
+      
+
+
+
+
+    
+      
+
+
+
+  
+
+  
+  
+  
+  
+
+  
+
+  
+
+  <li>
+    <a href="mailto:pianoforte0203@gmail.com" title="Email" class="no-mark-external">
+      <span class="icon-mail"></span>
+      <span class="sr-only">Email</span>
+    </a>
+  </li>
+
+
+    
+      
+
+
+
+  
+
+  
+  
+  
+  
+
+  
+
+  
+
+  <li>
+    <a href="https://facebook.com/100078342350761" title="Facebook" class="no-mark-external">
+      <span class="icon-facebook"></span>
+      <span class="sr-only">Facebook</span>
+    </a>
+  </li>
+
+
+    
+  
+</ul>
+
+  </div>
+
+  <!--
+  <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Visitors&edge_flat=false"/>
+  -->
+
+</div>
+
+  </header>
+</hy-drawer>
+<hr class="sr-only" hidden>
+
+</hy-push-state>
+
+
+  
+    <script>(function () {
+  var root = document.documentElement;
+  var frame;
+  var timer;
+
+  document.addEventListener('hydejack-dark-mode-toggle', function () {
+    root.classList.add('theme-fading');
+    window.cancelAnimationFrame(frame);
+    window.clearTimeout(timer);
+
+    /* Wait for the shared fade to start before scheduling cleanup. */
+    frame = window.requestAnimationFrame(function () {
+      var duration = parseFloat(window.getComputedStyle(root).getPropertyValue('--theme-fade-duration')) || 0;
+      timer = window.setTimeout(function () {
+        root.classList.remove('theme-fading');
+      }, duration + 50);
+    });
+  });
+})();
+</script>
+  
+  <!--[if gt IE 10]><!---->
+<script nomodule>!function(){var t,n=document.createElement("script");!("noModule"in n)&&"onbeforeload"in n&&(t=!1,document.addEventListener("beforeload",function(e){if(e.target===n)t=!0;else if(!e.target.hasAttribute("nomodule")||!t)return;e.preventDefault()},!0),n.type="module",n.src=".",document.head.appendChild(n),n.remove())}();
+</script>
+<script src="/assets/js/hydejack-9.1.6.js" type="module"></script>
+<script src="/assets/js/LEGACY-hydejack-9.1.6.js" nomodule defer></script>
+<script src="/assets/js/sidebar-folder.js"></script>
+<script src="/assets/js/clap-button.js" defer></script>
+
+  <script src="/assets/js/post-search.js?v=1796327936" defer></script>
+
+<script src="/assets/js/katex.js"></script>
+
+  <script src="/assets/js/lightbox.js"></script>
+
+
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+  let config = {
+    startOnLoad: true,
+    fontFamily: "JetBrains Mono",
+    theme: "neutral"
+  };
+  mermaid.initialize(config);
+  mermaid.run({ querySelector: ".language-mermaid" });
+  document
+    .getElementById("_pushState")
+    .addEventListener("hy-push-state-after", function () {
+      mermaid.run({ querySelector: ".language-mermaid" });
+    });
+</script>
+
+<script>
+  document
+    .getElementById("_pushState")
+    .addEventListener("hy-push-state-load", function () {
+      apply_lightbox();
+    });
+  document
+    .getElementById("_pushState")
+    .addEventListener("hy-push-state-after", function () {
+      render_KaTeX();
+    });
+</script>
+
+
+  <script>!function(w, d) {
+    w.ga=w.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
+
+    /**/
+      if (navigator.CookiesOK) {
+        ga('create', 'G-VMBTN8BX5P', 'auto');
+      } else if (d.cookie.indexOf("hy--cookies-ok=true") > -1) {
+        ga('create', 'G-VMBTN8BX5P', {
+          'storage': 'none',
+          'clientId': localStorage ? localStorage.getItem('ga--client-id') : undefined
+        });
+      } else {
+        ga('create', 'G-VMBTN8BX5P', {
+          'storage': 'none'
+        });
+        ga('set', 'forceSSL', true);
+        ga('set', 'anonymizeIp', true);
+      }
+    /**/
+
+    var pushStateEl = d.getElementById('_pushState');
+    var timeoutId;
+    pushStateEl.addEventListener('hy-push-state-load', function() {
+      w.clearTimeout(timeoutId);
+      timeoutId = w.setTimeout(function() {
+        ga('set', 'page', w.location.pathname);
+        ga('send', 'pageview');
+      }, 500);
+    });
+
+    d.addEventListener('hy--cookies-ok', function () {
+      w.ga(function(tracker) {
+        w.ga("set", "anonymizeIp", undefined);
+        localStorage && localStorage.setItem("ga--client-id", tracker.get("clientId"));
+      });
+    });
+
+    w.loadJSDeferred('https://www.google-analytics.com/analytics.js');
+  }(window, document);</script>
+
+
+<script type="module">
+  if ('serviceWorker' in navigator) {
+    /**/
+    navigator.serviceWorker.getRegistration()
+      .then(r => r.unregister())
+      .catch(() => {});
+    /**/
+  }
+</script>
+<!--<![endif]-->
+
+  <!--
+<style>
+:root {
+  --cat-eye-x: 0px;
+  --cat-eye-y: 0px;
+}
+
+#floating-cat {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 130px;
+  height: 130px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+#floating-cat .cat,
+#floating-cat .cat * {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#floating-cat .cat,
+#floating-cat .ears,
+#floating-cat .eyes,
+#floating-cat .muzzle,
+#floating-cat .body,
+#floating-cat .paw,
+#floating-cat .tail,
+#floating-cat .tail-segment {
+  position: relative;
+}
+
+#floating-cat .head,
+#floating-cat .body,
+#floating-cat .paw,
+#floating-cat .tail-segment {
+  background-color: #000;
+}
+
+#floating-cat .left { float: left; }
+#floating-cat .right { float: right; }
+
+#floating-cat .cat {
+  margin-top: 8px;
+  transform: scale(0.45);
+  transform-origin: top right;
+  animation: cat-purr 5s infinite cubic-bezier(0,.75,1,.25);
+}
+
+/* ---------- HEAD ---------- */
+#floating-cat .head {
+  width: 100px;
+  height: 90px;
+  border-radius: 50%;
+  z-index: 100;
+  animation: cat-head-bob 5s infinite ease-in-out;
+}
+
+/* ---------- EARS ---------- */
+#floating-cat .ears {
+  top: -20px;
+  z-index: -100;
+}
+
+#floating-cat .ear {
+  width: 0;
+  height: 0;
+  border-left: 25px solid transparent;
+  border-right: 25px solid transparent;
+  border-bottom: 50px solid #000;
+}
+
+#floating-cat .ear.left {
+  transform: rotate(-20deg) translateX(-10px);
+}
+
+#floating-cat .ear.right {
+  transform: rotate(20deg) translateX(10px);
+}
+
+/* ---------- EYES ---------- */
+#floating-cat .eyes {
+  top: -18px;
+  width: 60%;
+}
+
+#floating-cat .eye {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: #FFD700;
+  animation: cat-eye-blink 5s infinite;
+  position: relative;
+  overflow: hidden;
+}
+
+#floating-cat .pupil {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #000;
+  top: 50%;
+  left: 50%;
+  transform: translate(
+    calc(-50% + var(--cat-eye-x)),
+    calc(-50% + var(--cat-eye-y))
+  );
+  transition: transform 0.05s linear;
+}
+
+/* ---------- MUZZLE ---------- */
+#floating-cat .muzzle {
+  top: 50px;
+}
+
+#floating-cat .nose {
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-top: 10px solid #666;
+}
+
+/* ---------- BODY ---------- */
+#floating-cat .body {
+  width: 200px;
+  height: 120px;
+  border-top-left-radius: 200px;
+  border-top-right-radius: 200px;
+  border-bottom-right-radius: 20px;
+  top: -75px;
+  left: 90px;
+  z-index: -10;
+}
+
+#floating-cat .paw {
+  height: 30px;
+  width: 50px;
+  border-radius: 25px;
+  left: -100px;
+  top: 90px;
+}
+
+/* ---------- TAIL ---------- */
+#floating-cat .tail {
+  left: 178.5px;
+  top: -100px;
+  transform: rotate(90deg);
+}
+
+#floating-cat .tail-segment {
+  height: 20px;
+  width: 30px;
+  border-radius: 25px;
+  top: 0;
+  left: 10px;
+  animation: cat-tail-swish 5s infinite cubic-bezier(.8,0,.2,1);
+}
+
+/* ---------- ANIMATIONS ---------- */
+@keyframes cat-tail-swish {
+  0%,10% {transform: rotate(12deg);}
+  40% {transform: rotate(-5deg);}
+  50% {transform: rotate(5deg);}
+  60% {transform: rotate(-5deg);}
+  100% {transform: rotate(12deg);}
+}
+
+@keyframes cat-head-bob {
+  0%,10% {transform: translate(-15px, 45px);}
+  30%,75% {transform: translate(0, 0);}
+  90%,100% {transform: translate(-15px, 45px);}
+}
+
+@keyframes cat-eye-blink {
+  0%,10%,95%,100% {transform: scaleY(0);}
+  15%,48%,52%,90% {transform: scaleY(1);}
+  50% {transform: scaleY(0);}
+}
+
+@keyframes cat-purr {
+  0%,2%,4%,6%,8%,10%,12%,14%,16%,18%,20%,95%,97%,99% {left: -1px;}
+  1%,3%,5%,7%,9%,11%,13%,15%,17%,19%,21%,94%,96%,98%,100% {left: 0;}
+}
+</style>
+
+<div id="floating-cat" aria-hidden="true">
+  <div class="cat">
+    <div class="head">
+      <div class="ears">
+        <div class="ear left"></div>
+        <div class="ear right"></div>
+      </div>
+
+      <div class="eyes">
+        <div class="eye left"><div class="pupil"></div></div>
+        <div class="eye right"><div class="pupil"></div></div>
+      </div>
+
+      <div class="muzzle">
+        <div class="nose"></div>
+      </div>
+    </div>
+
+    <div class="body">
+      <div class="paw"></div>
+    </div>
+
+    <div class="tail">
+      <div class="tail-segment">
+        <div class="tail-segment">
+          <div class="tail-segment">
+            <div class="tail-segment">
+              <div class="tail-segment">
+                <div class="tail-segment">
+                  <div class="tail-segment">
+                    <div class="tail-segment">
+                      <div class="tail-segment">
+                        <div class="tail-segment">
+                          <div class="tail-segment">
+                            <div class="tail-segment">
+                              <div class="tail-segment">
+                                <div class="tail-segment"></div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var box = document.getElementById('floating-cat');
+  var toc = document.getElementById('markdown-toc');
+  if (!box) return;
+
+  var MAX_OFFSET = 4;
+  var GAP = 12;
+  var MIN_EDGE = 12;
+
+  function hideCat() {
+    box.style.display = 'none';
+  }
+
+  function placeCat() {
+    if (!toc) {
+      hideCat();
+      return;
+    }
+
+    var tocRect = toc.getBoundingClientRect();
+    var width = box.offsetWidth || 0;
+    var height = box.offsetHeight || 0;
+    var scrollX = window.pageXOffset || document.documentElement.scrollLeft || 0;
+    var scrollY = window.pageYOffset || document.documentElement.scrollTop || 0;
+
+    if (!tocRect.width || !tocRect.height || !width || !height) {
+      hideCat();
+      return;
+    }
+
+    var left = tocRect.left + scrollX + (tocRect.width - width) / 2;
+    var maxLeft = scrollX + window.innerWidth - width - MIN_EDGE;
+    var minLeft = scrollX + MIN_EDGE;
+    left = Math.min(Math.max(left, minLeft), maxLeft);
+
+    var top = tocRect.top + scrollY - height - GAP;
+    var minTop = scrollY + MIN_EDGE;
+    top = Math.max(top, minTop);
+
+    box.style.display = 'block';
+    box.style.left = left + 'px';
+    box.style.top = top + 'px';
+  }
+
+  function updateEyes(e) {
+    var rect = box.getBoundingClientRect();
+    var x = e.clientX - rect.left;
+    var y = e.clientY - rect.top;
+
+    var centerX = rect.width / 2;
+    var centerY = rect.height / 2;
+
+    var dx = x - centerX;
+    var dy = y - centerY;
+
+    var dist = Math.hypot(dx, dy) || 1;
+    dx /= dist;
+    dy /= dist;
+
+    root.style.setProperty('--cat-eye-x', dx * MAX_OFFSET + 'px');
+    root.style.setProperty('--cat-eye-y', dy * MAX_OFFSET + 'px');
+  }
+
+  function resetEyes() {
+    root.style.setProperty('--cat-eye-x', '0px');
+    root.style.setProperty('--cat-eye-y', '0px');
+  }
+
+  window.addEventListener('mousemove', updateEyes);
+  window.addEventListener('mouseleave', resetEyes);
+  window.addEventListener('scroll', placeCat, { passive: true });
+  window.addEventListener('resize', placeCat);
+  window.addEventListener('load', placeCat);
+  placeCat();
+  requestAnimationFrame(placeCat);
+})();
+</script>
+-->
+
+
+<div hidden>
+  
+  <h2 class="sr-only">Templates (for web app):</h2>
+
+  <template id="_animation-template">
+  <div class="animation-main fixed-top">
+    <nav id="breadcrumbs" class="screen-only"><ul>
+  
+  
+</ul></nav>
+
+    <div class="content">
+      <div class="page"></div>
+    </div>
+  </div>
+</template>
+
+  <template id="_loading-template">
+  <div class="loading nav-btn fr">
+    <span class="sr-only">Loading…</span>
+    <span class="icon-cog"></span>
+  </div>
+</template>
+
+  <template id="_error-template">
+  <div class="page">
+    <h1 class="page-title">Error</h1>
+    
+    
+    <p class="lead">
+      Sorry, an error occurred while loading <a class="this-link" href=""></a>.
+
+    </p>
+  </div>
+</template>
+
+  <template id="_permalink-template">
+  <a href="#" class="permalink">
+    <span class="sr-only">Permalink</span>
+    <span class="content-hash"></span>
+  </a>
+</template>
+
+  
+    <template id="_cookies-banner-template">
+  <div id="_cookies-banner" class="navbar fixed-bottom CookiesOK">
+    <div class="content">
+      <div class="nav-btn-bar">
+        <small class="faded">
+          <span>This site uses cookies. <a href="/cookies-policy/">Cookies Policy</a>.
+</span>
+          <button id="_cookies-ok" class="btn btn-primary btn-sm">Okay</button>
+        </small>
+      </div>
+    </div>
+  </div>
+</template>
+
+  
+  
+    <template id="_dark-mode-template">
+  <button id="_dark-mode" class="nav-btn no-hover">
+    <span class="sr-only">Dark Mode</span>
+    <span class="icon-brightness-contrast"></span>
+  </button>
+</template>
+
+  
+</div>
+
+<script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer></script>
+<div class="elfsight-app-72805aa7-c85a-4e3d-ac49-24dba36d6185" data-elfsight-app-lazy></div>
+
+</body>
+</html>

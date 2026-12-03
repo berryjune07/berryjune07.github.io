@@ -70,11 +70,12 @@ main:not(.layout-resume) {
 
     page-break-inside: avoid;
 
-    transition: transform 500ms ease;
+    --project-movement-timing: 500ms ease;
+    @include theme-color-transition(background-color color, 0s, (transform var(--project-movement-timing),));
     will-change: transform;
     &:hover {
       transform: translateY(-0.25rem);
-      transition: transform 250ms ease;
+      --project-movement-timing: 250ms ease;
     }
 
     > a.flip-project {

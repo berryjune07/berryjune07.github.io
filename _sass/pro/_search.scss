@@ -1,3 +1,5 @@
+@import "theme-fade";
+
 #_navbar.post-search-open {
   transform: none !important;
 
@@ -21,6 +23,7 @@
   background: var(--body-bg);
   color: var(--body-color);
   box-shadow: 0 .7rem 1.6rem rgba(0, 0, 0, .16);
+  @include theme-color-transition(background-color border-color color);
 
   &[hidden] {
     display: none;
@@ -59,6 +62,7 @@
     transform: translateY(-50%);
     color: var(--gray);
     pointer-events: none;
+    @include theme-color-transition(color);
   }
 
   &__scope {
@@ -72,10 +76,11 @@
     top: 50%;
     width: .42rem;
     height: .42rem;
-    border-right: 2px solid currentColor;
-    border-bottom: 2px solid currentColor;
+    border-right: 2px solid var(--body-color);
+    border-bottom: 2px solid var(--body-color);
     transform: translateY(-70%) rotate(45deg);
     pointer-events: none;
+    @include theme-color-transition(border-color);
   }
 
   &__query input,
@@ -87,6 +92,7 @@
     background: var(--body-bg);
     color: inherit;
     font: inherit;
+    @include theme-color-transition(background-color border-color color);
   }
 
   &__query input {
@@ -119,6 +125,7 @@
     background: transparent;
     color: var(--gray);
     cursor: pointer;
+    @include theme-color-transition(background-color color);
   }
 
   &__fields :focus-visible {
@@ -133,6 +140,7 @@
     border-top: 1px solid var(--border-color);
     color: var(--gray);
     font-size: .85rem;
+    @include theme-color-transition(border-color color);
 
     &:empty {
       display: none;
@@ -151,6 +159,7 @@
       padding: .8rem 0;
       border-top: 1px solid var(--border-color);
       overflow-wrap: anywhere;
+      @include theme-color-transition(border-color);
     }
 
     a {
@@ -208,12 +217,14 @@
     background: var(--body-bg);
     color: var(--body-color);
     box-shadow: 0 .3rem 1rem rgba(0, 0, 0, .15);
+    @include theme-color-transition(background-color border-color color);
   }
 
   .post-search__scope option {
     padding: .5rem .6rem;
     border-radius: .2rem;
     cursor: pointer;
+    @include theme-color-transition(background-color);
 
     &:checked,
     &:hover,

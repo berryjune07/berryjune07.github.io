@@ -61,6 +61,8 @@
   transition: none;
 }
 
+@import "theme-fade";
+
 @mixin fallback-image() {
   background-position: center;
   background-repeat: no-repeat;

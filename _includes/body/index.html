@@ -13,10 +13,14 @@
   {% if page.cover %}{{ sidebar }}{% endif %}
   {% include_cached body/menu.html %}
   {% include body/main.html %}
+  <script>{% include scripts/tag-post-views.js %}</script>
   {% unless page.cover %}{{ sidebar }}{% endunless %}
 </hy-push-state>
 
 {% unless page.redirect %}
+  {% if site.hydejack.dark_mode.icon %}
+    <script>{% include scripts/theme-fade.js %}</script>
+  {% endif %}
   {% include_cached body/scripts.html %}
   {% include my-body.html %}
 {% endunless %}

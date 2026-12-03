@@ -57,6 +57,7 @@
   .post-date.post-meta {
     padding-bottom: .55rem;
     border-bottom: 1px solid var(--border-color);
+    @include theme-color-transition(border-color);
   }
 }
 
@@ -133,6 +134,7 @@
 .post-applause {
   text-align: center;
   border-top: 1px solid var(--border-color);
+  @include theme-color-transition(border-color);
   margin-bottom: 2.5rem;
   padding-top: 1.15rem;
 }
@@ -147,6 +149,7 @@
   border-radius: .3rem;
   background: var(--body-bg);
   color: var(--body-color);
+  @include theme-color-transition(background-color border-color color);
   font-size: .9rem;
   cursor: pointer;
 
@@ -162,6 +165,7 @@
 .post-applause__count {
   min-width: 1.5em;
   border-left: 1px solid var(--border-color);
+  @include theme-color-transition(border-color);
   padding-left: .5rem;
   font-variant-numeric: tabular-nums;
 }
@@ -199,6 +203,7 @@
 
 :root {
   --box-transition-duration: 200ms;
+  --box-color-timing: var(--theme-fade-timing, var(--box-transition-duration) ease);
 }
 
 // Resume
@@ -251,7 +256,7 @@ img.centered {
   background: var(--body-bg);
   color: inherit;
   line-height: 1;
-  transition: background-color 150ms ease;
+  @include theme-color-transition(background-color border-color outline-color color, 150ms ease);
   cursor: pointer;
 
   &:hover,
@@ -285,6 +290,7 @@ img.centered {
 
 .tag-toc {
   border-top: 1px solid var(--border-color);
+  @include theme-color-transition(border-color);
 }
 
 .tag-toc__series {
@@ -294,6 +300,7 @@ img.centered {
 
 .tag-toc__chapter {
   border-bottom: 1px solid var(--border-color);
+  @include theme-color-transition(border-color);
 
   > summary {
     display: flex;
@@ -303,6 +310,7 @@ img.centered {
     padding: .55rem .75rem;
     list-style: none;
     cursor: pointer;
+    @include theme-color-transition(background-color);
 
     &::-webkit-details-marker {
       display: none;
@@ -313,9 +321,10 @@ img.centered {
       flex: none;
       width: .42rem;
       height: .42rem;
-      border: solid currentColor;
+      border: solid var(--body-color);
       border-width: 0 1px 1px 0;
       transform: rotate(-45deg);
+      @include theme-color-transition(border-color);
     }
 
     &:hover {
@@ -462,7 +471,8 @@ code.language-mermaid {
 
 pre {
   border-color: transparent;
-  transition: border-color 0.5s ease;
+  --code-border-timing: .5s ease;
+  @include theme-color-transition(background-color, 0s, (border-color var(--theme-fade-timing, var(--code-border-timing)),));
 
   &::-webkit-scrollbar {
     height: 8px;
@@ -471,7 +481,7 @@ pre {
 
   &:hover {
     border-color: var(--gray);
-    transition: border-color 0.2s ease;
+    --code-border-timing: .2s ease;
   }
 
   &::-webkit-scrollbar-thumb {
@@ -481,6 +491,27 @@ pre {
     border-right-style: inset;
     border-right-width: calc(100vw + 100vh);
   }
+}
+
+div.highlight > button,
+div.highlight:hover > button {
+  @include theme-color-transition(background-color border-color color, 0s, (opacity var(--copy-opacity-timing),));
+}
+
+div.highlight > button {
+  --copy-opacity-timing: 300ms;
+}
+
+div.highlight:hover > button {
+  --copy-opacity-timing: 100ms;
+}
+
+.pagination-item > * {
+  @include theme-color-transition(background-color, 0s, (border-color var(--theme-fade-timing, 1s ease),));
+}
+
+hr.dingbat::after {
+  @include theme-color-transition(color);
 }
 
 // Category tag cloud
@@ -501,7 +532,7 @@ pre {
   font-family: var(--font-family-heading);
   font-weight: var(--font-weight-heading);
   font-variant-numeric: tabular-nums;
-  transition: color var(--box-transition-duration) ease, background-color var(--box-transition-duration) ease, border-color var(--box-transition-duration) ease, box-shadow var(--box-transition-duration) ease;
+  transition: color var(--box-color-timing), background-color var(--box-color-timing), border-color var(--box-color-timing), box-shadow var(--box-transition-duration) ease;
 }
 
 .tags-category-grid {
@@ -516,7 +547,7 @@ pre {
   border-radius: 14px;
   background: var(--body-bg);
   box-shadow: 0 10px 28px rgba(0, 0, 0, 0.05);
-  transition: background-color var(--box-transition-duration) ease, border-color var(--box-transition-duration) ease, box-shadow var(--box-transition-duration) ease;
+  transition: background-color var(--box-color-timing), border-color var(--box-color-timing), box-shadow var(--box-transition-duration) ease;
 }
 
 .tags-category-card__header {
@@ -559,7 +590,7 @@ pre {
   font-family: var(--font-family-heading);
   font-weight: var(--font-weight-heading);
   font-variant-numeric: tabular-nums;
-  transition: color var(--box-transition-duration) ease, background-color var(--box-transition-duration) ease, border-color var(--box-transition-duration) ease, box-shadow var(--box-transition-duration) ease;
+  transition: color var(--box-color-timing), background-color var(--box-color-timing), border-color var(--box-color-timing), box-shadow var(--box-transition-duration) ease;
 }
 
 .category-tag-cloud {
@@ -569,7 +600,7 @@ pre {
   border-radius: 12px;
   background: var(--gray-bg);
   font-family: var(--font-family-heading);
-  transition: background-color var(--box-transition-duration) ease, border-color var(--box-transition-duration) ease, box-shadow var(--box-transition-duration) ease;
+  transition: background-color var(--box-color-timing), border-color var(--box-color-timing), box-shadow var(--box-transition-duration) ease;
 }
 
 .category-tag-cloud__title {
@@ -597,7 +628,7 @@ pre {
   color: var(--body-color);
   font-weight: var(--font-weight);
   text-decoration: none;
-  transition: color var(--box-transition-duration) ease, background-color var(--box-transition-duration) ease, box-shadow var(--box-transition-duration) ease, border-color var(--box-transition-duration) ease;
+  transition: color var(--box-color-timing), background-color var(--box-color-timing), border-color var(--box-color-timing), box-shadow var(--box-transition-duration) ease;
 }
 
 .category-tag-cloud__badge {
@@ -613,7 +644,7 @@ pre {
   font-family: var(--font-family-heading);
   font-weight: var(--font-weight-heading);
   font-variant-numeric: tabular-nums;
-  transition: color var(--box-transition-duration) ease, background-color var(--box-transition-duration) ease, border-color var(--box-transition-duration) ease, box-shadow var(--box-transition-duration) ease;
+  transition: color var(--box-color-timing), background-color var(--box-color-timing), border-color var(--box-color-timing), box-shadow var(--box-transition-duration) ease;
 }
 
 .category-tag-cloud__item--empty {
@@ -646,7 +677,7 @@ pre {
   font-weight: var(--font-weight-heading);
   text-decoration: none;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
-  transition: transform var(--box-transition-duration) ease, box-shadow var(--box-transition-duration) ease, border-color var(--box-transition-duration) ease, color var(--box-transition-duration) ease, background-color var(--box-transition-duration) ease;
+  transition: transform var(--box-transition-duration) ease, box-shadow var(--box-transition-duration) ease, color var(--box-color-timing), border-color var(--box-color-timing), background-color var(--box-color-timing);
 }
 
 .tag-category-return__icon {
@@ -659,7 +690,7 @@ pre {
   background: var(--gray-bg);
   color: var(--accent-color);
   font-weight: var(--font-weight-heading);
-  transition: background-color var(--box-transition-duration) ease, color var(--box-transition-duration) ease;
+  transition: background-color var(--box-color-timing), color var(--box-color-timing);
 }
 
 .tag-category-return__text {
@@ -683,7 +714,7 @@ pre {
 
 table {
   border-color: transparent;
-  transition: border-color 0.5s ease;
+  @include theme-color-transition(border-color, .5s ease);
 
   &::-webkit-scrollbar {
     height: 8px;
@@ -691,7 +722,7 @@ table {
 
   &:hover {
     border-color: var(--gray);
-    transition: border-color 0.2s ease;
+    @include theme-color-transition(border-color, .2s ease);
   }
 
   &::-webkit-scrollbar-thumb {

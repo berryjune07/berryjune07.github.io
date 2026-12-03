@@ -1,73 +1,467 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="3.9.2">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-03T18:45:22+09:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">Jiho’s Blog</title><subtitle>noting down my thoughts and experiences
-</subtitle><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><entry><title type="html">Inverse Functions and Their Derivatives</title><link href="http://localhost:4000/mathematics/inverse-functions-and-their-derivatives.html" rel="alternate" type="text/html" title="Inverse Functions and Their Derivatives" /><published>2026-12-03T00:00:00+09:00</published><updated>2026-12-03T00:00:00+09:00</updated><id>http://localhost:4000/mathematics/inverse-functions-and-their-derivatives</id><content type="html" xml:base="http://localhost:4000/mathematics/inverse-functions-and-their-derivatives.html">&lt;!--more--&gt;
-&lt;ul id=&quot;markdown-toc&quot;&gt;
-  &lt;li&gt;&lt;a href=&quot;#inverse-functions&quot; id=&quot;markdown-toc-inverse-functions&quot;&gt;Inverse Functions&lt;/a&gt;    &lt;ul&gt;
-      &lt;li&gt;&lt;a href=&quot;#monotonicity-and-continuity&quot; id=&quot;markdown-toc-monotonicity-and-continuity&quot;&gt;Monotonicity and Continuity&lt;/a&gt;&lt;/li&gt;
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="3.9.2">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-04T04:58:56+09:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">Jiho’s Blog</title><subtitle>noting down my thoughts and experiences
+</subtitle><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><entry><title type="html">Derivatives and Antiderivatives of Trigonometric and Hyperbolic Functions</title><link href="http://localhost:4000/mathematics/derivatives-and-antiderivatives-of-trigonometric-and-hyperbolic-functions.html" rel="alternate" type="text/html" title="Derivatives and Antiderivatives of Trigonometric and Hyperbolic Functions" /><published>2026-12-04T00:00:00+09:00</published><updated>2026-12-04T00:00:00+09:00</updated><id>http://localhost:4000/mathematics/derivatives-and-antiderivatives-of-trigonometric-and-hyperbolic-functions</id><content type="html" xml:base="http://localhost:4000/mathematics/derivatives-and-antiderivatives-of-trigonometric-and-hyperbolic-functions.html">&lt;ul id=&quot;markdown-toc&quot;&gt;
+  &lt;li&gt;&lt;a href=&quot;#trigonometric-functions&quot; id=&quot;markdown-toc-trigonometric-functions&quot;&gt;Trigonometric Functions&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;#inverse-trigonometric-functions&quot; id=&quot;markdown-toc-inverse-trigonometric-functions&quot;&gt;Inverse Trigonometric Functions&lt;/a&gt;    &lt;ul&gt;
+      &lt;li&gt;&lt;a href=&quot;#branches-and-derivatives&quot; id=&quot;markdown-toc-branches-and-derivatives&quot;&gt;Branches and Derivatives&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href=&quot;#integrating-inverse-trigonometric-functions&quot; id=&quot;markdown-toc-integrating-inverse-trigonometric-functions&quot;&gt;Integrating Inverse Trigonometric Functions&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href=&quot;#antiderivatives-given-by-inverse-trigonometric-functions&quot; id=&quot;markdown-toc-antiderivatives-given-by-inverse-trigonometric-functions&quot;&gt;Antiderivatives Given by Inverse Trigonometric Functions&lt;/a&gt;&lt;/li&gt;
     &lt;/ul&gt;
   &lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;#derivatives-of-inverse-functions&quot; id=&quot;markdown-toc-derivatives-of-inverse-functions&quot;&gt;Derivatives of Inverse Functions&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;#hyperbolic-functions&quot; id=&quot;markdown-toc-hyperbolic-functions&quot;&gt;Hyperbolic Functions&lt;/a&gt;    &lt;ul&gt;
+      &lt;li&gt;&lt;a href=&quot;#definitions-and-identities&quot; id=&quot;markdown-toc-definitions-and-identities&quot;&gt;Definitions and Identities&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href=&quot;#derivatives-and-antiderivatives&quot; id=&quot;markdown-toc-derivatives-and-antiderivatives&quot;&gt;Derivatives and Antiderivatives&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;#inverse-hyperbolic-functions&quot; id=&quot;markdown-toc-inverse-hyperbolic-functions&quot;&gt;Inverse Hyperbolic Functions&lt;/a&gt;    &lt;ul&gt;
+      &lt;li&gt;&lt;a href=&quot;#logarithmic-forms-and-derivatives&quot; id=&quot;markdown-toc-logarithmic-forms-and-derivatives&quot;&gt;Logarithmic Forms and Derivatives&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href=&quot;#integrating-inverse-hyperbolic-functions&quot; id=&quot;markdown-toc-integrating-inverse-hyperbolic-functions&quot;&gt;Integrating Inverse Hyperbolic Functions&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href=&quot;#antiderivatives-given-by-inverse-hyperbolic-functions&quot; id=&quot;markdown-toc-antiderivatives-given-by-inverse-hyperbolic-functions&quot;&gt;Antiderivatives Given by Inverse Hyperbolic Functions&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
 &lt;/ul&gt;
 
-&lt;h2 id=&quot;inverse-functions&quot;&gt;Inverse Functions&lt;/h2&gt;
+&lt;h2 id=&quot;trigonometric-functions&quot;&gt;Trigonometric Functions&lt;/h2&gt;
 
-&lt;p&gt;A function $f:D\to\mathbb{R}$ is &lt;strong&gt;one-to-one&lt;/strong&gt; if&lt;/p&gt;
+&lt;p&gt;Each derivative is taken in the interior of the function’s domain. In every antiderivative formula below, $C$ is an arbitrary constant on each connected interval of the integrand’s domain.&lt;/p&gt;
+
+&lt;!--more--&gt;
+
+&lt;table class=&quot;centered scroll-table&quot; style=&quot;width: fit-content; max-width: 100%; margin-inline: auto&quot;&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;$F(x)$&lt;/th&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;$F^\prime(x)$&lt;/th&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;$\dps\int F(x)\dd{x}$&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\sin x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\cos x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$-\cos x+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\cos x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$-\sin x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\sin x+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\tan x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\sec^2 x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$-\ln\abs{\cos x}+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\cot x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$-\csc^2 x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\ln\abs{\sin x}+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\sec x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\sec x\tan x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\ln\abs{\sec x+\tan x}+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\csc x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$-\csc x\cot x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\ln\abs{\csc x-\cot x}+C$&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;The last four antiderivatives follow from the &lt;a href=&quot;/mathematics/logarithmic-and-exponential-functions.html#differentiation-and-integration&quot;&gt;logarithmic derivative&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h2 id=&quot;inverse-trigonometric-functions&quot;&gt;Inverse Trigonometric Functions&lt;/h2&gt;
+
+&lt;p&gt;To define the inverses, restrict each trigonometric function to a one-to-one branch.&lt;/p&gt;
+
+&lt;h3 id=&quot;branches-and-derivatives&quot;&gt;Branches and Derivatives&lt;/h3&gt;
+
+&lt;p&gt;The range in the table is the chosen branch of the original function. Each derivative is taken in the interior of the inverse domain.&lt;/p&gt;
+
+&lt;table class=&quot;centered scroll-table&quot; style=&quot;width: fit-content; max-width: 100%; margin-inline: auto&quot;&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;Inverse $F(x)$&lt;/th&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;Domain&lt;/th&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;Range&lt;/th&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;$F^\prime(x)$&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\sin^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$[-1,1]$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$[-\pi/2,\pi/2]$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\dfrac{1}{\sqrt{1-x^2}}$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\cos^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$[-1,1]$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$[0,\pi]$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$-\dfrac{1}{\sqrt{1-x^2}}$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\tan^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\mathbb{R}$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$(-\pi/2,\pi/2)$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\dfrac{1}{1+x^2}$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\cot^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\mathbb{R}$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$(0,\pi)$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$-\dfrac{1}{1+x^2}$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\sec^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\abs{x}\ge1$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$[0,\pi/2)\cup(\pi/2,\pi]$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\dfrac{1}{\abs{x}\sqrt{x^2-1}}$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\csc^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\abs{x}\ge1$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$[-\pi/2,0)\cup(0,\pi/2]$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$-\dfrac{1}{\abs{x}\sqrt{x^2-1}}$&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;Apply the &lt;a href=&quot;/mathematics/inverse-functions-and-their-derivatives.html#derivatives-of-inverse-functions&quot;&gt;derivative rule for inverse functions&lt;/a&gt; on the interior of each branch. For $y=\sin^{-1}x$, we have $\sin y=x$ and $\cos y&amp;gt;0$ there, so&lt;/p&gt;
 
 &lt;p&gt;\[
-f(x_1)=f(x_2)\implies x_1=x_2
-\qquad(x_1,x_2\in D).
+\odv{y}{x}=\frac{1}{\cos y}=\frac{1}{\sqrt{1-x^2}}.
 \]&lt;/p&gt;
 
-&lt;p&gt;In this case, for each $y\in f(D)$, there is a unique $x\in D$ satisfying $f(x)=y$. The &lt;strong&gt;inverse function&lt;/strong&gt; $f^{-1}:f(D)\to D$ sends $y$ to that $x$. Thus&lt;/p&gt;
+&lt;p&gt;For $y=\sec^{-1}x$, the chosen branch gives $\sec y$ and $\tan y$ the same sign wherever $\abs{x}&amp;gt;1$. Thus $\sec y\tan y=\abs{x}\sqrt{x^2-1}$, which accounts for the absolute value in the derivative.&lt;/p&gt;
+
+&lt;h3 id=&quot;integrating-inverse-trigonometric-functions&quot;&gt;Integrating Inverse Trigonometric Functions&lt;/h3&gt;
+
+&lt;p&gt;By &lt;a href=&quot;/mathematics/integration-by-substitution.html#integration-by-parts&quot;&gt;integration by parts&lt;/a&gt;, taking $u=F(x)$ and $\d v=\d x$ gives&lt;/p&gt;
 
 &lt;p&gt;\[
-f^{-1}(f(x))=x\quad(x\in D),\qquad
-f(f^{-1}(y))=y\quad(y\in f(D)).
+\int F(x)\dd{x}=xF(x)-\int xF^\prime(x)\dd{x}.
 \]&lt;/p&gt;
 
-&lt;p&gt;The graphs of $f$ and $f^{-1}$ are reflections of each other across $y=x$.
-The horizontal line test for $f$ follows from the vertical line test for its reflected graph.&lt;/p&gt;
-
-&lt;h3 id=&quot;monotonicity-and-continuity&quot;&gt;Monotonicity and Continuity&lt;/h3&gt;
-
-&lt;p&gt;A strictly monotone function is one-to-one. Conversely, a continuous one-to-one function on an interval is strictly monotone.
-Indeed, for $a&amp;lt;b&amp;lt;c$ in the interval, $f(b)$ must lie strictly between $f(a)$ and $f(c)$. Otherwise, by the &lt;a href=&quot;/mathematics/continuity-of-a-function.html#intermediate-value-theorem&quot;&gt;Intermediate Value Theorem&lt;/a&gt;, some value would be attained in both $(a,b)$ and $(b,c)$.
-In any finite increasing list of points, successive triples force the same direction of inequality for all consecutive pairs. Applying this to a list containing any two pairs proves strict monotonicity.&lt;/p&gt;
-
-&lt;p&gt;Suppose that $I$ is an open interval and $f$ is continuous and one-to-one on $I$. Write $J=f(I)$. Then $J$ is an open interval and $f^{-1}:J\to I$ is continuous.&lt;/p&gt;
-
-&lt;p&gt;&lt;em&gt;Proof.&lt;/em&gt;
-The Intermediate Value Theorem implies that $J$ is an interval. Fix $x_0\in I$ and set $y_0=f(x_0)$. For $\varepsilon&amp;gt;0$, choose $0&amp;lt;\eta&amp;lt;\varepsilon$ such that $x_0\pm\eta\in I$.
-The two values $f(x_0-\eta)$ and $f(x_0+\eta)$ lie on opposite sides of $y_0$. By the Intermediate Value Theorem, the interval between these values lies in $J$. Put&lt;/p&gt;
+&lt;p&gt;For $F(x)=\sin^{-1}x$, the remaining integral is $\int x/\sqrt{1-x^2}\dd{x}=-\sqrt{1-x^2}+C$. For the inverse secant and cosecant, the relevant identity is&lt;/p&gt;
 
 &lt;p&gt;\[
-\delta=\min\bigl(\abs{f(x_0-\eta)-y_0},
-\abs{f(x_0+\eta)-y_0}\bigr)&amp;gt;0.
+\odv{}{x}\ln\bigl(\abs{x}+\sqrt{x^2-1}\bigr)
+=\frac{x}{\abs{x}\sqrt{x^2-1}}
+\qquad(\abs{x}&amp;gt;1).
 \]&lt;/p&gt;
 
-&lt;p&gt;Then $(y_0-\delta,y_0+\delta)\subset J$. For $y$ in this interval, strict monotonicity gives $x_0-\eta&amp;lt;f^{-1}(y)&amp;lt;x_0+\eta$. Thus $\abs{f^{-1}(y)-x_0}&amp;lt;\varepsilon$.&lt;/p&gt;
+&lt;table class=&quot;centered scroll-table&quot; style=&quot;width: fit-content; max-width: 100%; margin-inline: auto&quot;&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;$F(x)$&lt;/th&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;$\dps\int F(x)\dd{x}$&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\sin^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$x\sin^{-1}x+\sqrt{1-x^2}+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\cos^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$x\cos^{-1}x-\sqrt{1-x^2}+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\tan^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$x\tan^{-1}x-\dfrac12\ln(1+x^2)+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\cot^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$x\cot^{-1}x+\dfrac12\ln(1+x^2)+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\sec^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$x\sec^{-1}x-\ln\bigl(\abs{x}+\sqrt{x^2-1}\bigr)+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\csc^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$x\csc^{-1}x+\ln\bigl(\abs{x}+\sqrt{x^2-1}\bigr)+C$&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
 
-&lt;h2 id=&quot;derivatives-of-inverse-functions&quot;&gt;Derivatives of Inverse Functions&lt;/h2&gt;
+&lt;h3 id=&quot;antiderivatives-given-by-inverse-trigonometric-functions&quot;&gt;Antiderivatives Given by Inverse Trigonometric Functions&lt;/h3&gt;
 
-&lt;p&gt;Let $f$ be continuous and one-to-one on an open interval $I$, and differentiable at $x_0\in I$. Suppose that $f^\prime(x_0)\ne0$. If $g=f^{-1}$ and $y_0=f(x_0)$, then $g$ is differentiable at $y_0$ and&lt;/p&gt;
+&lt;p&gt;Reversing the derivative formulas gives $\int F^\prime(x)\dd{x}=F(x)+C$. With $a&amp;gt;0$, substitution gives the following scaled forms. Either entry in the last column is an antiderivative of the same integrand.&lt;/p&gt;
+
+&lt;table class=&quot;centered scroll-table&quot; style=&quot;width: fit-content; max-width: 100%; margin-inline: auto&quot;&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;Integrand&lt;/th&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;Interval condition&lt;/th&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;Antiderivatives&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\dfrac{1}{\sqrt{a^2-x^2}}$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\abs{x}&amp;lt;a$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\sin^{-1}(x/a)+C$ or $-\cos^{-1}(x/a)+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\dfrac{1}{a^2+x^2}$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$x\in\mathbb R$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\dfrac1a\tan^{-1}(x/a)+C$ or $-\dfrac1a\cot^{-1}(x/a)+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\dfrac{1}{\abs{x}\sqrt{x^2-a^2}}$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\abs{x}&amp;gt;a$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\dfrac1a\sec^{-1}(x/a)+C$ or $-\dfrac1a\csc^{-1}(x/a)+C$&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;If the last integrand has $x$ in place of $\abs{x}$, an antiderivative is $\sec^{-1}(\abs{x}/a)/a+C$.&lt;/p&gt;
+
+&lt;h2 id=&quot;hyperbolic-functions&quot;&gt;Hyperbolic Functions&lt;/h2&gt;
+
+&lt;h3 id=&quot;definitions-and-identities&quot;&gt;Definitions and Identities&lt;/h3&gt;
+
+&lt;p&gt;Define the &lt;strong&gt;hyperbolic sine&lt;/strong&gt; and &lt;strong&gt;hyperbolic cosine&lt;/strong&gt; by&lt;/p&gt;
 
 &lt;p&gt;\[
-g^\prime(y_0)=\frac{1}{f^\prime(x_0)}
-=\frac{1}{f^\prime(g(y_0))}.
+\sinh x=\frac{e^x-e^{-x}}{2},\qquad
+\cosh x=\frac{e^x+e^{-x}}{2}.
 \]&lt;/p&gt;
 
-&lt;p&gt;&lt;em&gt;Proof.&lt;/em&gt;
-For $y\in f(I)$ with $y\ne y_0$, put $x=g(y)$. Then $x\ne x_0$ and&lt;/p&gt;
+&lt;p&gt;The other hyperbolic functions are given by&lt;/p&gt;
 
 &lt;p&gt;\[
-\frac{g(y)-g(y_0)}{y-y_0}
-=\frac{x-x_0}{f(x)-f(x_0)}
-=\left(\frac{f(x)-f(x_0)}{x-x_0}\right)^{-1}.
+\tanh x=\frac{\sinh x}{\cosh x},\qquad
+\sech x=\frac{1}{\cosh x},
 \]&lt;/p&gt;
 
-&lt;p&gt;As $y\to y_0$, continuity of $g$ gives $x\to x_0$. The last expression tends to $1/f^\prime(x_0)$ by differentiability of $f$ and continuity of the reciprocal at $f^\prime(x_0)\ne0$.&lt;/p&gt;
+&lt;p&gt;\[
+\coth x=\frac{\cosh x}{\sinh x},\qquad
+\csch x=\frac{1}{\sinh x}\qquad(x\ne0).
+\]&lt;/p&gt;
 
-&lt;p&gt;If $f^\prime(x_0)=0$, the magnitude of the inverse difference quotient tends to infinity. In that case $g$ has no finite derivative at $y_0$.&lt;/p&gt;</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="mathematics" /><category term="calculus" /><summary type="html"></summary></entry><entry><title type="html">Logarithmic and Exponential Functions</title><link href="http://localhost:4000/mathematics/logarithmic-and-exponential-functions.html" rel="alternate" type="text/html" title="Logarithmic and Exponential Functions" /><published>2026-12-03T00:00:00+09:00</published><updated>2026-12-03T00:00:00+09:00</updated><id>http://localhost:4000/mathematics/logarithmic-and-exponential-functions</id><content type="html" xml:base="http://localhost:4000/mathematics/logarithmic-and-exponential-functions.html">&lt;!--more--&gt;
-&lt;ul id=&quot;markdown-toc&quot;&gt;
+&lt;p&gt;From the exponential definitions,&lt;/p&gt;
+
+&lt;p&gt;\[
+\cosh^2 x-\sinh^2 x=1,\qquad
+1-\tanh^2 x=\sech^2 x.
+\]&lt;/p&gt;
+
+&lt;p&gt;In particular, $(\cosh t,\sinh t)$ parametrizes the right branch of the unit hyperbola. The exponential law also gives&lt;/p&gt;
+
+&lt;p&gt;\[
+\sinh(x+y)=\sinh x\cosh y+\cosh x\sinh y,
+\]&lt;/p&gt;
+
+&lt;p&gt;\[
+\cosh(x+y)=\cosh x\cosh y+\sinh x\sinh y.
+\]&lt;/p&gt;
+
+&lt;h3 id=&quot;derivatives-and-antiderivatives&quot;&gt;Derivatives and Antiderivatives&lt;/h3&gt;
+
+&lt;p&gt;Differentiating the exponential definitions gives $(\sinh x)^\prime=\cosh x$ and $(\cosh x)^\prime=\sinh x$. The quotient and reciprocal rules give the remaining derivatives.&lt;/p&gt;
+
+&lt;table class=&quot;centered scroll-table&quot; style=&quot;width: fit-content; max-width: 100%; margin-inline: auto&quot;&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;$F(x)$&lt;/th&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;$F^\prime(x)$&lt;/th&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;$\displaystyle\int F(x)\dd{x}$&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\sinh x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\cosh x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\cosh x+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\cosh x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\sinh x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\sinh x+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\tanh x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\sech^2 x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\ln(\cosh x)+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\coth x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$-\csch^2 x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\ln\abs{\sinh x}+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\sech x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$-\sech x\tanh x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\tan^{-1}(\sinh x)+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\csch x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$-\csch x\coth x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\ln\abs{\tanh(x/2)}+C$&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;The antiderivatives hold on each interval where the integrand is defined. For the last two, use $1+\sinh^2 x=\cosh^2 x$ and $\tanh(x/2)=\coth x-\csch x$ for $x\ne0$, respectively.&lt;/p&gt;
+
+&lt;h2 id=&quot;inverse-hyperbolic-functions&quot;&gt;Inverse Hyperbolic Functions&lt;/h2&gt;
+
+&lt;h3 id=&quot;logarithmic-forms-and-derivatives&quot;&gt;Logarithmic Forms and Derivatives&lt;/h3&gt;
+
+&lt;p&gt;Restrict $\cosh$ and $\sech$ to $[0,\infty)$ before taking their inverses. The other four functions are one-to-one on their full domains. For each inverse $y=F(x)$, solving for $e^y$ gives the logarithmic form in the table. The derivatives hold in the interior of each inverse domain.&lt;/p&gt;
+
+&lt;table class=&quot;centered scroll-table&quot; style=&quot;width: fit-content; max-width: 100%; margin-inline: auto&quot;&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;Inverse $F(x)$&lt;/th&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;Domain&lt;/th&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;Logarithmic form&lt;/th&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;$F^\prime(x)$&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\sinh^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\mathbb{R}$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\ln(x+\sqrt{x^2+1})$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\dfrac{1}{\sqrt{1+x^2}}$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\cosh^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$[1,\infty)$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\ln(x+\sqrt{x^2-1})$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\dfrac{1}{\sqrt{x^2-1}}$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\tanh^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$(-1,1)$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\dfrac12\ln\left(\dfrac{1+x}{1-x}\right)$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\dfrac{1}{1-x^2}$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\coth^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\abs{x}&amp;gt;1$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\dfrac12\ln\left(\dfrac{x+1}{x-1}\right)$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\dfrac{1}{1-x^2}$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\sech^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$(0,1]$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\ln\left(\dfrac{1+\sqrt{1-x^2}}{x}\right)$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$-\dfrac{1}{x\sqrt{1-x^2}}$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\csch^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$x\ne0$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\ln\left(\dfrac1x+\sqrt{1+x^{-2}}\right)$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$-\dfrac{1}{\abs{x}\sqrt{1+x^2}}$&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;For $y=\sinh^{-1}x$, the equation $e^{2y}-2xe^y-1=0$ gives $e^y=x+\sqrt{x^2+1}$, the positive root. The inverse derivative is $1/\cosh y=1/\sqrt{1+x^2}$. For $\cosh^{-1}$, the nonnegative branch requires $e^y\ge1$. The reciprocal functions can be inverted by first replacing the argument with $1/x$.&lt;/p&gt;
+
+&lt;h3 id=&quot;integrating-inverse-hyperbolic-functions&quot;&gt;Integrating Inverse Hyperbolic Functions&lt;/h3&gt;
+
+&lt;p&gt;Use the same integration by parts formula. In particular, for $F(x)=\csch^{-1}x$,&lt;/p&gt;
+
+&lt;p&gt;\[
+xF^\prime(x)=-\frac{x}{\abs{x}\sqrt{1+x^2}}
+=-\odv{}{x}\sinh^{-1}(\abs{x})
+\qquad(x\ne0).
+\]&lt;/p&gt;
+
+&lt;table class=&quot;centered scroll-table&quot; style=&quot;width: fit-content; max-width: 100%; margin-inline: auto&quot;&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;$F(x)$&lt;/th&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;$\dps\int F(x)\dd{x}$&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\sinh^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$x\sinh^{-1}x-\sqrt{1+x^2}+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\cosh^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$x\cosh^{-1}x-\sqrt{x^2-1}+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\tanh^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$x\tanh^{-1}x+\dfrac12\ln(1-x^2)+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\coth^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$x\coth^{-1}x+\dfrac12\ln(x^2-1)+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\sech^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$x\sech^{-1}x+\sin^{-1}x+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\csch^{-1}x$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$x\csch^{-1}x+\sinh^{-1}(\abs{x})+C$&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;h3 id=&quot;antiderivatives-given-by-inverse-hyperbolic-functions&quot;&gt;Antiderivatives Given by Inverse Hyperbolic Functions&lt;/h3&gt;
+
+&lt;p&gt;For $a&amp;gt;0$, reversing the derivative formulas and using substitution gives&lt;/p&gt;
+
+&lt;table class=&quot;centered scroll-table&quot; style=&quot;width: fit-content; max-width: 100%; margin-inline: auto&quot;&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;Integrand&lt;/th&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;Interval condition&lt;/th&gt;
+      &lt;th style=&quot;text-align: center&quot;&gt;Antiderivative&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\dfrac{1}{\sqrt{x^2+a^2}}$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$x\in\mathbb R$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\sinh^{-1}(x/a)+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\dfrac{1}{\sqrt{x^2-a^2}}$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$x&amp;gt;a$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\cosh^{-1}(x/a)+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\dfrac{1}{\sqrt{x^2-a^2}}$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$x&amp;lt;-a$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$-\cosh^{-1}(-x/a)+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\dfrac{1}{a^2-x^2}$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\abs{x}&amp;lt;a$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\dfrac1a\tanh^{-1}(x/a)+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\dfrac{1}{a^2-x^2}$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\abs{x}&amp;gt;a$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\dfrac1a\coth^{-1}(x/a)+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\dfrac{1}{x\sqrt{a^2-x^2}}$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$0&amp;lt;x&amp;lt;a$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$-\dfrac1a\sech^{-1}(x/a)+C$&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$\dfrac{1}{\abs{x}\sqrt{x^2+a^2}}$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$x\ne0$&lt;/td&gt;
+      &lt;td style=&quot;text-align: center&quot;&gt;$-\dfrac1a\csch^{-1}(x/a)+C$&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;On both intervals $\abs{x}&amp;gt;a$, the antiderivative of $1/\sqrt{x^2-a^2}$ can also be written as $\ln\abs{x+\sqrt{x^2-a^2}}+C$.
+For $x\ne\pm a$, the two formulas for $1/(a^2-x^2)$ reduce to $\dfrac{1}{2a}\ln\abs{\dfrac{a+x}{a-x}}+C$.&lt;/p&gt;</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="mathematics" /><category term="calculus" /><summary type="html">Trigonometric Functions Inverse Trigonometric Functions Branches and Derivatives Integrating Inverse Trigonometric Functions Antiderivatives Given by Inverse Trigonometric Functions Hyperbolic Functions Definitions and Identities Derivatives and Antiderivatives Inverse Hyperbolic Functions Logarithmic Forms and Derivatives Integrating Inverse Hyperbolic Functions Antiderivatives Given by Inverse Hyperbolic Functions Trigonometric Functions Each derivative is taken in the interior of the function’s domain. In every antiderivative formula below, $C$ is an arbitrary constant on each connected interval of the integrand’s domain.</summary></entry><entry><title type="html">Logarithmic and Exponential Functions</title><link href="http://localhost:4000/mathematics/logarithmic-and-exponential-functions.html" rel="alternate" type="text/html" title="Logarithmic and Exponential Functions" /><published>2026-12-03T00:00:00+09:00</published><updated>2026-12-03T00:00:00+09:00</updated><id>http://localhost:4000/mathematics/logarithmic-and-exponential-functions</id><content type="html" xml:base="http://localhost:4000/mathematics/logarithmic-and-exponential-functions.html">&lt;ul id=&quot;markdown-toc&quot;&gt;
   &lt;li&gt;&lt;a href=&quot;#natural-logarithms&quot; id=&quot;markdown-toc-natural-logarithms&quot;&gt;Natural Logarithms&lt;/a&gt;    &lt;ul&gt;
       &lt;li&gt;&lt;a href=&quot;#integral-definition&quot; id=&quot;markdown-toc-integral-definition&quot;&gt;Integral Definition&lt;/a&gt;&lt;/li&gt;
       &lt;li&gt;&lt;a href=&quot;#algebraic-properties-and-range&quot; id=&quot;markdown-toc-algebraic-properties-and-range&quot;&gt;Algebraic Properties and Range&lt;/a&gt;&lt;/li&gt;
@@ -99,6 +493,8 @@ For $y\in f(I)$ with $y\ne y_0$, put $x=g(y)$. Then $x\ne x_0$ and&lt;/p&gt;
 \]&lt;/p&gt;
 
 &lt;p&gt;By &lt;a href=&quot;/mathematics/the-fundamental-theorem-of-calculus.html#part-1&quot;&gt;Part 1 of the Fundamental Theorem of Calculus&lt;/a&gt;, $(\ln x)^\prime=1/x$. Thus $\ln$ is strictly increasing on $(0,\infty)$, and $\ln 1=0$.&lt;/p&gt;
+
+&lt;!--more--&gt;
 
 &lt;h3 id=&quot;algebraic-properties-and-range&quot;&gt;Algebraic Properties and Range&lt;/h3&gt;
 
@@ -139,20 +535,7 @@ For $y\in f(I)$ with $y\ne y_0$, put $x=g(y)$. Then $x\ne x_0$ and&lt;/p&gt;
 \int\frac{u^\prime(x)}{u(x)}\dd{x}=\ln\abs{u(x)}+C.
 \]&lt;/p&gt;
 
-&lt;p&gt;In particular, $\int \dd{x}/x=\ln\abs{x}+C$ on any interval that excludes $0$.
-The trigonometric antiderivatives follow on intervals where their integrands are defined.&lt;/p&gt;
-
-&lt;p&gt;\[
-\int\tan x\dd{x}=-\ln\abs{\cos x}+C,\qquad
-\int\cot x\dd{x}=\ln\abs{\sin x}+C.
-\]&lt;/p&gt;
-
-&lt;p&gt;\[
-\int\sec x\dd{x}=\ln\abs{\sec x+\tan x}+C,\qquad
-\int\csc x\dd{x}=\ln\abs{\csc x-\cot x}+C.
-\]&lt;/p&gt;
-
-&lt;p&gt;For the last two, the derivatives of $\sec x+\tan x$ and $\csc x-\cot x$ are respectively $\sec x(\sec x+\tan x)$ and $\csc x(\csc x-\cot x)$. Both logarithm arguments are nonzero by $\sec^2 x-\tan^2 x=\csc^2 x-\cot^2 x=1$.&lt;/p&gt;
+&lt;p&gt;In particular, $\int \dd{x}/x=\ln\abs{x}+C$ on any interval that excludes $0$.&lt;/p&gt;
 
 &lt;h3 id=&quot;logarithmic-differentiation&quot;&gt;Logarithmic Differentiation&lt;/h3&gt;
 
@@ -258,7 +641,7 @@ If the exponent also varies, then for differentiable $u=u(x)&amp;gt;0$ and $v=v(
 \lim_{h\to0}(1+xh)^{1/h}=e^x.
 \]&lt;/p&gt;
 
-&lt;p&gt;Taking $h=1/n$ gives $\lim_{n\to\infty}(1+x/n)^n=e^x$. In particular, $e=\lim_{n\to\infty}(1+1/n)^n$.&lt;/p&gt;</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="mathematics" /><category term="calculus" /><summary type="html"></summary></entry><entry><title type="html">Volumes, Arc Length, and Centroids</title><link href="http://localhost:4000/mathematics/volumes-arc-length-and-centroids.html" rel="alternate" type="text/html" title="Volumes, Arc Length, and Centroids" /><published>2026-12-02T00:00:00+09:00</published><updated>2026-12-02T00:00:00+09:00</updated><id>http://localhost:4000/mathematics/volumes-arc-length-and-centroids</id><content type="html" xml:base="http://localhost:4000/mathematics/volumes-arc-length-and-centroids.html">&lt;ul id=&quot;markdown-toc&quot;&gt;
+&lt;p&gt;Taking $h=1/n$ gives $\lim_{n\to\infty}(1+x/n)^n=e^x$. In particular, $e=\lim_{n\to\infty}(1+1/n)^n$.&lt;/p&gt;</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="mathematics" /><category term="calculus" /><summary type="html">Natural Logarithms Integral Definition Natural Logarithms Integral Definition For $x&amp;gt;0$, define the natural logarithm by \[ \ln x=\int_1^x \frac{\dd{t}}{t}. \] By Part 1 of the Fundamental Theorem of Calculus, $(\ln x)^\prime=1/x$. Thus $\ln$ is strictly increasing on $(0,\infty)$, and $\ln 1=0$.</summary></entry><entry><title type="html">Volumes, Arc Length, and Centroids</title><link href="http://localhost:4000/mathematics/volumes-arc-length-and-centroids.html" rel="alternate" type="text/html" title="Volumes, Arc Length, and Centroids" /><published>2026-12-02T00:00:00+09:00</published><updated>2026-12-02T00:00:00+09:00</updated><id>http://localhost:4000/mathematics/volumes-arc-length-and-centroids</id><content type="html" xml:base="http://localhost:4000/mathematics/volumes-arc-length-and-centroids.html">&lt;ul id=&quot;markdown-toc&quot;&gt;
   &lt;li&gt;&lt;a href=&quot;#volumes&quot; id=&quot;markdown-toc-volumes&quot;&gt;Volumes&lt;/a&gt;    &lt;ul&gt;
       &lt;li&gt;&lt;a href=&quot;#cross-sections&quot; id=&quot;markdown-toc-cross-sections&quot;&gt;Cross Sections&lt;/a&gt;&lt;/li&gt;
       &lt;li&gt;&lt;a href=&quot;#disks-and-washers&quot; id=&quot;markdown-toc-disks-and-washers&quot;&gt;Disks and Washers&lt;/a&gt;&lt;/li&gt;
@@ -466,9 +849,10 @@ In each case choose coordinates with the axis of revolution as the $y$-axis and 
 &lt;p&gt;\[
 V=2\pi\int_D x\dd{A}=2\pi A d_D,\qquad
 S=2\pi\int_\gamma x\dd{s}=2\pi L d_\gamma.
-\]&lt;/p&gt;</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="mathematics" /><category term="calculus" /><summary type="html">Volumes Cross Sections Volumes Cross Sections Let a solid lie between the planes $x=a$ and $x=b$, and let $A(x)$ be the area of its cross section perpendicular to the $x$-axis. If $A$ is Riemann integrable, the volume by slicing is \[ V=\lim_{\norm{P}\to0}\sum_{i=1}^n A(\xi_i)\Delta x_i =\int_a^b A(x)\dd{x}. \] Each summand is the volume of a prism with the sampled cross section as its base and thickness $\Delta x_i$.</summary></entry><entry><title type="html">Integration by Substitution</title><link href="http://localhost:4000/mathematics/integration-by-substitution.html" rel="alternate" type="text/html" title="Integration by Substitution" /><published>2026-12-01T00:00:00+09:00</published><updated>2026-12-01T00:00:00+09:00</updated><id>http://localhost:4000/mathematics/integration-by-substitution</id><content type="html" xml:base="http://localhost:4000/mathematics/integration-by-substitution.html">&lt;ul id=&quot;markdown-toc&quot;&gt;
+\]&lt;/p&gt;</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="mathematics" /><category term="calculus" /><summary type="html">Volumes Cross Sections Volumes Cross Sections Let a solid lie between the planes $x=a$ and $x=b$, and let $A(x)$ be the area of its cross section perpendicular to the $x$-axis. If $A$ is Riemann integrable, the volume by slicing is \[ V=\lim_{\norm{P}\to0}\sum_{i=1}^n A(\xi_i)\Delta x_i =\int_a^b A(x)\dd{x}. \] Each summand is the volume of a prism with the sampled cross section as its base and thickness $\Delta x_i$.</summary></entry><entry><title type="html">Integration by Substitution &amp;amp; Integration by Parts</title><link href="http://localhost:4000/mathematics/integration-by-substitution.html" rel="alternate" type="text/html" title="Integration by Substitution &amp;amp; Integration by Parts" /><published>2026-12-01T00:00:00+09:00</published><updated>2026-12-01T00:00:00+09:00</updated><id>http://localhost:4000/mathematics/integration-by-substitution</id><content type="html" xml:base="http://localhost:4000/mathematics/integration-by-substitution.html">&lt;ul id=&quot;markdown-toc&quot;&gt;
   &lt;li&gt;&lt;a href=&quot;#the-substitution-rule&quot; id=&quot;markdown-toc-the-substitution-rule&quot;&gt;The Substitution Rule&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;#substitution-in-definite-integrals&quot; id=&quot;markdown-toc-substitution-in-definite-integrals&quot;&gt;Substitution in Definite Integrals&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;#integration-by-parts&quot; id=&quot;markdown-toc-integration-by-parts&quot;&gt;Integration by Parts&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;h2 id=&quot;the-substitution-rule&quot;&gt;The Substitution Rule&lt;/h2&gt;
@@ -509,7 +893,35 @@ Take an antiderivative $F$ of $f$. By the chain rule and &lt;a href=&quot;/mathe
 =\left[F(g(x))\right]_a^b=F(g(b))-F(g(a)).
 \]&lt;/p&gt;
 
-&lt;p&gt;The last difference is $\int_{g(a)}^{g(b)} f(u)\dd{u}$ by the same theorem and the convention for reversed limits.&lt;/p&gt;</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="mathematics" /><category term="calculus" /><summary type="html">The Substitution Rule The Substitution Rule Let $g:I\to J$ be differentiable on an open interval $I$, and let $f$ be continuous on an open interval $J$. If $F^\prime=f$ on $J$, the chain rule gives \[ \odv{}{x}F(g(x))=f(g(x))g^\prime(x). \]</summary></entry><entry><title type="html">The Fundamental Theorem of Calculus</title><link href="http://localhost:4000/mathematics/the-fundamental-theorem-of-calculus.html" rel="alternate" type="text/html" title="The Fundamental Theorem of Calculus" /><published>2026-11-30T00:00:00+09:00</published><updated>2026-11-30T00:00:00+09:00</updated><id>http://localhost:4000/mathematics/the-fundamental-theorem-of-calculus</id><content type="html" xml:base="http://localhost:4000/mathematics/the-fundamental-theorem-of-calculus.html">&lt;ul id=&quot;markdown-toc&quot;&gt;
+&lt;p&gt;The last difference is $\int_{g(a)}^{g(b)} f(u)\dd{u}$ by the same theorem and the convention for reversed limits.&lt;/p&gt;
+
+&lt;h2 id=&quot;integration-by-parts&quot;&gt;Integration by Parts&lt;/h2&gt;
+
+&lt;p&gt;Let $u$ and $v$ have continuous derivatives on $[a,b]$. The product rule gives&lt;/p&gt;
+
+&lt;p&gt;\[
+(uv)^\prime=u^\prime v+uv^\prime.
+\]&lt;/p&gt;
+
+&lt;p&gt;Integrating both sides and applying the Fundamental Theorem of Calculus gives the &lt;strong&gt;integration by parts&lt;/strong&gt; formula&lt;/p&gt;
+
+&lt;p&gt;\[
+\int_a^b u(x)v^\prime(x)\dd{x}
+=\left[u(x)v(x)\right]_a^b-\int_a^b v(x)u^\prime(x)\dd{x}.
+\]&lt;/p&gt;
+
+&lt;p&gt;For indefinite integrals, the same identity gives&lt;/p&gt;
+
+&lt;p&gt;\[
+\int u\,\d v=uv-\int v\,\d u.
+\]&lt;/p&gt;
+
+&lt;p&gt;Here we choose $u$ to differentiate and $\d v$ to integrate. The method is useful when the integral of $v\,\d u$ is simpler than the original integral.
+In particular, taking $u=F(x)$ and $\d v=\d x$ gives&lt;/p&gt;
+
+&lt;p&gt;\[
+\int F(x)\dd{x}=xF(x)-\int xF^\prime(x)\dd{x}.
+\]&lt;/p&gt;</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="mathematics" /><category term="calculus" /><summary type="html">The Substitution Rule The Substitution Rule Let $g:I\to J$ be differentiable on an open interval $I$, and let $f$ be continuous on an open interval $J$. If $F^\prime=f$ on $J$, the chain rule gives \[ \odv{}{x}F(g(x))=f(g(x))g^\prime(x). \]</summary></entry><entry><title type="html">The Fundamental Theorem of Calculus</title><link href="http://localhost:4000/mathematics/the-fundamental-theorem-of-calculus.html" rel="alternate" type="text/html" title="The Fundamental Theorem of Calculus" /><published>2026-11-30T00:00:00+09:00</published><updated>2026-11-30T00:00:00+09:00</updated><id>http://localhost:4000/mathematics/the-fundamental-theorem-of-calculus</id><content type="html" xml:base="http://localhost:4000/mathematics/the-fundamental-theorem-of-calculus.html">&lt;ul id=&quot;markdown-toc&quot;&gt;
   &lt;li&gt;&lt;a href=&quot;#mean-value-theorem-for-definite-integrals&quot; id=&quot;markdown-toc-mean-value-theorem-for-definite-integrals&quot;&gt;Mean Value Theorem for Definite Integrals&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;#fundamental-theorem-of-calculus&quot; id=&quot;markdown-toc-fundamental-theorem-of-calculus&quot;&gt;Fundamental Theorem of Calculus&lt;/a&gt;    &lt;ul&gt;
       &lt;li&gt;&lt;a href=&quot;#part-1&quot; id=&quot;markdown-toc-part-1&quot;&gt;Part 1&lt;/a&gt;&lt;/li&gt;

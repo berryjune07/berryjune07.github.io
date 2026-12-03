@@ -7,7 +7,6 @@ categories: mathematics
 tags: calculus
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -29,6 +28,8 @@ f(f^{-1}(y))=y\quad(y\in f(D)).
 
 The graphs of $f$ and $f^{-1}$ are reflections of each other across $y=x$.
 The horizontal line test for $f$ follows from the vertical line test for its reflected graph.
+
+<!--more-->
 
 ### Monotonicity and Continuity
 

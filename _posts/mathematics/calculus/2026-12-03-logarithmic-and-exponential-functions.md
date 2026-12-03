@@ -7,7 +7,6 @@ categories: mathematics
 tags: calculus
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -22,6 +21,8 @@ For $x>0$, define the **natural logarithm** by
 \\]
 
 By [Part 1 of the Fundamental Theorem of Calculus](/mathematics/the-fundamental-theorem-of-calculus.html#part-1), $(\ln x)^\prime=1/x$. Thus $\ln$ is strictly increasing on $(0,\infty)$, and $\ln 1=0$.
+
+<!--more-->
 
 ### Algebraic Properties and Range
 
@@ -63,19 +64,6 @@ If $u=u(x)$ is differentiable and nonzero on an interval, the chain rule applied
 \\]
 
 In particular, $\int \dd{x}/x=\ln\abs{x}+C$ on any interval that excludes $0$.
-The trigonometric antiderivatives follow on intervals where their integrands are defined.
-
-\\[
-\int\tan x\dd{x}=-\ln\abs{\cos x}+C,\qquad
-\int\cot x\dd{x}=\ln\abs{\sin x}+C.
-\\]
-
-\\[
-\int\sec x\dd{x}=\ln\abs{\sec x+\tan x}+C,\qquad
-\int\csc x\dd{x}=\ln\abs{\csc x-\cot x}+C.
-\\]
-
-For the last two, the derivatives of $\sec x+\tan x$ and $\csc x-\cot x$ are respectively $\sec x(\sec x+\tan x)$ and $\csc x(\csc x-\cot x)$. Both logarithm arguments are nonzero by $\sec^2 x-\tan^2 x=\csc^2 x-\cot^2 x=1$.
 
 ### Logarithmic Differentiation
 

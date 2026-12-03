@@ -1,4 +1,21 @@
 // You can add CSS rules here that will be inlined into each document.
+:root.theme-fading {
+  --theme-fade-duration: 1000ms;
+  --theme-fade-timing: var(--theme-fade-duration) ease;
+
+  body {
+    @include theme-color-transition(background-color);
+  }
+
+  .nav-btn {
+    @include theme-color-transition(background-color border-color color);
+  }
+}
+
+body::before {
+  @include theme-color-transition(background-color);
+}
+
 .sidebar a {
   text-shadow: rgba(0, 0, 0, 0.25) 0.1rem 0.1rem 0.15rem;
 }

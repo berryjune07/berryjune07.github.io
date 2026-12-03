@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Integration by Substitution"
+title: "Integration by Substitution & Integration by Parts"
 subtitle: "cal4.3"
 classification: "Calculus 4.3"
 categories: mathematics
@@ -49,3 +49,31 @@ Take an antiderivative $F$ of $f$. By the chain rule and [Part 2 of the Fundamen
 \\]
 
 The last difference is $\int\_{g(a)}^{g(b)} f(u)\dd{u}$ by the same theorem and the convention for reversed limits.
+
+## Integration by Parts
+
+Let $u$ and $v$ have continuous derivatives on $[a,b]$. The product rule gives
+
+\\[
+(uv)^\prime=u^\prime v+uv^\prime.
+\\]
+
+Integrating both sides and applying the Fundamental Theorem of Calculus gives the **integration by parts** formula
+
+\\[
+\int\_a^b u(x)v^\prime(x)\dd{x}
+=\left[u(x)v(x)\right]\_a^b-\int\_a^b v(x)u^\prime(x)\dd{x}.
+\\]
+
+For indefinite integrals, the same identity gives
+
+\\[
+\int u\,\d v=uv-\int v\,\d u.
+\\]
+
+Here we choose $u$ to differentiate and $\d v$ to integrate. The method is useful when the integral of $v\,\d u$ is simpler than the original integral.
+In particular, taking $u=F(x)$ and $\d v=\d x$ gives
+
+\\[
+\int F(x)\dd{x}=xF(x)-\int xF^\prime(x)\dd{x}.
+\\]
