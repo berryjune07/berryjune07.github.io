@@ -7,7 +7,6 @@ categories: physics
 tags: fluid-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -29,6 +28,8 @@ and write the actual velocity as
 where $\b{v}$ is the disturbance velocity and $\b{v}\to 0$ at infinity.
 Far behind the body, $\b{v}$ is appreciable only in a narrow region near the $x$-axis.
 This region is called the **laminar wake**.
+
+<!--more-->
 
 The wake contains vorticity produced at the surface of the body.
 Outside the wake the flow may be regarded as potential, since the streamlines there have not passed close to the body.

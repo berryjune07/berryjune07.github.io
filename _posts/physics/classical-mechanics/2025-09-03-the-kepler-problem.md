@@ -7,7 +7,6 @@ categories: physics
 tags: classical-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -32,6 +31,8 @@ and the mass in the one-body problem is the reduced mass
 \\[
 \mu=\frac{m_1m_2}{m_1+m_2}.
 \\]
+
+<!--more-->
 
 Binet's equation is
 

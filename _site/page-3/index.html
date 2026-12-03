@@ -7,6 +7,7 @@
 
 
 
+
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
   
@@ -35,7 +36,7 @@
 <meta name="twitter:card" content="summary">
 <meta property="twitter:title" content="Home">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Jiho Jun"},"description":"noting down my thoughts and experiences","headline":"Home","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/berry.jpg"},"name":"Jiho Jun"},"url":"http://localhost:4000/page-3/"}</script>
+{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Jiho Jun"},"description":"noting down my thoughts and experiences","headline":"Home","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/notebook-logo.png"},"name":"Jiho Jun"},"url":"http://localhost:4000/page-3/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -71,10 +72,10 @@
 <link type="application/atom+xml" rel="alternate" href="http://localhost:4000/feed.xml" title="Jiho's Blog">
 
 
-<link rel="shortcut icon" href="/assets/icons/favicon.ico">
-<link rel="apple-touch-icon" href="/assets/icons/icon-192x192.png">
+<link rel="shortcut icon" href="/assets/icons/notebook.ico">
+<link rel="apple-touch-icon" href="/assets/icons/notebook-192x192.png">
 
-<link rel="manifest" href="/assets/site.webmanifest">
+<link rel="manifest" href="/assets/site.webmanifest?v=notebook">
 
 <link rel="dns-prefetch" href="https://fonts.googleapis.com">
 <link rel="dns-prefetch" href="https://fonts.gstatic.com">
@@ -84,9 +85,6 @@
 
 
 <link rel="preload" href="/assets/img/swipe.svg" as="image" id="_hrefSwipeSVG">
-
-  <link rel="dns-prefetch" href="/assets/js/search-worker-9.1.6.js" as="worker" id="_hrefSearch">
-
 
 
 
@@ -122,13 +120,8 @@
   w._noDrawer = false;
   w._noNavbar = false;
   w._noToc = false;
-  w._noSearch = false;
+  w._noSearch = true;
   w._advertise = false;
-  w._search = {
-    DATA_URL: '/assets/sitedata.json?no-cache',
-    STORAGE_KEY: 'mini-search/',
-    INDEX_KEY: 'index--2026-11-30T21:10:06+09:00',
-  };
 }(window);</script>
 
 <!-- font awesome -->
@@ -149,6 +142,7 @@
   });
 </script>
 
+
 <!--[if gt IE 8]><!---->
 
   
@@ -156,10 +150,16 @@
 
 
 
-<link rel="stylesheet" href="/assets/css/hydejack-9.1.6.css" id="_stylePreload">
+<link rel="stylesheet" href="/assets/css/hydejack-9.1.6.css?v=1796291122" id="_stylePreload">
 <link rel="stylesheet" href="/assets/icomoon/style.css" id="_iconsPreload">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab:700%7CNoto+Sans+KR%7CJetBrains+Mono%7CNanum+Gothic+Coding&amp;display=swap" id="_fontsPreload">
 
+
+
+
+  <style id="_postSearchStyle">#_navbar.post-search-open{transform:none !important}#_navbar.post-search-open .nav-btn-bar>.nav-btn{visibility:hidden}.post-search{position:absolute;z-index:1;inset:0 0 auto;width:auto;margin:0;max-height:var(--post-search-viewport, 100vh);max-height:var(--post-search-viewport, 100dvh);overflow:hidden;border:1px solid var(--border-color);border-top:0;border-radius:0 0 .4rem .4rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.7rem 1.6rem rgba(0,0,0,0.16)}.post-search[hidden]{display:none}.post-search:not([hidden]){display:flex;flex-direction:column;animation:post-search-enter 180ms ease-out}.post-search__fields{display:grid;grid-template-columns:minmax(0, 1fr) auto auto;align-items:center;flex:none;gap:.6rem;min-height:calc(var(--post-search-toolbar-height, 5rem) - 1px);margin:0;padding:.5rem 1rem}.post-search__query,.post-search__scope{position:relative;display:block;min-width:0;margin:0;color:var(--body-color)}.post-search__query .icon-search{position:absolute;inset-inline-start:.7rem;top:50%;transform:translateY(-50%);color:var(--gray);pointer-events:none}.post-search__scope{width:9.25rem}.post-search__scope::after{content:"";position:absolute;inset-inline-end:.85rem;top:50%;width:.42rem;height:.42rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-70%) rotate(45deg);pointer-events:none}.post-search__query input,.post-search__scope select{width:100%;min-height:44px;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:inherit;font:inherit}.post-search__query input{padding:.38rem .6rem .38rem 2.15rem}.post-search__scope select{appearance:none;height:44px;padding:0 1.9rem 0 .65rem;background:color-mix(in srgb, var(--body-bg) 96%, var(--body-color));cursor:pointer;font-size:.875rem;line-height:normal}.post-search__scope select:hover,.post-search__close:hover{background:color-mix(in srgb, var(--body-bg) 91%, var(--body-color))}.post-search__close{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:.3rem;background:transparent;color:var(--gray);cursor:pointer}.post-search__fields :focus-visible{outline:2px solid var(--accent-color);outline-offset:2px}.post-search__status{flex:none;margin:0;padding:.38rem 1rem;border-top:1px solid var(--border-color);color:var(--gray);font-size:.85rem}.post-search__status:empty{display:none}.post-search__results{min-height:0;overflow-y:auto;overscroll-behavior:contain;margin:0;padding:0 1rem;list-style:none}.post-search__results li{padding:.8rem 0;border-top:1px solid var(--border-color);overflow-wrap:anywhere}.post-search__results a{color:var(--body-color);text-decoration:underline;text-decoration-color:var(--accent-color);text-underline-offset:.2em}.post-search__results p{margin:.4rem 0 0;color:var(--gray);font-size:.88rem}.post-search__metadata{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.15rem .85rem;margin-top:.2rem;color:var(--gray);font-size:.8rem;line-height:1.4}.post-search__metadata time{margin-inline-start:auto;white-space:nowrap}@supports (appearance: base-select){.post-search__scope select,.post-search__scope select::picker(select){appearance:base-select}.post-search__scope select{display:flex;align-items:center}.post-search__scope select::picker-icon{display:none}.post-search__scope select::picker(select){margin-top:.25rem;padding:.2rem;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.3rem 1rem rgba(0,0,0,0.15)}.post-search__scope option{padding:.5rem .6rem;border-radius:.2rem;cursor:pointer}.post-search__scope option:checked,.post-search__scope option:hover,.post-search__scope option:focus-visible{background:color-mix(in srgb, var(--body-bg) 89%, var(--body-color))}}@media (max-width: 30rem){.post-search__fields{gap:.35rem;padding-inline:.65rem}}@media (max-width: 22.5rem){.post-search__fields{grid-template-columns:minmax(0, 1fr) auto}.post-search__query{grid-column:1 / -1}.post-search__scope{justify-self:start}}@keyframes post-search-enter{from{transform:translateY(-0.75rem);opacity:0}to{transform:translateY(0);opacity:1}}@media (prefers-reduced-motion: reduce){.post-search:not([hidden]){animation:none}}
+
+</style>
 
 
 
@@ -191,13 +191,13 @@
 
 
 
-<div class="sidebar-bg " style="background:url('/assets/img/busan.jpg') center / cover"></div>
+<div class="sidebar-bg" style="background:center / cover url(/assets/img/note.jpg)"></div>
 
     <div class="sidebar-sticky no-fouc">
   <div class="sidebar-about">
     
       <a class="no-hover" href="/" tabindex="-1">
-        <img src="/assets/img/berry.jpg" class="avatar" alt="Jiho's Blog" width="120" height="120" loading="lazy">
+        <img src="/assets/img/notebook-logo.png" class="avatar" alt="Jiho's Blog" width="120" height="120" loading="lazy">
       </a>
     
     <a class="sidebar-title" href="/"><h2 class="h1">Jiho's Blog</h2></a>
@@ -567,7 +567,7 @@
   
 
   <li>
-    <a href="https://github.com/phylosopher07" title="GitHub" class="no-mark-external">
+    <a href="https://github.com/pianoforte0203" title="GitHub" class="no-mark-external">
       <span class="icon-github"></span>
       <span class="sr-only">GitHub</span>
     </a>
@@ -652,6 +652,34 @@
         <span class="sr-only">Navigation</span>
         <span class="icon-menu"></span>
       </a>
+      
+        <button type="button" class="nav-btn no-hover" id="post-search-open" aria-label="Search posts" aria-controls="post-search" aria-expanded="false">
+          <span class="icon-search" aria-hidden="true"></span>
+        </button>
+        <div class="post-search" id="post-search" hidden data-index-url="/assets/sitedata.json?v=1796291122">
+  <form class="post-search__fields" role="search" aria-label="Search posts">
+    <label class="post-search__query" for="post-search-query">
+      <span class="sr-only">Search query</span>
+      <span class="icon-search" aria-hidden="true"></span>
+      <input type="search" id="post-search-query" placeholder="Search…" autocomplete="off">
+    </label>
+    <label class="post-search__scope" for="post-search-scope">
+      <span class="sr-only">Search in</span>
+      <select id="post-search-scope">
+        <option value="both">Title + Content</option>
+        <option value="title">Title</option>
+        <option value="content">Content</option>
+      </select>
+    </label>
+    <button type="button" class="post-search__close" aria-label="Close search">
+      <span class="icon-cross" aria-hidden="true"></span>
+    </button>
+  </form>
+  <p class="post-search__status" role="status"></p>
+  <ul class="post-search__results"></ul>
+</div>
+
+      
       <div class="nav-span"></div>
     </div>
   </div>
@@ -685,34 +713,660 @@
 
 
 
-<article id="post-physics-the-law-of-similarity-and-reynolds-number" class="page post mb6" role="article">
+<article id="post-physics-the-laminar-wake" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/physics/the-laminar-wake.html" class="flip-title">
+        The Laminar Wake
+      </a>
+    </h1>
+    
+      <p class="post-classification">Fluid Mechanics 2.6</p>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2026-04-03T00:00:00+09:00">03 Apr 2026</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT16M" title="982 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  16 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#momentum-deficit" data-excerpt-toc-id="markdown-toc-momentum-deficit">Momentum Deficit</a></li>
+</ul>
+
+<h2 data-excerpt-heading="momentum-deficit">Momentum Deficit</h2>
+
+<p>Consider a steady flow of a viscous fluid past a solid body.
+Let the velocity of the incident current be</p>
+
+<p>\[
+\b{U}=U\hat{\b{x}},
+\]</p>
+
+<p>and write the actual velocity as</p>
+
+<p>\[
+\b{U}+\b{v},
+\]</p>
+
+<p>where $\b{v}$ is the disturbance velocity and $\b{v}\to 0$ at infinity.
+Far behind the body, $\b{v}$ is appreciable only in a narrow region near the $x$-axis.
+This region is called the <strong>laminar wake</strong>.</p>
+
+</div>
+
+    
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/physics/the-laminar-wake.html" class="heading flip-title ellipsis" title="The Laminar Wake">The Laminar Wake</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-physics-flow-with-small-reynolds-numbers" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/physics/flow-with-small-reynolds-numbers.html" class="flip-title">
+        Flow with Small Reynolds Numbers
+      </a>
+    </h1>
+    
+      <p class="post-classification">Fluid Mechanics 2.5</p>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2026-04-02T00:00:00+09:00">02 Apr 2026</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT12M" title="743 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  12 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#stokes-approximation" data-excerpt-toc-id="markdown-toc-stokes-approximation">Stokes Approximation</a></li>
+</ul>
+
+<h2 data-excerpt-heading="stokes-approximation">Stokes Approximation</h2>
+
+<p>For steady incompressible flow of a viscous fluid, the Navier–Stokes equation is</p>
+
+<p>\[
+(\b{v}\cdot\grad)\b{v}
+=-\frac{1}{\rho}\grad p+\nu\laplacian\b{v},\qquad
+\div\b{v}=0.
+\]</p>
+
+<p>Let $u$ and $l$ be the characteristic velocity and length.
+Then</p>
+
+<p>\[
+(\b{v}\cdot\grad)\b{v}\sim \frac{u^2}{l},\qquad
+\nu\laplacian\b{v}\sim \frac{\nu u}{l^2}.
+\]</p>
+
+</div>
+
+    
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/physics/flow-with-small-reynolds-numbers.html" class="heading flip-title ellipsis" title="Flow with Small Reynolds Numbers">Flow with Small Reynolds Numbers</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-mathematics-linear-transformations-and-their-kernels-and-images" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/mathematics/linear-transformations-and-their-kernels-and-images.html" class="flip-title">
+        Linear Transformations and their Kernels and Images
+      </a>
+    </h1>
+    
+      <p class="post-classification">Linear Algebra 2.1</p>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2026-04-02T00:00:00+09:00">02 Apr 2026</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-linear-algebra/" class="flip-title">Linear Algebra</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT7M" title="420 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  7 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#linear-transformations" data-excerpt-toc-id="markdown-toc-linear-transformations">Linear Transformations</a></li>
+</ul>
+
+<h2 data-excerpt-heading="linear-transformations">Linear Transformations</h2>
+
+<p>Let $V$ and $W$ be vector spaces over a field $F$. A function $T: V \to W$ is called a <strong>linear transformation</strong> if for all $\mathbf{u}, \mathbf{v} \in V$ and all scalars $c \in F$, the following properties hold:</p>
+<ul>
+  <li>
+<strong>Additivity</strong>: $T(\mathbf{u} + \mathbf{v}) = T(\mathbf{u}) + T(\mathbf{v})$</li>
+  <li>
+<strong>Homogeneity</strong>: $T(c\mathbf{u}) = cT(\mathbf{u})$</li>
+</ul>
+
+</div>
+
+    
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/linear-transformations-and-their-kernels-and-images.html" class="heading flip-title ellipsis" title="Linear Transformations and their Kernels and Images">Linear Transformations and their Kernels and Images</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-computer-science-persistent-segment-tree" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/computer-science/persistent-segment-tree.html" class="flip-title">
+        Persistent Segment Tree
+      </a>
+    </h1>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2026-04-02T00:00:00+09:00">02 Apr 2026</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT12M" title="726 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  12 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#introduction" data-excerpt-toc-id="markdown-toc-introduction">Introduction</a></li>
+</ul>
+
+<h2 data-excerpt-heading="introduction">Introduction</h2>
+
+<p>A <strong>persistent segment tree</strong> is the versioned form of a segment tree.
+It preserves old roots after updates, so queries can be made on any previous version.</p>
+
+</div>
+
+    
+    
+      
+      
+        <div class="post-preview__visualizer">
+<div id="persistent-segment-tree-visualizer" class="psv-panel">
+  <div class="psv-toolbar">
+    <button type="button" data-action="prev">Prev</button>
+    <button type="button" data-action="step">Step</button>
+    <button type="button" data-action="reset">Reset</button>
+    <span class="psv-status" data-role="status"></span>
+  </div>
+  <canvas aria-label="Persistent segment tree visualizer"></canvas>
+</div>
+
+<style>
+  .psv-panel {
+    width: 100%;
+    max-width: 760px;
+    margin: 1.25rem auto;
+    border: 1px solid #d8dee8;
+    border-radius: 8px;
+    background: #f8fafc;
+    overflow: hidden;
+  }
+
+  .psv-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.65rem;
+    border-bottom: 1px solid #d8dee8;
+    background: #eef3f8;
+  }
+
+  .psv-toolbar button {
+    min-height: 2rem;
+    border: 1px solid #b9c5d6;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #1f2937;
+    font: inherit;
+    font-size: 0.85rem;
+    line-height: 1;
+    padding: 0.45rem 0.65rem;
+    cursor: pointer;
+  }
+
+  .psv-toolbar button:hover {
+    background: #e6edf5;
+  }
+
+  .psv-status {
+    margin-left: auto;
+    color: #475569;
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+
+  .psv-panel canvas {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #ffffff;
+  }
+</style>
+
+<script>
+(() => {
+  const root = document.getElementById("persistent-segment-tree-visualizer");
+  if (!root) return;
+
+  const canvas = root.querySelector("canvas");
+  const ctx = canvas.getContext("2d");
+  const status = root.querySelector("[data-role='status']");
+  const buttons = root.querySelectorAll("button[data-action]");
+
+  const states = [
+    {
+      title: "version 0",
+      roots: [{id: "r0", to: "a"}],
+      nodes: [
+        {id: "a", text: "[1,4]\nT", x: 0.50, y: 0.18, kind: "old"},
+        {id: "b", text: "[1,2]\nL", x: 0.30, y: 0.42, kind: "old"},
+        {id: "c", text: "[3,4]\nR", x: 0.70, y: 0.42, kind: "old"},
+        {id: "d", text: "[1]\na1", x: 0.20, y: 0.68, kind: "old"},
+        {id: "e", text: "[2]\na2", x: 0.40, y: 0.68, kind: "old"},
+        {id: "f", text: "[3]\na3", x: 0.60, y: 0.68, kind: "old"},
+        {id: "g", text: "[4]\na4", x: 0.80, y: 0.68, kind: "old"}
+      ],
+      edges: [["a","b"],["a","c"],["b","d"],["b","e"],["c","f"],["c","g"]],
+      copied: [],
+      shared: []
+    },
+    {
+      title: "copy root for update at index 3",
+      roots: [{id: "r0", to: "a"}, {id: "r1", to: "a1"}],
+      nodes: [
+        {id: "a", text: "[1,4]\nT", x: 0.38, y: 0.18, kind: "old"},
+        {id: "a1", text: "[1,4]\nnew", x: 0.62, y: 0.18, kind: "new"},
+        {id: "b", text: "[1,2]\nL", x: 0.25, y: 0.42, kind: "old"},
+        {id: "c", text: "[3,4]\nR", x: 0.55, y: 0.42, kind: "old"},
+        {id: "d", text: "[1]\na1", x: 0.16, y: 0.68, kind: "old"},
+        {id: "e", text: "[2]\na2", x: 0.34, y: 0.68, kind: "old"},
+        {id: "f", text: "[3]\na3", x: 0.50, y: 0.68, kind: "old"},
+        {id: "g", text: "[4]\na4", x: 0.70, y: 0.68, kind: "old"}
+      ],
+      edges: [["a","b"],["a","c"],["a1","b"],["a1","c"],["b","d"],["b","e"],["c","f"],["c","g"]],
+      copied: ["a1"],
+      shared: ["b"]
+    },
+    {
+      title: "copy the right child",
+      roots: [{id: "r0", to: "a"}, {id: "r1", to: "a1"}],
+      nodes: [
+        {id: "a", text: "[1,4]\nT", x: 0.32, y: 0.18, kind: "old"},
+        {id: "a1", text: "[1,4]\nnew", x: 0.62, y: 0.18, kind: "new"},
+        {id: "b", text: "[1,2]\nL", x: 0.20, y: 0.42, kind: "old"},
+        {id: "c", text: "[3,4]\nR", x: 0.48, y: 0.42, kind: "old"},
+        {id: "c1", text: "[3,4]\nnew", x: 0.72, y: 0.42, kind: "new"},
+        {id: "d", text: "[1]\na1", x: 0.12, y: 0.68, kind: "old"},
+        {id: "e", text: "[2]\na2", x: 0.28, y: 0.68, kind: "old"},
+        {id: "f", text: "[3]\na3", x: 0.50, y: 0.68, kind: "old"},
+        {id: "g", text: "[4]\na4", x: 0.82, y: 0.68, kind: "old"}
+      ],
+      edges: [["a","b"],["a","c"],["a1","b"],["a1","c1"],["b","d"],["b","e"],["c","f"],["c","g"],["c1","f"],["c1","g"]],
+      copied: ["a1","c1"],
+      shared: ["b","g"]
+    },
+    {
+      title: "copy the leaf and recompute",
+      roots: [{id: "r0", to: "a"}, {id: "r1", to: "a1"}],
+      nodes: [
+        {id: "a", text: "[1,4]\nT", x: 0.30, y: 0.18, kind: "old"},
+        {id: "a1", text: "[1,4]\nT1", x: 0.66, y: 0.18, kind: "new"},
+        {id: "b", text: "[1,2]\nL", x: 0.18, y: 0.42, kind: "old"},
+        {id: "c", text: "[3,4]\nR", x: 0.44, y: 0.42, kind: "old"},
+        {id: "c1", text: "[3,4]\nR1", x: 0.72, y: 0.42, kind: "new"},
+        {id: "d", text: "[1]\na1", x: 0.10, y: 0.68, kind: "old"},
+        {id: "e", text: "[2]\na2", x: 0.26, y: 0.68, kind: "old"},
+        {id: "f", text: "[3]\na3", x: 0.44, y: 0.68, kind: "old"},
+        {id: "f1", text: "[3]\nb3", x: 0.64, y: 0.68, kind: "new"},
+        {id: "g", text: "[4]\na4", x: 0.86, y: 0.68, kind: "old"}
+      ],
+      edges: [["a","b"],["a","c"],["a1","b"],["a1","c1"],["b","d"],["b","e"],["c","f"],["c","g"],["c1","f1"],["c1","g"]],
+      copied: ["a1","c1","f1"],
+      shared: ["b","g"]
+    }
+  ];
+
+  let step = 0;
+
+  function fitCanvas() {
+    const ratio = window.devicePixelRatio || 1;
+    const rect = canvas.getBoundingClientRect();
+    canvas.width = Math.max(1, Math.floor(rect.width * ratio));
+    canvas.height = Math.max(1, Math.floor(rect.height * ratio));
+    ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    draw();
+  }
+
+  function pos(node, rect) {
+    return {x: node.x * rect.width, y: node.y * rect.height};
+  }
+
+  function drawText(text, x, y, color, size) {
+    ctx.fillStyle = color;
+    ctx.font = `${size}px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    const lines = text.split("\n");
+    lines.forEach((line, i) => ctx.fillText(line, x, y + (i - (lines.length - 1) / 2) * 14));
+  }
+
+  function draw() {
+    const rect = canvas.getBoundingClientRect();
+    const state = states[step];
+    const map = new Map(state.nodes.map(n => [n.id, n]));
+    ctx.clearRect(0, 0, rect.width, rect.height);
+
+    state.edges.forEach(([a, b]) => {
+      const pa = pos(map.get(a), rect);
+      const pb = pos(map.get(b), rect);
+      const shared = state.shared.includes(b);
+      ctx.strokeStyle = shared ? "#94a3b8" : "#64748b";
+      ctx.lineWidth = shared ? 1.5 : 2.1;
+      ctx.setLineDash(shared ? [5, 5] : []);
+      ctx.beginPath();
+      ctx.moveTo(pa.x, pa.y + 22);
+      ctx.lineTo(pb.x, pb.y - 22);
+      ctx.stroke();
+      ctx.setLineDash([]);
+    });
+
+    state.nodes.forEach(node => {
+      const p = pos(node, rect);
+      const isNew = state.copied.includes(node.id);
+      ctx.beginPath();
+      ctx.roundRect(p.x - 34, p.y - 22, 68, 44, 7);
+      ctx.fillStyle = isNew ? "#dbeafe" : "#f8fafc";
+      ctx.strokeStyle = isNew ? "#2563eb" : "#475569";
+      ctx.lineWidth = isNew ? 2.5 : 1.8;
+      ctx.fill();
+      ctx.stroke();
+      drawText(node.text, p.x, p.y, "#0f172a", 12);
+    });
+
+    state.roots.forEach((r, i) => {
+      const target = pos(map.get(r.to), rect);
+      const x = target.x;
+      const y = 24 + i * 20;
+      ctx.strokeStyle = i === 0 ? "#64748b" : "#2563eb";
+      ctx.lineWidth = 1.8;
+      ctx.beginPath();
+      ctx.moveTo(x, y + 8);
+      ctx.lineTo(target.x, target.y - 28);
+      ctx.stroke();
+      drawText(r.id, x, y, i === 0 ? "#64748b" : "#2563eb", 12);
+    });
+
+    status.textContent = (step + 1) + " / " + states.length + "  " + state.title;
+  }
+
+  if (!CanvasRenderingContext2D.prototype.roundRect) {
+    CanvasRenderingContext2D.prototype.roundRect = function(x, y, w, h, r) {
+      const rr = Math.min(r, w / 2, h / 2);
+      this.moveTo(x + rr, y);
+      this.arcTo(x + w, y, x + w, y + h, rr);
+      this.arcTo(x + w, y + h, x, y + h, rr);
+      this.arcTo(x, y + h, x, y, rr);
+      this.arcTo(x, y, x + w, y, rr);
+      return this;
+    };
+  }
+
+  buttons.forEach(button => {
+    button.addEventListener("click", () => {
+      const action = button.dataset.action;
+      if (action === "prev") step = Math.max(0, step - 1);
+      if (action === "step") step = Math.min(states.length - 1, step + 1);
+      if (action === "reset") step = 0;
+      draw();
+    });
+  });
+
+  new ResizeObserver(fitCanvas).observe(canvas);
+  fitCanvas();
+})();
+</script>
+
+</div>
+      
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/computer-science/persistent-segment-tree.html" class="heading flip-title ellipsis" title="Persistent Segment Tree">Persistent Segment Tree</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-physics-the-law-of-similarity-and-reynolds-number" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/physics/the-law-of-similarity-and-reynolds-number.html" class="flip-title">
         The Law of Similarity and Reynolds Number
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Fluid Mechanics 2.4</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Fluid Mechanics 2.4</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2026-04-01T00:00:00+09:00">01 Apr 2026</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/physics/the-law-of-similarity-and-reynolds-number.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2026-04-01T00:00:00+09:00">01 Apr 2026</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -728,38 +1382,61 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="1045 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   17 min
-</span>
+<time class="readtime" datetime="PT17M" title="1043 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  17 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#dimensional-form-of-a-flow" data-excerpt-toc-id="markdown-toc-dimensional-form-of-a-flow">Dimensional Form of a Flow</a></li>
+</ul>
 
+<h2 data-excerpt-heading="dimensional-form-of-a-flow">Dimensional Form of a Flow</h2>
+
+<p>Consider a steady incompressible flow past a body of fixed shape.
+If two bodies have the same shape and differ only by a change of all lengths in the same ratio, we say that they are
+<strong>geometrically similar</strong>.
+Then the shape is determined by one characteristic length $l$.
+Let $u$ be the velocity of the incident stream and let $\nu=\mu/\rho$ be the kinematic viscosity of the fluid.
+The hydrodynamical problem is then specified, apart from the dimensionless shape, by</p>
+
+<p>\[
+\nu,\qquad u,\qquad l.
+\]</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/physics/the-law-of-similarity-and-reynolds-number.html">The Law of Similarity and Reynolds Number</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/physics/the-law-of-similarity-and-reynolds-number.html" class="heading flip-title ellipsis" title="The Law of Similarity and Reynolds Number">The Law of Similarity and Reynolds Number</a>
+</p>
     </footer>
   
 </article>
@@ -771,31 +1448,20 @@
 
 
 
-<article id="post-computer-science-dynamic-segment-tree" class="page post mb6" role="article">
+<article id="post-computer-science-dynamic-segment-tree" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/computer-science/dynamic-segment-tree.html" class="flip-title">
         Dynamic Segment Tree
-        
       </a>
     </h1>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2026-04-01T00:00:00+09:00">01 Apr 2026</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/dynamic-segment-tree.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2026-04-01T00:00:00+09:00">01 Apr 2026</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -811,38 +1477,336 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="769 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   12 min
-</span>
+<time class="readtime" datetime="PT13M" title="833 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  13 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#introduction" data-excerpt-toc-id="markdown-toc-introduction">Introduction</a></li>
+</ul>
 
+<h2 data-excerpt-heading="introduction">Introduction</h2>
+
+<p>A <strong>dynamic segment tree</strong> is the sparse version of an ordinary <a href="/computer-science/segment-tree.html">segment tree</a>.
+It keeps the same interval decomposition, the same monoid invariant, and the same recursive query logic.
+The only difference is that nodes are created only when they are first needed.</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/dynamic-segment-tree.html">Dynamic Segment Tree</a>
+      
+      
+        <div class="post-preview__visualizer">
 
-      </p>
+<div id="dynamic-segment-tree-demo" class="dstv-root">
+  <style>
+    #dynamic-segment-tree-demo { width: 100%; max-width: 820px; margin: 1.25rem auto; border: 1px solid #d8dee8; border-radius: 8px; background: #f8fafc; color: #1f2937; overflow: hidden; }
+    #dynamic-segment-tree-demo * { box-sizing: border-box; }
+    #dynamic-segment-tree-demo .dstv-controls { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; padding: 0.65rem; border-bottom: 1px solid #d8dee8; background: #eef3f8; }
+    #dynamic-segment-tree-demo input, #dynamic-segment-tree-demo button { min-height: 2rem; border: 1px solid #b9c5d6; border-radius: 6px; background: #fff; color: #1f2937; font: inherit; font-size: 0.85rem; line-height: 1; }
+    #dynamic-segment-tree-demo input { width: 4.4rem; padding: 0 0.5rem; }
+    #dynamic-segment-tree-demo button { padding: 0.45rem 0.65rem; cursor: pointer; }
+    #dynamic-segment-tree-demo button:hover { background: #e6edf5; }
+    #dynamic-segment-tree-demo button:disabled { opacity: 0.45; cursor: not-allowed; }
+    #dynamic-segment-tree-demo .dstv-graph { width: 100%; padding: 0.75rem; background: #fff; overflow-x: auto; }
+    #dynamic-segment-tree-demo .dstv-graph svg { display: block; width: 100%; min-width: 900px; height: auto; margin: 0 auto; }
+    #dynamic-segment-tree-demo .dstv-info { display: grid; gap: 0.45rem; padding: 0.75rem 0.85rem; border-top: 1px solid #d8dee8; line-height: 1.65; }
+    #dynamic-segment-tree-demo .dstv-info-line { overflow-x: auto; white-space: nowrap; }
+    #dynamic-segment-tree-demo code { padding: 0.08rem 0.38rem; border-radius: 0.35rem; background: rgba(148,163,184,0.14); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.94em; }
+    #dynamic-segment-tree-demo .dstv-edge { stroke: #94a3b8; stroke-width: 2; }
+    #dynamic-segment-tree-demo .dstv-node rect { fill: #f8fafc; stroke: #475569; stroke-width: 2; rx: 7; ry: 7; }
+    #dynamic-segment-tree-demo .dstv-node-created rect { fill: #dbeafe; stroke: #2563eb; stroke-width: 2.8; }
+    #dynamic-segment-tree-demo .dstv-node-selected rect { fill: #dbeafe; stroke: #2563eb; stroke-width: 2.8; }
+    #dynamic-segment-tree-demo .dstv-node-touched rect { fill: #fef3c7; stroke: #d97706; stroke-width: 2.5; }
+    #dynamic-segment-tree-demo .dstv-node-current rect { fill: #fee2e2; stroke: #dc2626; stroke-width: 3; }
+    #dynamic-segment-tree-demo .dstv-node text { fill: #111827; font-family: Helvetica, Arial, sans-serif; text-anchor: middle; pointer-events: none; }
+    #dynamic-segment-tree-demo .dstv-interval { font-size: 11px; font-weight: 700; }
+    #dynamic-segment-tree-demo .dstv-value { font-size: 11px; }
+  </style>
+
+  <div class="dstv-controls">
+    <label>idx <input type="number" min="1" max="16" step="1" value="11" data-role="update-index"></label>
+    <label>val <input type="number" min="-99" max="99" step="1" value="7" data-role="update-value"></label>
+    <button type="button" data-role="update">Update</button>
+    <label>l <input type="number" min="1" max="16" step="1" value="3" data-role="query-left"></label>
+    <label>r <input type="number" min="1" max="16" step="1" value="12" data-role="query-right"></label>
+    <button type="button" data-role="query">Query</button>
+    <button type="button" data-role="undo">Undo</button>
+    <button type="button" data-role="reset">Reset</button>
+  </div>
+  <div class="dstv-graph" data-role="graph"></div>
+  <div class="dstv-info">
+    <div class="dstv-info-line">
+<strong>Status:</strong> <span data-role="status"></span>
+</div>
+    <div class="dstv-info-line">
+<strong>Stored points:</strong> <span data-role="points"></span>
+</div>
+    <div class="dstv-info-line">
+<strong>Allocated nodes:</strong> <span data-role="count"></span>
+</div>
+  </div>
+
+  <script>
+    (function () {
+      var root = document.getElementById("dynamic-segment-tree-demo");
+      if (!root) return;
+      function byRole(name) { return root.querySelector('[data-role="' + name + '"]'); }
+      function esc(s) { return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+      function code(s) { return "<code>" + esc(s) + "</code>"; }
+      function has(a,x) { return a.indexOf(x) !== -1; }
+      function add(a,x) { if (!has(a,x)) a.push(x); }
+      var svgNS = "http://www.w3.org/2000/svg";
+
+      function initial() {
+        return {
+          nodes: [{ id:0, l:1, r:16, val:0, left:null, right:null }],
+          nextId: 1,
+          points: {},
+          highlight: { created:[], touched:[], selected:[], current:[] },
+          status: "The root interval `[1:16]` is allocated. All missing children have value `0`."
+        };
+      }
+
+      function clone(s) {
+        return {
+          nodes: s.nodes.map(function (n) { return { id:n.id, l:n.l, r:n.r, val:n.val, left:n.left, right:n.right }; }),
+          nextId: s.nextId,
+          points: Object.assign({}, s.points),
+          highlight: {
+            created: s.highlight.created.slice(),
+            touched: s.highlight.touched.slice(),
+            selected: s.highlight.selected.slice(),
+            current: s.highlight.current.slice()
+          },
+          status: s.status
+        };
+      }
+
+      function node(s,id) { return s.nodes.filter(function (n) { return n.id === id; })[0]; }
+      function value(s,id) { return id == null ? 0 : node(s,id).val; }
+      function mid(n) { return Math.floor((n.l + n.r) / 2); }
+      function newNode(s,l,r,created) {
+        var id = s.nextId++;
+        s.nodes.push({ id:id, l:l, r:r, val:0, left:null, right:null });
+        add(created,id);
+        return id;
+      }
+      function ensureChild(s,n,side,created) {
+        var m = mid(n);
+        if (side === "left") {
+          if (n.left == null) n.left = newNode(s,n.l,m,created);
+          return n.left;
+        }
+        if (n.right == null) n.right = newNode(s,m+1,n.r,created);
+        return n.right;
+      }
+      function pull(s,n) { n.val = value(s,n.left) + value(s,n.right); }
+
+      function updateRec(s,id,idx,val,h) {
+        var n = node(s,id);
+        add(h.touched,id);
+        if (n.l === n.r) {
+          n.val = val;
+          add(h.current,id);
+          return;
+        }
+        var child = idx <= mid(n) ? ensureChild(s,n,"left",h.created) : ensureChild(s,n,"right",h.created);
+        updateRec(s,child,idx,val,h);
+        pull(s,n);
+      }
+
+      function queryRec(s,id,l,r,h) {
+        if (id == null) return 0;
+        var n = node(s,id);
+        if (r < n.l || n.r < l) return 0;
+        add(h.touched,id);
+        if (l <= n.l && n.r <= r) {
+          add(h.selected,id);
+          return n.val;
+        }
+        return queryRec(s,n.left,l,r,h) + queryRec(s,n.right,l,r,h);
+      }
+
+      var history = [initial()];
+
+      function read(role, lo, hi) {
+        var input = byRole(role);
+        var x = Number(input.value);
+        if (!Number.isInteger(x)) x = lo;
+        x = Math.max(lo, Math.min(hi, x));
+        input.value = x;
+        return x;
+      }
+
+      function commit(s) {
+        history.push(s);
+        render();
+      }
+
+      function doUpdate() {
+        var s = clone(history[history.length - 1]);
+        var idx = read("update-index",1,16);
+        var val = read("update-value",-99,99);
+        var h = { created:[], touched:[], selected:[], current:[] };
+        updateRec(s,0,idx,val,h);
+        s.points[idx] = val;
+        s.highlight = h;
+        s.status = "`set_point(" + idx + ", " + val + ")` creates missing nodes on the root-to-leaf path and recomputes their sums.";
+        commit(s);
+      }
+
+      function doQuery() {
+        var s = clone(history[history.length - 1]);
+        var l = read("query-left",1,16);
+        var r = read("query-right",1,16);
+        if (l > r) { var t = l; l = r; r = t; byRole("query-left").value = l; byRole("query-right").value = r; }
+        var h = { created:[], touched:[], selected:[], current:[] };
+        var ans = queryRec(s,0,l,r,h);
+        s.highlight = h;
+        s.status = "`query(" + l + ", " + r + ") = " + ans + "`. Missing children contribute the identity value `0`.";
+        commit(s);
+      }
+
+      function svgEl(name, attrs) {
+        var el = document.createElementNS(svgNS,name);
+        Object.keys(attrs || {}).forEach(function (k) { el.setAttribute(k,attrs[k]); });
+        return el;
+      }
+
+      function layout(s) {
+        var coords = {};
+        var order = 0;
+        var maxLevel = 0;
+        var xGap = 96;
+        var yGap = 78;
+        var margin = 54;
+
+        function visit(id, level) {
+          var n = node(s,id);
+          maxLevel = Math.max(maxLevel, level);
+          var children = [];
+          if (n.left != null) children.push(n.left);
+          if (n.right != null) children.push(n.right);
+
+          if (!children.length) {
+            coords[id] = { x: margin + order * xGap, y: 38 + level * yGap };
+            order += 1;
+            return;
+          }
+
+          children.forEach(function (child) { visit(child, level + 1); });
+          coords[id] = {
+            x: children.reduce(function (sum, child) { return sum + coords[child].x; }, 0) / children.length,
+            y: 38 + level * yGap
+          };
+        }
+
+        visit(0, 0);
+        return {
+          coords: coords,
+          width: Math.max(900, margin * 2 + Math.max(0, order - 1) * xGap),
+          height: Math.max(430, 78 + maxLevel * yGap)
+        };
+      }
+
+      function nodeClass(s,id) {
+        var h = s.highlight;
+        if (has(h.current,id)) return "dstv-node dstv-node-current";
+        if (has(h.created,id)) return "dstv-node dstv-node-created";
+        if (has(h.selected,id)) return "dstv-node dstv-node-selected";
+        if (has(h.touched,id)) return "dstv-node dstv-node-touched";
+        return "dstv-node";
+      }
+
+      function draw(s) {
+        var target = byRole("graph");
+        target.innerHTML = "";
+        var l = layout(s);
+        var svg = svgEl("svg", { viewBox:"0 0 " + l.width + " " + l.height, role:"img", "aria-label":"Dynamic segment tree visualizer" });
+        s.nodes.forEach(function (n) {
+          [["left", n.left], ["right", n.right]].forEach(function (p) {
+            if (p[1] == null) return;
+            var c = node(s,p[1]);
+            var pn = l.coords[n.id];
+            var pc = l.coords[c.id];
+            svg.appendChild(svgEl("line", { x1:pn.x, y1:pn.y+24, x2:pc.x, y2:pc.y-24, class:"dstv-edge" }));
+          });
+        });
+        s.nodes.forEach(function (n) {
+          var p = l.coords[n.id];
+          var x = p.x, y = p.y;
+          var g = svgEl("g", { class:nodeClass(s,n.id) });
+          g.appendChild(svgEl("rect", { x:x-34, y:y-22, width:68, height:44, rx:7, ry:7 }));
+          var a = svgEl("text", { x:x, y:y-7, class:"dstv-interval" });
+          a.textContent = "[" + n.l + ":" + n.r + "]";
+          var b = svgEl("text", { x:x, y:y+11, class:"dstv-value" });
+          b.textContent = "sum=" + n.val;
+          g.appendChild(a);
+          g.appendChild(b);
+          svg.appendChild(g);
+        });
+        target.appendChild(svg);
+      }
+
+      function pointsText(s) {
+        var keys = Object.keys(s.points).sort(function (a,b) { return Number(a) - Number(b); });
+        if (!keys.length) return "-";
+        return keys.map(function (k) { return k + ":" + s.points[k]; }).join(", ");
+      }
+
+      function render() {
+        var s = history[history.length - 1];
+        byRole("status").innerHTML = code(s.status);
+        byRole("points").innerHTML = code(pointsText(s));
+        byRole("count").innerHTML = code(String(s.nodes.length));
+        byRole("undo").disabled = history.length <= 1;
+        draw(s);
+      }
+
+      byRole("update").addEventListener("click", doUpdate);
+      byRole("query").addEventListener("click", doQuery);
+      byRole("undo").addEventListener("click", function () { if (history.length > 1) { history.pop(); render(); } });
+      byRole("reset").addEventListener("click", function () { history = [initial()]; render(); });
+      render();
+    })();
+  </script>
+</div>
+
+</div>
+      
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/computer-science/dynamic-segment-tree.html" class="heading flip-title ellipsis" title="Dynamic Segment Tree">Dynamic Segment Tree</a>
+</p>
     </footer>
   
 </article>
@@ -854,34 +1818,22 @@
 
 
 
-<article id="post-mathematics-ordered-bases-and-coordinate-matrices" class="page post mb6" role="article">
+<article id="post-mathematics-ordered-bases-and-coordinate-matrices" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/mathematics/ordered-bases-and-coordinate-matrices.html" class="flip-title">
         Ordered Bases and Coordinate Matrices
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Linear Algebra 1.5</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Linear Algebra 1.5</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2026-03-31T00:00:00+09:00">31 Mar 2026</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-linear-algebra/" class="flip-title">Linear Algebra</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/mathematics/ordered-bases-and-coordinate-matrices.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2026-03-31T00:00:00+09:00">31 Mar 2026</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-linear-algebra/" class="flip-title">Linear Algebra</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -897,38 +1849,59 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="183 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   3 min
-</span>
+<time class="readtime" datetime="PT2M" title="176 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  2 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#ordered-basis" data-excerpt-toc-id="markdown-toc-ordered-basis">Ordered Basis</a></li>
+</ul>
 
+<h2 data-excerpt-heading="ordered-basis">Ordered Basis</h2>
+
+<p>Let $V$ be a vector space of dimension $n$ on a field $F$. An <strong>ordered basis</strong> for $V$ is an ordered $n$-tuple of vectors $(\b{v}_1, \dots, \b{v}_n)$
+such that $\Set{\b{v}_1, \dots, \b{v}_n}$ is a basis of $V$.
+If $\mathcal{B} = (\b{v}_1, \dots, \b{v}_n)$ is an ordered basis of $V$, then for each vector $\b{v} \in V$,
+there exist unique ordered $n$-tuples of scalars $(a_1, \dots, a_n)$ such that</p>
+
+<p>\[
+\b{v} = \sum_{i=1}^n a_i \b{v}_i
+\]</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/mathematics/ordered-bases-and-coordinate-matrices.html">Ordered Bases and Coordinate Matrices</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/ordered-bases-and-coordinate-matrices.html" class="heading flip-title ellipsis" title="Ordered Bases and Coordinate Matrices">Ordered Bases and Coordinate Matrices</a>
+</p>
     </footer>
   
 </article>
@@ -940,31 +1913,20 @@
 
 
 
-<article id="post-computer-science-trie" class="page post mb6" role="article">
+<article id="post-computer-science-trie" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/computer-science/trie.html" class="flip-title">
         Trie
-        
       </a>
     </h1>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2026-03-25T00:00:00+09:00">25 Mar 2026</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/trie.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2026-03-25T00:00:00+09:00">25 Mar 2026</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -980,38 +1942,298 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="616 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   10 min
-</span>
+<time class="readtime" datetime="PT9M" title="599 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  9 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#introduction" data-excerpt-toc-id="markdown-toc-introduction">Introduction</a></li>
+</ul>
 
+<h2 data-excerpt-heading="introduction">Introduction</h2>
+
+<p>A <strong>trie</strong> is a rooted tree data structure for storing strings.
+Each edge is labeled by one character.
+For a string</p>
+
+<p>\[
+s=s_0s_1\cdots s_{m-1},
+\]</p>
+
+<p>the path</p>
+
+<p>\[
+\text{root}\to s_0\to s_1\to\cdots\to s_{m-1}
+\]</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/trie.html">Trie</a>
+      
+      
+        <div class="post-preview__visualizer">
+<div id="trie-visualizer" class="trv-panel">
+  <div class="trv-toolbar">
+    <select data-role="word" aria-label="Word">
+      <option value="to">to</option>
+      <option value="tea">tea</option>
+      <option value="ted">ted</option>
+      <option value="ten">ten</option>
+      <option value="in">in</option>
+      <option value="inn">inn</option>
+    </select>
+    <button type="button" data-action="insert">Insert</button>
+    <button type="button" data-action="search">Search</button>
+    <button type="button" data-action="reset">Reset</button>
+    <span class="trv-status" data-role="status"></span>
+  </div>
+  <canvas aria-label="Trie visualizer"></canvas>
+</div>
 
-      </p>
+<style>
+  .trv-panel {
+    width: 100%;
+    max-width: 760px;
+    margin: 1.25rem auto;
+    border: 1px solid #d8dee8;
+    border-radius: 8px;
+    background: #f8fafc;
+    overflow: hidden;
+  }
+
+  .trv-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.65rem;
+    border-bottom: 1px solid #d8dee8;
+    background: #eef3f8;
+  }
+
+  .trv-toolbar button,
+  .trv-toolbar select {
+    min-height: 2rem;
+    border: 1px solid #b9c5d6;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #1f2937;
+    font: inherit;
+    font-size: 0.85rem;
+    line-height: 1;
+    padding: 0.45rem 0.65rem;
+  }
+
+  .trv-toolbar button {
+    cursor: pointer;
+  }
+
+  .trv-toolbar button:hover {
+    background: #e6edf5;
+  }
+
+  .trv-status {
+    margin-left: auto;
+    color: #475569;
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+
+  .trv-panel canvas {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #ffffff;
+  }
+</style>
+
+<script>
+(() => {
+  const root = document.getElementById("trie-visualizer");
+  if (!root) return;
+
+  const canvas = root.querySelector("canvas");
+  const ctx = canvas.getContext("2d");
+  const status = root.querySelector("[data-role='status']");
+  const wordInput = root.querySelector("[data-role='word']");
+  const buttons = root.querySelectorAll("button[data-action]");
+
+  let nodes = [];
+  let activePath = [];
+  let activeEdges = [];
+  let mode = "empty";
+
+  function makeNode(depth, label) {
+    return {children: {}, term: 0, pass: 0, depth, label, x: 0, y: 0};
+  }
+
+  function reset() {
+    nodes = [makeNode(0, "root")];
+    activePath = [0];
+    activeEdges = [];
+    mode = "empty";
+    draw();
+  }
+
+  function insert(word) {
+    let v = 0;
+    nodes[v].pass++;
+    activePath = [0];
+    activeEdges = [];
+    for (const ch of word) {
+      if (nodes[v].children[ch] === undefined) {
+        nodes[v].children[ch] = nodes.length;
+        nodes.push(makeNode(nodes[v].depth + 1, ch));
+      }
+      const u = nodes[v].children[ch];
+      activeEdges.push(v + "-" + u);
+      v = u;
+      nodes[v].pass++;
+      activePath.push(v);
+    }
+    nodes[v].term++;
+    mode = "insert " + word;
+    draw();
+  }
+
+  function search(word) {
+    let v = 0;
+    activePath = [0];
+    activeEdges = [];
+    for (const ch of word) {
+      if (nodes[v].children[ch] === undefined) {
+        mode = "missing " + word;
+        draw();
+        return;
+      }
+      const u = nodes[v].children[ch];
+      activeEdges.push(v + "-" + u);
+      v = u;
+      activePath.push(v);
+    }
+    mode = nodes[v].term > 0 ? "found " + word : "prefix only " + word;
+    draw();
+  }
+
+  function fitCanvas() {
+    const ratio = window.devicePixelRatio || 1;
+    const rect = canvas.getBoundingClientRect();
+    canvas.width = Math.max(1, Math.floor(rect.width * ratio));
+    canvas.height = Math.max(1, Math.floor(rect.height * ratio));
+    ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    draw();
+  }
+
+  function layout(rect) {
+    const levels = new Map();
+    nodes.forEach((node, i) => {
+      if (!levels.has(node.depth)) levels.set(node.depth, []);
+      levels.get(node.depth).push(i);
+    });
+    const maxDepth = Math.max(...nodes.map(n => n.depth), 1);
+    levels.forEach((ids, depth) => {
+      ids.forEach((id, k) => {
+        nodes[id].x = rect.width * (k + 1) / (ids.length + 1);
+        nodes[id].y = 48 + depth * ((rect.height - 96) / maxDepth);
+      });
+    });
+  }
+
+  function drawText(text, x, y, color, size) {
+    ctx.fillStyle = color;
+    ctx.font = `${size}px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText(text, x, y);
+  }
+
+  function draw() {
+    if (!nodes.length) return;
+    const rect = canvas.getBoundingClientRect();
+    layout(rect);
+    ctx.clearRect(0, 0, rect.width, rect.height);
+
+    nodes.forEach((node, i) => {
+      Object.entries(node.children).forEach(([ch, j]) => {
+        const child = nodes[j];
+        const key = i + "-" + j;
+        ctx.strokeStyle = activeEdges.includes(key) ? "#2563eb" : "#94a3b8";
+        ctx.lineWidth = activeEdges.includes(key) ? 3 : 1.6;
+        ctx.beginPath();
+        ctx.moveTo(node.x, node.y);
+        ctx.lineTo(child.x, child.y);
+        ctx.stroke();
+        drawText(ch, (node.x + child.x) / 2, (node.y + child.y) / 2 - 8, "#475569", 13);
+      });
+    });
+
+    nodes.forEach((node, i) => {
+      const active = activePath.includes(i);
+      ctx.beginPath();
+      ctx.arc(node.x, node.y, 22, 0, Math.PI * 2);
+      ctx.fillStyle = active ? "#dbeafe" : "#f8fafc";
+      if (node.term > 0) ctx.fillStyle = active ? "#bfdbfe" : "#fef3c7";
+      ctx.strokeStyle = active ? "#2563eb" : "#475569";
+      ctx.lineWidth = active ? 3 : 2;
+      ctx.fill();
+      ctx.stroke();
+      drawText(i === 0 ? "root" : node.label, node.x, node.y - 5, "#0f172a", i === 0 ? 11 : 15);
+      drawText("p" + node.pass + " t" + node.term, node.x, node.y + 10, "#64748b", 10);
+    });
+
+    status.textContent = mode;
+  }
+
+  buttons.forEach(button => {
+    button.addEventListener("click", () => {
+      const word = wordInput.value;
+      const action = button.dataset.action;
+      if (action === "insert") insert(word);
+      if (action === "search") search(word);
+      if (action === "reset") reset();
+    });
+  });
+
+  reset();
+  new ResizeObserver(fitCanvas).observe(canvas);
+  fitCanvas();
+})();
+</script>
+
+</div>
+      
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/computer-science/trie.html" class="heading flip-title ellipsis" title="Trie">Trie</a>
+</p>
     </footer>
   
 </article>
@@ -1023,34 +2245,22 @@
 
 
 
-<article id="post-mathematics-bases-and-dimension" class="page post mb6" role="article">
+<article id="post-mathematics-bases-and-dimension" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/mathematics/bases-and-dimension.html" class="flip-title">
         Bases and Dimension
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Linear Algebra 1.4</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Linear Algebra 1.4</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2026-03-18T00:00:00+09:00">18 Mar 2026</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-linear-algebra/" class="flip-title">Linear Algebra</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/mathematics/bases-and-dimension.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2026-03-18T00:00:00+09:00">18 Mar 2026</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-linear-algebra/" class="flip-title">Linear Algebra</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -1066,38 +2276,59 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="1437 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   23 min
-</span>
+<time class="readtime" datetime="PT23M" title="1415 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  23 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#basis-of-a-vector-space" data-excerpt-toc-id="markdown-toc-basis-of-a-vector-space">Basis of a Vector Space</a></li>
+</ul>
 
+<h2 data-excerpt-heading="basis-of-a-vector-space">Basis of a Vector Space</h2>
+
+<p>For $S \subset V$, the following are equivalent:</p>
+
+<ol>
+  <li>$S$ is linearly independent and spans $V$.</li>
+  <li>Every nonzero vector $\b{v} \in V$ is an essentially unique linear combination of vectors in $S$.</li>
+  <li>$S$ is a <strong>minimal spanning set</strong> of $V$, that is, $S$ spans $V$ but no proper subset of $S$ spans $V$.</li>
+  <li>$S$ is a <strong>maximal linearly independent set</strong>, that is, $S$ is linearly independent but no proper superset of $S$ is linearly independent.</li>
+</ol>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/mathematics/bases-and-dimension.html">Bases and Dimension</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/bases-and-dimension.html" class="heading flip-title ellipsis" title="Bases and Dimension">Bases and Dimension</a>
+</p>
     </footer>
   
 </article>
@@ -1109,31 +2340,20 @@
 
 
 
-<article id="post-computer-science-rotating-calipers" class="page post mb6" role="article">
+<article id="post-computer-science-rotating-calipers" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/computer-science/rotating-calipers.html" class="flip-title">
         Rotating Calipers
-        
       </a>
     </h1>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2026-03-17T00:00:00+09:00">17 Mar 2026</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/rotating-calipers.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2026-03-17T00:00:00+09:00">17 Mar 2026</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -1149,373 +2369,463 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="804 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   13 min
-</span>
+<time class="readtime" datetime="PT14M" title="848 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  14 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#introduction" data-excerpt-toc-id="markdown-toc-introduction">Introduction</a></li>
+</ul>
 
+<h2 data-excerpt-heading="introduction">Introduction</h2>
+
+<p><strong>Rotating calipers</strong> is a technique for scanning pairs of supporting lines of a convex polygon.
+It is used after computing the <a href="/computer-science/convex-hull-algorithm.html">convex hull</a> of the given point set.</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/rotating-calipers.html">Rotating Calipers</a>
-
-      </p>
-    </footer>
-  
-</article>
-
-
-  
-
-
-
-
-
-<article id="post-mathematics-linear-combination-and-independence" class="page post mb6" role="article">
-  <header>
-    <h1 class="post-title flip-project-title">
-      <a href="/mathematics/linear-combination-and-independence.html" class="flip-title">
-        Linear Combination and Independence
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Linear Algebra 1.3</span>
-        
-      </a>
-    </h1>
-
-    <div class="post-date">
       
-      <span class="ellipsis mr1">
-        <time datetime="2026-03-16T00:00:00+09:00">16 Mar 2026</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-linear-algebra/" class="flip-title">Linear Algebra</a>
-      </span>
       
-        
+        <div class="post-preview__visualizer">
+<div id="rotating-calipers-visualizer" class="rcv-panel">
+  <div class="rcv-toolbar">
+    <button type="button" data-action="prev">Prev</button>
+    <button type="button" data-action="step">Step</button>
+    <button type="button" data-action="run">Run</button>
+    <button type="button" data-action="reset">Reset</button>
+    <button type="button" data-action="random">Random</button>
+    <span class="rcv-status" data-role="status"></span>
+  </div>
+  <canvas aria-label="Rotating calipers diameter visualizer"></canvas>
+</div>
+
+<style>
+  .rcv-panel {
+    width: 100%;
+    max-width: 760px;
+    margin: 1.25rem auto;
+    border: 1px solid #d8dee8;
+    border-radius: 8px;
+    background: #f8fafc;
+    overflow: hidden;
+  }
+
+  .rcv-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.65rem;
+    border-bottom: 1px solid #d8dee8;
+    background: #eef3f8;
+  }
+
+  .rcv-toolbar button {
+    border: 1px solid #b9c5d6;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #1f2937;
+    font: inherit;
+    font-size: 0.85rem;
+    line-height: 1;
+    padding: 0.45rem 0.65rem;
+    cursor: pointer;
+  }
+
+  .rcv-toolbar button:hover {
+    background: #e6edf5;
+  }
+
+  .rcv-status {
+    margin-left: auto;
+    color: #475569;
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+
+  .rcv-panel canvas {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    background: #ffffff;
+    cursor: crosshair;
+  }
+</style>
+
+<script>
+(() => {
+  const root = document.getElementById("rotating-calipers-visualizer");
+  if (!root) return;
+
+  const canvas = root.querySelector("canvas");
+  const ctx = canvas.getContext("2d");
+  const status = root.querySelector("[data-role='status']");
+  const buttons = root.querySelectorAll("button[data-action]");
+
+  let points = [
+    {x: 14, y: 20}, {x: 20, y: 70}, {x: 34, y: 88}, {x: 58, y: 83},
+    {x: 80, y: 61}, {x: 88, y: 28}, {x: 63, y: 10}, {x: 31, y: 12},
+    {x: 44, y: 45}, {x: 67, y: 49}, {x: 51, y: 28}
+  ];
+
+  let hull = [];
+  let states = [];
+  let step = 0;
+  let timer = null;
+  let view = {scale: 1, ox: 0, oy: 0, h: 1};
+
+  function sub(a, b) {
+    return {x: a.x - b.x, y: a.y - b.y};
+  }
+
+  function cross(a, b) {
+    return a.x * b.y - a.y * b.x;
+  }
+
+  function ccw(a, b, c) {
+    return cross(sub(b, a), sub(c, a));
+  }
+
+  function dist2(a, b) {
+    const dx = a.x - b.x;
+    const dy = a.y - b.y;
+    return dx * dx + dy * dy;
+  }
+
+  function clonePoint(p) {
+    return {x: p.x, y: p.y};
+  }
+
+  function clonePair(pair) {
+    return pair ? [clonePoint(pair[0]), clonePoint(pair[1])] : null;
+  }
+
+  function convexHull(input) {
+    const pts = input
+      .slice()
+      .sort((a, b) => a.x === b.x ? a.y - b.y : a.x - b.x);
+    const unique = [];
+    for (const p of pts) {
+      const last = unique[unique.length - 1];
+      if (!last || last.x !== p.x || last.y !== p.y) unique.push(p);
+    }
+    if (unique.length <= 1) return unique.map(clonePoint);
+
+    const lower = [];
+    for (const p of unique) {
+      while (lower.length >= 2 && ccw(lower[lower.length - 2], lower[lower.length - 1], p) <= 0) {
+        lower.pop();
+      }
+      lower.push(p);
+    }
+
+    const upper = [];
+    for (let i = unique.length - 1; i >= 0; i--) {
+      const p = unique[i];
+      while (upper.length >= 2 && ccw(upper[upper.length - 2], upper[upper.length - 1], p) <= 0) {
+        upper.pop();
+      }
+      upper.push(p);
+    }
+
+    lower.pop();
+    upper.pop();
+    return lower.concat(upper).map(clonePoint);
+  }
+
+  function buildStates() {
+    hull = convexHull(points);
+    states = [];
+    step = 0;
+
+    const n = hull.length;
+    if (n === 0) {
+      states.push({phase: "empty", best: null, bestDist: 0});
+      return;
+    }
+    if (n === 1) {
+      states.push({phase: "point", i: 0, j: 0, best: [hull[0], hull[0]], bestDist: 0});
+      return;
+    }
+    if (n === 2) {
+      states.push({phase: "segment", i: 0, j: 1, best: [hull[0], hull[1]], bestDist: dist2(hull[0], hull[1])});
+      return;
+    }
+
+    const area = (i, j) => {
+      const ni = (i + 1) % n;
+      return cross(sub(hull[ni], hull[i]), sub(hull[j], hull[i]));
+    };
+
+    let j = 1;
+    let bestDist = 0;
+    let best = [hull[0], hull[0]];
+
+    const updateBest = (a, b) => {
+      const d = dist2(a, b);
+      if (d > bestDist) {
+        bestDist = d;
+        best = [a, b];
+      }
+    };
+
+    for (let i = 0; i < n; i++) {
+      const ni = (i + 1) % n;
+      let guard = 0;
+      while (area(i, (j + 1) % n) > area(i, j) && guard < n + 1) {
+        states.push({
+          phase: "advance",
+          i,
+          j,
+          next: (j + 1) % n,
+          best: clonePair(best),
+          bestDist
+        });
+        j = (j + 1) % n;
+        guard++;
+      }
+
+      updateBest(hull[i], hull[j]);
+      updateBest(hull[ni], hull[j]);
+      states.push({
+        phase: "check",
+        i,
+        j,
+        next: null,
+        best: clonePair(best),
+        bestDist
+      });
+    }
+  }
+
+  function fitCanvas() {
+    const ratio = window.devicePixelRatio || 1;
+    const rect = canvas.getBoundingClientRect();
+    canvas.width = Math.max(1, Math.floor(rect.width * ratio));
+    canvas.height = Math.max(1, Math.floor(rect.height * ratio));
+    ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    draw();
+  }
+
+  function computeView(all) {
+    const rect = canvas.getBoundingClientRect();
+    const pad = 30;
+    if (!all.length) {
+      view = {scale: 1, ox: pad, oy: pad, h: rect.height};
+      return;
+    }
+
+    const minX = Math.min(...all.map(p => p.x));
+    const maxX = Math.max(...all.map(p => p.x));
+    const minY = Math.min(...all.map(p => p.y));
+    const maxY = Math.max(...all.map(p => p.y));
+    const w = Math.max(1, maxX - minX);
+    const h = Math.max(1, maxY - minY);
+    const scale = Math.min((rect.width - 2 * pad) / w, (rect.height - 2 * pad) / h);
+    view = {
+      scale,
+      ox: pad - minX * scale + ((rect.width - 2 * pad) - w * scale) / 2,
+      oy: pad - minY * scale + ((rect.height - 2 * pad) - h * scale) / 2,
+      h: rect.height
+    };
+  }
+
+  function sx(p) {
+    return view.ox + p.x * view.scale;
+  }
+
+  function sy(p) {
+    return view.h - (view.oy + p.y * view.scale);
+  }
+
+  function worldFromEvent(event) {
+    const rect = canvas.getBoundingClientRect();
+    const x = (event.clientX - rect.left - view.ox) / view.scale;
+    const y = ((rect.height - (event.clientY - rect.top)) - view.oy) / view.scale;
+    return {
+      x: Math.max(0, Math.min(100, x)),
+      y: Math.max(0, Math.min(100, y))
+    };
+  }
+
+  function drawPoint(p, fill, radius) {
+    ctx.beginPath();
+    ctx.arc(sx(p), sy(p), radius, 0, Math.PI * 2);
+    ctx.fillStyle = fill;
+    ctx.fill();
+    ctx.strokeStyle = "#ffffff";
+    ctx.lineWidth = 1.5;
+    ctx.stroke();
+  }
+
+  function drawSegment(a, b, color, width) {
+    ctx.strokeStyle = color;
+    ctx.lineWidth = width;
+    ctx.beginPath();
+    ctx.moveTo(sx(a), sy(a));
+    ctx.lineTo(sx(b), sy(b));
+    ctx.stroke();
+  }
+
+  function drawLineThrough(p, dir, color) {
+    const len = 1000;
+    const norm = Math.hypot(dir.x, dir.y) || 1;
+    const ux = dir.x / norm;
+    const uy = dir.y / norm;
+    const a = {x: p.x - ux * len, y: p.y - uy * len};
+    const b = {x: p.x + ux * len, y: p.y + uy * len};
+    ctx.strokeStyle = color;
+    ctx.lineWidth = 1.4;
+    ctx.setLineDash([6, 6]);
+    ctx.beginPath();
+    ctx.moveTo(sx(a), sy(a));
+    ctx.lineTo(sx(b), sy(b));
+    ctx.stroke();
+    ctx.setLineDash([]);
+  }
+
+  function drawPolygon(poly) {
+    if (!poly.length) return;
+    ctx.fillStyle = "rgba(148, 163, 184, 0.14)";
+    ctx.strokeStyle = "#334155";
+    ctx.lineWidth = 2.2;
+    ctx.beginPath();
+    ctx.moveTo(sx(poly[0]), sy(poly[0]));
+    for (let i = 1; i < poly.length; i++) ctx.lineTo(sx(poly[i]), sy(poly[i]));
+    ctx.closePath();
+    ctx.fill();
+    ctx.stroke();
+  }
+
+  function draw() {
+    if (!states.length) buildStates();
+    const state = states[Math.min(step, states.length - 1)];
+    const rect = canvas.getBoundingClientRect();
+    computeView(points);
+    ctx.clearRect(0, 0, rect.width, rect.height);
+
+    for (const p of points) drawPoint(p, "#94a3b8", 3.7);
+    drawPolygon(hull);
+
+    if (hull.length >= 2 && state.i !== undefined && state.j !== undefined) {
+      const n = hull.length;
+      const ni = (state.i + 1) % n;
+      const edge = sub(hull[ni], hull[state.i]);
+      drawLineThrough(hull[state.i], edge, "rgba(220, 38, 38, 0.55)");
+      drawLineThrough(hull[state.j], edge, "rgba(37, 99, 235, 0.55)");
+      drawSegment(hull[state.i], hull[ni], "#dc2626", 4);
+      drawPoint(hull[state.j], "#2563eb", 6);
+      if (state.next !== null && state.next !== undefined) drawPoint(hull[state.next], "#f59e0b", 5.5);
+    }
+
+    if (state.best) drawSegment(state.best[0], state.best[1], "#059669", 3.5);
+    for (const p of hull) drawPoint(p, "#0f172a", 4.5);
+
+    const best = state.bestDist ? Math.sqrt(state.bestDist).toFixed(2) : "0.00";
+    status.textContent = (step + 1) + " / " + states.length + "  " + state.phase + "  d=" + best;
+  }
+
+  function stop() {
+    if (timer) clearInterval(timer);
+    timer = null;
+  }
+
+  function rebuild() {
+    stop();
+    buildStates();
+    draw();
+  }
+
+  function randomPoints() {
+    const next = [];
+    for (let i = 0; i < 15; i++) {
+      next.push({
+        x: 8 + Math.random() * 84,
+        y: 8 + Math.random() * 84
+      });
+    }
+    points = next;
+    rebuild();
+  }
+
+  buttons.forEach(button => {
+    button.addEventListener("click", () => {
+      const action = button.dataset.action;
+      if (action === "prev") {
+        stop();
+        step = Math.max(0, step - 1);
+      } else if (action === "step") {
+        stop();
+        step = Math.min(states.length - 1, step + 1);
+      } else if (action === "run") {
+        if (timer) {
+          stop();
+        } else {
+          timer = setInterval(() => {
+            if (step >= states.length - 1) stop();
+            else {
+              step++;
+              draw();
+            }
+          }, 560);
+        }
+      } else if (action === "reset") {
+        rebuild();
+        return;
+      } else if (action === "random") {
+        randomPoints();
+        return;
+      }
+      draw();
+    });
+  });
+
+  canvas.addEventListener("click", event => {
+    points.push(worldFromEvent(event));
+    rebuild();
+  });
+
+  buildStates();
+  new ResizeObserver(fitCanvas).observe(canvas);
+  fitCanvas();
+})();
+</script>
+
+</div>
       
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/mathematics/linear-combination-and-independence.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
-        <!--
-  Calculate the post's reading time, and display the word count in tooltip
- -->
-
-
-
-<!-- words per minute  -->
-
-
-
-
-
-
-
-
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="937 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   15 min
-</span>
-
-      </span>
-    </div>
-
-    
     
 
     
-
-
-
-  <div class="hr pb0"></div>
-
-
-  </header>
-
-  
     
-
-
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/mathematics/linear-combination-and-independence.html">Linear Combination and Independence</a>
-
-      </p>
-    </footer>
-  
-</article>
-
-
-  
-
-
-
-
-
-<article id="post-computer-science-ternary-search" class="page post mb6" role="article">
-  <header>
-    <h1 class="post-title flip-project-title">
-      <a href="/computer-science/ternary-search.html" class="flip-title">
-        Ternary Search
-        
-      </a>
-    </h1>
-
-    <div class="post-date">
-      
-      <span class="ellipsis mr1">
-        <time datetime="2026-02-25T00:00:00+09:00">25 Feb 2026</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/ternary-search.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
-        <!--
-  Calculate the post's reading time, and display the word count in tooltip
- -->
-
-
-
-<!-- words per minute  -->
-
-
-
-
-
-
-
-
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="696 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   11 min
-</span>
-
-      </span>
-    </div>
-
-    
-    
-
-    
-
-
-
-  <div class="hr pb0"></div>
-
-
-  </header>
-
-  
-    
-
-
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/ternary-search.html">Ternary Search</a>
-
-      </p>
-    </footer>
-  
-</article>
-
-
-  
-
-
-
-
-
-<article id="post-computer-science-binary-search" class="page post mb6" role="article">
-  <header>
-    <h1 class="post-title flip-project-title">
-      <a href="/computer-science/binary-search.html" class="flip-title">
-        Binary Search
-        
-      </a>
-    </h1>
-
-    <div class="post-date">
-      
-      <span class="ellipsis mr1">
-        <time datetime="2026-02-17T00:00:00+09:00">17 Feb 2026</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/binary-search.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
-        <!--
-  Calculate the post's reading time, and display the word count in tooltip
- -->
-
-
-
-<!-- words per minute  -->
-
-
-
-
-
-
-
-
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="1099 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   18 min
-</span>
-
-      </span>
-    </div>
-
-    
-    
-
-    
-
-
-
-  <div class="hr pb0"></div>
-
-
-  </header>
-
-  
-    
-
-
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/binary-search.html">Binary Search</a>
-
-      </p>
-    </footer>
-  
-</article>
-
-
-  
-
-
-
-
-
-<article id="post-computer-science-heavy-light-decomposition" class="page post mb6" role="article">
-  <header>
-    <h1 class="post-title flip-project-title">
-      <a href="/computer-science/heavy-light-decomposition.html" class="flip-title">
-        Heavy-Light Decomposition
-        
-      </a>
-    </h1>
-
-    <div class="post-date">
-      
-      <span class="ellipsis mr1">
-        <time datetime="2026-02-12T00:00:00+09:00">12 Feb 2026</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/heavy-light-decomposition.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
-        <!--
-  Calculate the post's reading time, and display the word count in tooltip
- -->
-
-
-
-<!-- words per minute  -->
-
-
-
-
-
-
-
-
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="12 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   1 min
-</span>
-
-      </span>
-    </div>
-
-    
-    
-
-    
-
-
-
-  <div class="hr pb0"></div>
-
-
-  </header>
-
-  
-    
-
-
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/heavy-light-decomposition.html">Heavy-Light Decomposition</a>
-
-      </p>
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/computer-science/rotating-calipers.html" class="heading flip-title ellipsis" title="Rotating Calipers">Rotating Calipers</a>
+</p>
     </footer>
   
 </article>
@@ -1584,7 +2894,10 @@
 <script src="/assets/js/hydejack-9.1.6.js" type="module"></script>
 <script src="/assets/js/LEGACY-hydejack-9.1.6.js" nomodule defer></script>
 <script src="/assets/js/sidebar-folder.js"></script>
-<script src="/assets/js/clap-button.js"></script>
+<script src="/assets/js/clap-button.js" defer></script>
+
+  <script src="/assets/js/post-search.js?v=1796291122" defer></script>
+
 <script src="/assets/js/katex.js"></script>
 
   <script src="/assets/js/lightbox.js"></script>
@@ -1610,7 +2923,6 @@
   document
     .getElementById("_pushState")
     .addEventListener("hy-push-state-load", function () {
-      get_clap_count();
       apply_lightbox();
     });
   document
@@ -2068,29 +3380,10 @@
 </template>
 
   
-  
-    <template id="_search-template">
-  <button id="_search" class="nav-btn no-hover">
-    <label class="sr-only" for="_search-input">Search</label>
-    <span class="icon-search"></span>
-  </button>
-  <div id="_search-box">
-    <div class="nav-btn">
-      <span class="icon-search"></span>
-    </div>
-    <input id="_search-input" type="search" class="form-control form-control-lg nav-btn" placeholder="Type something…">
-    <button type="reset" class="nav-btn no-hover">
-      <span class="sr-only">Close</span>
-      <span class="icon-cross"></span>
-    </button>
-  </div>
-  <div id="_hits"></div>
-</template>
-
-  
 </div>
 
 <script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer></script>
 <div class="elfsight-app-72805aa7-c85a-4e3d-ac49-24dba36d6185" data-elfsight-app-lazy></div>
+
 </body>
 </html>

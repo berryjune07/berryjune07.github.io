@@ -7,7 +7,6 @@ categories: physics
 tags: fluid-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -28,6 +27,8 @@ where $\b{\Pi}$ is the momentum flux density tensor:
 \\[
 \b{\Pi} = p \b{I} + \rho \b{v} \otimes \b{v}
 \\]
+
+<!--more-->
 
 This expression represents a completely reversible transfer of momentum, due simply to the mechanical transport of the
 different particles of fluid from place to place and to the pressure forces acting on them.

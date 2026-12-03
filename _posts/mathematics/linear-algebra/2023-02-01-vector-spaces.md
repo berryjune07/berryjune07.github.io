@@ -7,7 +7,6 @@ categories: mathematics
 tags: linear-algebra
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -16,6 +15,8 @@ tags: linear-algebra
 In mathematics and physics, a vector space is a set whose elements, often called vectors,
 may be added together and multiplied by numbers called scalars.
 Scalars are often real numbers, but can be complex numbers or, more generally, elements of any field.
+
+<!--more-->
 
 
 ## Vector space

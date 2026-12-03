@@ -3,6 +3,7 @@ layout: tag-list
 type: tag
 title: Fluid Mechanics
 slug: fluid-mechanics
+default_sort: toc
 category: physics
 sidebar: true
 description: >

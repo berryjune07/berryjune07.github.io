@@ -6,7 +6,6 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -14,6 +13,8 @@ tags: algorithms
 
 Let $T$ be a rooted tree.
 For two vertices $u$ and $v$, their **lowest common ancestor(LCA)** is the deepest vertex which is an ancestor of both vertices.
+
+<!--more-->
 
 LCA is used very often in tree problems, because it allows us to convert many path problems into root-path problems.
 If $\operatorname{depth}[u]$ denotes the depth of $u$, then the distance between two vertices can be written as
@@ -86,7 +87,9 @@ Therefore,
 The interactive demo below shows the binary lifting query process on a fixed rooted tree.
 Choose two vertices and step through the depth equalization and simultaneous upward jumps.
 
+<!-- feed-visualizer:start -->
 {% include_relative includes/lowest-common-ancestor.html %}
+<!-- feed-visualizer:end -->
 
 There is another general formulation using Euler tour and sparse table.
 Perform a DFS from the root and record each vertex when the DFS enters it and whenever the DFS returns to it.

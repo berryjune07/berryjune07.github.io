@@ -7,7 +7,6 @@ categories: mathematics
 tags: statistics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -15,6 +14,8 @@ tags: statistics
 
 The **order statistics** of a random sample $X_1,\ldots,X_n$ are the random variables obtained by arranging the sample values in increasing order.
 We denote the order statistics by $X_{(1)},\ldots,X_{(n)}$, where $X_{(1)}$ is the smallest value in the sample, $X_{(2)}$ is the second smallest value, and so on, with $X_{(n)}$ being the largest value.
+
+<!--more-->
 
 \\[
 X_{(i)} = \min \left( \bigcup_{i=1}^n \\{ X_i \\} \setminus \bigcup_{j=1}^{i-1} \\{ X_{(j)} \\} \right)

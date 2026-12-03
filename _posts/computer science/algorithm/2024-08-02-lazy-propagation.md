@@ -6,13 +6,14 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
 ## Introduction
 **Lazy propagation** is a technique used to delay the updates in [segment trees](/computer-science/segment-tree.html).
 It is used to optimize the time complexity of range updates in segment trees.
+
+<!--more-->
 
 ## Explanation
 Segment tree with lazy propagation is a data structure for a monoid $(M, \ast)$
@@ -111,7 +112,9 @@ The interactive demo below is a range-sum segment tree with lazy range-addition 
 Each node is written in the form of node index, represented interval, stored sum, and stored lazy value.
 Range updates highlight the fully covered nodes where lazy values are stored, and range queries highlight the canonical cover.
 
+<!-- feed-visualizer:start -->
 {% include_relative includes/lazy-propagation.html %}
+<!-- feed-visualizer:end -->
 
 ## Complexity
 

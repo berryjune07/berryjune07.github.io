@@ -12,7 +12,6 @@ image:
 from **「Geometrical Methods of Mathematical Physics」**: _Bernard F. Schutz_
 {:.figcaption}
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -20,6 +19,8 @@ from **「Geometrical Methods of Mathematical Physics」**: _Bernard F. Schutz_
 
 Topological manifold is one of topological spaces which is locally euclidean.
 Thus, we can think of coordinates which represents the neighborhood of a point of the topological manifold.
+
+<!--more-->
 
 ## Atlas
 

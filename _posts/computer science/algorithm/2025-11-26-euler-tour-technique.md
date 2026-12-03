@@ -6,7 +6,6 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -14,6 +13,8 @@ tags: algorithms
 
 **Euler Tour Technique(ETT)** is a powerful method which enables us to perform various operations on a subtree of a given tree.
 By a simple depth-first search(dfs), we can represent each subtree as an interval of an index array.
+
+<!--more-->
 
 ## Explanation
 

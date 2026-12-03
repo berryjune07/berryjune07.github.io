@@ -7,7 +7,6 @@ categories: physics
 tags: fluid-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -19,6 +18,8 @@ the pressure and entropy necessarily vary with height.
 We shall suppose below that the wavelength is small in comparison with distances over which the
 gravitational field causes a remarkable change in density, while the fluid itself is incompressible.
 This means that the change of density caused by pressure variations in the wave motion is negligible.
+
+<!--more-->
 
 Use a suffix $0$ to distinguish the quantities in mechanical equilibrium, and a prime to mark small deviations from them.
 We can neglect the terms with magnitudes of $O(a^2)$, where $a$ is the amplitude of the wave motion.

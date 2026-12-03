@@ -1,13 +1,12 @@
 ---
 layout: post
 title: "Convexity of a Function and the Second Derivative Test"
-subtitle: "cal3.7"
-classification: "Calculus 3.7"
+subtitle: "cal3.8"
+classification: "Calculus 3.8"
 categories: mathematics
 tags: calculus
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -27,6 +26,8 @@ Equivalently, $f$ is concave if and only if $-f$ is convex.
 If the convexity inequality is strict whenever $x\ne y$ and $0<t<1$, then $f$ is **strictly convex**.
 Strict concavity is defined similarly.
 
+<!--more-->
+
 For $x<z<y$, the convexity inequality can also be written as:
 
 \\[
@@ -36,7 +37,7 @@ For $x<z<y$, the convexity inequality can also be written as:
 \\]
 
 These inequalities compare the slopes of the chords.
-Affine functions $f(x)=mx+b$ are both convex and concave.
+A function is both convex and concave if and only if it is affine.
 
 ### Convexity and the First Derivative
 
@@ -108,7 +109,6 @@ f^{\prime\prime}(x)\le0\text{ for all }x\in I
 
 In particular, $f^{\prime\prime}>0$ implies strict convexity, and $f^{\prime\prime}<0$ implies strict concavity.
 These strict sign conditions are sufficient, but not necessary.
-For example, $x^4$ is strictly convex on $\mathbb{R}$ although its second derivative is zero at $0$.
 
 ## Inflection Points
 
@@ -127,18 +127,17 @@ Indeed, $f^\prime$ has a local extremum at $c$ in this case.
 However, $f^{\prime\prime}(c)=0$ alone does not imply an inflection point.
 The concavity must actually change.
 
-For example:
-
-* $f(x)=x^3$ has $f^{\prime\prime}(x)=6x$, so $(0,0)$ is an inflection point.
-* $f(x)=x^4$ has $f^{\prime\prime}(x)=12x^2$, so its concavity does not change at $0$.
-* $f(x)=\sqrt[3]{x}$ has:
+For $f(x)=\sqrt[3]{x}$:
 
 \\[
-f^{\prime\prime}(x)=-\frac{2}{9x^{5/3}}
-\qquad(x\ne0)
+\begin{align\*}
+f^{\prime\prime}(x)&=-\frac{2}{9x^{5/3}}\qquad(x\ne0), \nl
+\lim\_{h\to0}\frac{f(h)-f(0)}h
+&=\lim\_{h\to0}\abs{h}^{-2/3}=+\infty.
+\end{align\*}
 \\]
 
-In the last example, $f^{\prime\prime}>0$ for $x<0$ and $f^{\prime\prime}<0$ for $x>0$.
+Here $f^{\prime\prime}>0$ for $x<0$ and $f^{\prime\prime}<0$ for $x>0$.
 The graph has a vertical tangent at $0$, so $(0,0)$ is an inflection point even though neither derivative exists there.
 
 ## Second Derivative Test for Local Extrema
@@ -163,17 +162,4 @@ Thus $f^\prime(c+h)$ is negative for sufficiently small $h<0$ and positive for s
 The [first derivative test](/mathematics/monotonic-functions-and-the-first-derivative-test.html#first-derivative-test-for-local-extrema) gives a strict local minimum.
 Applying this argument to $-f$ proves the second case.
 
-For the inconclusive case, $x^4$, $-x^4$, and $x^3$ all have first and second derivatives equal to zero at $0$.
-They have a local minimum, a local maximum, and no local extremum there, respectively.
-
-### Example
-
-For $f(x)=x^3-3x$:
-
-\\[
-f^\prime(x)=3(x^2-1),\qquad f^{\prime\prime}(x)=6x
-\\]
-
-The critical points are $-1$ and $1$.
-Since $f^{\prime\prime}(-1)<0$ and $f^{\prime\prime}(1)>0$, the function has a local maximum $f(-1)=2$ and a local minimum $f(1)=-2$.
-It is concave down on $(-\infty,0)$ and concave up on $(0,\infty)$, with an inflection point at $(0,0)$.
+If $f^{\prime\prime}(c)=0$, the limit above does not determine the sign of $f^\prime$ on either side of $c$.

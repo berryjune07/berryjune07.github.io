@@ -3,6 +3,7 @@ layout: tag-list
 type: tag
 title: Ravel
 slug: ravel
+default_sort: newest
 category: classical-music
 sidebar: true
 description: >

@@ -14,7 +14,6 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 
 > About the Ehrenfest's Theorem.
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -26,6 +25,8 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 \Expct{\pdv{\hat{Q}}{t}}  \\]
 
 The equation is the same as the _Heisenberg image_, but let's derive it from the _Schrödinger image_.
+
+<!--more-->
 
 \\[ \begin{align\*}
 \odv{ }{t}\expct{\hat{Q}} &= \odv{ }{t}\brktop{\psi}{\hat{Q}}{\psi} \nl

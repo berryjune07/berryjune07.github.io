@@ -6,7 +6,6 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -14,6 +13,8 @@ tags: algorithms
 
 The **discrete Fourier transform(DFT)** changes a sequence from coefficient form to value form at roots of unity.
 The **fast Fourier transform(FFT)** is an algorithm which computes the DFT in $O(N\log N)$ time.
+
+<!--more-->
 
 Let $n$ be a positive integer and let $\omega_n$ be a primitive $n$-th root of unity.
 For a sequence
@@ -120,7 +121,9 @@ After all block lengths have been processed, the array is the DFT.
 
 The visualizer below shows the bit-reversal permutation and the butterfly stages of an iterative length-$8$ transform.
 
+<!-- feed-visualizer:start -->
 {% include_relative includes/fft.html %}
+<!-- feed-visualizer:end -->
 
 The inverse transform is obtained by using $\omega_n^{-1}$ instead of $\omega_n$ and then dividing every entry by $n$:
 

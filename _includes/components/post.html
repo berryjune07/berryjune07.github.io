@@ -4,37 +4,41 @@
 {% assign hide_image       = include.hide_image       %}
 {% assign hide_description = include.hide_description %}
 
-<article id="post{{ post.id | replace:'/','-' }}" class="page post mb6" role="article">
+<article id="post{{ post.id | replace:'/','-' }}" class="page post {% if no_excerpt %}post-full{% else %}post-preview{% endif %}">
   <header>
     <h1 class="post-title flip-project-title">
       {% unless no_link_title %}<a href="{{ post.url | relative_url }}" class="flip-title">{% endunless %}
         {{ post.title }}
-        {% if post.classification %}
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;">{{ post.classification | prepend: " - " }}</span>
-        {% endif %}
       {% unless no_link_title %}</a>{% endunless %}
     </h1>
+    {% if post.classification %}
+      <p class="post-classification">{{ post.classification }}</p>
+    {% endif %}
 
-    <div class="post-date">
-      {% capture foobar %}
+    <div class="post-date post-meta">
+      {% assign post_format = site.data.strings.date_formats.post | default:"%d %b %Y" %}
+      <span class="post-meta__summary ellipsis">
         {%- unless site.hydejack.hide_dates -%}
-          {%- assign post_format = site.data.strings.date_formats.post | default:"%d %b %Y" -%}
           <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date:post_format }}</time>
         {%- else -%}
           {{- site.data.strings.posted | default:"Posted" -}}
         {%- endunless -%}
-        {{ ' ' }}
-        {%- assign category_start     = site.data.strings.category_start     | default:"in " -%}
-        {%- assign category_separator = site.data.strings.category_separator | default:" / " -%}
-        {%- include components/tag-list.html tags=post.categories meta=site.featured_categories start_with=category_start separator=category_separator -%}
-        {{ ' ' }}
-        {%- assign tag_start          = site.data.strings.tag_start          | default:"on " -%}
-        {%- assign tag_separator      = site.data.strings.tag_separator      | default:", "  -%}
-        {%- include components/tag-list.html tags=post.tags meta=site.featured_tags start_with=tag_start separator=tag_separator -%}
-      {% endcapture %}
-      <span class="ellipsis mr1">
-        {{ foobar }}
+        {%- if post.categories.size > 0 -%}
+          {%- assign category_start = site.data.strings.category_start | default:"in " -%}
+          {%- assign category_separator = site.data.strings.category_separator | default:" / " -%}
+          {{- ' ' -}}
+          {%- include components/tag-list.html tags=post.categories meta=site.featured_categories start_with=category_start separator=category_separator -%}
+        {%- endif -%}
+        {%- if post.tags.size > 0 -%}
+          {%- assign tag_start = site.data.strings.tag_start | default:"on " -%}
+          {%- assign tag_separator = site.data.strings.tag_separator | default:", " -%}
+          {{- ' ' -}}
+          {%- include components/tag-list.html tags=post.tags meta=site.featured_tags start_with=tag_start separator=tag_separator -%}
+        {%- endif -%}
+      </span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        {% include components/read-time.html content=post.content %}
       </span>
       {% unless site.hydejack.hide_dates or site.hydejack.hide_last_modified or post.hide_last_modified %}
         {% if post.last_modified_at %}
@@ -43,27 +47,19 @@
           {% if d1 != d2 %}
             {% assign label = site.data.strings.last_modified_at | default:"Last modified at" %}
             {% assign last_modified_at_format = site.data.strings.date_formats.last_modified_at | default:"%Y-%m-%d" %}
-            <span class="ellipsis" data-tippy-content="{{ label }}{{ site.data.strings.colon }} {{ post.last_modified_at | date:post_format }}">
+            <span class="post-meta__updated" title="{{ label }}{{ site.data.strings.colon }} {{ post.last_modified_at | date:post_format }}">
               <span class="sr-only">{{ label }}{{ site.data.strings.colon }}</span>
-              <span class="{{ site.data.strings.last_modified_icon | default:'icon-history' }}"></span>
+              <span class="{{ site.data.strings.last_modified_icon | default:'icon-history' }}" aria-hidden="true"></span>
               <time datetime="{{ post.last_modified_at | date_to_xmlschema }}">{{ post.last_modified_at | date:last_modified_at_format }}</time>
             </span>
           {% endif %}
         {% endif %}
       {% endunless %}
 
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url={{ site.url }}{{ post.url }}&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        {{ "·" }}
-        {% include components/read-time.html content=post.content %}
-      </span>
     </div>
 
     {% assign alt = false %}
+    {% unless no_excerpt %}{% assign alt = '' %}{% endunless %}
     {% unless hide_image %}{% if post.image %}
       {% unless no_link_title %}<a href="{{ post.url | relative_url }}" class="no-hover no-print-link {% unless post.hide_image %}flip-project{% endunless %}" tabindex="-1">{% endunless %}
         <div class="img-wrapper lead aspect-ratio sixteen-nine flip-project-img">
@@ -79,14 +75,25 @@
   {% if no_excerpt %}
     {{ post.content }}
   {% else %}
-    {{ post.excerpt }}
+    {% assign feed_excerpt = post.excerpt
+      | replace: '<ul id="markdown-toc"', '<ul hidden'
+      | replace: ' id="markdown-toc-', ' data-excerpt-toc-id="markdown-toc-'
+      | replace: '<h2 id=', '<h2 data-excerpt-heading='
+      | replace: '<h3 id=', '<h3 data-excerpt-heading=' %}
+    <div class="post-preview__excerpt">{{ feed_excerpt }}</div>
 
-    {% capture post_title %}<a class="heading flip-title" href="{{ post.url | relative_url }}">{{ post.title }}</a>{% endcapture %}
-    {% assign text = site.data.strings.continue_reading | default:"Continue reading <!--post_title-->" %}
-    <footer>
-      <p class="read-more">
-        {{ text | replace:"<!--post_title-->", post_title }}
-      </p>
+    {% assign visualizer_sections = post.content | split: '<!-- feed-visualizer:start -->' %}
+    {% for section in visualizer_sections offset:1 %}
+      {% assign visualizer = section | split: '<!-- feed-visualizer:end -->' | first %}
+      {% unless visualizer contains '{% include_relative' %}
+        <div class="post-preview__visualizer">{{ visualizer }}</div>
+      {% endunless %}
+    {% endfor %}
+
+    {% capture linked_title %}<a href="{{ post.url | relative_url }}" class="heading flip-title ellipsis" title="{{ post.title | strip_html | escape }}">{{ post.title }}</a>{% endcapture %}
+    {% assign continue_reading = site.data.strings.continue_reading | default:"Continue reading <!--post_title-->" %}
+    <footer class="post-preview__footer">
+      <p class="read-more">{{ continue_reading | replace:'<!--post_title-->', linked_title }}</p>
     </footer>
   {% endif %}
 </article>

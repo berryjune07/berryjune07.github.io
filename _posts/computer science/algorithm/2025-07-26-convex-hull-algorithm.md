@@ -6,7 +6,6 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -14,6 +13,8 @@ tags: algorithms
 
 Let $P$ be a finite set of points in $\mathbb{R}^2$.
 The **convex hull** of $P$ is the smallest convex set containing $P$.
+
+<!--more-->
 
 \\[
 \operatorname{conv}(P)
@@ -72,7 +73,9 @@ If all boundary collinear points should be kept, the comparison should be change
 
 The visualizer below shows the polar-angle order and the stack changes of Graham Scan.
 
+<!-- feed-visualizer:start -->
 {% include_relative includes/convex-hull-graham.html %}
+<!-- feed-visualizer:end -->
 
 ### Proof of Correctness
 
@@ -193,7 +196,9 @@ Finally, concatenate the lower and upper chains, omitting the duplicated endpoin
 
 The visualizer below shows the lower hull and upper hull construction separately.
 
+<!-- feed-visualizer:start -->
 {% include_relative includes/convex-hull-monotone-chain.html %}
+<!-- feed-visualizer:end -->
 
 ### Proof of Correctness
 

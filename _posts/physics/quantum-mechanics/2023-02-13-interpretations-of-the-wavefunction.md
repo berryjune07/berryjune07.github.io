@@ -14,7 +14,6 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 
 > The position and momentum operators.
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -26,6 +25,8 @@ The **Copenhagen interpretation** is the most widely accepted interpretation of 
 It was developed by Niels Bohr and Werner Heisenberg in the 1920s.
 The Copenhagen interpretation is a statistical interpretation of the wavefunction,
 which states that the square of the wavefunction gives the probability of finding a particle at a given position.
+
+<!--more-->
 
 ### Probability density and Probability current
 

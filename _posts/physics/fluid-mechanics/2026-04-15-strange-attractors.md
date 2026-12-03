@@ -7,7 +7,6 @@ categories: physics
 tags: fluid-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -21,6 +20,8 @@ conditions. The Navier-Stokes equation defines an evolution
 \\[
 X(t)=S_tX(0).
 \\]
+
+<!--more-->
 
 An invariant set $\mathcal{A}$ is called an attractor if
 

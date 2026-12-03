@@ -12,7 +12,6 @@ image:
 from **「Geometrical Methods of Mathematical Physics」**: _Bernard F. Schutz_
 {:.figcaption}
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -21,6 +20,8 @@ from **「Geometrical Methods of Mathematical Physics」**: _Bernard F. Schutz_
 Given a manifold $M$ and its atlas $\mathcal{A}$, let's think of transition maps.
 If all _transition maps_ are differentiable, $M$ is a **differentiable manifold**.
 Furthermore, if all transition maps are $C^k$, $M$ is a **$C^k$-manifold**.
+
+<!--more-->
 
 We can think of following concepts, too.
 * $C^1$-manifold : differentiable manifold

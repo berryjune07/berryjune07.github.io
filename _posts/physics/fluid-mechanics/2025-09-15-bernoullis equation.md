@@ -7,7 +7,6 @@ categories: physics
 tags: fluid-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -25,6 +24,8 @@ For **steady flow**, the time derivative term vanishes. If the body forces are c
 \\[
 \b{v} \times (\curl \b{v}) = \grad \left( h + \frac{1}{2} v^2 + \Phi \right)
 \\]
+
+<!--more-->
 
 Now let's imagine a fluid particle moving along a particular streamline.
 We'll think the velocity direction component of the vector equation above.

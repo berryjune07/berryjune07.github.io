@@ -7,7 +7,6 @@ categories: physics
 tags: fluid-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -19,6 +18,8 @@ Then $\div \b{v}=0$, and the viscous part of the stress tensor is
 \\[
 \varepsilon_{ik}=\mu\left(\pdv{v_i}{x_k}+\pdv{v_k}{x_i}\right).
 \\]
+
+<!--more-->
 
 The incompressible Navier--Stokes equation without external force can be written in index notation as
 

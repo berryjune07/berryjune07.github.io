@@ -6,7 +6,6 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -14,6 +13,8 @@ tags: algorithms
 
 A **multidimensional segment tree** is a segment tree applied recursively over several coordinates.
 It is the natural extension of the ordinary segment tree from intervals to rectangles, boxes, and higher-dimensional orthogonal ranges.
+
+<!--more-->
 
 For example, in two dimensions, the data structure supports queries over rectangles
 
@@ -75,7 +76,9 @@ The cost grows by a logarithmic factor for each dimension.
 The interactive demo below shows this product structure for a $4\times 4$ sum table.
 A rectangle query is decomposed into canonical $x$-intervals and canonical $y$-intervals, whose products form the selected rectangles.
 
+<!-- feed-visualizer:start -->
 {% include_relative includes/multidimensional-segment-tree.html %}
+<!-- feed-visualizer:end -->
 
 ## Complexity
 

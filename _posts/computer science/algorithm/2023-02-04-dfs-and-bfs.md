@@ -6,13 +6,14 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
 ## Introduction
 DFS and BFS are both algorithms used for searching graphs, i.e. graph traversal.
 There are other algorithms such as backtracking, but these two are the most useful ones.
+
+<!--more-->
 
 ## DFS
 **Depth-First-Search(DFS)**  is an algorithm for traversing or searching tree or graph data structures.
@@ -23,7 +24,9 @@ and explores as far as possible along each branch before backtracking.
 
 The interactive demo below shows the call-stack behavior of DFS.
 
+<!-- feed-visualizer:start -->
 {% include_relative includes/dfs-bfs.html id="dfs-demo" mode="dfs" %}
+<!-- feed-visualizer:end -->
 
 The time and space analysis of DFS differs according to its application area.
 DFS is typically used to traverse an entire graph, and takes time $ O(|V|+|E|) $
@@ -76,7 +79,9 @@ Extra memory, usually a queue, is needed to track the child nodes encountered bu
 
 The interactive demo below shows the queue behavior of BFS.
 
+<!-- feed-visualizer:start -->
 {% include_relative includes/dfs-bfs.html id="bfs-demo" mode="bfs" %}
+<!-- feed-visualizer:end -->
 
 The time complexity can be expressed as $ O(|V|+|E|) $ if implemented by using adjacency list,
 since every vertex and every edge will be explored in the worst case.

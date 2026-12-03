@@ -14,7 +14,6 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 
 > The position and momentum operators.
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -29,6 +28,8 @@ Let's define the spatial displacement, or _**translation operator**_ $\hat{\math
 Then, the translation operator $\T$ is unitary:
 
 \\[ \brktop{\b{x}}{ \T^\dagger\T }{\b{x}} = \brkt{\b{x}}{\b{x}} \\]
+
+<!--more-->
 
 \\[ \therefore \T^\dagger\T = \mathbb{I} \\]
 

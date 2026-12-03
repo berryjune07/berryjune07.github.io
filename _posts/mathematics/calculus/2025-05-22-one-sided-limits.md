@@ -7,7 +7,6 @@ categories: mathematics
 tags: calculus
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -17,6 +16,8 @@ A **one-sided limit** is a limit that only considers the behavior of a function 
 There are two types of one-sided limits:
 - **Left-Hand Limit**: The limit of a function as the input approaches a certain value from the left side(values less than the point).
 - **Right-Hand Limit**: The limit of a function as the input approaches a certain value from the right side(values greater than the point).
+
+<!--more-->
 
 They are defined precisely as follows: Let $f$ be a function defined on an open interval $I$ containing $a$ (except possibly at $a$ itself).
 If for every number $\epsilon > 0$, there exists a corresponding number $\delta > 0$ such that <br>

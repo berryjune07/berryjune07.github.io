@@ -6,7 +6,6 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -22,6 +21,8 @@ f:D\to \mathbb{R}.
 For a maximum problem, $f$ is unimodal if there exists a point $p$ such that $f$ is nondecreasing before $p$ and nonincreasing after $p$.
 Equivalently, the values have only one peak region.
 For a minimum problem, the inequalities are reversed.
+
+<!--more-->
 
 Ternary search applies to this shape.
 It does not use monotonicity of a predicate, as in binary search.
@@ -83,7 +84,9 @@ The visualizer below shows both forms.
 In the continuous mode, the curve is a unimodal quadratic.
 In the discrete mode, the bars form a unimodal sequence.
 
+<!-- feed-visualizer:start -->
 {% include_relative includes/ternary-search.html %}
+<!-- feed-visualizer:end -->
 
 ## Proof of Correctness
 

@@ -7,13 +7,14 @@ categories: physics
 tags: fluid-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
 ## Introduction
 
 In fluid mechanics, understanding the motion of fluid particles is crucial. Three fundamental concepts that help describe this motion are streamlines, pathlines, and streaklines. Each of these concepts provides a different perspective on how fluid particles move and interact within a flow field.
+
+<!--more-->
 
 ## Streamlines
 

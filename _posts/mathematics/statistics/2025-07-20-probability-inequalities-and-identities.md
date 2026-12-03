@@ -7,7 +7,6 @@ categories: mathematics
 tags: statistics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -18,6 +17,8 @@ Let $X$ be a random variable and let $g(x)$ be a non-negative function. Then, fo
 \\[
 P(g(X) \geq r) \leq \frac{\mathrm{E}\[g(X)\]}{r}
 \\]
+
+<!--more-->
 
 <details markdown="1"> <summary> Proof </summary>
 \\[

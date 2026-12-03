@@ -6,7 +6,6 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -14,6 +13,9 @@ tags: algorithms
 
 In the theory of directed graphs, a graph is said to be **strongly connected** if there is a path from each vertex in the graph to every other vertex.
 The **strongly connected components(SCC)** of a directed graph are the maximal partitions of the graph such that each partitioned subgraph is strongly connected.
+
+<!--more-->
+
 If we consider the strongly connected components of a directed graph as single vertices, we can form a directed acyclic graph (DAG) of these components,
 which implies that we could find a topological ordering of the DAG.
 There are two well-known algorithms for finding strongly connected components: **Kosaraju's Algorithm** and **Tarjan's Algorithm**.

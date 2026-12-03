@@ -7,7 +7,6 @@ categories: mathematics
 tags: calculus
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -19,6 +18,8 @@ The function $f$ is said to be **continuous at $a$** if
 \\[
 \lim_{x \to a} f(x) = f(a)
 \\]
+
+<!--more-->
 
 The function is said to be **right-continuous at $a$ (or continuous from the right)** if
 
@@ -77,7 +78,7 @@ If the function $f$ and $g$ are continuous at $a$, then the following properties
 6. **Powers**: $f^n$ is continuous at $a$ for any integer $n$.
 7. **Roots**: $\sqrt[n]{f}$ is continuous at $a$ if $f(a) \geq 0$ for even $n$.
 
-These properties are easily verified using the [limit properties](https://berryjune07.github.io/mathematics/a-limit-of-a-function.html#limit-laws).
+These properties are easily verified using the [limit properties](/mathematics/a-limit-of-a-function.html#limit-laws).
 
 ### Limits of Continuous Functions
 

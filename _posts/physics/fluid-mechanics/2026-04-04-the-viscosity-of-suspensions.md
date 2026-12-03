@@ -7,7 +7,6 @@ categories: physics
 tags: fluid-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc 
 {:toc}
 
@@ -18,6 +17,8 @@ If the characteristic length of the observed motion is large compared with the p
 regarded as a homogeneous medium.
 Its viscosity is then not the viscosity $\mu_0$ of the pure liquid, but an effective viscosity
 $\mu_{\mathrm{eff}}$.
+
+<!--more-->
 
 We shall assume that the concentration is small.
 Then the disturbance produced by each particle may be calculated as if the other particles were absent, and the total

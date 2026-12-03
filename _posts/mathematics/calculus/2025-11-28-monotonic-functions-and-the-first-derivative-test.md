@@ -1,13 +1,12 @@
 ---
 layout: post
 title: "Monotonic Functions and the First Derivative Test"
-subtitle: "cal3.6"
-classification: "Calculus 3.6"
+subtitle: "cal3.7"
+classification: "Calculus 3.7"
 categories: mathematics
 tags: calculus
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -15,6 +14,8 @@ tags: calculus
 
 As another corollary to the Mean Value Theorem, we can show that the functions with positive derivatives are increasing and those with negative derivatives are decreasing.
 Formally, suppose $f$ is continuous on $[a, b]$ and differentiable on $(a, b)$.
+
+<!--more-->
 
 * If $f^\prime(x) > 0$ for all $x \in (a, b)$, then $f$ is increasing on $[a, b]$.
 * If $f^\prime(x) < 0$ for all $x \in (a, b)$, then $f$ is decreasing on $[a, b]$.

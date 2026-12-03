@@ -7,7 +7,6 @@ categories: mathematics
 tags: calculus
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -20,6 +19,8 @@ If $f$ and $g$ are two functions, we can define new functions on their common do
 * **Subtraction**: $(f-g)(x) = f(x) - g(x)$
 * **Multiplication**: $(fg)(x) = f(x)g(x)$
 * **Division**: $(f/g)(x) = \frac{f(x)}{g(x)}$ for $g(x) \neq 0$
+
+<!--more-->
 
 ## Composition of Functions
 

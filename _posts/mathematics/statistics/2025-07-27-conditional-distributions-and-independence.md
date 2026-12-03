@@ -7,7 +7,6 @@ categories: mathematics
 tags: statistics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -20,6 +19,8 @@ For any $y$ in the support of $Y$, the conditional distribution of $X$ given $Y 
 \\[
 f_{X\|Y}(x\|y) = \frac{f_{X,Y}(x,y)}{f_Y(y)}
 \\]
+
+<!--more-->
 
 This is the conditional probability mass function (PMF) for discrete random variables or the conditional probability density function (PDF) for continuous random variables.
 

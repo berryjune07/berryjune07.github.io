@@ -1,0 +1,1 @@
+{% capture search_scss %}@import "pro/search";{% endcapture %}{{ search_scss | scssify }}

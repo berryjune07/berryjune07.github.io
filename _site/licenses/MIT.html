@@ -7,6 +7,7 @@
 
 
 
+
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
   
@@ -35,7 +36,7 @@
 <meta name="twitter:card" content="summary">
 <meta property="twitter:title" content="MIT License">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Jiho Jun"},"description":"noting down my thoughts and experiences","headline":"MIT License","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/berry.jpg"},"name":"Jiho Jun"},"url":"http://localhost:4000/licenses/MIT.html"}</script>
+{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Jiho Jun"},"description":"noting down my thoughts and experiences","headline":"MIT License","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/notebook-logo.png"},"name":"Jiho Jun"},"url":"http://localhost:4000/licenses/MIT.html"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -71,10 +72,10 @@
 <link type="application/atom+xml" rel="alternate" href="http://localhost:4000/feed.xml" title="Jiho's Blog">
 
 
-<link rel="shortcut icon" href="/assets/icons/favicon.ico">
-<link rel="apple-touch-icon" href="/assets/icons/icon-192x192.png">
+<link rel="shortcut icon" href="/assets/icons/notebook.ico">
+<link rel="apple-touch-icon" href="/assets/icons/notebook-192x192.png">
 
-<link rel="manifest" href="/assets/site.webmanifest">
+<link rel="manifest" href="/assets/site.webmanifest?v=notebook">
 
 <link rel="dns-prefetch" href="https://fonts.googleapis.com">
 <link rel="dns-prefetch" href="https://fonts.gstatic.com">
@@ -85,14 +86,8 @@
 
 <link rel="preload" href="/assets/img/swipe.svg" as="image" id="_hrefSwipeSVG">
 
-  <link rel="dns-prefetch" href="/assets/js/search-worker-9.1.6.js" as="worker" id="_hrefSearch">
 
 
-
-
-
-  <link rel="stylesheet" href="https://unpkg.com/applause-button/dist/applause-button.css">
-  <script src="https://unpkg.com/applause-button/dist/applause-button.js"></script>
 
 
 <!-- For sidebar folder -->
@@ -125,13 +120,8 @@
   w._noDrawer = false;
   w._noNavbar = false;
   w._noToc = false;
-  w._noSearch = false;
+  w._noSearch = true;
   w._advertise = false;
-  w._search = {
-    DATA_URL: '/assets/sitedata.json?no-cache',
-    STORAGE_KEY: 'mini-search/',
-    INDEX_KEY: 'index--2026-11-30T13:09:16+09:00',
-  };
 }(window);</script>
 
 <!-- font awesome -->
@@ -152,6 +142,7 @@
   });
 </script>
 
+
 <!--[if gt IE 8]><!---->
 
   
@@ -159,10 +150,16 @@
 
 
 
-<link rel="stylesheet" href="/assets/css/hydejack-9.1.6.css" id="_stylePreload">
+<link rel="stylesheet" href="/assets/css/hydejack-9.1.6.css?v=1796291122" id="_stylePreload">
 <link rel="stylesheet" href="/assets/icomoon/style.css" id="_iconsPreload">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab:700%7CNoto+Sans+KR%7CJetBrains+Mono%7CNanum+Gothic+Coding&amp;display=swap" id="_fontsPreload">
 
+
+
+
+  <style id="_postSearchStyle">#_navbar.post-search-open{transform:none !important}#_navbar.post-search-open .nav-btn-bar>.nav-btn{visibility:hidden}.post-search{position:absolute;z-index:1;inset:0 0 auto;width:auto;margin:0;max-height:var(--post-search-viewport, 100vh);max-height:var(--post-search-viewport, 100dvh);overflow:hidden;border:1px solid var(--border-color);border-top:0;border-radius:0 0 .4rem .4rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.7rem 1.6rem rgba(0,0,0,0.16)}.post-search[hidden]{display:none}.post-search:not([hidden]){display:flex;flex-direction:column;animation:post-search-enter 180ms ease-out}.post-search__fields{display:grid;grid-template-columns:minmax(0, 1fr) auto auto;align-items:center;flex:none;gap:.6rem;min-height:calc(var(--post-search-toolbar-height, 5rem) - 1px);margin:0;padding:.5rem 1rem}.post-search__query,.post-search__scope{position:relative;display:block;min-width:0;margin:0;color:var(--body-color)}.post-search__query .icon-search{position:absolute;inset-inline-start:.7rem;top:50%;transform:translateY(-50%);color:var(--gray);pointer-events:none}.post-search__scope{width:9.25rem}.post-search__scope::after{content:"";position:absolute;inset-inline-end:.85rem;top:50%;width:.42rem;height:.42rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-70%) rotate(45deg);pointer-events:none}.post-search__query input,.post-search__scope select{width:100%;min-height:44px;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:inherit;font:inherit}.post-search__query input{padding:.38rem .6rem .38rem 2.15rem}.post-search__scope select{appearance:none;height:44px;padding:0 1.9rem 0 .65rem;background:color-mix(in srgb, var(--body-bg) 96%, var(--body-color));cursor:pointer;font-size:.875rem;line-height:normal}.post-search__scope select:hover,.post-search__close:hover{background:color-mix(in srgb, var(--body-bg) 91%, var(--body-color))}.post-search__close{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:.3rem;background:transparent;color:var(--gray);cursor:pointer}.post-search__fields :focus-visible{outline:2px solid var(--accent-color);outline-offset:2px}.post-search__status{flex:none;margin:0;padding:.38rem 1rem;border-top:1px solid var(--border-color);color:var(--gray);font-size:.85rem}.post-search__status:empty{display:none}.post-search__results{min-height:0;overflow-y:auto;overscroll-behavior:contain;margin:0;padding:0 1rem;list-style:none}.post-search__results li{padding:.8rem 0;border-top:1px solid var(--border-color);overflow-wrap:anywhere}.post-search__results a{color:var(--body-color);text-decoration:underline;text-decoration-color:var(--accent-color);text-underline-offset:.2em}.post-search__results p{margin:.4rem 0 0;color:var(--gray);font-size:.88rem}.post-search__metadata{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.15rem .85rem;margin-top:.2rem;color:var(--gray);font-size:.8rem;line-height:1.4}.post-search__metadata time{margin-inline-start:auto;white-space:nowrap}@supports (appearance: base-select){.post-search__scope select,.post-search__scope select::picker(select){appearance:base-select}.post-search__scope select{display:flex;align-items:center}.post-search__scope select::picker-icon{display:none}.post-search__scope select::picker(select){margin-top:.25rem;padding:.2rem;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.3rem 1rem rgba(0,0,0,0.15)}.post-search__scope option{padding:.5rem .6rem;border-radius:.2rem;cursor:pointer}.post-search__scope option:checked,.post-search__scope option:hover,.post-search__scope option:focus-visible{background:color-mix(in srgb, var(--body-bg) 89%, var(--body-color))}}@media (max-width: 30rem){.post-search__fields{gap:.35rem;padding-inline:.65rem}}@media (max-width: 22.5rem){.post-search__fields{grid-template-columns:minmax(0, 1fr) auto}.post-search__query{grid-column:1 / -1}.post-search__scope{justify-self:start}}@keyframes post-search-enter{from{transform:translateY(-0.75rem);opacity:0}to{transform:translateY(0);opacity:1}}@media (prefers-reduced-motion: reduce){.post-search:not([hidden]){animation:none}}
+
+</style>
 
 
 
@@ -196,6 +193,34 @@
         <span class="sr-only">Navigation</span>
         <span class="icon-menu"></span>
       </a>
+      
+        <button type="button" class="nav-btn no-hover" id="post-search-open" aria-label="Search posts" aria-controls="post-search" aria-expanded="false">
+          <span class="icon-search" aria-hidden="true"></span>
+        </button>
+        <div class="post-search" id="post-search" hidden data-index-url="/assets/sitedata.json?v=1796291122">
+  <form class="post-search__fields" role="search" aria-label="Search posts">
+    <label class="post-search__query" for="post-search-query">
+      <span class="sr-only">Search query</span>
+      <span class="icon-search" aria-hidden="true"></span>
+      <input type="search" id="post-search-query" placeholder="Search…" autocomplete="off">
+    </label>
+    <label class="post-search__scope" for="post-search-scope">
+      <span class="sr-only">Search in</span>
+      <select id="post-search-scope">
+        <option value="both">Title + Content</option>
+        <option value="title">Title</option>
+        <option value="content">Content</option>
+      </select>
+    </label>
+    <button type="button" class="post-search__close" aria-label="Close search">
+      <span class="icon-cross" aria-hidden="true"></span>
+    </button>
+  </form>
+  <p class="post-search__status" role="status"></p>
+  <ul class="post-search__results"></ul>
+</div>
+
+      
       <div class="nav-span"></div>
     </div>
   </div>
@@ -300,13 +325,13 @@ SOFTWARE.</p>
 
 
 
-<div class="sidebar-bg " style="background:center / cover url(/assets/img/note.jpg)"></div>
+<div class="sidebar-bg" style="background:center / cover url(/assets/img/note.jpg)"></div>
 
     <div class="sidebar-sticky no-fouc">
   <div class="sidebar-about">
     
       <a class="no-hover" href="/" tabindex="-1">
-        <img src="/assets/img/berry.jpg" class="avatar" alt="Jiho's Blog" width="120" height="120" loading="lazy">
+        <img src="/assets/img/notebook-logo.png" class="avatar" alt="Jiho's Blog" width="120" height="120" loading="lazy">
       </a>
     
     <a class="sidebar-title" href="/"><h2 class="h1">Jiho's Blog</h2></a>
@@ -676,7 +701,7 @@ SOFTWARE.</p>
   
 
   <li>
-    <a href="https://github.com/phylosopher07" title="GitHub" class="no-mark-external">
+    <a href="https://github.com/pianoforte0203" title="GitHub" class="no-mark-external">
       <span class="icon-github"></span>
       <span class="sr-only">GitHub</span>
     </a>
@@ -762,7 +787,10 @@ SOFTWARE.</p>
 <script src="/assets/js/hydejack-9.1.6.js" type="module"></script>
 <script src="/assets/js/LEGACY-hydejack-9.1.6.js" nomodule defer></script>
 <script src="/assets/js/sidebar-folder.js"></script>
-<script src="/assets/js/clap-button.js"></script>
+<script src="/assets/js/clap-button.js" defer></script>
+
+  <script src="/assets/js/post-search.js?v=1796291122" defer></script>
+
 <script src="/assets/js/katex.js"></script>
 
   <script src="/assets/js/lightbox.js"></script>
@@ -788,7 +816,6 @@ SOFTWARE.</p>
   document
     .getElementById("_pushState")
     .addEventListener("hy-push-state-load", function () {
-      get_clap_count();
       apply_lightbox();
     });
   document
@@ -1246,29 +1273,10 @@ SOFTWARE.</p>
 </template>
 
   
-  
-    <template id="_search-template">
-  <button id="_search" class="nav-btn no-hover">
-    <label class="sr-only" for="_search-input">Search</label>
-    <span class="icon-search"></span>
-  </button>
-  <div id="_search-box">
-    <div class="nav-btn">
-      <span class="icon-search"></span>
-    </div>
-    <input id="_search-input" type="search" class="form-control form-control-lg nav-btn" placeholder="Type something…">
-    <button type="reset" class="nav-btn no-hover">
-      <span class="sr-only">Close</span>
-      <span class="icon-cross"></span>
-    </button>
-  </div>
-  <div id="_hits"></div>
-</template>
-
-  
 </div>
 
 <script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer></script>
 <div class="elfsight-app-72805aa7-c85a-4e3d-ac49-24dba36d6185" data-elfsight-app-lazy></div>
+
 </body>
 </html>

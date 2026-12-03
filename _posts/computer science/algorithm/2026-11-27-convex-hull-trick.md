@@ -6,7 +6,6 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -18,6 +17,8 @@ For a finite index set $J$ and $m_j,b_j\in\mathbb{R}$, put:
 \\[
 \mathcal{F}=\Set{\ell_j\mid j\in J},\qquad \ell_j(x)=m_jx+b_j
 \\]
+
+<!--more-->
 
 For $\mathcal{F}\ne\emptyset$, a query returns:
 
@@ -109,7 +110,9 @@ If an insertion removes the pointed-to line, move $p$ to the last remaining inde
 The visualizer below accepts lines in any slope order and rebuilds the hull after each insertion.
 Queries use binary search, so their coordinates may also be arbitrary.
 
+<!-- feed-visualizer:start -->
 {% include_relative includes/convex-hull-trick.html %}
+<!-- feed-visualizer:end -->
 
 If all lines are known in advance, they may first be sorted by slope.
 In an online DP, this sorting is valid only if it preserves which states are available at each query.

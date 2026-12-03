@@ -14,7 +14,6 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 
 > The numerical method to analyze quantum systems.
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -23,6 +22,8 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 **Variational method** is one way of finding approximations to the _ground state_, and some _excited states_.
 This allows for calculating approximate wavefunctions such as _molecular orbitals_.
 The basis for this method is the variational principle.
+
+<!--more-->
 
 The method consists of choosing a **"trial wavefunction"** depending on one or more parameters,
 and finding the values of these parameters for which the expectation value of the energy is the _lowest_ possible.

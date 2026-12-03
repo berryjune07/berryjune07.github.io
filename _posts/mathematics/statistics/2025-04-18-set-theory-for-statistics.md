@@ -7,7 +7,6 @@ categories: mathematics
 tags: statistics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -16,6 +15,9 @@ tags: statistics
 In statistics, we often deal with experiments or processes that yield outcomes.
 The **sample space** is the set of all possible outcomes of an experiment or process.
 An **event** is a subset of the sample space, representing a specific outcome or a group of outcomes that we are interested in.
+
+<!--more-->
+
 We can classify sample spaces into two types:
 - **Countable Sample Space**: A sample space is countable if it can be put into a one-to-one correspondence with the set of natural numbers.
 - **Uncountable Sample Space**: A sample space is uncountable if it cannot be put into a one-to-one correspondence with the set of natural numbers, such as the set of real numbers.

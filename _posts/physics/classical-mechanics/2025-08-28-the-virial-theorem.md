@@ -7,7 +7,6 @@ categories: physics
 tags: classical-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -31,6 +30,8 @@ Taking its time derivative gives
 &= \sum_i \b{F}_i\cdot\b{r}_i + 2T.
 \end{align\*}
 \\]
+
+<!--more-->
 
 Thus,
 

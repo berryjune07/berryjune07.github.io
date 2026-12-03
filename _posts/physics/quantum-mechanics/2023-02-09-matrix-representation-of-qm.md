@@ -14,7 +14,6 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 
 > Let's take a look for Heisenberg's matrix mechanics.
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -28,6 +27,8 @@ The state vector can be represented as a column vector:
 
 \\[ \ket{\psi} \longrightarrow \begin{bmatrix} c_1 \nl c_2 \nl c_3 \nl \vdots \end{bmatrix},\;
 \bra{\psi} \longrightarrow \begin{bmatrix} c_1^\ast & c_2^\ast & c_3^\ast & \cdots \end{bmatrix} \\]
+
+<!--more-->
 
 And if the eigenvectors are _orthonormal_; $\brkt{\psi_n}{\psi_m}=\delta_{nm}$;
 it can be represented with inner products: 

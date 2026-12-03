@@ -6,7 +6,6 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -15,6 +14,9 @@ tags: algorithms
 **Topological sorting** is a linear ordering of the vertices in a _directed acyclic graph (DAG)_ such that for every directed edge
 $u \to v$, vertex $u$ comes before vertex $v$ in the ordering.
 A topological ordering is not unique; there can be multiple valid orderings for a given DAG.
+
+<!--more-->
+
 In contrast, if the graph contains a cycle, a topological sort is not possible.
 Topological sorting is widely used in various applications, including task scheduling, dependency resolution, and course prerequisite planning.
 There are two primary algorithms for performing topological sorting: **Kahn's Algorithm** and **Depth-First Search (DFS)** based approach.

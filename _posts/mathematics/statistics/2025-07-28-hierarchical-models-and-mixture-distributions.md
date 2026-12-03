@@ -7,13 +7,14 @@ categories: mathematics
 tags: statistics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
 ## Mixture Distributions
 
 A random variable $X$ is said to have a **mixture distribution** if the distribution of $X$ depends on a quantity that is itself a random variable.
+
+<!--more-->
 
 ### Example
 

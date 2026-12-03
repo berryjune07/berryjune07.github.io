@@ -7,7 +7,6 @@ categories: physics
 tags: classical-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -27,6 +26,8 @@ For an example of particles in electromagnetic fields,
 \\]
 
 where $q_i$ is the charge of the $i$-th particle and $\b{A}$ is the vector potential.
+
+<!--more-->
 
 Let's think of the Lagrange equation of motion:
 

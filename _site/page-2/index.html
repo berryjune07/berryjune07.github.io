@@ -7,6 +7,7 @@
 
 
 
+
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
   
@@ -35,7 +36,7 @@
 <meta name="twitter:card" content="summary">
 <meta property="twitter:title" content="Home">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Jiho Jun"},"description":"noting down my thoughts and experiences","headline":"Home","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/berry.jpg"},"name":"Jiho Jun"},"url":"http://localhost:4000/page-2/"}</script>
+{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Jiho Jun"},"description":"noting down my thoughts and experiences","headline":"Home","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/notebook-logo.png"},"name":"Jiho Jun"},"url":"http://localhost:4000/page-2/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -71,10 +72,10 @@
 <link type="application/atom+xml" rel="alternate" href="http://localhost:4000/feed.xml" title="Jiho's Blog">
 
 
-<link rel="shortcut icon" href="/assets/icons/favicon.ico">
-<link rel="apple-touch-icon" href="/assets/icons/icon-192x192.png">
+<link rel="shortcut icon" href="/assets/icons/notebook.ico">
+<link rel="apple-touch-icon" href="/assets/icons/notebook-192x192.png">
 
-<link rel="manifest" href="/assets/site.webmanifest">
+<link rel="manifest" href="/assets/site.webmanifest?v=notebook">
 
 <link rel="dns-prefetch" href="https://fonts.googleapis.com">
 <link rel="dns-prefetch" href="https://fonts.gstatic.com">
@@ -84,9 +85,6 @@
 
 
 <link rel="preload" href="/assets/img/swipe.svg" as="image" id="_hrefSwipeSVG">
-
-  <link rel="dns-prefetch" href="/assets/js/search-worker-9.1.6.js" as="worker" id="_hrefSearch">
-
 
 
 
@@ -122,13 +120,8 @@
   w._noDrawer = false;
   w._noNavbar = false;
   w._noToc = false;
-  w._noSearch = false;
+  w._noSearch = true;
   w._advertise = false;
-  w._search = {
-    DATA_URL: '/assets/sitedata.json?no-cache',
-    STORAGE_KEY: 'mini-search/',
-    INDEX_KEY: 'index--2026-11-30T21:10:06+09:00',
-  };
 }(window);</script>
 
 <!-- font awesome -->
@@ -149,6 +142,7 @@
   });
 </script>
 
+
 <!--[if gt IE 8]><!---->
 
   
@@ -156,10 +150,16 @@
 
 
 
-<link rel="stylesheet" href="/assets/css/hydejack-9.1.6.css" id="_stylePreload">
+<link rel="stylesheet" href="/assets/css/hydejack-9.1.6.css?v=1796291122" id="_stylePreload">
 <link rel="stylesheet" href="/assets/icomoon/style.css" id="_iconsPreload">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab:700%7CNoto+Sans+KR%7CJetBrains+Mono%7CNanum+Gothic+Coding&amp;display=swap" id="_fontsPreload">
 
+
+
+
+  <style id="_postSearchStyle">#_navbar.post-search-open{transform:none !important}#_navbar.post-search-open .nav-btn-bar>.nav-btn{visibility:hidden}.post-search{position:absolute;z-index:1;inset:0 0 auto;width:auto;margin:0;max-height:var(--post-search-viewport, 100vh);max-height:var(--post-search-viewport, 100dvh);overflow:hidden;border:1px solid var(--border-color);border-top:0;border-radius:0 0 .4rem .4rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.7rem 1.6rem rgba(0,0,0,0.16)}.post-search[hidden]{display:none}.post-search:not([hidden]){display:flex;flex-direction:column;animation:post-search-enter 180ms ease-out}.post-search__fields{display:grid;grid-template-columns:minmax(0, 1fr) auto auto;align-items:center;flex:none;gap:.6rem;min-height:calc(var(--post-search-toolbar-height, 5rem) - 1px);margin:0;padding:.5rem 1rem}.post-search__query,.post-search__scope{position:relative;display:block;min-width:0;margin:0;color:var(--body-color)}.post-search__query .icon-search{position:absolute;inset-inline-start:.7rem;top:50%;transform:translateY(-50%);color:var(--gray);pointer-events:none}.post-search__scope{width:9.25rem}.post-search__scope::after{content:"";position:absolute;inset-inline-end:.85rem;top:50%;width:.42rem;height:.42rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-70%) rotate(45deg);pointer-events:none}.post-search__query input,.post-search__scope select{width:100%;min-height:44px;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:inherit;font:inherit}.post-search__query input{padding:.38rem .6rem .38rem 2.15rem}.post-search__scope select{appearance:none;height:44px;padding:0 1.9rem 0 .65rem;background:color-mix(in srgb, var(--body-bg) 96%, var(--body-color));cursor:pointer;font-size:.875rem;line-height:normal}.post-search__scope select:hover,.post-search__close:hover{background:color-mix(in srgb, var(--body-bg) 91%, var(--body-color))}.post-search__close{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:.3rem;background:transparent;color:var(--gray);cursor:pointer}.post-search__fields :focus-visible{outline:2px solid var(--accent-color);outline-offset:2px}.post-search__status{flex:none;margin:0;padding:.38rem 1rem;border-top:1px solid var(--border-color);color:var(--gray);font-size:.85rem}.post-search__status:empty{display:none}.post-search__results{min-height:0;overflow-y:auto;overscroll-behavior:contain;margin:0;padding:0 1rem;list-style:none}.post-search__results li{padding:.8rem 0;border-top:1px solid var(--border-color);overflow-wrap:anywhere}.post-search__results a{color:var(--body-color);text-decoration:underline;text-decoration-color:var(--accent-color);text-underline-offset:.2em}.post-search__results p{margin:.4rem 0 0;color:var(--gray);font-size:.88rem}.post-search__metadata{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.15rem .85rem;margin-top:.2rem;color:var(--gray);font-size:.8rem;line-height:1.4}.post-search__metadata time{margin-inline-start:auto;white-space:nowrap}@supports (appearance: base-select){.post-search__scope select,.post-search__scope select::picker(select){appearance:base-select}.post-search__scope select{display:flex;align-items:center}.post-search__scope select::picker-icon{display:none}.post-search__scope select::picker(select){margin-top:.25rem;padding:.2rem;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.3rem 1rem rgba(0,0,0,0.15)}.post-search__scope option{padding:.5rem .6rem;border-radius:.2rem;cursor:pointer}.post-search__scope option:checked,.post-search__scope option:hover,.post-search__scope option:focus-visible{background:color-mix(in srgb, var(--body-bg) 89%, var(--body-color))}}@media (max-width: 30rem){.post-search__fields{gap:.35rem;padding-inline:.65rem}}@media (max-width: 22.5rem){.post-search__fields{grid-template-columns:minmax(0, 1fr) auto}.post-search__query{grid-column:1 / -1}.post-search__scope{justify-self:start}}@keyframes post-search-enter{from{transform:translateY(-0.75rem);opacity:0}to{transform:translateY(0);opacity:1}}@media (prefers-reduced-motion: reduce){.post-search:not([hidden]){animation:none}}
+
+</style>
 
 
 
@@ -191,13 +191,13 @@
 
 
 
-<div class="sidebar-bg " style="background:url('/assets/img/busan.jpg') center / cover"></div>
+<div class="sidebar-bg" style="background:center / cover url(/assets/img/note.jpg)"></div>
 
     <div class="sidebar-sticky no-fouc">
   <div class="sidebar-about">
     
       <a class="no-hover" href="/" tabindex="-1">
-        <img src="/assets/img/berry.jpg" class="avatar" alt="Jiho's Blog" width="120" height="120" loading="lazy">
+        <img src="/assets/img/notebook-logo.png" class="avatar" alt="Jiho's Blog" width="120" height="120" loading="lazy">
       </a>
     
     <a class="sidebar-title" href="/"><h2 class="h1">Jiho's Blog</h2></a>
@@ -567,7 +567,7 @@
   
 
   <li>
-    <a href="https://github.com/phylosopher07" title="GitHub" class="no-mark-external">
+    <a href="https://github.com/pianoforte0203" title="GitHub" class="no-mark-external">
       <span class="icon-github"></span>
       <span class="sr-only">GitHub</span>
     </a>
@@ -652,6 +652,34 @@
         <span class="sr-only">Navigation</span>
         <span class="icon-menu"></span>
       </a>
+      
+        <button type="button" class="nav-btn no-hover" id="post-search-open" aria-label="Search posts" aria-controls="post-search" aria-expanded="false">
+          <span class="icon-search" aria-hidden="true"></span>
+        </button>
+        <div class="post-search" id="post-search" hidden data-index-url="/assets/sitedata.json?v=1796291122">
+  <form class="post-search__fields" role="search" aria-label="Search posts">
+    <label class="post-search__query" for="post-search-query">
+      <span class="sr-only">Search query</span>
+      <span class="icon-search" aria-hidden="true"></span>
+      <input type="search" id="post-search-query" placeholder="Search…" autocomplete="off">
+    </label>
+    <label class="post-search__scope" for="post-search-scope">
+      <span class="sr-only">Search in</span>
+      <select id="post-search-scope">
+        <option value="both">Title + Content</option>
+        <option value="title">Title</option>
+        <option value="content">Content</option>
+      </select>
+    </label>
+    <button type="button" class="post-search__close" aria-label="Close search">
+      <span class="icon-cross" aria-hidden="true"></span>
+    </button>
+  </form>
+  <p class="post-search__status" role="status"></p>
+  <ul class="post-search__results"></ul>
+</div>
+
+      
       <div class="nav-span"></div>
     </div>
   </div>
@@ -685,31 +713,397 @@
 
 
 
-<article id="post-computer-science-multidimensional-segment-tree" class="page post mb6" role="article">
+<article id="post-physics-transition-to-turbulence-by-period-doubling" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/physics/transition-to-turbulence-by-period-doubling.html" class="flip-title">
+        Transition to Turbulence by Period Doubling
+      </a>
+    </h1>
+    
+      <p class="post-classification">Fluid Mechanics 3.4</p>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2026-04-17T00:00:00+09:00">17 Apr 2026</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT14M" title="841 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  14 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#period-doubling" data-excerpt-toc-id="markdown-toc-period-doubling">Period Doubling</a></li>
+</ul>
+
+<h2 data-excerpt-heading="period-doubling">Period Doubling</h2>
+
+<p>Another route from regular motion to irregular motion is <strong>period doubling</strong>.
+Suppose that after the first instability of a steady flow the observed motion
+is periodic with period $T$:</p>
+
+<p>\[
+\b{v}(\b{r},t+T)=\b{v}(\b{r},t).
+\]</p>
+
+</div>
+
+    
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/physics/transition-to-turbulence-by-period-doubling.html" class="heading flip-title ellipsis" title="Transition to Turbulence by Period Doubling">Transition to Turbulence by Period Doubling</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-physics-strange-attractors" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/physics/strange-attractors.html" class="flip-title">
+        Strange Attractors
+      </a>
+    </h1>
+    
+      <p class="post-classification">Fluid Mechanics 3.3</p>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2026-04-15T00:00:00+09:00">15 Apr 2026</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT14M" title="899 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  14 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#attractors-in-a-dissipative-flow" data-excerpt-toc-id="markdown-toc-attractors-in-a-dissipative-flow">Attractors in a Dissipative Flow</a></li>
+</ul>
+
+<h2 data-excerpt-heading="attractors-in-a-dissipative-flow">Attractors in a Dissipative Flow</h2>
+
+<p>For a viscous fluid, the state at time $t$ may be regarded as a point $X(t)$
+in a phase space. Formally $X$ contains the velocity field, and possibly
+temperature or other fields, subject to the constraints and boundary
+conditions. The Navier-Stokes equation defines an evolution</p>
+
+<p>\[
+X(t)=S_tX(0).
+\]</p>
+
+</div>
+
+    
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/physics/strange-attractors.html" class="heading flip-title ellipsis" title="Strange Attractors">Strange Attractors</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-physics-quasi-periodic-flow-and-frequency-locking" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/physics/quasi-periodic-flow-and-frequency-locking.html" class="flip-title">
+        Quasi-periodic Flow and Frequency Locking
+      </a>
+    </h1>
+    
+      <p class="post-classification">Fluid Mechanics 3.2</p>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2026-04-14T00:00:00+09:00">14 Apr 2026</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT12M" title="738 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  12 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#from-periodic-to-quasi-periodic-motion" data-excerpt-toc-id="markdown-toc-from-periodic-to-quasi-periodic-motion">From Periodic to Quasi-periodic Motion</a></li>
+</ul>
+
+<h2 data-excerpt-heading="from-periodic-to-quasi-periodic-motion">From Periodic to Quasi-periodic Motion</h2>
+
+<p>After the first instability of a steady flow, the new motion is often
+periodic. If the first unstable mode has frequency $\omega_1$, then the
+velocity may be written schematically as</p>
+
+<p>\[
+\b{v}(\b{r},t)
+=\b{V}(\b{r},\omega_1t),
+\qquad
+\b{V}(\b{r},\phi+2\pi)=\b{V}(\b{r},\phi).
+\]</p>
+
+</div>
+
+    
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/physics/quasi-periodic-flow-and-frequency-locking.html" class="heading flip-title ellipsis" title="Quasi-periodic Flow and Frequency Locking">Quasi-periodic Flow and Frequency Locking</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-physics-stability-of-flows" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/physics/stability-of-flows.html" class="flip-title">
+        Stability of Flows
+      </a>
+    </h1>
+    
+      <p class="post-classification">Fluid Mechanics 3.1</p>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2026-04-13T00:00:00+09:00">13 Apr 2026</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT30M" title="1809 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  30 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#stability-of-steady-flow" data-excerpt-toc-id="markdown-toc-stability-of-steady-flow">Stability of Steady Flow</a></li>
+</ul>
+
+<h2 data-excerpt-heading="stability-of-steady-flow">Stability of Steady Flow</h2>
+
+<p>For a prescribed steady viscous-flow problem, an exact steady solution of the
+Navier-Stokes equation may exist formally for every $\mathrm{Re}$. Such a
+solution is physically observed only if it is stable. That is, every
+sufficiently small perturbation must decay in time.</p>
+
+</div>
+
+    
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/physics/stability-of-flows.html" class="heading flip-title ellipsis" title="Stability of Flows">Stability of Flows</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-computer-science-multidimensional-segment-tree" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/computer-science/multidimensional-segment-tree.html" class="flip-title">
         Multidimensional Segment Tree
-        
       </a>
     </h1>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2026-04-13T00:00:00+09:00">13 Apr 2026</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/multidimensional-segment-tree.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2026-04-13T00:00:00+09:00">13 Apr 2026</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -725,38 +1119,242 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="778 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   12 min
-</span>
+<time class="readtime" datetime="PT17M" title="1072 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  17 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#introduction" data-excerpt-toc-id="markdown-toc-introduction">Introduction</a></li>
+</ul>
 
+<h2 data-excerpt-heading="introduction">Introduction</h2>
+
+<p>A <strong>multidimensional segment tree</strong> is a segment tree applied recursively over several coordinates.
+It is the natural extension of the ordinary segment tree from intervals to rectangles, boxes, and higher-dimensional orthogonal ranges.</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/multidimensional-segment-tree.html">Multidimensional Segment Tree</a>
+      
+      
+        <div class="post-preview__visualizer">
 
-      </p>
+<div id="multidimensional-segment-tree-demo" class="mdstv-root">
+  <style>
+    #multidimensional-segment-tree-demo { width: 100%; max-width: 900px; margin: 1.25rem auto; border: 1px solid #d8dee8; border-radius: 8px; background: #f8fafc; color: #1f2937; overflow: hidden; }
+    #multidimensional-segment-tree-demo * { box-sizing: border-box; }
+    #multidimensional-segment-tree-demo .mdstv-controls-shell { overflow: hidden; border-bottom: 1px solid #d8dee8; background: #eef3f8; }
+    #multidimensional-segment-tree-demo .mdstv-controls { display: flex; flex-wrap: nowrap; gap: 0.28rem; align-items: center; width: 100%; padding: 0.55rem 0.6rem; }
+    #multidimensional-segment-tree-demo .mdstv-controls label { display: inline-flex; align-items: center; gap: 0.18rem; white-space: nowrap; }
+    #multidimensional-segment-tree-demo input, #multidimensional-segment-tree-demo button { min-height: 1.8rem; border: 1px solid #b9c5d6; border-radius: 6px; background: #fff; color: #1f2937; font: inherit; font-size: 0.82rem; line-height: 1; }
+    #multidimensional-segment-tree-demo input { width: 3.05rem; padding: 0 0.4rem; }
+    #multidimensional-segment-tree-demo button { padding: 0.4rem 0.55rem; cursor: pointer; white-space: nowrap; }
+    #multidimensional-segment-tree-demo button:hover { background: #e6edf5; }
+    #multidimensional-segment-tree-demo .mdstv-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.85rem; padding: 0.85rem; background: #fff; }
+    @media (min-width: 720px) { #multidimensional-segment-tree-demo .mdstv-body { grid-template-columns: minmax(260px, 0.7fr) minmax(320px, 1fr); } }
+    #multidimensional-segment-tree-demo .mdstv-grid { display: grid; grid-template-columns: repeat(4, minmax(48px, 1fr)); gap: 0.35rem; align-content: start; }
+    #multidimensional-segment-tree-demo .mdstv-cell { min-height: 3.2rem; border: 1px solid #94a3b8; border-radius: 6px; background: #f8fafc; display: grid; place-items: center; text-align: center; line-height: 1.2; }
+    #multidimensional-segment-tree-demo .mdstv-cell-query { background: #dbeafe; border-color: #2563eb; border-width: 2px; }
+    #multidimensional-segment-tree-demo .mdstv-cell-update { background: #fee2e2; border-color: #dc2626; border-width: 2px; }
+    #multidimensional-segment-tree-demo .mdstv-value { font-weight: 700; }
+    #multidimensional-segment-tree-demo .mdstv-index { font-size: 0.72rem; color: #64748b; }
+    #multidimensional-segment-tree-demo .mdstv-info { display: grid; gap: 0.45rem; line-height: 1.65; align-content: start; }
+    #multidimensional-segment-tree-demo .mdstv-info-line { overflow-x: auto; white-space: nowrap; }
+    #multidimensional-segment-tree-demo .mdstv-info-line-status { overflow-x: visible; white-space: normal; }
+    #multidimensional-segment-tree-demo .mdstv-info-line-status code { white-space: normal; overflow-wrap: anywhere; }
+    #multidimensional-segment-tree-demo code { padding: 0.08rem 0.38rem; border-radius: 0.35rem; background: rgba(148,163,184,0.14); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.94em; }
+    #multidimensional-segment-tree-demo .mdstv-rect-list { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+    #multidimensional-segment-tree-demo .mdstv-rect { border: 1px solid #cbd5e1; border-radius: 999px; background: #f8fafc; padding: 0.2rem 0.55rem; font-size: 0.9em; }
+  </style>
+
+  <div class="mdstv-controls-shell">
+    <div class="mdstv-controls">
+      <label>x1 <input type="number" min="1" max="4" step="1" value="2" data-role="x1"></label>
+      <label>x2 <input type="number" min="1" max="4" step="1" value="4" data-role="x2"></label>
+      <label>y1 <input type="number" min="1" max="4" step="1" value="2" data-role="y1"></label>
+      <label>y2 <input type="number" min="1" max="4" step="1" value="3" data-role="y2"></label>
+      <button type="button" data-role="query">Query</button>
+      <label>x <input type="number" min="1" max="4" step="1" value="3" data-role="ux"></label>
+      <label>y <input type="number" min="1" max="4" step="1" value="2" data-role="uy"></label>
+      <label>val <input type="number" min="-99" max="99" step="1" value="9" data-role="uv"></label>
+      <button type="button" data-role="update">Update</button>
+      <button type="button" data-role="reset">Reset</button>
+    </div>
+  </div>
+  <div class="mdstv-body">
+    <div class="mdstv-grid" data-role="grid"></div>
+    <div class="mdstv-info">
+      <div class="mdstv-info-line mdstv-info-line-status">
+<strong>Status:</strong> <span data-role="status"></span>
+</div>
+      <div class="mdstv-info-line">
+<strong>x canonical intervals:</strong> <span data-role="x-cover"></span>
+</div>
+      <div class="mdstv-info-line">
+<strong>y canonical intervals:</strong> <span data-role="y-cover"></span>
+</div>
+      <div>
+<strong>Product rectangles:</strong> <span class="mdstv-rect-list" data-role="rectangles"></span>
+</div>
+      <div class="mdstv-info-line">
+<strong>Answer:</strong> <span data-role="answer"></span>
+</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var root = document.getElementById("multidimensional-segment-tree-demo");
+      if (!root) return;
+      function byRole(name) { return root.querySelector('[data-role="' + name + '"]'); }
+      function esc(s) { return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+      function code(s) { return "<code>" + esc(s) + "</code>"; }
+
+      var initial = [
+        [0,0,0,0,0],
+        [0,2,1,3,4],
+        [0,5,6,2,1],
+        [0,4,3,7,2],
+        [0,1,8,5,6]
+      ];
+      var a = initial.map(function (row) { return row.slice(); });
+      var last = { type:"query", x1:2, x2:4, y1:2, y2:3, ux:null, uy:null, answer:null, xCover:[], yCover:[], rects:[], status:"Query a rectangle to see the product decomposition." };
+
+      function read(role, lo, hi) {
+        var input = byRole(role);
+        var x = Number(input.value);
+        if (!Number.isInteger(x)) x = lo;
+        x = Math.max(lo, Math.min(hi, x));
+        input.value = x;
+        return x;
+      }
+
+      function decompose(l,r,lo,hi,out) {
+        if (r < lo || hi < l) return;
+        if (l <= lo && hi <= r) {
+          out.push([lo,hi]);
+          return;
+        }
+        var m = Math.floor((lo + hi) / 2);
+        decompose(l,r,lo,m,out);
+        decompose(l,r,m+1,hi,out);
+      }
+
+      function intervalText(p) {
+        return p[0] === p[1] ? "[" + p[0] + "]" : "[" + p[0] + ":" + p[1] + "]";
+      }
+
+      function doQuery() {
+        var x1 = read("x1",1,4), x2 = read("x2",1,4);
+        var y1 = read("y1",1,4), y2 = read("y2",1,4);
+        if (x1 > x2) { var tx = x1; x1 = x2; x2 = tx; byRole("x1").value = x1; byRole("x2").value = x2; }
+        if (y1 > y2) { var ty = y1; y1 = y2; y2 = ty; byRole("y1").value = y1; byRole("y2").value = y2; }
+        var xs = [], ys = [], rects = [], sum = 0;
+        decompose(x1,x2,1,4,xs);
+        decompose(y1,y2,1,4,ys);
+        xs.forEach(function (xi) {
+          ys.forEach(function (yi) {
+            rects.push([xi,yi]);
+            for (var x = xi[0]; x <= xi[1]; x++) for (var y = yi[0]; y <= yi[1]; y++) sum += a[x][y];
+          });
+        });
+        last = { type:"query", x1:x1, x2:x2, y1:y1, y2:y2, ux:null, uy:null, answer:sum, xCover:xs, yCover:ys, rects:rects, status:"The rectangle is decomposed into canonical x-intervals and y-intervals." };
+        render();
+      }
+
+      function doUpdate() {
+        var x = read("ux",1,4), y = read("uy",1,4), v = read("uv",-99,99);
+        a[x][y] = v;
+        last = { type:"update", x1:x, x2:x, y1:y, y2:y, ux:x, uy:y, answer:null, xCover:[], yCover:[], rects:[], status:"A point update changes one cell and recomputes the affected inner trees along the outer path." };
+        render();
+      }
+
+      function inQuery(x,y) {
+        return last.type === "query" && last.x1 <= x && x <= last.x2 && last.y1 <= y && y <= last.y2;
+      }
+
+      function renderGrid() {
+        var out = "";
+        for (var x = 1; x <= 4; x++) {
+          for (var y = 1; y <= 4; y++) {
+            var cls = "mdstv-cell";
+            if (inQuery(x,y)) cls += " mdstv-cell-query";
+            if (last.type === "update" && last.ux === x && last.uy === y) cls += " mdstv-cell-update";
+            out += '<div class="' + cls + '"><div><span class="mdstv-index">(' + x + ',' + y + ')</span><br><span class="mdstv-value">' + a[x][y] + '</span></div></div>';
+          }
+        }
+        byRole("grid").innerHTML = out;
+      }
+
+      function renderIntervals(role, list) {
+        byRole(role).innerHTML = list.length ? code(list.map(intervalText).join(", ")) : code("-");
+      }
+
+      function renderRects() {
+        if (!last.rects.length) {
+          byRole("rectangles").innerHTML = '<span class="mdstv-rect">-</span>';
+          return;
+        }
+        byRole("rectangles").innerHTML = last.rects.map(function (r) {
+          return '<span class="mdstv-rect">' + intervalText(r[0]) + ' x ' + intervalText(r[1]) + '</span>';
+        }).join("");
+      }
+
+      function render() {
+        renderGrid();
+        byRole("status").innerHTML = code(last.status);
+        renderIntervals("x-cover", last.xCover);
+        renderIntervals("y-cover", last.yCover);
+        renderRects();
+        byRole("answer").innerHTML = last.answer == null ? code("-") : code(String(last.answer));
+      }
+
+      byRole("query").addEventListener("click", doQuery);
+      byRole("update").addEventListener("click", doUpdate);
+      byRole("reset").addEventListener("click", function () {
+        a = initial.map(function (row) { return row.slice(); });
+        last = { type:"query", x1:2, x2:4, y1:2, y2:3, ux:null, uy:null, answer:null, xCover:[], yCover:[], rects:[], status:"Query a rectangle to see the product decomposition." };
+        render();
+      });
+      doQuery();
+    })();
+  </script>
+</div>
+
+</div>
+      
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/computer-science/multidimensional-segment-tree.html" class="heading flip-title ellipsis" title="Multidimensional Segment Tree">Multidimensional Segment Tree</a>
+</p>
     </footer>
   
 </article>
@@ -768,31 +1366,20 @@
 
 
 
-<article id="post-computer-science-fenwick-tree" class="page post mb6" role="article">
+<article id="post-computer-science-fenwick-tree" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/computer-science/fenwick-tree.html" class="flip-title">
         Fenwick Tree
-        
       </a>
     </h1>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2026-04-11T00:00:00+09:00">11 Apr 2026</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/fenwick-tree.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2026-04-11T00:00:00+09:00">11 Apr 2026</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -808,38 +1395,255 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="591 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   9 min
-</span>
+<time class="readtime" datetime="PT9M" title="592 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  9 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#introduction" data-excerpt-toc-id="markdown-toc-introduction">Introduction</a></li>
+</ul>
 
+<h2 data-excerpt-heading="introduction">Introduction</h2>
+
+<p>A <strong>Fenwick tree</strong>, or <strong>binary indexed tree</strong>, is a data structure for prefix queries and point updates.
+It is more compact than a segment tree and is especially convenient when every query is reducible to prefix aggregates.</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/fenwick-tree.html">Fenwick Tree</a>
+      
+      
+        <div class="post-preview__visualizer">
+<div id="fenwick-tree-visualizer" class="ftv-panel">
+  <div class="ftv-toolbar">
+    <button type="button" data-action="mode">Update Path</button>
+    <button type="button" data-action="prev">Prev</button>
+    <button type="button" data-action="step">Step</button>
+    <button type="button" data-action="reset">Reset</button>
+    <span class="ftv-status" data-role="status"></span>
+  </div>
+  <canvas aria-label="Fenwick tree visualizer"></canvas>
+</div>
 
-      </p>
+<style>
+  .ftv-panel {
+    width: 100%;
+    max-width: 760px;
+    margin: 1.25rem auto;
+    border: 1px solid #d8dee8;
+    border-radius: 8px;
+    background: #f8fafc;
+    overflow: hidden;
+  }
+
+  .ftv-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.65rem;
+    border-bottom: 1px solid #d8dee8;
+    background: #eef3f8;
+  }
+
+  .ftv-toolbar button {
+    min-height: 2rem;
+    border: 1px solid #b9c5d6;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #1f2937;
+    font: inherit;
+    font-size: 0.85rem;
+    line-height: 1;
+    padding: 0.45rem 0.65rem;
+    cursor: pointer;
+  }
+
+  .ftv-toolbar button:hover {
+    background: #e6edf5;
+  }
+
+  .ftv-status {
+    margin-left: auto;
+    color: #475569;
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+
+  .ftv-panel canvas {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #ffffff;
+  }
+</style>
+
+<script>
+(() => {
+  const root = document.getElementById("fenwick-tree-visualizer");
+  if (!root) return;
+
+  const canvas = root.querySelector("canvas");
+  const ctx = canvas.getContext("2d");
+  const status = root.querySelector("[data-role='status']");
+  const modeButton = root.querySelector("[data-action='mode']");
+  const buttons = root.querySelectorAll("button[data-action]");
+
+  const n = 8;
+  let mode = "prefix";
+  let step = 0;
+
+  function lowbit(x) {
+    return x & -x;
+  }
+
+  function prefixPath(idx) {
+    const out = [];
+    for (let i = idx; i > 0; i -= lowbit(i)) out.push(i);
+    return out;
+  }
+
+  function updatePath(idx) {
+    const out = [];
+    for (let i = idx; i <= n; i += lowbit(i)) out.push(i);
+    return out;
+  }
+
+  function states() {
+    return mode === "prefix" ? prefixPath(7) : updatePath(3);
+  }
+
+  function fitCanvas() {
+    const ratio = window.devicePixelRatio || 1;
+    const rect = canvas.getBoundingClientRect();
+    canvas.width = Math.max(1, Math.floor(rect.width * ratio));
+    canvas.height = Math.max(1, Math.floor(rect.height * ratio));
+    ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    draw();
+  }
+
+  function drawText(text, x, y, color, size) {
+    ctx.fillStyle = color;
+    ctx.font = `${size}px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText(text, x, y);
+  }
+
+  function draw() {
+    const rect = canvas.getBoundingClientRect();
+    const path = states();
+    const active = path[Math.min(step, path.length - 1)];
+    ctx.clearRect(0, 0, rect.width, rect.height);
+
+    const pad = 34;
+    const gap = 8;
+    const cellW = (rect.width - 2 * pad - gap * (n - 1)) / n;
+    const y = rect.height * 0.46;
+
+    for (let i = 1; i <= n; i++) {
+      const x = pad + (i - 1) * (cellW + gap);
+      const l = i - lowbit(i) + 1;
+      const inPath = path.includes(i);
+      const isActive = i === active;
+      ctx.fillStyle = isActive ? "#bfdbfe" : inPath ? "#fef3c7" : "#f8fafc";
+      ctx.strokeStyle = isActive ? "#2563eb" : "#94a3b8";
+      ctx.lineWidth = isActive ? 2.5 : 1.4;
+      ctx.beginPath();
+      ctx.roundRect(x, y, cellW, 56, 6);
+      ctx.fill();
+      ctx.stroke();
+      drawText("bit[" + i + "]", x + cellW / 2, y + 17, "#0f172a", 13);
+      drawText("[" + l + "," + i + "]", x + cellW / 2, y + 39, "#64748b", 12);
+
+      const ix = x + cellW / 2;
+      ctx.strokeStyle = inPath ? "#2563eb" : "#cbd5e1";
+      ctx.lineWidth = inPath ? 2 : 1;
+      ctx.beginPath();
+      ctx.moveTo(ix, y - 12);
+      ctx.lineTo(ix, y - 34 - lowbit(i) * 4);
+      ctx.stroke();
+    }
+
+    const title = mode === "prefix"
+      ? "prefix(7): 7 -> 6 -> 4"
+      : "update(3): 3 -> 4 -> 8";
+    drawText(title, rect.width / 2, 30, "#0f172a", 15);
+    drawText("Each box stores the aggregate of its shown interval.", rect.width / 2, rect.height - 30, "#475569", 13);
+
+    status.textContent = (step + 1) + " / " + path.length + "  active bit[" + active + "]";
+    modeButton.textContent = mode === "prefix" ? "Update Path" : "Prefix Query";
+  }
+
+  if (!CanvasRenderingContext2D.prototype.roundRect) {
+    CanvasRenderingContext2D.prototype.roundRect = function(x, y, w, h, r) {
+      const rr = Math.min(r, w / 2, h / 2);
+      this.moveTo(x + rr, y);
+      this.arcTo(x + w, y, x + w, y + h, rr);
+      this.arcTo(x + w, y + h, x, y + h, rr);
+      this.arcTo(x, y + h, x, y, rr);
+      this.arcTo(x, y, x + w, y, rr);
+      return this;
+    };
+  }
+
+  buttons.forEach(button => {
+    button.addEventListener("click", () => {
+      const action = button.dataset.action;
+      const path = states();
+      if (action === "mode") {
+        mode = mode === "prefix" ? "update" : "prefix";
+        step = 0;
+      } else if (action === "prev") {
+        step = Math.max(0, step - 1);
+      } else if (action === "step") {
+        step = Math.min(path.length - 1, step + 1);
+      } else if (action === "reset") {
+        step = 0;
+      }
+      draw();
+    });
+  });
+
+  new ResizeObserver(fitCanvas).observe(canvas);
+  fitCanvas();
+})();
+</script>
+
+</div>
+      
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/computer-science/fenwick-tree.html" class="heading flip-title ellipsis" title="Fenwick Tree">Fenwick Tree</a>
+</p>
     </footer>
   
 </article>
@@ -851,34 +1655,22 @@
 
 
 
-<article id="post-physics-damping-of-gravity-waves" class="page post mb6" role="article">
+<article id="post-physics-damping-of-gravity-waves" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/physics/damping-of-gravity-waves.html" class="flip-title">
         Damping of Gravity Waves
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Fluid Mechanics 2.10</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Fluid Mechanics 2.10</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2026-04-08T00:00:00+09:00">08 Apr 2026</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/physics/damping-of-gravity-waves.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2026-04-08T00:00:00+09:00">08 Apr 2026</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -894,38 +1686,58 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="569 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   9 min
-</span>
+<time class="readtime" datetime="PT9M" title="561 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  9 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#surface-layer" data-excerpt-toc-id="markdown-toc-surface-layer">Surface Layer</a></li>
+</ul>
 
+<h2 data-excerpt-heading="surface-layer">Surface Layer</h2>
+
+<p>Consider gravity waves on the free surface of a viscous incompressible fluid.
+Let $k$ be the wave number, $\lambda=2\pi/k$ the wavelength, and $\omega$ the
+frequency. We assume that the amplitude is small and that</p>
+
+<p>\[
+\frac{\nu}{\lambda^2}\ll\omega.
+\]</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/physics/damping-of-gravity-waves.html">Damping of Gravity Waves</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/physics/damping-of-gravity-waves.html" class="heading flip-title ellipsis" title="Damping of Gravity Waves">Damping of Gravity Waves</a>
+</p>
     </footer>
   
 </article>
@@ -937,34 +1749,22 @@
 
 
 
-<article id="post-physics-oscillatory-motion-in-a-viscous-fluid" class="page post mb6" role="article">
+<article id="post-physics-oscillatory-motion-in-a-viscous-fluid" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/physics/oscillatory-motion-in-a-viscous-fluid.html" class="flip-title">
         Oscillatory Motion in a Viscous Fluid
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Fluid Mechanics 2.9</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Fluid Mechanics 2.9</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2026-04-07T00:00:00+09:00">07 Apr 2026</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/physics/oscillatory-motion-in-a-viscous-fluid.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2026-04-07T00:00:00+09:00">07 Apr 2026</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -980,38 +1780,58 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="634 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   10 min
-</span>
+<time class="readtime" datetime="PT10M" title="625 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  10 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#oscillating-plane" data-excerpt-toc-id="markdown-toc-oscillating-plane">Oscillating Plane</a></li>
+</ul>
 
+<h2 data-excerpt-heading="oscillating-plane">Oscillating Plane</h2>
+
+<p>Consider a plane solid surface $x=0$ bounding a viscous fluid in $x&gt;0$.
+Suppose that the surface oscillates parallel to itself, in the $y$ direction,
+with velocity</p>
+
+<p>\[
+u(t)=\Re\left( {u_0e^{-i\omega t}} \right).
+\]</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/physics/oscillatory-motion-in-a-viscous-fluid.html">Oscillatory Motion in a Viscous Fluid</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/physics/oscillatory-motion-in-a-viscous-fluid.html" class="heading flip-title ellipsis" title="Oscillatory Motion in a Viscous Fluid">Oscillatory Motion in a Viscous Fluid</a>
+</p>
     </footer>
   
 </article>
@@ -1023,34 +1843,22 @@
 
 
 
-<article id="post-physics-exact-solutions-of-the-navier-stokes-equation" class="page post mb6" role="article">
+<article id="post-physics-exact-solutions-of-the-navier-stokes-equation" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/physics/exact-solutions-of-the-navier-stokes-equation.html" class="flip-title">
         Exact Solutions of the Navier–Stokes Equation
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Fluid Mechanics 2.8</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Fluid Mechanics 2.8</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2026-04-06T00:00:00+09:00">06 Apr 2026</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/physics/exact-solutions-of-the-navier-stokes-equation.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2026-04-06T00:00:00+09:00">06 Apr 2026</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -1066,38 +1874,59 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="402 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   6 min
-</span>
+<time class="readtime" datetime="PT11M" title="674 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  11 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#rotating-disk" data-excerpt-toc-id="markdown-toc-rotating-disk">Rotating Disk</a></li>
+</ul>
 
+<h2 data-excerpt-heading="rotating-disk">Rotating Disk</h2>
+
+<p>Exact solutions of the Navier–Stokes equation are rare when the nonlinear term does not vanish identically.
+One important example is the motion caused by an infinite plane disk rotating uniformly about its axis.
+Let the disk be the plane $z=0$, the fluid occupy $z&gt;0$, and the disk rotate with angular velocity $\Omega$.
+The boundary conditions are</p>
+
+<p>\[
+v_r=0,\qquad v_\phi=\Omega r,\qquad v_z=0 \quad (z=0),
+\]</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/physics/exact-solutions-of-the-navier-stokes-equation.html">Exact Solutions of the Navier–Stokes Equation</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/physics/exact-solutions-of-the-navier-stokes-equation.html" class="heading flip-title ellipsis" title="Exact Solutions of the Navier–Stokes Equation">Exact Solutions of the Navier–Stokes Equation</a>
+</p>
     </footer>
   
 </article>
@@ -1109,34 +1938,22 @@
 
 
 
-<article id="post-physics-the-viscosity-of-suspensions" class="page post mb6" role="article">
+<article id="post-physics-the-viscosity-of-suspensions" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/physics/the-viscosity-of-suspensions.html" class="flip-title">
         The Viscosity of Suspensions
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Fluid Mechanics 2.7</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Fluid Mechanics 2.7</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2026-04-04T00:00:00+09:00">04 Apr 2026</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/physics/the-viscosity-of-suspensions.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2026-04-04T00:00:00+09:00">04 Apr 2026</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -1152,379 +1969,60 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="746 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   12 min
-</span>
+<time class="readtime" datetime="PT12M" title="722 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  12 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#dilute-suspension" data-excerpt-toc-id="markdown-toc-dilute-suspension">Dilute Suspension</a></li>
+  <li><a href="#disturbance-by-one-sphere" data-excerpt-toc-id="markdown-toc-disturbance-by-one-sphere">Disturbance by One Sphere</a></li>
+  <li><a href="#mean-stress" data-excerpt-toc-id="markdown-toc-mean-stress">Mean Stress</a></li>
+  <li><a href="#non-spherical-particles" data-excerpt-toc-id="markdown-toc-non-spherical-particles">Non-spherical Particles</a></li>
+  <li><a href="#range-of-validity" data-excerpt-toc-id="markdown-toc-range-of-validity">Range of Validity</a></li>
+</ul>
 
+<h2 data-excerpt-heading="dilute-suspension">Dilute Suspension</h2>
 
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/physics/the-viscosity-of-suspensions.html">The Viscosity of Suspensions</a>
+<p>Consider a fluid containing many small rigid particles.
+If the characteristic length of the observed motion is large compared with the particle radius, the mixture may be
+regarded as a homogeneous medium.
+Its viscosity is then not the viscosity $\mu_0$ of the pure liquid, but an effective viscosity
+$\mu_{\mathrm{eff}}$.</p>
 
-      </p>
-    </footer>
-  
-</article>
-
-
-  
-
-
-
-
-
-<article id="post-physics-the-laminar-wake" class="page post mb6" role="article">
-  <header>
-    <h1 class="post-title flip-project-title">
-      <a href="/physics/the-laminar-wake.html" class="flip-title">
-        The Laminar Wake
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Fluid Mechanics 2.6</span>
-        
-      </a>
-    </h1>
-
-    <div class="post-date">
-      
-      <span class="ellipsis mr1">
-        <time datetime="2026-04-03T00:00:00+09:00">03 Apr 2026</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/physics/the-laminar-wake.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
-        <!--
-  Calculate the post's reading time, and display the word count in tooltip
- -->
-
-
-
-<!-- words per minute  -->
-
-
-
-
-
-
-
-
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="984 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   16 min
-</span>
-
-      </span>
-    </div>
+</div>
 
     
     
 
     
-
-
-
-  <div class="hr pb0"></div>
-
-
-  </header>
-
-  
     
-
-
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/physics/the-laminar-wake.html">The Laminar Wake</a>
-
-      </p>
-    </footer>
-  
-</article>
-
-
-  
-
-
-
-
-
-<article id="post-physics-flow-with-small-reynolds-numbers" class="page post mb6" role="article">
-  <header>
-    <h1 class="post-title flip-project-title">
-      <a href="/physics/flow-with-small-reynolds-numbers.html" class="flip-title">
-        Flow with Small Reynolds Numbers
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Fluid Mechanics 2.5</span>
-        
-      </a>
-    </h1>
-
-    <div class="post-date">
-      
-      <span class="ellipsis mr1">
-        <time datetime="2026-04-02T00:00:00+09:00">02 Apr 2026</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/physics/flow-with-small-reynolds-numbers.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
-        <!--
-  Calculate the post's reading time, and display the word count in tooltip
- -->
-
-
-
-<!-- words per minute  -->
-
-
-
-
-
-
-
-
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="747 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   12 min
-</span>
-
-      </span>
-    </div>
-
-    
-    
-
-    
-
-
-
-  <div class="hr pb0"></div>
-
-
-  </header>
-
-  
-    
-
-
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/physics/flow-with-small-reynolds-numbers.html">Flow with Small Reynolds Numbers</a>
-
-      </p>
-    </footer>
-  
-</article>
-
-
-  
-
-
-
-
-
-<article id="post-mathematics-linear-transformations-and-their-kernels-and-images" class="page post mb6" role="article">
-  <header>
-    <h1 class="post-title flip-project-title">
-      <a href="/mathematics/linear-transformations-and-their-kernels-and-images.html" class="flip-title">
-        Linear Transformations and their Kernels and Images
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Linear Algebra 2.1</span>
-        
-      </a>
-    </h1>
-
-    <div class="post-date">
-      
-      <span class="ellipsis mr1">
-        <time datetime="2026-04-02T00:00:00+09:00">02 Apr 2026</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-linear-algebra/" class="flip-title">Linear Algebra</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/mathematics/linear-transformations-and-their-kernels-and-images.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
-        <!--
-  Calculate the post's reading time, and display the word count in tooltip
- -->
-
-
-
-<!-- words per minute  -->
-
-
-
-
-
-
-
-
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="441 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   7 min
-</span>
-
-      </span>
-    </div>
-
-    
-    
-
-    
-
-
-
-  <div class="hr pb0"></div>
-
-
-  </header>
-
-  
-    
-
-
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/mathematics/linear-transformations-and-their-kernels-and-images.html">Linear Transformations and their Kernels and Images</a>
-
-      </p>
-    </footer>
-  
-</article>
-
-
-  
-
-
-
-
-
-<article id="post-computer-science-persistent-segment-tree" class="page post mb6" role="article">
-  <header>
-    <h1 class="post-title flip-project-title">
-      <a href="/computer-science/persistent-segment-tree.html" class="flip-title">
-        Persistent Segment Tree
-        
-      </a>
-    </h1>
-
-    <div class="post-date">
-      
-      <span class="ellipsis mr1">
-        <time datetime="2026-04-02T00:00:00+09:00">02 Apr 2026</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/persistent-segment-tree.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
-        <!--
-  Calculate the post's reading time, and display the word count in tooltip
- -->
-
-
-
-<!-- words per minute  -->
-
-
-
-
-
-
-
-
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="680 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   11 min
-</span>
-
-      </span>
-    </div>
-
-    
-    
-
-    
-
-
-
-  <div class="hr pb0"></div>
-
-
-  </header>
-
-  
-    
-
-
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/persistent-segment-tree.html">Persistent Segment Tree</a>
-
-      </p>
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/physics/the-viscosity-of-suspensions.html" class="heading flip-title ellipsis" title="The Viscosity of Suspensions">The Viscosity of Suspensions</a>
+</p>
     </footer>
   
 </article>
@@ -1593,7 +2091,10 @@
 <script src="/assets/js/hydejack-9.1.6.js" type="module"></script>
 <script src="/assets/js/LEGACY-hydejack-9.1.6.js" nomodule defer></script>
 <script src="/assets/js/sidebar-folder.js"></script>
-<script src="/assets/js/clap-button.js"></script>
+<script src="/assets/js/clap-button.js" defer></script>
+
+  <script src="/assets/js/post-search.js?v=1796291122" defer></script>
+
 <script src="/assets/js/katex.js"></script>
 
   <script src="/assets/js/lightbox.js"></script>
@@ -1619,7 +2120,6 @@
   document
     .getElementById("_pushState")
     .addEventListener("hy-push-state-load", function () {
-      get_clap_count();
       apply_lightbox();
     });
   document
@@ -2077,29 +2577,10 @@
 </template>
 
   
-  
-    <template id="_search-template">
-  <button id="_search" class="nav-btn no-hover">
-    <label class="sr-only" for="_search-input">Search</label>
-    <span class="icon-search"></span>
-  </button>
-  <div id="_search-box">
-    <div class="nav-btn">
-      <span class="icon-search"></span>
-    </div>
-    <input id="_search-input" type="search" class="form-control form-control-lg nav-btn" placeholder="Type something…">
-    <button type="reset" class="nav-btn no-hover">
-      <span class="sr-only">Close</span>
-      <span class="icon-cross"></span>
-    </button>
-  </div>
-  <div id="_hits"></div>
-</template>
-
-  
 </div>
 
 <script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer></script>
 <div class="elfsight-app-72805aa7-c85a-4e3d-ac49-24dba36d6185" data-elfsight-app-lazy></div>
+
 </body>
 </html>

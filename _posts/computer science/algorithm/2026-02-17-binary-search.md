@@ -6,7 +6,6 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc 
 {:toc}
 
@@ -19,6 +18,8 @@ For a predicate
 \\[
 P:D\to\{\operatorname{false},\operatorname{true}\},
 \\]
+
+<!--more-->
 
 on a totally ordered domain $D$, binary search applies when the truth values have one of the forms
 
@@ -153,7 +154,9 @@ Then one may either reverse the predicate or maintain the opposite invariant.
 
 The visualizer below shows both array boundary search and real-valued answer search.
 
+<!-- feed-visualizer:start -->
 {% include_relative includes/binary-search.html %}
+<!-- feed-visualizer:end -->
 
 ## Proof of Correctness
 

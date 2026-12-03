@@ -7,6 +7,7 @@
 
 
 
+
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
   
@@ -34,7 +35,7 @@
 <meta name="twitter:card" content="summary">
 <meta property="twitter:title" content="Home">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Jiho Jun"},"description":"noting down my thoughts and experiences","headline":"Home","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/berry.jpg"},"name":"Jiho Jun"},"url":"http://localhost:4000/page-16/"}</script>
+{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Jiho Jun"},"description":"noting down my thoughts and experiences","headline":"Home","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/notebook-logo.png"},"name":"Jiho Jun"},"url":"http://localhost:4000/page-16/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -70,10 +71,10 @@
 <link type="application/atom+xml" rel="alternate" href="http://localhost:4000/feed.xml" title="Jiho's Blog">
 
 
-<link rel="shortcut icon" href="/assets/icons/favicon.ico">
-<link rel="apple-touch-icon" href="/assets/icons/icon-192x192.png">
+<link rel="shortcut icon" href="/assets/icons/notebook.ico">
+<link rel="apple-touch-icon" href="/assets/icons/notebook-192x192.png">
 
-<link rel="manifest" href="/assets/site.webmanifest">
+<link rel="manifest" href="/assets/site.webmanifest?v=notebook">
 
 <link rel="dns-prefetch" href="https://fonts.googleapis.com">
 <link rel="dns-prefetch" href="https://fonts.gstatic.com">
@@ -83,9 +84,6 @@
 
 
 <link rel="preload" href="/assets/img/swipe.svg" as="image" id="_hrefSwipeSVG">
-
-  <link rel="dns-prefetch" href="/assets/js/search-worker-9.1.6.js" as="worker" id="_hrefSearch">
-
 
 
 
@@ -121,13 +119,8 @@
   w._noDrawer = false;
   w._noNavbar = false;
   w._noToc = false;
-  w._noSearch = false;
+  w._noSearch = true;
   w._advertise = false;
-  w._search = {
-    DATA_URL: '/assets/sitedata.json?no-cache',
-    STORAGE_KEY: 'mini-search/',
-    INDEX_KEY: 'index--2026-11-30T21:10:06+09:00',
-  };
 }(window);</script>
 
 <!-- font awesome -->
@@ -148,6 +141,7 @@
   });
 </script>
 
+
 <!--[if gt IE 8]><!---->
 
   
@@ -155,10 +149,16 @@
 
 
 
-<link rel="stylesheet" href="/assets/css/hydejack-9.1.6.css" id="_stylePreload">
+<link rel="stylesheet" href="/assets/css/hydejack-9.1.6.css?v=1796291122" id="_stylePreload">
 <link rel="stylesheet" href="/assets/icomoon/style.css" id="_iconsPreload">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab:700%7CNoto+Sans+KR%7CJetBrains+Mono%7CNanum+Gothic+Coding&amp;display=swap" id="_fontsPreload">
 
+
+
+
+  <style id="_postSearchStyle">#_navbar.post-search-open{transform:none !important}#_navbar.post-search-open .nav-btn-bar>.nav-btn{visibility:hidden}.post-search{position:absolute;z-index:1;inset:0 0 auto;width:auto;margin:0;max-height:var(--post-search-viewport, 100vh);max-height:var(--post-search-viewport, 100dvh);overflow:hidden;border:1px solid var(--border-color);border-top:0;border-radius:0 0 .4rem .4rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.7rem 1.6rem rgba(0,0,0,0.16)}.post-search[hidden]{display:none}.post-search:not([hidden]){display:flex;flex-direction:column;animation:post-search-enter 180ms ease-out}.post-search__fields{display:grid;grid-template-columns:minmax(0, 1fr) auto auto;align-items:center;flex:none;gap:.6rem;min-height:calc(var(--post-search-toolbar-height, 5rem) - 1px);margin:0;padding:.5rem 1rem}.post-search__query,.post-search__scope{position:relative;display:block;min-width:0;margin:0;color:var(--body-color)}.post-search__query .icon-search{position:absolute;inset-inline-start:.7rem;top:50%;transform:translateY(-50%);color:var(--gray);pointer-events:none}.post-search__scope{width:9.25rem}.post-search__scope::after{content:"";position:absolute;inset-inline-end:.85rem;top:50%;width:.42rem;height:.42rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-70%) rotate(45deg);pointer-events:none}.post-search__query input,.post-search__scope select{width:100%;min-height:44px;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:inherit;font:inherit}.post-search__query input{padding:.38rem .6rem .38rem 2.15rem}.post-search__scope select{appearance:none;height:44px;padding:0 1.9rem 0 .65rem;background:color-mix(in srgb, var(--body-bg) 96%, var(--body-color));cursor:pointer;font-size:.875rem;line-height:normal}.post-search__scope select:hover,.post-search__close:hover{background:color-mix(in srgb, var(--body-bg) 91%, var(--body-color))}.post-search__close{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:.3rem;background:transparent;color:var(--gray);cursor:pointer}.post-search__fields :focus-visible{outline:2px solid var(--accent-color);outline-offset:2px}.post-search__status{flex:none;margin:0;padding:.38rem 1rem;border-top:1px solid var(--border-color);color:var(--gray);font-size:.85rem}.post-search__status:empty{display:none}.post-search__results{min-height:0;overflow-y:auto;overscroll-behavior:contain;margin:0;padding:0 1rem;list-style:none}.post-search__results li{padding:.8rem 0;border-top:1px solid var(--border-color);overflow-wrap:anywhere}.post-search__results a{color:var(--body-color);text-decoration:underline;text-decoration-color:var(--accent-color);text-underline-offset:.2em}.post-search__results p{margin:.4rem 0 0;color:var(--gray);font-size:.88rem}.post-search__metadata{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.15rem .85rem;margin-top:.2rem;color:var(--gray);font-size:.8rem;line-height:1.4}.post-search__metadata time{margin-inline-start:auto;white-space:nowrap}@supports (appearance: base-select){.post-search__scope select,.post-search__scope select::picker(select){appearance:base-select}.post-search__scope select{display:flex;align-items:center}.post-search__scope select::picker-icon{display:none}.post-search__scope select::picker(select){margin-top:.25rem;padding:.2rem;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.3rem 1rem rgba(0,0,0,0.15)}.post-search__scope option{padding:.5rem .6rem;border-radius:.2rem;cursor:pointer}.post-search__scope option:checked,.post-search__scope option:hover,.post-search__scope option:focus-visible{background:color-mix(in srgb, var(--body-bg) 89%, var(--body-color))}}@media (max-width: 30rem){.post-search__fields{gap:.35rem;padding-inline:.65rem}}@media (max-width: 22.5rem){.post-search__fields{grid-template-columns:minmax(0, 1fr) auto}.post-search__query{grid-column:1 / -1}.post-search__scope{justify-self:start}}@keyframes post-search-enter{from{transform:translateY(-0.75rem);opacity:0}to{transform:translateY(0);opacity:1}}@media (prefers-reduced-motion: reduce){.post-search:not([hidden]){animation:none}}
+
+</style>
 
 
 
@@ -190,13 +190,13 @@
 
 
 
-<div class="sidebar-bg " style="background:url('/assets/img/busan.jpg') center / cover"></div>
+<div class="sidebar-bg" style="background:center / cover url(/assets/img/note.jpg)"></div>
 
     <div class="sidebar-sticky no-fouc">
   <div class="sidebar-about">
     
       <a class="no-hover" href="/" tabindex="-1">
-        <img src="/assets/img/berry.jpg" class="avatar" alt="Jiho's Blog" width="120" height="120" loading="lazy">
+        <img src="/assets/img/notebook-logo.png" class="avatar" alt="Jiho's Blog" width="120" height="120" loading="lazy">
       </a>
     
     <a class="sidebar-title" href="/"><h2 class="h1">Jiho's Blog</h2></a>
@@ -566,7 +566,7 @@
   
 
   <li>
-    <a href="https://github.com/phylosopher07" title="GitHub" class="no-mark-external">
+    <a href="https://github.com/pianoforte0203" title="GitHub" class="no-mark-external">
       <span class="icon-github"></span>
       <span class="sr-only">GitHub</span>
     </a>
@@ -651,6 +651,34 @@
         <span class="sr-only">Navigation</span>
         <span class="icon-menu"></span>
       </a>
+      
+        <button type="button" class="nav-btn no-hover" id="post-search-open" aria-label="Search posts" aria-controls="post-search" aria-expanded="false">
+          <span class="icon-search" aria-hidden="true"></span>
+        </button>
+        <div class="post-search" id="post-search" hidden data-index-url="/assets/sitedata.json?v=1796291122">
+  <form class="post-search__fields" role="search" aria-label="Search posts">
+    <label class="post-search__query" for="post-search-query">
+      <span class="sr-only">Search query</span>
+      <span class="icon-search" aria-hidden="true"></span>
+      <input type="search" id="post-search-query" placeholder="Search…" autocomplete="off">
+    </label>
+    <label class="post-search__scope" for="post-search-scope">
+      <span class="sr-only">Search in</span>
+      <select id="post-search-scope">
+        <option value="both">Title + Content</option>
+        <option value="title">Title</option>
+        <option value="content">Content</option>
+      </select>
+    </label>
+    <button type="button" class="post-search__close" aria-label="Close search">
+      <span class="icon-cross" aria-hidden="true"></span>
+    </button>
+  </form>
+  <p class="post-search__status" role="status"></p>
+  <ul class="post-search__results"></ul>
+</div>
+
+      
       <div class="nav-span"></div>
     </div>
   </div>
@@ -684,34 +712,22 @@
 
 
 
-<article id="post-mathematics-topological-manifold" class="page post mb6" role="article">
+<article id="post-physics-mass-momentum-force-and-motion" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
-      <a href="/mathematics/topological-manifold.html" class="flip-title">
-        Topological Manifold
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Differential Geometry 1.1</span>
-        
+      <a href="/physics/mass-momentum-force-and-motion.html" class="flip-title">
+        Mass, Momentum, Force and Motion
       </a>
     </h1>
+    
+      <p class="post-classification">Elementary Physics 4</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2023-02-06T00:00:00+09:00">06 Feb 2023</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-differential-geometry/" class="flip-title">Differential Geometry</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/mathematics/topological-manifold.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2023-02-07T00:00:00+09:00">07 Feb 2023</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-elementary-physics/" class="flip-title">Elementary Physics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -727,15 +743,391 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="84 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   1 min
-</span>
+<time class="readtime" datetime="PT41M" title="2480 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  41 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#mass" data-excerpt-toc-id="markdown-toc-mass">Mass</a></li>
+</ul>
+
+<h2 data-excerpt-heading="mass">Mass</h2>
+
+<p><strong>Mass</strong> is a scalar measure of the amount of matter in an object.
+It is a fundamental property of matter and is invariant under any change of frame of reference.
+Mass of an object is often denoted by the symbol $m$.
+SI unit of mass is the kilogram ($\mathrm{kg}$).</p>
+
+</div>
+
+    
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/physics/mass-momentum-force-and-motion.html" class="heading flip-title ellipsis" title="Mass, Momentum, Force and Motion">Mass, Momentum, Force and Motion</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-mathematics-chart-parametrization-and-atlas" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/mathematics/chart-parametrization-and-atlas.html" class="flip-title">
+        Chart, Parametrization and Atlas
+      </a>
+    </h1>
+    
+      <p class="post-classification">Differential Geometry 1.2</p>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2023-02-07T00:00:00+09:00">07 Feb 2023</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-differential-geometry/" class="flip-title">Differential Geometry</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT4M" title="258 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  4 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+      <a href="/mathematics/chart-parametrization-and-atlas.html" class="no-hover no-print-link flip-project" tabindex="-1">
+        <div class="img-wrapper lead aspect-ratio sixteen-nine flip-project-img">
+          
+
+
+<img src="/assets/img/mathematics/differential-geometry/Schutz.jpg" alt="Chart, Parametrization and Atlas" width="864" height="486" loading="lazy">
+
+        </div>
+      </a>
+      
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<p class="figcaption">from <strong>「Geometrical Methods of Mathematical Physics」</strong>: <em>Bernard F. Schutz</em></p>
+
+<ul hidden>
+  <li><a href="#introduction" data-excerpt-toc-id="markdown-toc-introduction">Introduction</a></li>
+</ul>
+
+<h2 data-excerpt-heading="introduction">Introduction</h2>
+
+<p>Topological manifold is one of topological spaces which is locally euclidean.
+Thus, we can think of coordinates which represents the neighborhood of a point of the topological manifold.</p>
+
+</div>
+
+    
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/chart-parametrization-and-atlas.html" class="heading flip-title ellipsis" title="Chart, Parametrization and Atlas">Chart, Parametrization and Atlas</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-physics-space-and-time-and-motion" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/physics/space-and-time-and-motion.html" class="flip-title">
+        Space and Time &amp; Motion of a Body
+      </a>
+    </h1>
+    
+      <p class="post-classification">Elementary Physics 3</p>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2023-02-06T00:00:00+09:00">06 Feb 2023</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-elementary-physics/" class="flip-title">Elementary Physics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT22M" title="1351 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  22 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#space" data-excerpt-toc-id="markdown-toc-space">Space</a></li>
+</ul>
+
+<h2 data-excerpt-heading="space">Space</h2>
+
+<p><strong>Space</strong> is the boundless three-dimensional extent in which objects and events occur and have relative position and direction.
+There are three main coordinate systems used to describe space: Cartesian, cylindrical and spherical coordinates.</p>
+
+</div>
+
+    
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/physics/space-and-time-and-motion.html" class="heading flip-title ellipsis" title="Space and Time &amp; Motion of a Body">Space and Time &amp; Motion of a Body</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-physics-measurements-and-significant-figures" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/physics/measurements-and-significant-figures.html" class="flip-title">
+        Measurements and Significant Figures
+      </a>
+    </h1>
+    
+      <p class="post-classification">Elementary Physics 2</p>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2023-02-06T00:00:00+09:00">06 Feb 2023</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-elementary-physics/" class="flip-title">Elementary Physics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT9M" title="586 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  9 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#measurements" data-excerpt-toc-id="markdown-toc-measurements">Measurements</a></li>
+</ul>
+
+<h2 data-excerpt-heading="measurements">Measurements</h2>
+
+<p><strong>Measurements</strong> are the process of obtaining the value of a physical quantity.
+Measurements are made with <em>instruments</em>, which are calibrated to a standard unit of measurement.
+The value of a measurement is expressed as a number and a unit.</p>
+
+</div>
+
+    
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/physics/measurements-and-significant-figures.html" class="heading flip-title ellipsis" title="Measurements and Significant Figures">Measurements and Significant Figures</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-mathematics-topological-manifold" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/mathematics/topological-manifold.html" class="flip-title">
+        Topological Manifold
+      </a>
+    </h1>
+    
+      <p class="post-classification">Differential Geometry 1.1</p>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2023-02-06T00:00:00+09:00">06 Feb 2023</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-differential-geometry/" class="flip-title">Differential Geometry</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT1M" title="66 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  1 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
     
     
       <a href="/mathematics/topological-manifold.html" class="no-hover no-print-link flip-project" tabindex="-1">
@@ -760,17 +1152,31 @@
   </header>
 
   
-    <p class="figcaption">from <strong>「Geometrical Methods of Mathematical Physics」</strong>: <em>Bernard F. Schutz</em></p>
+    
+    <div class="post-preview__excerpt">
+<p class="figcaption">from <strong>「Geometrical Methods of Mathematical Physics」</strong>: <em>Bernard F. Schutz</em></p>
 
+<ul hidden>
+  <li><a href="#topological-manifold" data-excerpt-toc-id="markdown-toc-topological-manifold">Topological manifold</a></li>
+</ul>
 
+<h2 data-excerpt-heading="topological-manifold">Topological manifold</h2>
+<p>A <strong>topological manifold</strong> is a <em>second countable Hausdorff space</em> that is locally homeomorphic to Euclidean space.</p>
+<ul>
+  <li>$X$ is second countable Hausdorff space</li>
+  <li>$ \forall x\in X,\; \exist N\in\mathcal{N}_x \;\text{s.t.}$ $N$ and $\R^n$ are homeomorphic</li>
+</ul>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/mathematics/topological-manifold.html">Topological Manifold</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/topological-manifold.html" class="heading flip-title ellipsis" title="Topological Manifold">Topological Manifold</a>
+</p>
     </footer>
   
 </article>
@@ -782,34 +1188,22 @@
 
 
 
-<article id="post-physics-physical-quantity" class="page post mb6" role="article">
+<article id="post-physics-physical-quantity" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/physics/physical-quantity.html" class="flip-title">
         Physical Quantity
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Elementary Physics 1</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Elementary Physics 1</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2023-02-05T00:00:00+09:00">05 Feb 2023</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-elementary-physics/" class="flip-title">Elementary Physics</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/physics/physical-quantity.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2023-02-05T00:00:00+09:00">05 Feb 2023</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-elementary-physics/" class="flip-title">Elementary Physics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -825,38 +1219,63 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="2515 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   41 min
-</span>
+<time class="readtime" datetime="PT29M" title="1772 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  29 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#physical-property" data-excerpt-toc-id="markdown-toc-physical-property">Physical property</a></li>
+  <li><a href="#physical-quantity" data-excerpt-toc-id="markdown-toc-physical-quantity">Physical quantity</a></li>
+  <li>
+<a href="#unit" data-excerpt-toc-id="markdown-toc-unit">Unit</a>    <ul>
+      <li><a href="#base-unit" data-excerpt-toc-id="markdown-toc-base-unit">Base unit</a></li>
+      <li><a href="#si-unit" data-excerpt-toc-id="markdown-toc-si-unit">SI unit</a></li>
+      <li><a href="#si-prefixes" data-excerpt-toc-id="markdown-toc-si-prefixes">SI prefixes</a></li>
+      <li><a href="#derived-units" data-excerpt-toc-id="markdown-toc-derived-units">Derived units</a></li>
+    </ul>
+  </li>
+</ul>
 
+<h2 data-excerpt-heading="physical-property">Physical property</h2>
+
+<p>A <strong>physical property</strong> is any property that is <em>measurable</em>, whose value describes a state of a physical system.
+The changes in the physical properties of a system can be used to describe its changes between momentary states.
+A quantifiable physical property is called physical quantity.</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/physics/physical-quantity.html">Physical Quantity</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/physics/physical-quantity.html" class="heading flip-title ellipsis" title="Physical Quantity">Physical Quantity</a>
+</p>
     </footer>
   
 </article>
@@ -868,34 +1287,22 @@
 
 
 
-<article id="post-mathematics-topological-space" class="page post mb6" role="article">
+<article id="post-mathematics-topological-space" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/mathematics/topological-space.html" class="flip-title">
         Topological Space
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Topology 1.1</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Topology 1.1</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2023-02-05T00:00:00+09:00">05 Feb 2023</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-topology/" class="flip-title">Topology</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/mathematics/topological-space.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2023-02-05T00:00:00+09:00">05 Feb 2023</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-topology/" class="flip-title">Topology</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -911,15 +1318,19 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="230 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   3 min
-</span>
+<time class="readtime" datetime="PT3M" title="208 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  3 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
+    
     
     
       <a href="/mathematics/topological-space.html" class="no-hover no-print-link flip-project" tabindex="-1">
@@ -944,17 +1355,31 @@
   </header>
 
   
-    <p class="figcaption">from <strong>「Topology」</strong>: <em>James R. Munkres</em></p>
+    
+    <div class="post-preview__excerpt">
+<p class="figcaption">from <strong>「Topology」</strong>: <em>James R. Munkres</em></p>
 
+<ul hidden>
+  <li><a href="#topological-space" data-excerpt-toc-id="markdown-toc-topological-space">Topological space</a></li>
+</ul>
 
+<h2 data-excerpt-heading="topological-space">Topological space</h2>
+
+<p><strong>Topological space</strong> is, roughly speaking, a geometrical space in which closeness is defined but cannot necessarily
+be measured by a numeric distance. More specifically, a topological space is a set whose elements are called <strong>points</strong>,
+along with an additional structure called a <strong>topology</strong>, which can be defined as a set of neighbourhoods for
+each point that satisfy some axioms formalizing the concept of closeness.</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/mathematics/topological-space.html">Topological Space</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/topological-space.html" class="heading flip-title ellipsis" title="Topological Space">Topological Space</a>
+</p>
     </footer>
   
 </article>
@@ -966,31 +1391,20 @@
 
 
 
-<article id="post-computer-science-dfs-and-bfs" class="page post mb6" role="article">
+<article id="post-computer-science-dfs-and-bfs" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/computer-science/dfs-and-bfs.html" class="flip-title">
         DFS &amp; BFS
-        
       </a>
     </h1>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2023-02-04T00:00:00+09:00">04 Feb 2023</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/dfs-and-bfs.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2023-02-04T00:00:00+09:00">04 Feb 2023</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -1006,38 +1420,898 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="516 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   8 min
-</span>
+<time class="readtime" datetime="PT9M" title="556 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  9 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#introduction" data-excerpt-toc-id="markdown-toc-introduction">Introduction</a></li>
+</ul>
 
+<h2 data-excerpt-heading="introduction">Introduction</h2>
+<p>DFS and BFS are both algorithms used for searching graphs, i.e. graph traversal.
+There are other algorithms such as backtracking, but these two are the most useful ones.</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/dfs-and-bfs.html">DFS &amp; BFS</a>
+      
+      
+        <div class="post-preview__visualizer">
 
-      </p>
+<div id="dfs-demo" class="dbv-root">
+  <style>
+    #dfs-demo { width: 100%; max-width: 760px; margin: 1.25rem auto; border: 1px solid #d8dee8; border-radius: 8px; background: #f8fafc; color: #1f2937; overflow: hidden; }
+    #dfs-demo * { box-sizing: border-box; }
+    #dfs-demo .dbv-controls-shell { padding: 0.65rem; border-bottom: 1px solid #d8dee8; background: #eef3f8; }
+    #dfs-demo .dbv-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; margin: 0; }
+    #dfs-demo .dbv-controls button {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2rem;
+      border: 1px solid #b9c5d6;
+      background: #ffffff;
+      color: #1f2937;
+      padding: 0.45rem 0.65rem;
+      border-radius: 6px;
+      font: inherit;
+      font-size: 0.85rem;
+      line-height: 1;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    #dfs-demo .dbv-controls button:hover { background: #e6edf5; }
+    #dfs-demo .dbv-controls button:disabled { opacity: 0.45; cursor: not-allowed; }
+    #dfs-demo .dbv-controls button.is-active { background: #dbeafe; border-color: #2563eb; color: #1d4ed8; }
+    #dfs-demo .dbv-counter { margin-left: auto; color: #475569; font-size: 0.85rem; white-space: nowrap; }
+    #dfs-demo .dbv-graph { width: 100%; padding: 0.75rem; background: #ffffff; overflow: hidden; }
+    #dfs-demo .dbv-graph svg { display: block; width: min(100%, 620px); height: auto; margin: 0 auto; }
+    #dfs-demo .dbv-edge { stroke: #64748b; stroke-width: 2.2; }
+    #dfs-demo .dbv-edge-tree { stroke: #2563eb; stroke-width: 4; }
+    #dfs-demo .dbv-edge-active { stroke: #dc2626; stroke-width: 5; }
+    #dfs-demo .dbv-node circle { fill: #f8fafc; stroke: #475569; stroke-width: 2.5; }
+    #dfs-demo .dbv-node-visited circle { fill: #dbeafe; stroke: #2563eb; }
+    #dfs-demo .dbv-node-frontier circle { fill: #fef3c7; stroke: #d97706; }
+    #dfs-demo .dbv-node-current circle { fill: #fee2e2; stroke: #dc2626; stroke-width: 4; }
+    #dfs-demo .dbv-node text { fill: #111827; font-family: Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 700; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+    #dfs-demo .dbv-divider { display: none; }
+    #dfs-demo .dbv-step-title { margin: 0; padding: 0.75rem 0.85rem 0; border-top: 1px solid #d8dee8; font-size: 1em; font-weight: 700; }
+    #dfs-demo .dbv-step-text { margin: 0; padding: 0.35rem 0.85rem 0.75rem; line-height: 1.65; }
+    #dfs-demo .dbv-step-text code,
+    #dfs-demo .dbv-info-line code { padding: 0.08rem 0.38rem; border-radius: 0.35rem; background: rgba(148, 163, 184, 0.14); font-family: var(--code-font-family); font-size: 0.94em; }
+    #dfs-demo .dbv-info-grid { display: grid; grid-template-columns: 1fr; gap: 0.65rem; margin: 0; padding: 0.75rem 0.85rem; border-top: 1px solid #d8dee8; background: #ffffff; }
+    #dfs-demo .dbv-info-block h4 { margin: 0 0 0.5rem 0; font-size: 1em; }
+    #dfs-demo .dbv-info-line { min-height: 1.8rem; line-height: 1.8; overflow-x: auto; overflow-y: hidden; white-space: nowrap; }
+    #dfs-demo .dbv-legend { display: grid; gap: 0.35rem; margin-top: 0.25rem; font-size: 0.9em; line-height: 1.55; }
+    #dfs-demo .dbv-legend-item { display: flex; gap: 0.55rem; align-items: center; }
+    #dfs-demo .dbv-swatch { width: 0.95rem; height: 0.95rem; border-radius: 999px; flex: 0 0 auto; border: 2px solid transparent; }
+    #dfs-demo .dbv-swatch-current { background: #fee2e2; border-color: #dc2626; }
+    #dfs-demo .dbv-swatch-frontier { background: #fef3c7; border-color: #d97706; }
+    #dfs-demo .dbv-swatch-visited { background: #dbeafe; border-color: #2563eb; }
+    #dfs-demo .dbv-swatch-normal { background: #f8fafc; border-color: #475569; }
+  </style>
+
+  <div class="dbv-controls-shell">
+    <div class="dbv-controls" role="group" aria-label="DFS and BFS visualizer controls">
+      
+      <button type="button" data-role="prev">Prev</button>
+      <button type="button" data-role="next">Step</button>
+      <button type="button" data-role="run">Run</button>
+      <button type="button" data-role="reset">Reset</button>
+      <span class="dbv-counter">Step <span data-role="counter"></span></span>
+    </div>
+  </div>
+
+  <div class="dbv-graph" data-role="graph"></div>
+  <hr class="dbv-divider">
+  <div class="dbv-step-title" data-role="step-title"></div>
+  <p class="dbv-step-text" data-role="step-desc"></p>
+
+  <div class="dbv-info-grid">
+    <div class="dbv-info-block">
+      <h4 data-role="frontier-title">Stack</h4>
+      <div class="dbv-info-line" data-role="frontier-state"></div>
+    </div>
+    <div class="dbv-info-block">
+      <h4 data-role="order-title">Traversal order</h4>
+      <div class="dbv-info-line" data-role="visited-state"></div>
+    </div>
+    <div class="dbv-info-block">
+      <h4>Legend</h4>
+      <div class="dbv-legend">
+        <div class="dbv-legend-item">
+<span class="dbv-swatch dbv-swatch-current"></span> Current vertex</div>
+        <div class="dbv-legend-item">
+<span class="dbv-swatch dbv-swatch-frontier"></span> Vertex currently in the stack or queue</div>
+        <div class="dbv-legend-item">
+<span class="dbv-swatch dbv-swatch-visited"></span> Vertex already in the traversal order</div>
+        <div class="dbv-legend-item">
+<span class="dbv-swatch dbv-swatch-normal"></span> Unvisited vertex</div>
+        <div class="dbv-legend-item">
+<span style="color:#dc2626;font-weight:700;">-</span> Traversal edge used in the current step</div>
+        <div class="dbv-legend-item">
+<span style="color:#2563eb;font-weight:700;">-</span> Tree edge of the traversal</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var root = document.getElementById("dfs-demo");
+      if (!root) return;
+
+      function byRole(name) {
+        return root.querySelector('[data-role="' + name + '"]');
+      }
+
+      function key(a, b) {
+        return a < b ? a + "-" + b : b + "-" + a;
+      }
+
+      function has(arr, x) {
+        return arr.indexOf(x) !== -1;
+      }
+
+      function esc(s) {
+        return String(s)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+      }
+
+      function inlineCode(s) {
+        return esc(s).replace(/`([^`]+)`/g, "<code>$1</code>");
+      }
+
+      function listText(name, arr, state) {
+        return "<code>" + name + " = [" + arr.map(function (x) { return label(state.mode, x); }).join(", ") + "]</code>";
+      }
+
+      function copy(arr) {
+        return arr.slice();
+      }
+
+      var svgNS = "http://www.w3.org/2000/svg";
+      var nodes = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+      var edges = [
+        [1, 2], [1, 3], [1, 4],
+        [2, 5], [2, 6],
+        [3, 7], [4, 8],
+        [6, 9], [7, 8]
+      ];
+      var pos = {
+        1: [300, 42],
+        2: [170, 115],
+        3: [300, 115],
+        4: [430, 115],
+        5: [100, 210],
+        6: [230, 210],
+        7: [360, 210],
+        8: [500, 210],
+        9: [230, 300]
+      };
+      var adj = {};
+      nodes.forEach(function (n) { adj[n] = []; });
+      edges.forEach(function (e) {
+        adj[e[0]].push(e[1]);
+        adj[e[1]].push(e[0]);
+      });
+      nodes.forEach(function (n) {
+        adj[n].sort(function (a, b) { return a - b; });
+      });
+
+      var dfsTraversalOrder = {};
+      (function assignDfsTraversalOrder() {
+        var seen = {};
+        var order = 0;
+        function walk(u) {
+          seen[u] = true;
+          dfsTraversalOrder[u] = ++order;
+          adj[u].forEach(function (v) {
+            if (!seen[v]) walk(v);
+          });
+        }
+        walk(1);
+      })();
+
+      function label(modeName, n) {
+        return modeName === "DFS" ? dfsTraversalOrder[n] : n;
+      }
+
+      function edgeKeys(active) {
+        if (!active) return [];
+        if (!active.length) return [];
+        if (Array.isArray(active[0])) {
+          return active.map(function (e) { return key(e[0], e[1]); });
+        }
+        return [key(active[0], active[1])];
+      }
+
+      function makeState(mode, title, desc, current, active, frontier, visited, tree) {
+        return {
+          mode: mode,
+          title: title,
+          desc: desc,
+          current: current,
+          active: edgeKeys(active),
+          frontier: copy(frontier),
+          visited: copy(visited),
+          tree: copy(tree)
+        };
+      }
+
+      function buildDFS() {
+        var states = [];
+        var visited = [];
+        var stack = [];
+        var tree = [];
+
+        function push(title, desc, current, active) {
+          states.push(makeState("DFS", title, desc, current, active, stack, visited, tree));
+        }
+
+        function dfs(u, parent) {
+          visited.push(u);
+          stack.push(u);
+          if (parent === null) {
+            push("Visit " + label("DFS", u), "Start at `" + label("DFS", u) + "` and push it onto the DFS call stack.", u, null);
+          } else {
+            var previous = states.length ? states[states.length - 1].current : null;
+            var prefix = previous === parent ? "Move" : "After completed branches are popped, move";
+            push("Visit " + label("DFS", u), prefix + " from `" + label("DFS", parent) + "` to `" + label("DFS", u) + "` and push `" + label("DFS", u) + "` onto the DFS call stack.", u, [parent, u]);
+          }
+
+          adj[u].forEach(function (v) {
+            if (!has(visited, v)) {
+              tree.push(key(u, v));
+              dfs(v, u);
+            }
+          });
+
+          stack.pop();
+        }
+
+        dfs(1, null);
+        states.push(makeState("DFS", "Finished", "The DFS call stack is empty, so the traversal is complete.", null, null, stack, visited, tree));
+        return states;
+      }
+
+      function buildBFS() {
+        var states = [];
+        var seen = [1];
+        var visited = [];
+        var queue = [1];
+        var tree = [];
+
+        function push(title, desc, current, active) {
+          states.push(makeState("BFS", title, desc, current, active, queue, visited, tree));
+        }
+
+        while (queue.length) {
+          var u = queue.shift();
+          visited.push(u);
+          var active = [];
+          var added = [];
+          adj[u].forEach(function (v) {
+            if (!has(seen, v)) {
+              seen.push(v);
+              queue.push(v);
+              tree.push(key(u, v));
+              active.push([u, v]);
+              added.push(v);
+            }
+          });
+          if (added.length) {
+            push("Visit " + label("BFS", u), "Dequeue `" + label("BFS", u) + "` and enqueue `" + added.map(function (v) { return label("BFS", v); }).join("`, `") + "`.", u, active);
+          } else {
+            push("Visit " + label("BFS", u), "Dequeue `" + label("BFS", u) + "`. No new vertex is enqueued.", u, active);
+          }
+        }
+        states.push(makeState("BFS", "Finished", "The BFS queue is empty, so the traversal is complete.", null, null, queue, visited, tree));
+        return states;
+      }
+
+      var fixedMode = "dfs";
+      var states = {
+        dfs: buildDFS(),
+        bfs: buildBFS()
+      };
+      var mode = fixedMode === "bfs" ? "bfs" : "dfs";
+      var index = 0;
+      var timer = null;
+
+      function svgEl(name, attrs) {
+        var el = document.createElementNS(svgNS, name);
+        Object.keys(attrs || {}).forEach(function (k) { el.setAttribute(k, attrs[k]); });
+        return el;
+      }
+
+      function edgeClass(state, e) {
+        if (has(state.active, key(e[0], e[1]))) return "dbv-edge dbv-edge-active";
+        if (has(state.tree, key(e[0], e[1]))) return "dbv-edge dbv-edge-tree";
+        return "dbv-edge";
+      }
+
+      function nodeClass(state, n) {
+        if (state.current === n) return "dbv-node dbv-node-current";
+        if (has(state.frontier, n)) return "dbv-node dbv-node-frontier";
+        if (has(state.visited, n)) return "dbv-node dbv-node-visited";
+        return "dbv-node";
+      }
+
+      function draw(state) {
+        var target = byRole("graph");
+        target.innerHTML = "";
+        var svg = svgEl("svg", { viewBox: "0 0 600 340", role: "img", "aria-label": state.mode + " traversal graph" });
+
+        edges.forEach(function (e) {
+          var a = pos[e[0]], b = pos[e[1]];
+          svg.appendChild(svgEl("line", {
+            x1: a[0], y1: a[1],
+            x2: b[0], y2: b[1],
+            class: edgeClass(state, e),
+            "stroke-linecap": "round"
+          }));
+        });
+
+        nodes.forEach(function (n) {
+          var p = pos[n];
+          var g = svgEl("g", { class: nodeClass(state, n) });
+          g.appendChild(svgEl("circle", { cx: p[0], cy: p[1], r: 24 }));
+          var text = svgEl("text", { x: p[0], y: p[1] });
+          text.textContent = String(label(state.mode, n));
+          g.appendChild(text);
+          svg.appendChild(g);
+        });
+
+        target.appendChild(svg);
+      }
+
+      function render() {
+        var state = states[mode][index];
+        var last = states[mode].length - 1;
+        var frontierTitle = mode === "dfs" ? "DFS call stack" : "BFS queue after this visit";
+        var frontierName = mode === "dfs" ? "Call stack" : "Queue";
+        var orderName = mode === "dfs" ? "DFS order" : "BFS order";
+
+        byRole("counter").textContent = index + " / " + last;
+        byRole("step-title").textContent = state.mode + " Step " + index + " - " + state.title;
+        byRole("step-desc").innerHTML = inlineCode(state.desc);
+        byRole("frontier-title").textContent = frontierTitle;
+        byRole("order-title").textContent = "Traversal order so far";
+        byRole("frontier-state").innerHTML = listText(frontierName, state.frontier, state);
+        byRole("visited-state").innerHTML = listText(orderName, state.visited, state);
+
+        if (fixedMode === "both") {
+          root.querySelector('[data-role="mode-dfs"]').classList.toggle("is-active", mode === "dfs");
+          root.querySelector('[data-role="mode-bfs"]').classList.toggle("is-active", mode === "bfs");
+        }
+        byRole("prev").disabled = index === 0;
+        byRole("next").disabled = index === last;
+        byRole("run").textContent = timer ? "Pause" : "Run";
+        draw(state);
+      }
+
+      function stopRun() {
+        if (timer) clearInterval(timer);
+        timer = null;
+        var button = byRole("run");
+        if (button) button.textContent = "Run";
+      }
+
+      function stepForward() {
+        if (index >= states[mode].length - 1) {
+          stopRun();
+          return false;
+        }
+        index += 1;
+        render();
+        if (index >= states[mode].length - 1) stopRun();
+        return true;
+      }
+
+      function toggleRun() {
+        if (timer) {
+          stopRun();
+          return;
+        }
+        if (index >= states[mode].length - 1) {
+          index = 0;
+          render();
+        }
+        timer = setInterval(stepForward, 760);
+        byRole("run").textContent = "Pause";
+      }
+
+      function setMode(nextMode) {
+        stopRun();
+        mode = nextMode;
+        index = 0;
+        render();
+      }
+
+      function start() {
+        if (root.dataset.initialized === "true") return;
+        root.dataset.initialized = "true";
+        if (fixedMode === "both") {
+          byRole("mode-dfs").addEventListener("click", function () { setMode("dfs"); });
+          byRole("mode-bfs").addEventListener("click", function () { setMode("bfs"); });
+        }
+        byRole("prev").addEventListener("click", function () { stopRun(); if (index > 0) { index -= 1; render(); } });
+        byRole("next").addEventListener("click", function () { stopRun(); stepForward(); });
+        byRole("run").addEventListener("click", toggleRun);
+        byRole("reset").addEventListener("click", function () { stopRun(); index = 0; render(); });
+        render();
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", start, { once: true });
+      } else {
+        start();
+      }
+    })();
+  </script>
+</div>
+
+</div>
+      
+    
+      
+      
+        <div class="post-preview__visualizer">
+
+<div id="bfs-demo" class="dbv-root">
+  <style>
+    #bfs-demo { width: 100%; max-width: 760px; margin: 1.25rem auto; border: 1px solid #d8dee8; border-radius: 8px; background: #f8fafc; color: #1f2937; overflow: hidden; }
+    #bfs-demo * { box-sizing: border-box; }
+    #bfs-demo .dbv-controls-shell { padding: 0.65rem; border-bottom: 1px solid #d8dee8; background: #eef3f8; }
+    #bfs-demo .dbv-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; margin: 0; }
+    #bfs-demo .dbv-controls button {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2rem;
+      border: 1px solid #b9c5d6;
+      background: #ffffff;
+      color: #1f2937;
+      padding: 0.45rem 0.65rem;
+      border-radius: 6px;
+      font: inherit;
+      font-size: 0.85rem;
+      line-height: 1;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    #bfs-demo .dbv-controls button:hover { background: #e6edf5; }
+    #bfs-demo .dbv-controls button:disabled { opacity: 0.45; cursor: not-allowed; }
+    #bfs-demo .dbv-controls button.is-active { background: #dbeafe; border-color: #2563eb; color: #1d4ed8; }
+    #bfs-demo .dbv-counter { margin-left: auto; color: #475569; font-size: 0.85rem; white-space: nowrap; }
+    #bfs-demo .dbv-graph { width: 100%; padding: 0.75rem; background: #ffffff; overflow: hidden; }
+    #bfs-demo .dbv-graph svg { display: block; width: min(100%, 620px); height: auto; margin: 0 auto; }
+    #bfs-demo .dbv-edge { stroke: #64748b; stroke-width: 2.2; }
+    #bfs-demo .dbv-edge-tree { stroke: #2563eb; stroke-width: 4; }
+    #bfs-demo .dbv-edge-active { stroke: #dc2626; stroke-width: 5; }
+    #bfs-demo .dbv-node circle { fill: #f8fafc; stroke: #475569; stroke-width: 2.5; }
+    #bfs-demo .dbv-node-visited circle { fill: #dbeafe; stroke: #2563eb; }
+    #bfs-demo .dbv-node-frontier circle { fill: #fef3c7; stroke: #d97706; }
+    #bfs-demo .dbv-node-current circle { fill: #fee2e2; stroke: #dc2626; stroke-width: 4; }
+    #bfs-demo .dbv-node text { fill: #111827; font-family: Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 700; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+    #bfs-demo .dbv-divider { display: none; }
+    #bfs-demo .dbv-step-title { margin: 0; padding: 0.75rem 0.85rem 0; border-top: 1px solid #d8dee8; font-size: 1em; font-weight: 700; }
+    #bfs-demo .dbv-step-text { margin: 0; padding: 0.35rem 0.85rem 0.75rem; line-height: 1.65; }
+    #bfs-demo .dbv-step-text code,
+    #bfs-demo .dbv-info-line code { padding: 0.08rem 0.38rem; border-radius: 0.35rem; background: rgba(148, 163, 184, 0.14); font-family: var(--code-font-family); font-size: 0.94em; }
+    #bfs-demo .dbv-info-grid { display: grid; grid-template-columns: 1fr; gap: 0.65rem; margin: 0; padding: 0.75rem 0.85rem; border-top: 1px solid #d8dee8; background: #ffffff; }
+    #bfs-demo .dbv-info-block h4 { margin: 0 0 0.5rem 0; font-size: 1em; }
+    #bfs-demo .dbv-info-line { min-height: 1.8rem; line-height: 1.8; overflow-x: auto; overflow-y: hidden; white-space: nowrap; }
+    #bfs-demo .dbv-legend { display: grid; gap: 0.35rem; margin-top: 0.25rem; font-size: 0.9em; line-height: 1.55; }
+    #bfs-demo .dbv-legend-item { display: flex; gap: 0.55rem; align-items: center; }
+    #bfs-demo .dbv-swatch { width: 0.95rem; height: 0.95rem; border-radius: 999px; flex: 0 0 auto; border: 2px solid transparent; }
+    #bfs-demo .dbv-swatch-current { background: #fee2e2; border-color: #dc2626; }
+    #bfs-demo .dbv-swatch-frontier { background: #fef3c7; border-color: #d97706; }
+    #bfs-demo .dbv-swatch-visited { background: #dbeafe; border-color: #2563eb; }
+    #bfs-demo .dbv-swatch-normal { background: #f8fafc; border-color: #475569; }
+  </style>
+
+  <div class="dbv-controls-shell">
+    <div class="dbv-controls" role="group" aria-label="DFS and BFS visualizer controls">
+      
+      <button type="button" data-role="prev">Prev</button>
+      <button type="button" data-role="next">Step</button>
+      <button type="button" data-role="run">Run</button>
+      <button type="button" data-role="reset">Reset</button>
+      <span class="dbv-counter">Step <span data-role="counter"></span></span>
+    </div>
+  </div>
+
+  <div class="dbv-graph" data-role="graph"></div>
+  <hr class="dbv-divider">
+  <div class="dbv-step-title" data-role="step-title"></div>
+  <p class="dbv-step-text" data-role="step-desc"></p>
+
+  <div class="dbv-info-grid">
+    <div class="dbv-info-block">
+      <h4 data-role="frontier-title">Stack</h4>
+      <div class="dbv-info-line" data-role="frontier-state"></div>
+    </div>
+    <div class="dbv-info-block">
+      <h4 data-role="order-title">Traversal order</h4>
+      <div class="dbv-info-line" data-role="visited-state"></div>
+    </div>
+    <div class="dbv-info-block">
+      <h4>Legend</h4>
+      <div class="dbv-legend">
+        <div class="dbv-legend-item">
+<span class="dbv-swatch dbv-swatch-current"></span> Current vertex</div>
+        <div class="dbv-legend-item">
+<span class="dbv-swatch dbv-swatch-frontier"></span> Vertex currently in the stack or queue</div>
+        <div class="dbv-legend-item">
+<span class="dbv-swatch dbv-swatch-visited"></span> Vertex already in the traversal order</div>
+        <div class="dbv-legend-item">
+<span class="dbv-swatch dbv-swatch-normal"></span> Unvisited vertex</div>
+        <div class="dbv-legend-item">
+<span style="color:#dc2626;font-weight:700;">-</span> Traversal edge used in the current step</div>
+        <div class="dbv-legend-item">
+<span style="color:#2563eb;font-weight:700;">-</span> Tree edge of the traversal</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var root = document.getElementById("bfs-demo");
+      if (!root) return;
+
+      function byRole(name) {
+        return root.querySelector('[data-role="' + name + '"]');
+      }
+
+      function key(a, b) {
+        return a < b ? a + "-" + b : b + "-" + a;
+      }
+
+      function has(arr, x) {
+        return arr.indexOf(x) !== -1;
+      }
+
+      function esc(s) {
+        return String(s)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+      }
+
+      function inlineCode(s) {
+        return esc(s).replace(/`([^`]+)`/g, "<code>$1</code>");
+      }
+
+      function listText(name, arr, state) {
+        return "<code>" + name + " = [" + arr.map(function (x) { return label(state.mode, x); }).join(", ") + "]</code>";
+      }
+
+      function copy(arr) {
+        return arr.slice();
+      }
+
+      var svgNS = "http://www.w3.org/2000/svg";
+      var nodes = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+      var edges = [
+        [1, 2], [1, 3], [1, 4],
+        [2, 5], [2, 6],
+        [3, 7], [4, 8],
+        [6, 9], [7, 8]
+      ];
+      var pos = {
+        1: [300, 42],
+        2: [170, 115],
+        3: [300, 115],
+        4: [430, 115],
+        5: [100, 210],
+        6: [230, 210],
+        7: [360, 210],
+        8: [500, 210],
+        9: [230, 300]
+      };
+      var adj = {};
+      nodes.forEach(function (n) { adj[n] = []; });
+      edges.forEach(function (e) {
+        adj[e[0]].push(e[1]);
+        adj[e[1]].push(e[0]);
+      });
+      nodes.forEach(function (n) {
+        adj[n].sort(function (a, b) { return a - b; });
+      });
+
+      var dfsTraversalOrder = {};
+      (function assignDfsTraversalOrder() {
+        var seen = {};
+        var order = 0;
+        function walk(u) {
+          seen[u] = true;
+          dfsTraversalOrder[u] = ++order;
+          adj[u].forEach(function (v) {
+            if (!seen[v]) walk(v);
+          });
+        }
+        walk(1);
+      })();
+
+      function label(modeName, n) {
+        return modeName === "DFS" ? dfsTraversalOrder[n] : n;
+      }
+
+      function edgeKeys(active) {
+        if (!active) return [];
+        if (!active.length) return [];
+        if (Array.isArray(active[0])) {
+          return active.map(function (e) { return key(e[0], e[1]); });
+        }
+        return [key(active[0], active[1])];
+      }
+
+      function makeState(mode, title, desc, current, active, frontier, visited, tree) {
+        return {
+          mode: mode,
+          title: title,
+          desc: desc,
+          current: current,
+          active: edgeKeys(active),
+          frontier: copy(frontier),
+          visited: copy(visited),
+          tree: copy(tree)
+        };
+      }
+
+      function buildDFS() {
+        var states = [];
+        var visited = [];
+        var stack = [];
+        var tree = [];
+
+        function push(title, desc, current, active) {
+          states.push(makeState("DFS", title, desc, current, active, stack, visited, tree));
+        }
+
+        function dfs(u, parent) {
+          visited.push(u);
+          stack.push(u);
+          if (parent === null) {
+            push("Visit " + label("DFS", u), "Start at `" + label("DFS", u) + "` and push it onto the DFS call stack.", u, null);
+          } else {
+            var previous = states.length ? states[states.length - 1].current : null;
+            var prefix = previous === parent ? "Move" : "After completed branches are popped, move";
+            push("Visit " + label("DFS", u), prefix + " from `" + label("DFS", parent) + "` to `" + label("DFS", u) + "` and push `" + label("DFS", u) + "` onto the DFS call stack.", u, [parent, u]);
+          }
+
+          adj[u].forEach(function (v) {
+            if (!has(visited, v)) {
+              tree.push(key(u, v));
+              dfs(v, u);
+            }
+          });
+
+          stack.pop();
+        }
+
+        dfs(1, null);
+        states.push(makeState("DFS", "Finished", "The DFS call stack is empty, so the traversal is complete.", null, null, stack, visited, tree));
+        return states;
+      }
+
+      function buildBFS() {
+        var states = [];
+        var seen = [1];
+        var visited = [];
+        var queue = [1];
+        var tree = [];
+
+        function push(title, desc, current, active) {
+          states.push(makeState("BFS", title, desc, current, active, queue, visited, tree));
+        }
+
+        while (queue.length) {
+          var u = queue.shift();
+          visited.push(u);
+          var active = [];
+          var added = [];
+          adj[u].forEach(function (v) {
+            if (!has(seen, v)) {
+              seen.push(v);
+              queue.push(v);
+              tree.push(key(u, v));
+              active.push([u, v]);
+              added.push(v);
+            }
+          });
+          if (added.length) {
+            push("Visit " + label("BFS", u), "Dequeue `" + label("BFS", u) + "` and enqueue `" + added.map(function (v) { return label("BFS", v); }).join("`, `") + "`.", u, active);
+          } else {
+            push("Visit " + label("BFS", u), "Dequeue `" + label("BFS", u) + "`. No new vertex is enqueued.", u, active);
+          }
+        }
+        states.push(makeState("BFS", "Finished", "The BFS queue is empty, so the traversal is complete.", null, null, queue, visited, tree));
+        return states;
+      }
+
+      var fixedMode = "bfs";
+      var states = {
+        dfs: buildDFS(),
+        bfs: buildBFS()
+      };
+      var mode = fixedMode === "bfs" ? "bfs" : "dfs";
+      var index = 0;
+      var timer = null;
+
+      function svgEl(name, attrs) {
+        var el = document.createElementNS(svgNS, name);
+        Object.keys(attrs || {}).forEach(function (k) { el.setAttribute(k, attrs[k]); });
+        return el;
+      }
+
+      function edgeClass(state, e) {
+        if (has(state.active, key(e[0], e[1]))) return "dbv-edge dbv-edge-active";
+        if (has(state.tree, key(e[0], e[1]))) return "dbv-edge dbv-edge-tree";
+        return "dbv-edge";
+      }
+
+      function nodeClass(state, n) {
+        if (state.current === n) return "dbv-node dbv-node-current";
+        if (has(state.frontier, n)) return "dbv-node dbv-node-frontier";
+        if (has(state.visited, n)) return "dbv-node dbv-node-visited";
+        return "dbv-node";
+      }
+
+      function draw(state) {
+        var target = byRole("graph");
+        target.innerHTML = "";
+        var svg = svgEl("svg", { viewBox: "0 0 600 340", role: "img", "aria-label": state.mode + " traversal graph" });
+
+        edges.forEach(function (e) {
+          var a = pos[e[0]], b = pos[e[1]];
+          svg.appendChild(svgEl("line", {
+            x1: a[0], y1: a[1],
+            x2: b[0], y2: b[1],
+            class: edgeClass(state, e),
+            "stroke-linecap": "round"
+          }));
+        });
+
+        nodes.forEach(function (n) {
+          var p = pos[n];
+          var g = svgEl("g", { class: nodeClass(state, n) });
+          g.appendChild(svgEl("circle", { cx: p[0], cy: p[1], r: 24 }));
+          var text = svgEl("text", { x: p[0], y: p[1] });
+          text.textContent = String(label(state.mode, n));
+          g.appendChild(text);
+          svg.appendChild(g);
+        });
+
+        target.appendChild(svg);
+      }
+
+      function render() {
+        var state = states[mode][index];
+        var last = states[mode].length - 1;
+        var frontierTitle = mode === "dfs" ? "DFS call stack" : "BFS queue after this visit";
+        var frontierName = mode === "dfs" ? "Call stack" : "Queue";
+        var orderName = mode === "dfs" ? "DFS order" : "BFS order";
+
+        byRole("counter").textContent = index + " / " + last;
+        byRole("step-title").textContent = state.mode + " Step " + index + " - " + state.title;
+        byRole("step-desc").innerHTML = inlineCode(state.desc);
+        byRole("frontier-title").textContent = frontierTitle;
+        byRole("order-title").textContent = "Traversal order so far";
+        byRole("frontier-state").innerHTML = listText(frontierName, state.frontier, state);
+        byRole("visited-state").innerHTML = listText(orderName, state.visited, state);
+
+        if (fixedMode === "both") {
+          root.querySelector('[data-role="mode-dfs"]').classList.toggle("is-active", mode === "dfs");
+          root.querySelector('[data-role="mode-bfs"]').classList.toggle("is-active", mode === "bfs");
+        }
+        byRole("prev").disabled = index === 0;
+        byRole("next").disabled = index === last;
+        byRole("run").textContent = timer ? "Pause" : "Run";
+        draw(state);
+      }
+
+      function stopRun() {
+        if (timer) clearInterval(timer);
+        timer = null;
+        var button = byRole("run");
+        if (button) button.textContent = "Run";
+      }
+
+      function stepForward() {
+        if (index >= states[mode].length - 1) {
+          stopRun();
+          return false;
+        }
+        index += 1;
+        render();
+        if (index >= states[mode].length - 1) stopRun();
+        return true;
+      }
+
+      function toggleRun() {
+        if (timer) {
+          stopRun();
+          return;
+        }
+        if (index >= states[mode].length - 1) {
+          index = 0;
+          render();
+        }
+        timer = setInterval(stepForward, 760);
+        byRole("run").textContent = "Pause";
+      }
+
+      function setMode(nextMode) {
+        stopRun();
+        mode = nextMode;
+        index = 0;
+        render();
+      }
+
+      function start() {
+        if (root.dataset.initialized === "true") return;
+        root.dataset.initialized = "true";
+        if (fixedMode === "both") {
+          byRole("mode-dfs").addEventListener("click", function () { setMode("dfs"); });
+          byRole("mode-bfs").addEventListener("click", function () { setMode("bfs"); });
+        }
+        byRole("prev").addEventListener("click", function () { stopRun(); if (index > 0) { index -= 1; render(); } });
+        byRole("next").addEventListener("click", function () { stopRun(); stepForward(); });
+        byRole("run").addEventListener("click", toggleRun);
+        byRole("reset").addEventListener("click", function () { stopRun(); index = 0; render(); });
+        render();
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", start, { once: true });
+      } else {
+        start();
+      }
+    })();
+  </script>
+</div>
+
+</div>
+      
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/computer-science/dfs-and-bfs.html" class="heading flip-title ellipsis" title="DFS &amp; BFS">DFS &amp; BFS</a>
+</p>
     </footer>
   
 </article>
@@ -1049,34 +2323,22 @@
 
 
 
-<article id="post-mathematics-subspace-and-span" class="page post mb6" role="article">
+<article id="post-mathematics-subspace-and-span" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/mathematics/subspace-and-span.html" class="flip-title">
         Linear Subspaces
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Linear Algebra 1.2</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Linear Algebra 1.2</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2023-02-03T00:00:00+09:00">03 Feb 2023</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-linear-algebra/" class="flip-title">Linear Algebra</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/mathematics/subspace-and-span.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2023-02-03T00:00:00+09:00">03 Feb 2023</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-linear-algebra/" class="flip-title">Linear Algebra</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -1092,38 +2354,53 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="1107 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   18 min
-</span>
+<time class="readtime" datetime="PT22M" title="1377 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  22 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#linear-subspace" data-excerpt-toc-id="markdown-toc-linear-subspace">Linear subspace</a></li>
+</ul>
 
+<h2 data-excerpt-heading="linear-subspace">Linear subspace</h2>
+
+<p>If $V$ is vector space over $F$ and $W$ is a subset of $V$, then $W$ is a <strong>linear subspace</strong> of $V$ if 
+$W$ is a vector space over $F$ under the operations of $V$.</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/mathematics/subspace-and-span.html">Linear Subspaces</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/subspace-and-span.html" class="heading flip-title ellipsis" title="Linear Subspaces">Linear Subspaces</a>
+</p>
     </footer>
   
 </article>
@@ -1135,34 +2412,22 @@
 
 
 
-<article id="post-mathematics-vector-spaces" class="page post mb6" role="article">
+<article id="post-mathematics-vector-spaces" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/mathematics/vector-spaces.html" class="flip-title">
         Vector Spaces
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Linear Algebra 1.1</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Linear Algebra 1.1</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2023-02-01T00:00:00+09:00">01 Feb 2023</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-linear-algebra/" class="flip-title">Linear Algebra</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/mathematics/vector-spaces.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2023-02-01T00:00:00+09:00">01 Feb 2023</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-linear-algebra/" class="flip-title">Linear Algebra</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -1178,38 +2443,58 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="697 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   11 min
-</span>
+<time class="readtime" datetime="PT10M" title="652 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  10 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#introduction" data-excerpt-toc-id="markdown-toc-introduction">Introduction</a></li>
+  <li><a href="#vector-space" data-excerpt-toc-id="markdown-toc-vector-space">Vector space</a></li>
+  <li><a href="#vectors-and-matrices" data-excerpt-toc-id="markdown-toc-vectors-and-matrices">Vectors and Matrices</a></li>
+  <li><a href="#properties-of-vector-spaces" data-excerpt-toc-id="markdown-toc-properties-of-vector-spaces">Properties of Vector Spaces</a></li>
+  <li><a href="#examples" data-excerpt-toc-id="markdown-toc-examples">Examples</a></li>
+</ul>
 
+<h2 data-excerpt-heading="introduction">Introduction</h2>
+
+<p>In mathematics and physics, a vector space is a set whose elements, often called vectors,
+may be added together and multiplied by numbers called scalars.
+Scalars are often real numbers, but can be complex numbers or, more generally, elements of any field.</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/mathematics/vector-spaces.html">Vector Spaces</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/vector-spaces.html" class="heading flip-title ellipsis" title="Vector Spaces">Vector Spaces</a>
+</p>
     </footer>
   
 </article>
@@ -1278,7 +2563,10 @@
 <script src="/assets/js/hydejack-9.1.6.js" type="module"></script>
 <script src="/assets/js/LEGACY-hydejack-9.1.6.js" nomodule defer></script>
 <script src="/assets/js/sidebar-folder.js"></script>
-<script src="/assets/js/clap-button.js"></script>
+<script src="/assets/js/clap-button.js" defer></script>
+
+  <script src="/assets/js/post-search.js?v=1796291122" defer></script>
+
 <script src="/assets/js/katex.js"></script>
 
   <script src="/assets/js/lightbox.js"></script>
@@ -1304,7 +2592,6 @@
   document
     .getElementById("_pushState")
     .addEventListener("hy-push-state-load", function () {
-      get_clap_count();
       apply_lightbox();
     });
   document
@@ -1762,29 +3049,10 @@
 </template>
 
   
-  
-    <template id="_search-template">
-  <button id="_search" class="nav-btn no-hover">
-    <label class="sr-only" for="_search-input">Search</label>
-    <span class="icon-search"></span>
-  </button>
-  <div id="_search-box">
-    <div class="nav-btn">
-      <span class="icon-search"></span>
-    </div>
-    <input id="_search-input" type="search" class="form-control form-control-lg nav-btn" placeholder="Type something…">
-    <button type="reset" class="nav-btn no-hover">
-      <span class="sr-only">Close</span>
-      <span class="icon-cross"></span>
-    </button>
-  </div>
-  <div id="_hits"></div>
-</template>
-
-  
 </div>
 
 <script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer></script>
 <div class="elfsight-app-72805aa7-c85a-4e3d-ac49-24dba36d6185" data-elfsight-app-lazy></div>
+
 </body>
 </html>

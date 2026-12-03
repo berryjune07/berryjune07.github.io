@@ -7,13 +7,14 @@ categories: mathematics
 tags: linear-algebra
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
 ## Linear combination and span
 
 Given a subset $S \subseteq V$ of a vector space $V$, a **linear combination** of the vectors in $S$ is any vector that can be expressed as a finite sum of scalar multiples of vectors in $S$.
+
+<!--more-->
 
 \\[
 \sum_{i=1}^n c_i \b{v}_i

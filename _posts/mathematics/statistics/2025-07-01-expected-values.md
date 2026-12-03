@@ -7,7 +7,6 @@ categories: mathematics
 tags: statistics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -24,6 +23,8 @@ It is defined as:
 \dps \sum_{x \in \mathscr{X}} g(x) f_X(x) & ; X \text{ is discrete}
 \end{cases}
 \\]
+
+<!--more-->
 
 , if the integral or the sum is defined, where $f_X(x)$ is the probability density function (PDF) for continuous random variables or the probability mass function (PMF) for discrete random variables.
 If $g=\mathrm{id}$, then $\mathrm{E}\[X\]$ is called the **expected value** or **mean** of $X$.

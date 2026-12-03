@@ -7,7 +7,6 @@ categories: physics
 tags: fluid-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -25,6 +24,8 @@ It is also called a **potential flow** because the velocity field can be express
 \\[
 \b{v} = \nabla \phi
 \\]
+
+<!--more-->
 
 ### Properties
 

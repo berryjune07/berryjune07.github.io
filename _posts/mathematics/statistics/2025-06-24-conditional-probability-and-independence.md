@@ -7,7 +7,6 @@ categories: mathematics
 tags: statistics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -19,6 +18,8 @@ P(A \| B) = \frac{P(A \cap B)}{P(B)}
 \\]
 - $ P(A\| A) = 1$
 - If $A$ and $B$ are disjoint, $P(A\| B) = P(B\| A) = 0$
+
+<!--more-->
 
 We can obtain the following equation.
 \\[

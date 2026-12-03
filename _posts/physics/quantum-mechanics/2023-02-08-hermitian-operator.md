@@ -14,7 +14,6 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 
 > What we should consider are the _Hermitians_.
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -25,6 +24,8 @@ A **Hermitian operator**, or **self-adjoint operator** is an operator that is eq
 
 Since operators with such properties are treated very importantly in quantum mechanics,
 we're going to summarize their properties from now on.
+
+<!--more-->
 
 ## Real expectation values
 

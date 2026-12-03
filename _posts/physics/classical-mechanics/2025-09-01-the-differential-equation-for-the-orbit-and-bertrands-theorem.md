@@ -7,7 +7,6 @@ categories: physics
 tags: classical-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -27,6 +26,8 @@ Thus
 = \dot{\theta}\odv{}{\theta}
 = \frac{\ell}{\mu r^2}\odv{}{\theta}.
 \\]
+
+<!--more-->
 
 It is convenient to introduce
 

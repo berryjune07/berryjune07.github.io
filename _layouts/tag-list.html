@@ -47,6 +47,7 @@ layout: page
   </a>
 {% endif %}
 
+{% if posts.size > 0 %}
 {% assign date_formats  = site.data.strings.date_formats               %}
 {% assign list_group_by = date_formats.list_group_by | default:"%Y"    %}
 {% assign list_entry    = date_formats.list_entry    | default:"%d %b" %}
@@ -61,41 +62,56 @@ layout: page
 
 {% assign posts_latest = posts_oldest | reverse %}
 
-<div class="post-sort-controls" role="group" aria-label="Sort posts">
-  <button type="button" class="post-sort-button is-active" data-sort="latest" aria-label="Sort by latest">
-    <span class="post-sort-icon fa-solid fa-arrow-down-short-wide" aria-hidden="true"></span>
-    <span class="sr-only">Latest</span>
-  </button>
-  <button type="button" class="post-sort-button" data-sort="oldest" aria-label="Sort by oldest">
-    <span class="post-sort-icon fa-solid fa-arrow-up-wide-short" aria-hidden="true"></span>
-    <span class="sr-only">Oldest</span>
-  </button>
-</div>
+{% assign default_sort = page.default_sort %}
+{% unless default_sort == 'toc' or default_sort == 'newest' or default_sort == 'oldest' %}
+  {% assign default_sort = 'newest' %}
+  {% for post in posts %}
+    {% assign classification = post.classification | strip %}
+    {% if classification != '' %}
+      {% assign default_sort = 'toc' %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+{% endunless %}
 
-<div class="post-sort-list is-active" data-sort-list="latest">
-  {% include_cached components/post-list-grouped.html posts=posts_latest list_group_by=list_group_by list_entry=list_entry heading_class="hr" %}
-</div>
+<div class="tag-post-views" data-tag-post-views>
+  <div class="post-sort-controls" role="group" aria-label="Post views" hidden>
+    <button type="button" class="post-sort-button" data-sort="toc" aria-label="Table of contents" title="Table of contents"
+            aria-pressed="{% if default_sort == 'toc' %}true{% else %}false{% endif %}" aria-controls="tag-view-book">
+      <span class="post-sort-icon fa-solid fa-book-open" aria-hidden="true"></span>
+    </button>
+    <button type="button" class="post-sort-button" data-sort="newest" aria-label="Newest first" title="Newest first"
+            aria-pressed="{% if default_sort == 'newest' %}true{% else %}false{% endif %}" aria-controls="tag-view-latest">
+      <span class="post-sort-icon fa-solid fa-arrow-down-short-wide" aria-hidden="true"></span>
+    </button>
+    <button type="button" class="post-sort-button" data-sort="oldest" aria-label="Oldest first" title="Oldest first"
+            aria-pressed="{% if default_sort == 'oldest' %}true{% else %}false{% endif %}" aria-controls="tag-view-oldest">
+      <span class="post-sort-icon fa-solid fa-arrow-up-wide-short" aria-hidden="true"></span>
+    </button>
+  </div>
 
-<div class="post-sort-list" data-sort-list="oldest">
-  {% include_cached components/post-list-grouped.html posts=posts_oldest list_group_by=list_group_by list_entry=list_entry heading_class="hr" %}
-</div>
+  {% assign chapter_titles = site.data.chapters[page.slug] %}
+  <nav id="tag-view-book" class="tag-toc" aria-label="Table of contents" data-sort-list="toc"{% unless default_sort == 'toc' %} hidden{% endunless %}
+       data-tag-title="{{ page.title | escape }}" data-chapter-titles="{{ chapter_titles | jsonify | escape }}">
+    <ul class="tag-toc__entries">
+      {% assign posts_by_title = posts | sort_natural:"title" %}
+      {% for post in posts_by_title %}
+        <li class="tag-toc__entry" data-classification="{{ post.classification | escape }}">
+          <a href="{{ post.url | relative_url }}" class="heading flip-title">{{ post.title }}</a>
+        </li>
+      {% endfor %}
+    </ul>
+  </nav>
 
-<script>
-(function() {
-  var controls = document.querySelector('.post-sort-controls');
-  if (!controls) return;
-  var buttons = controls.querySelectorAll('.post-sort-button');
-  var lists = document.querySelectorAll('.post-sort-list');
-  controls.addEventListener('click', function (event) {
-    var btn = event.target.closest('.post-sort-button');
-    if (!btn) return;
-    var sort = btn.getAttribute('data-sort');
-    buttons.forEach(function (button) {
-      button.classList.toggle('is-active', button === btn);
-    });
-    lists.forEach(function (list) {
-      list.classList.toggle('is-active', list.getAttribute('data-sort-list') === sort);
-    });
-  });
-})();
-</script>
+  <div id="tag-view-latest" data-sort-list="newest"{% unless default_sort == 'newest' %} hidden{% endunless %}>
+    {% include_cached components/post-list-grouped.html posts=posts_latest list_group_by=list_group_by list_entry=list_entry %}
+  </div>
+
+  <div id="tag-view-oldest" data-sort-list="oldest"{% unless default_sort == 'oldest' %} hidden{% endunless %}>
+    {% include_cached components/post-list-grouped.html posts=posts_oldest list_group_by=list_group_by list_entry=list_entry %}
+  </div>
+</div>
+<script src="{{ '/assets/js/tag-post-views.js' | relative_url }}"></script>
+{% else %}
+  <p class="faded">No posts yet.</p>
+{% endif %}

@@ -7,7 +7,6 @@ categories: mathematics
 tags: statistics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -26,6 +25,8 @@ The **$n$-th central moment** is defined as the expected value of the deviation 
 \\]
 
 where $\mu=\mu_1^\prime = \mathrm{E}\[X\]$ is the first moment (mean) of $X$.
+
+<!--more-->
 
 ### Variance & Standard Deviation
 

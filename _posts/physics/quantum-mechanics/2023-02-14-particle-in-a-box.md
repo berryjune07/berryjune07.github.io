@@ -14,7 +14,6 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 
 > The 'particle in box' problem, the most fundamental.
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -24,6 +23,8 @@ In quantum mechanics, the **particle in a box** model
 (also known as the **infinite potential well** or the **infinite square well**)
 describes a particle free to move in a small space surrounded by impenetrable barriers.
 The model is mainly used as a hypothetical example to illustrate the differences between classical and quantum systems.
+
+<!--more-->
 
 ## One-dimensional solution
 

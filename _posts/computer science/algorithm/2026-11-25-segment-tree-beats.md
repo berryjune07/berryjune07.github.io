@@ -6,7 +6,6 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -17,6 +16,8 @@ particularly when the operations are more complex than simple sum or minimum/max
 It is an extension of the segment tree with lazy propagation, designed to handle more advanced operations efficiently.
 Read posts on [segment tree](/computer-science/segment-tree.html) and [lazy propagation](/computer-science/lazy-propagation.html)
 for a prerequisite understanding of the concepts.
+
+<!--more-->
 
 ## Explanation
 

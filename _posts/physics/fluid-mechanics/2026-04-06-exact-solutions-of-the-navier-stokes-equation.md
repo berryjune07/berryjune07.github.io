@@ -7,7 +7,6 @@ categories: physics
 tags: fluid-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -21,6 +20,8 @@ The boundary conditions are
 \\[
 v_r=0,\qquad v_\phi=\Omega r,\qquad v_z=0 \quad (z=0),
 \\]
+
+<!--more-->
 
 and
 

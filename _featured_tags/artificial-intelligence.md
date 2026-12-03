@@ -3,6 +3,7 @@ layout: tag-list
 type: tag
 title: Artificial Intelligence
 slug: artificial-intelligence
+default_sort: newest
 category: computer-science
 sidebar: true
 description: >

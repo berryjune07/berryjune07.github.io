@@ -14,7 +14,6 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 
 > The core of non-relativistic quantum mechanics.
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -25,6 +24,8 @@ with wave-like properties and particle-like properties(i.e., duality) are summar
 (Duality derived by De Broglie)
 * $ p=\dfrac{h}{\lambda}=\hbar k $
 * $ E=h\nu=\hbar\omega $
+
+<!--more-->
 
 Since we are considering particles with this duality, let's use wavefunction in classical mechanics.
 * $ \psi(\b{r},t)=Ae^{i(\b{k}\cdot\b{r}-\omega t)} $

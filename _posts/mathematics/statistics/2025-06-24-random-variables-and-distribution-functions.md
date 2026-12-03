@@ -7,7 +7,6 @@ categories: mathematics
 tags: statistics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -15,6 +14,8 @@ tags: statistics
 
 A **random variable**  is a function that assigns a real number to each outcome in a sample space.
 $X: S \to \mathbb{R}$ is a most common notation for a random variable, where $S$ is the sample space.
+
+<!--more-->
 
 Suppose we have a sample space $S = \set{s_1, s_2, \ldots, s_n}$.
 Then a random variable $X$ can be defined as a function that maps each outcome $s_i$ to a real number.

@@ -6,7 +6,6 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc 
 {:toc}
 
@@ -15,6 +14,8 @@ tags: algorithms
 A **sparse table** is a data structure for static range queries.
 It preprocesses the aggregate values of all intervals whose lengths are powers of two.
 It does not support efficient updates, but it can answer many static queries very fast.
+
+<!--more-->
 
 Sparse table is mainly used for operations which are associative.
 If the operation is also idempotent, every range query can be answered in $O(1)$ time.

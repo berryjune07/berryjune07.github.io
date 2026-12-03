@@ -3,6 +3,7 @@ layout: tag-list
 type: tag
 title: Linear Algebra
 slug: linear-algebra
+default_sort: toc
 category: mathematics
 sidebar: true
 description: >

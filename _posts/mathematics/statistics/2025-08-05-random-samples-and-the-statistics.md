@@ -7,7 +7,6 @@ categories: mathematics
 tags: statistics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -20,6 +19,8 @@ Here we call $f(x)$ the **population distribution**. From the definition, the jo
 \\[
 f(x_1, \ldots, x_n) = \prod_{i=1}^n f(x_i)
 \\]
+
+<!--more-->
 
 Provided that the mgf of the population distribution exists, the mgf of the sample mean is:
 

@@ -6,7 +6,6 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -15,6 +14,8 @@ tags: algorithms
 A **dynamic segment tree** is the sparse version of an ordinary [segment tree](/computer-science/segment-tree.html).
 It keeps the same interval decomposition, the same monoid invariant, and the same recursive query logic.
 The only difference is that nodes are created only when they are first needed.
+
+<!--more-->
 
 This is useful when the coordinate domain is very large, for example
 
@@ -74,7 +75,9 @@ It is the same segment tree over a large implicit complete binary tree, with ide
 The interactive demo below uses a sum monoid on the universe $[1:16]$.
 Point updates create only the nodes on the necessary root-to-leaf path, while range queries treat every missing child as the identity value $0$.
 
+<!-- feed-visualizer:start -->
 {% include_relative includes/dynamic-segment-tree.html %}
+<!-- feed-visualizer:end -->
 
 ## Complexity
 

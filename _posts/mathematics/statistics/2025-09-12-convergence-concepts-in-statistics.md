@@ -7,7 +7,6 @@ categories: mathematics
 tags: statistics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -31,6 +30,8 @@ We denote this as
 \\[
 X_n \xrightarrow{p} X
 \\]
+
+<!--more-->
 
 The $X_n$ are typically not independent and identically distributed random variables, as in a random sample.
 

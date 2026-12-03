@@ -7,7 +7,6 @@ categories: physics
 tags: fluid-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -17,6 +16,8 @@ In fluid mechanics, an **ideal fluid** is a fluid that can be completely charact
 It is a theoretical concept that simplifies the analysis of fluid behavior by assuming certain idealized properties:
 1. **Non-viscosity**: It has no internal friction, meaning it does not resist shear stress.
 2. **Non-conductivity**: It does not conduct heat, meaning there is no heat transfer within the fluid.
+
+<!--more-->
 
 To summarize, an ideal fluid is inviscid and adiabatic fluid.
 In reality, all fluids have some viscosity and thermal conductivity, but the ideal fluid model is useful for understanding the basic principles of fluid dynamics and for solving certain types of problems.

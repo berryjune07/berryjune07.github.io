@@ -7,7 +7,6 @@ categories: mathematics
 tags: statistics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -19,6 +18,8 @@ Then the following properties hold:
 - $\bar{X}$ and $S^2$ are independent random variables.
 - $\bar{X} \sim N(\mu, \sigma^2/n)$
 - $(n-1) S^2 / \sigma^2 \sim \chi^2_{n-1}$
+
+<!--more-->
 
 For the first one, one can show that the variables $\bar{X}$ and $S^2$ are independent so that the two statistics can be treated separately.
 We'll show it elegantly a bit later.

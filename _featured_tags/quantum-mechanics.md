@@ -3,6 +3,7 @@ layout: tag-list
 type: tag
 title: Quantum Mechanics
 slug: quantum-mechanics
+default_sort: toc
 category: physics
 sidebar: true
 description: >

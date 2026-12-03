@@ -7,7 +7,6 @@ categories: physics
 tags: elementary-physics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -19,6 +18,8 @@ The formula for work is given by:
 \\[
 W_{12} = \int_{\b{r}_1}^{\b{r}_2} \b{F} \cdot \dd{\b{s}}
 \\]
+
+<!--more-->
 
 It is often denoted as $W$, and its SI unit is the **joule** ($\mathrm{J=N \cdot m= kg \cdot m^2 / s^2}$).
 

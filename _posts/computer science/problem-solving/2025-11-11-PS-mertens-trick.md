@@ -6,7 +6,6 @@ categories: computer-science
 tags: problem-solving
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -21,6 +20,8 @@ Compute:
 \\]
 
 for given integers $N$, $K$, and $L$.
+
+<!--more-->
 
 ### Solution
 

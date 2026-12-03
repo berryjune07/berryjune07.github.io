@@ -7,7 +7,6 @@ categories: physics
 tags: classical-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -16,6 +15,8 @@ tags: classical-mechanics
 A **constraint** is a condition that restricts the motion of a system.
 For example, a particle constrained to move along a straight line, or a gas confined to a cylinder.
 Constraints can be classified to two main types.
+
+<!--more-->
 
 ### Holonomic Constraints
 

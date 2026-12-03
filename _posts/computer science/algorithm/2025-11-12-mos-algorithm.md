@@ -6,7 +6,6 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -15,6 +14,8 @@ tags: algorithms
 **Mo's Algorithm** is an offline algorithm optimization technique to answer multiple range queries on a static array.
 It employs an idea from the **[sqrt-decomposition](/computer-science/sqrt-decomposition.html)** technique, 
 enabling us to answer each query averagely in $O\left( \sqrt{N} \right)$ time.
+
+<!--more-->
 
 ## Explanation
 
@@ -62,7 +63,9 @@ where $B = \left\lceil \sqrt{N} \right\rceil$ is the block size.
 The interactive demo below uses range-distinct queries.
 The queries are sorted by Mo's ordering, and each step moves from the previous range to the next range in the sorted order.
 
+<!-- feed-visualizer:start -->
 {% include_relative includes/mos-algorithm.html %}
+<!-- feed-visualizer:end -->
 
 ## Complexity
 

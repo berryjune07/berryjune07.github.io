@@ -7,7 +7,6 @@ categories: physics
 tags: elementary-physics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -16,6 +15,8 @@ tags: elementary-physics
 A **physical property** is any property that is _measurable_, whose value describes a state of a physical system.
 The changes in the physical properties of a system can be used to describe its changes between momentary states.
 A quantifiable physical property is called physical quantity.
+
+<!--more-->
 
 ## Physical quantity
 

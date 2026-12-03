@@ -3,6 +3,7 @@ layout: tag-list
 type: tag
 title: Statistics
 slug: statistics
+default_sort: toc
 category: mathematics
 sidebar: true
 description: >

@@ -6,13 +6,14 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
 ## Introduction
 A **segment tree** is a tree data structure for storing intervals, or segments. It allows to perform queries and updates on the intervals in very efficient manner.
 There are many applications of segment trees: calculating the sum of all elements in a range, finding the minimum or maximum element in a range, etc.
+
+<!--more-->
 
 ## Explanation
 Segment tree is a data structure for monoids $(M, \ast)$, where $M$ is a set with an identity element $e$ and an associative binary operation $\ast$.
@@ -43,7 +44,9 @@ The interactive demo below is a segment tree for range sums on an array with 8 e
 Each node is written in the form of node index, represented interval, and stored sum.
 Point updates highlight the recomputed path, and range queries highlight the canonical cover.
 
+<!-- feed-visualizer:start -->
 {% include_relative includes/segment-tree.html %}
+<!-- feed-visualizer:end -->
 
 ## Complexity
 

@@ -13,6 +13,36 @@ layout: page
 {% assign projects_group_by = site.data.strings.date_formats.projects_group_by | default:"%Y" %}
 {% assign no_third_column = page.no_third_column | default:site.hydejack.no_third_column | default:false %}
 
+{% if ordered_projects.size == 0 %}
+  {% assign resume_projects = site.data.resume.projects %}
+  {% if show_collection == "projects" and resume_projects.size > 0 %}
+    {% assign project_date_format = site.data.strings.date_formats.resume | default:"%b %Y" %}
+    {% for project in resume_projects %}
+      <section>
+        <h2 class="hr-bottom">
+          {% if project.url %}
+            <a href="{% include_cached smart-url url=project.url %}">{{ project.title | escape }}</a>
+          {% else %}
+            {{ project.title | escape }}
+          {% endif %}
+        </h2>
+        {% if project.startDate %}
+          <p class="faded">{% include components/from-to.html from=project.startDate to=project.endDate format=project_date_format %}</p>
+        {% endif %}
+        {% if project.summary and project.summary != "" %}
+          {{ project.summary | markdownify }}
+        {% endif %}
+        {% if project.highlights.size > 0 %}
+          <ul>
+            {% for highlight in project.highlights %}<li>{{ highlight }}</li>{% endfor %}
+          </ul>
+        {% endif %}
+      </section>
+    {% endfor %}
+  {% else %}
+    <p>No projects yet.</p>
+  {% endif %}
+{% else %}
 {% assign prev_date = 0 %}
 {% if page.no_groups %}<div class="columns {% unless no_third_column %}columns-break{% endunless %}">{% endif %}
 {% for project in ordered_projects %}
@@ -33,3 +63,4 @@ layout: page
 
   {% if forloop.last %}</div>{% endif %}
 {% endfor %}
+{% endif %}

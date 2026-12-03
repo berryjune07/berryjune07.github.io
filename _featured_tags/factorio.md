@@ -3,6 +3,7 @@ layout: tag-list
 type: tag
 title: Factorio
 slug: factorio
+default_sort: newest
 category: games
 sidebar: false
 description: >

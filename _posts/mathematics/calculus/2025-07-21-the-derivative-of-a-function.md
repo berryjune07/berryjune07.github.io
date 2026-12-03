@@ -7,7 +7,6 @@ categories: mathematics
 tags: calculus
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -18,6 +17,8 @@ The derivative of a function $f(x)$ at a point $x_0$ is defined as the slope of 
 \\[
 f\'(x_0) = \lim_{h \to 0} \frac{f(x_0 + h) - f(x_0)}{h} = \lim_{x \to x_0} \frac{f(x) - f(x_0)}{x - x_0}
 \\]
+
+<!--more-->
 
 This limit, if it exists, represents the instantaneous rate of change of the function at the point $x_0$.
 If we regard $x_0$ as a variable $x$, we can express the derivative as:

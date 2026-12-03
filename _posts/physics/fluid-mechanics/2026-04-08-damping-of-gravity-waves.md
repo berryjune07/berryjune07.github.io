@@ -7,7 +7,6 @@ categories: physics
 tags: fluid-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -20,6 +19,8 @@ frequency. We assume that the amplitude is small and that
 \\[
 \frac{\nu}{\lambda^2}\ll\omega.
 \\]
+
+<!--more-->
 
 Equivalently, the viscous diffusion length during one period is much smaller
 than the wavelength:

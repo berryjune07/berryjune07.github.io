@@ -7,7 +7,6 @@ categories: physics
 tags: fluid-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -20,6 +19,8 @@ with velocity
 \\[
 u(t)=\Re\left( \{u_0e^{-i\omega t}\} \right).
 \\]
+
+<!--more-->
 
 If the pressure is uniform and the motion depends only on $x$ and $t$, then
 the Navier-Stokes equation is reduced to

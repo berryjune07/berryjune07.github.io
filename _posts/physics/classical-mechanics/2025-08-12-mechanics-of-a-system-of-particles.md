@@ -7,7 +7,6 @@ categories: physics
 tags: classical-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -27,6 +26,8 @@ The linear momentum $\b{p}$ of a particle with mass $m$ is defined as
 \\[
 \b{p} = m\b{v}
 \\]
+
+<!--more-->
 
 The mechanics of the particle is contained in _Newton's second law of motion_,
 which states that there exists frames of reference in which the motion of a particle is described by

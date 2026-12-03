@@ -7,7 +7,6 @@ categories: mathematics
 tags: statistics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -17,6 +16,8 @@ The **probability mass function (PMF)** of a discrete random variable $X$ is giv
 \\[
 f_X(x) = P(X = x)
 \\]
+
+<!--more-->
 
 ## Probability Density Function (PDF)
 

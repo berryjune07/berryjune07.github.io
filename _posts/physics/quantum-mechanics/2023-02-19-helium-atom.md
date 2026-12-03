@@ -14,12 +14,14 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 
 > Understanding the Helium atom by variational method.
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
 ## Ground state of the helium atom
 Let's approximate the ground state energy of the helium atom using the variational method.
+
+<!--more-->
+
 The Hamiltonian of the system is; ignoring the motion of the nucleus (Born–Oppenheimer approximation):
 
 $ \global\def\Zef{Z\rq} $

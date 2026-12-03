@@ -7,6 +7,7 @@
 
 
 
+
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
   
@@ -35,7 +36,7 @@
 <meta name="twitter:card" content="summary">
 <meta property="twitter:title" content="Home">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Jiho Jun"},"description":"noting down my thoughts and experiences","headline":"Home","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/berry.jpg"},"name":"Jiho Jun"},"url":"http://localhost:4000/page-5/"}</script>
+{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Jiho Jun"},"description":"noting down my thoughts and experiences","headline":"Home","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/notebook-logo.png"},"name":"Jiho Jun"},"url":"http://localhost:4000/page-5/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -71,10 +72,10 @@
 <link type="application/atom+xml" rel="alternate" href="http://localhost:4000/feed.xml" title="Jiho's Blog">
 
 
-<link rel="shortcut icon" href="/assets/icons/favicon.ico">
-<link rel="apple-touch-icon" href="/assets/icons/icon-192x192.png">
+<link rel="shortcut icon" href="/assets/icons/notebook.ico">
+<link rel="apple-touch-icon" href="/assets/icons/notebook-192x192.png">
 
-<link rel="manifest" href="/assets/site.webmanifest">
+<link rel="manifest" href="/assets/site.webmanifest?v=notebook">
 
 <link rel="dns-prefetch" href="https://fonts.googleapis.com">
 <link rel="dns-prefetch" href="https://fonts.gstatic.com">
@@ -84,9 +85,6 @@
 
 
 <link rel="preload" href="/assets/img/swipe.svg" as="image" id="_hrefSwipeSVG">
-
-  <link rel="dns-prefetch" href="/assets/js/search-worker-9.1.6.js" as="worker" id="_hrefSearch">
-
 
 
 
@@ -122,13 +120,8 @@
   w._noDrawer = false;
   w._noNavbar = false;
   w._noToc = false;
-  w._noSearch = false;
+  w._noSearch = true;
   w._advertise = false;
-  w._search = {
-    DATA_URL: '/assets/sitedata.json?no-cache',
-    STORAGE_KEY: 'mini-search/',
-    INDEX_KEY: 'index--2026-11-30T21:10:06+09:00',
-  };
 }(window);</script>
 
 <!-- font awesome -->
@@ -149,6 +142,7 @@
   });
 </script>
 
+
 <!--[if gt IE 8]><!---->
 
   
@@ -156,10 +150,16 @@
 
 
 
-<link rel="stylesheet" href="/assets/css/hydejack-9.1.6.css" id="_stylePreload">
+<link rel="stylesheet" href="/assets/css/hydejack-9.1.6.css?v=1796291122" id="_stylePreload">
 <link rel="stylesheet" href="/assets/icomoon/style.css" id="_iconsPreload">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab:700%7CNoto+Sans+KR%7CJetBrains+Mono%7CNanum+Gothic+Coding&amp;display=swap" id="_fontsPreload">
 
+
+
+
+  <style id="_postSearchStyle">#_navbar.post-search-open{transform:none !important}#_navbar.post-search-open .nav-btn-bar>.nav-btn{visibility:hidden}.post-search{position:absolute;z-index:1;inset:0 0 auto;width:auto;margin:0;max-height:var(--post-search-viewport, 100vh);max-height:var(--post-search-viewport, 100dvh);overflow:hidden;border:1px solid var(--border-color);border-top:0;border-radius:0 0 .4rem .4rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.7rem 1.6rem rgba(0,0,0,0.16)}.post-search[hidden]{display:none}.post-search:not([hidden]){display:flex;flex-direction:column;animation:post-search-enter 180ms ease-out}.post-search__fields{display:grid;grid-template-columns:minmax(0, 1fr) auto auto;align-items:center;flex:none;gap:.6rem;min-height:calc(var(--post-search-toolbar-height, 5rem) - 1px);margin:0;padding:.5rem 1rem}.post-search__query,.post-search__scope{position:relative;display:block;min-width:0;margin:0;color:var(--body-color)}.post-search__query .icon-search{position:absolute;inset-inline-start:.7rem;top:50%;transform:translateY(-50%);color:var(--gray);pointer-events:none}.post-search__scope{width:9.25rem}.post-search__scope::after{content:"";position:absolute;inset-inline-end:.85rem;top:50%;width:.42rem;height:.42rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-70%) rotate(45deg);pointer-events:none}.post-search__query input,.post-search__scope select{width:100%;min-height:44px;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:inherit;font:inherit}.post-search__query input{padding:.38rem .6rem .38rem 2.15rem}.post-search__scope select{appearance:none;height:44px;padding:0 1.9rem 0 .65rem;background:color-mix(in srgb, var(--body-bg) 96%, var(--body-color));cursor:pointer;font-size:.875rem;line-height:normal}.post-search__scope select:hover,.post-search__close:hover{background:color-mix(in srgb, var(--body-bg) 91%, var(--body-color))}.post-search__close{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:.3rem;background:transparent;color:var(--gray);cursor:pointer}.post-search__fields :focus-visible{outline:2px solid var(--accent-color);outline-offset:2px}.post-search__status{flex:none;margin:0;padding:.38rem 1rem;border-top:1px solid var(--border-color);color:var(--gray);font-size:.85rem}.post-search__status:empty{display:none}.post-search__results{min-height:0;overflow-y:auto;overscroll-behavior:contain;margin:0;padding:0 1rem;list-style:none}.post-search__results li{padding:.8rem 0;border-top:1px solid var(--border-color);overflow-wrap:anywhere}.post-search__results a{color:var(--body-color);text-decoration:underline;text-decoration-color:var(--accent-color);text-underline-offset:.2em}.post-search__results p{margin:.4rem 0 0;color:var(--gray);font-size:.88rem}.post-search__metadata{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.15rem .85rem;margin-top:.2rem;color:var(--gray);font-size:.8rem;line-height:1.4}.post-search__metadata time{margin-inline-start:auto;white-space:nowrap}@supports (appearance: base-select){.post-search__scope select,.post-search__scope select::picker(select){appearance:base-select}.post-search__scope select{display:flex;align-items:center}.post-search__scope select::picker-icon{display:none}.post-search__scope select::picker(select){margin-top:.25rem;padding:.2rem;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.3rem 1rem rgba(0,0,0,0.15)}.post-search__scope option{padding:.5rem .6rem;border-radius:.2rem;cursor:pointer}.post-search__scope option:checked,.post-search__scope option:hover,.post-search__scope option:focus-visible{background:color-mix(in srgb, var(--body-bg) 89%, var(--body-color))}}@media (max-width: 30rem){.post-search__fields{gap:.35rem;padding-inline:.65rem}}@media (max-width: 22.5rem){.post-search__fields{grid-template-columns:minmax(0, 1fr) auto}.post-search__query{grid-column:1 / -1}.post-search__scope{justify-self:start}}@keyframes post-search-enter{from{transform:translateY(-0.75rem);opacity:0}to{transform:translateY(0);opacity:1}}@media (prefers-reduced-motion: reduce){.post-search:not([hidden]){animation:none}}
+
+</style>
 
 
 
@@ -191,13 +191,13 @@
 
 
 
-<div class="sidebar-bg " style="background:url('/assets/img/busan.jpg') center / cover"></div>
+<div class="sidebar-bg" style="background:center / cover url(/assets/img/note.jpg)"></div>
 
     <div class="sidebar-sticky no-fouc">
   <div class="sidebar-about">
     
       <a class="no-hover" href="/" tabindex="-1">
-        <img src="/assets/img/berry.jpg" class="avatar" alt="Jiho's Blog" width="120" height="120" loading="lazy">
+        <img src="/assets/img/notebook-logo.png" class="avatar" alt="Jiho's Blog" width="120" height="120" loading="lazy">
       </a>
     
     <a class="sidebar-title" href="/"><h2 class="h1">Jiho's Blog</h2></a>
@@ -567,7 +567,7 @@
   
 
   <li>
-    <a href="https://github.com/phylosopher07" title="GitHub" class="no-mark-external">
+    <a href="https://github.com/pianoforte0203" title="GitHub" class="no-mark-external">
       <span class="icon-github"></span>
       <span class="sr-only">GitHub</span>
     </a>
@@ -652,6 +652,34 @@
         <span class="sr-only">Navigation</span>
         <span class="icon-menu"></span>
       </a>
+      
+        <button type="button" class="nav-btn no-hover" id="post-search-open" aria-label="Search posts" aria-controls="post-search" aria-expanded="false">
+          <span class="icon-search" aria-hidden="true"></span>
+        </button>
+        <div class="post-search" id="post-search" hidden data-index-url="/assets/sitedata.json?v=1796291122">
+  <form class="post-search__fields" role="search" aria-label="Search posts">
+    <label class="post-search__query" for="post-search-query">
+      <span class="sr-only">Search query</span>
+      <span class="icon-search" aria-hidden="true"></span>
+      <input type="search" id="post-search-query" placeholder="Search…" autocomplete="off">
+    </label>
+    <label class="post-search__scope" for="post-search-scope">
+      <span class="sr-only">Search in</span>
+      <select id="post-search-scope">
+        <option value="both">Title + Content</option>
+        <option value="title">Title</option>
+        <option value="content">Content</option>
+      </select>
+    </label>
+    <button type="button" class="post-search__close" aria-label="Close search">
+      <span class="icon-cross" aria-hidden="true"></span>
+    </button>
+  </form>
+  <p class="post-search__status" role="status"></p>
+  <ul class="post-search__results"></ul>
+</div>
+
+      
       <div class="nav-span"></div>
     </div>
   </div>
@@ -685,34 +713,589 @@
 
 
 
-<article id="post-mathematics-convexity-of-a-function-and-the-second-derivative-test" class="page post mb6" role="article">
+<article id="post-computer-science-boj26194" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/computer-science/boj26194.html" class="flip-title">
+        [BOJ 26194] Money Laundering
+      </a>
+    </h1>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2025-12-06T00:00:00+09:00">06 Dec 2025</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-problem-solving/" class="flip-title">Problem Solving</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT11M" title="668 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  11 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<p><a href="https://www.acmicpc.net/problem/26194">[BOJ 26194] Money Laundering</a></p>
+
+<ul hidden>
+  <li><a href="#task" data-excerpt-toc-id="markdown-toc-task">Task</a></li>
+</ul>
+
+<h2 data-excerpt-heading="task">Task</h2>
+
+<p>Let $C:=\set{1,\cdots,c}$ and $P:=\set{1,\cdots,p}$ be the sets of companies and persons, respectively, where
+$1\leq c,p\leq 10^3$.
+For each company $i\in C$, let $k_i$ be the number of its direct owners, where</p>
+
+<p>\[
+1\leq \sum_{i\in C} k_i \leq 10^4.
+\]</p>
+
+</div>
+
+    
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/computer-science/boj26194.html" class="heading flip-title ellipsis" title="[BOJ 26194] Money Laundering">[BOJ 26194] Money Laundering</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-computer-science-boj7139" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/computer-science/boj7139.html" class="flip-title">
+        [BOJ 7139] Toll
+      </a>
+    </h1>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2025-12-04T00:00:00+09:00">04 Dec 2025</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-problem-solving/" class="flip-title">Problem Solving</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT30M" title="1814 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  30 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<p><a href="https://www.acmicpc.net/problem/7139">[BOJ 7139] Toll</a></p>
+
+<p>Assign costs to the added edges to maximize their weighted contribution along paths to vertex $1$ in a minimum spanning tree.</p>
+
+</div>
+
+    
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/computer-science/boj7139.html" class="heading flip-title ellipsis" title="[BOJ 7139] Toll">[BOJ 7139] Toll</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-mathematics-antiderivatives-and-indefinite-integrals" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/mathematics/antiderivatives-and-indefinite-integrals.html" class="flip-title">
+        Antiderivatives and Indefinite Integrals
+      </a>
+    </h1>
+    
+      <p class="post-classification">Calculus 3.9</p>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2025-11-30T00:00:00+09:00">30 Nov 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-calculus/" class="flip-title">Calculus</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT4M" title="277 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  4 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#antiderivatives" data-excerpt-toc-id="markdown-toc-antiderivatives">Antiderivatives</a></li>
+  <li>
+<a href="#indefinite-integrals" data-excerpt-toc-id="markdown-toc-indefinite-integrals">Indefinite Integrals</a>    <ul>
+      <li><a href="#properties" data-excerpt-toc-id="markdown-toc-properties">Properties</a></li>
+      <li><a href="#examples" data-excerpt-toc-id="markdown-toc-examples">Examples</a></li>
+    </ul>
+  </li>
+</ul>
+
+<h2 data-excerpt-heading="antiderivatives">Antiderivatives</h2>
+
+<p>A function $F$ is called an <strong>antiderivative</strong> of $f$ on an interval $I$ if $F^\prime(x) = f(x)$ for all $x$ in $I$.</p>
+
+</div>
+
+    
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/antiderivatives-and-indefinite-integrals.html" class="heading flip-title ellipsis" title="Antiderivatives and Indefinite Integrals">Antiderivatives and Indefinite Integrals</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-computer-science-lowest-common-ancestor" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/computer-science/lowest-common-ancestor.html" class="flip-title">
+        Lowest Common Ancestor
+      </a>
+    </h1>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2025-11-30T00:00:00+09:00">30 Nov 2025</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT18M" title="1105 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  18 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#introduction" data-excerpt-toc-id="markdown-toc-introduction">Introduction</a></li>
+</ul>
+
+<h2 data-excerpt-heading="introduction">Introduction</h2>
+
+<p>Let $T$ be a rooted tree.
+For two vertices $u$ and $v$, their <strong>lowest common ancestor(LCA)</strong> is the deepest vertex which is an ancestor of both vertices.</p>
+
+</div>
+
+    
+    
+      
+      
+        <div class="post-preview__visualizer">
+
+<div id="lca-demo" class="lcav-root">
+  <style>
+    #lca-demo { width: 100%; max-width: 900px; margin: 1.25rem auto; border: 1px solid #d8dee8; border-radius: 8px; background: #f8fafc; color: #1f2937; overflow: hidden; }
+    #lca-demo * { box-sizing: border-box; }
+    #lca-demo .lcav-controls { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; padding: 0.65rem; border-bottom: 1px solid #d8dee8; background: #eef3f8; }
+    #lca-demo input, #lca-demo button { min-height: 2rem; border: 1px solid #b9c5d6; border-radius: 6px; background: #fff; color: #1f2937; font: inherit; font-size: 0.85rem; line-height: 1; }
+    #lca-demo input { width: 4.4rem; padding: 0 0.5rem; }
+    #lca-demo button { padding: 0.45rem 0.65rem; cursor: pointer; }
+    #lca-demo button:hover { background: #e6edf5; }
+    #lca-demo button:disabled { opacity: 0.45; cursor: not-allowed; }
+    #lca-demo .lcav-status { margin-left: auto; color: #475569; font-size: 0.85rem; white-space: nowrap; }
+    #lca-demo .lcav-graph { width: 100%; padding: 0.75rem; background: #fff; overflow: hidden; }
+    #lca-demo .lcav-graph svg { display: block; width: 100%; height: auto; margin: 0 auto; }
+    #lca-demo .lcav-info { display: grid; gap: 0.45rem; padding: 0.75rem 0.85rem; border-top: 1px solid #d8dee8; line-height: 1.65; }
+    #lca-demo .lcav-info-line { overflow-x: auto; white-space: nowrap; }
+    #lca-demo code { padding: 0.08rem 0.38rem; border-radius: 0.35rem; background: rgba(148,163,184,0.14); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.94em; }
+    #lca-demo .lcav-edge { stroke: #94a3b8; stroke-width: 2; }
+    #lca-demo .lcav-edge-active { stroke: #2563eb; stroke-width: 4; }
+    #lca-demo .lcav-node circle { fill: #f8fafc; stroke: #475569; stroke-width: 2.2; }
+    #lca-demo .lcav-node-current circle { fill: #fee2e2; stroke: #dc2626; stroke-width: 3.5; }
+    #lca-demo .lcav-node-jump circle { fill: #fef3c7; stroke: #d97706; stroke-width: 3; }
+    #lca-demo .lcav-node-answer circle { fill: #dbeafe; stroke: #2563eb; stroke-width: 4; }
+    #lca-demo .lcav-node text { fill: #111827; font-family: Helvetica, Arial, sans-serif; text-anchor: middle; pointer-events: none; }
+    #lca-demo .lcav-name { font-size: 18px; font-weight: 700; dominant-baseline: central; }
+    #lca-demo .lcav-depth { font-size: 12px; dominant-baseline: central; fill: #64748b; }
+  </style>
+
+  <div class="lcav-controls">
+    <label>u <input type="number" min="1" max="17" step="1" value="17" data-role="u"></label>
+    <label>v <input type="number" min="1" max="17" step="1" value="13" data-role="v"></label>
+    <button type="button" data-role="query">Query</button>
+    <button type="button" data-role="prev">Previous Step</button>
+    <button type="button" data-role="next">Next Step</button>
+    <button type="button" data-role="reset">Reset</button>
+    <span class="lcav-status" data-role="status"></span>
+  </div>
+  <div class="lcav-graph" data-role="graph"></div>
+  <div class="lcav-info">
+    <div class="lcav-info-line">
+<strong>Current pair:</strong> <span data-role="pair"></span>
+</div>
+    <div class="lcav-info-line">
+<strong>Operation:</strong> <span data-role="desc"></span>
+</div>
+    <div class="lcav-info-line">
+<strong>Answer:</strong> <span data-role="answer"></span>
+</div>
+  </div>
+
+  <script>
+    (function () {
+      var root = document.getElementById("lca-demo");
+      if (!root) return;
+      function byRole(name) { return root.querySelector('[data-role="' + name + '"]'); }
+      function esc(s) { return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+      function code(s) { return "<code>" + esc(s) + "</code>"; }
+      function has(a,x) { return a.indexOf(x) !== -1; }
+
+      var svgNS = "http://www.w3.org/2000/svg";
+      var nodes = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17];
+      var parent = {
+        1:1,
+        2:1, 3:1, 4:1,
+        5:2, 6:2, 7:3, 8:3, 9:4, 10:4,
+        11:5, 12:5, 13:6, 14:8, 15:8, 16:10,
+        17:15
+      };
+      var depth = {
+        1:0,
+        2:1, 3:1, 4:1,
+        5:2, 6:2, 7:2, 8:2, 9:2, 10:2,
+        11:3, 12:3, 13:3, 14:3, 15:3, 16:3,
+        17:4
+      };
+      var edges = [[1,2],[1,3],[1,4],[2,5],[2,6],[3,7],[3,8],[4,9],[4,10],[5,11],[5,12],[6,13],[8,14],[8,15],[10,16],[15,17]];
+      var pos = {
+        1:[450,48],
+        2:[170,142], 3:[450,142], 4:[730,142],
+        5:[95,250], 6:[245,250], 7:[370,250], 8:[530,250], 9:[665,250], 10:[805,250],
+        11:[55,352], 12:[135,352], 13:[245,352], 14:[490,352], 15:[570,352], 16:[805,352],
+        17:[570,455]
+      };
+      var LOG = 5;
+      var up = [];
+      for (var k = 0; k < LOG; k++) up[k] = {};
+      nodes.forEach(function (v) { up[0][v] = parent[v]; });
+      for (var kk = 1; kk < LOG; kk++) {
+        nodes.forEach(function (v) { up[kk][v] = up[kk - 1][up[kk - 1][v]]; });
+      }
+
+      function read(role) {
+        var input = byRole(role);
+        var x = Number(input.value);
+        if (!Number.isInteger(x) || x < 1 || x > 17) {
+          input.value = role === "u" ? 17 : 13;
+          return Number(input.value);
+        }
+        return x;
+      }
+
+      function makeState(title, u, v, active, answer) {
+        return { title:title, u:u, v:v, active:active.slice(), answer:answer || null };
+      }
+
+      function trace(u0, v0) {
+        var states = [];
+        var u = u0, v = v0;
+        states.push(makeState("Start from the two query vertices.", u, v, [u, v], null));
+        if (depth[u] < depth[v]) {
+          var tmp = u; u = v; v = tmp;
+          states.push(makeState("Swap so that `u` is not shallower than `v`.", u, v, [u, v], null));
+        }
+        var diff = depth[u] - depth[v];
+        for (var k = LOG - 1; k >= 0; k--) {
+          if (diff & (1 << k)) {
+            var old = u;
+            u = up[k][u];
+            states.push(makeState("Lift the deeper vertex by `2^" + k + "`: `" + old + " -> " + u + "`.", u, v, [old, u, v], null));
+          }
+        }
+        if (u === v) {
+          states.push(makeState("The vertices coincide after depth equalization.", u, v, [u], u));
+          return states;
+        }
+        for (var j = LOG - 1; j >= 0; j--) {
+          if (up[j][u] !== up[j][v]) {
+            var ou = u, ov = v;
+            u = up[j][u];
+            v = up[j][v];
+            states.push(makeState("Their `2^" + j + "`-th ancestors differ, so lift both vertices.", u, v, [ou, ov, u, v], null));
+          }
+        }
+        states.push(makeState("The two vertices are now different children of the LCA.", u, v, [u, v, parent[u]], parent[u]));
+        return states;
+      }
+
+      var states = trace(17, 13);
+      var index = 0;
+
+      function svgEl(name, attrs) {
+        var el = document.createElementNS(svgNS, name);
+        Object.keys(attrs || {}).forEach(function (k) { el.setAttribute(k, attrs[k]); });
+        return el;
+      }
+
+      function edgeActive(s, a, b) {
+        if (!s.active.length) return false;
+        return has(s.active, a) && has(s.active, b) && (parent[a] === b || parent[b] === a);
+      }
+
+      function nodeClass(s, v) {
+        if (s.answer === v) return "lcav-node lcav-node-answer";
+        if (v === s.u || v === s.v) return "lcav-node lcav-node-current";
+        if (has(s.active, v)) return "lcav-node lcav-node-jump";
+        return "lcav-node";
+      }
+
+      function draw(s) {
+        var target = byRole("graph");
+        target.innerHTML = "";
+        var svg = svgEl("svg", { viewBox:"0 0 900 500", role:"img", "aria-label":"Lowest common ancestor visualizer" });
+        edges.forEach(function (e) {
+          var a = pos[e[0]], b = pos[e[1]];
+          svg.appendChild(svgEl("line", { x1:a[0], y1:a[1], x2:b[0], y2:b[1], class: edgeActive(s,e[0],e[1]) ? "lcav-edge lcav-edge-active" : "lcav-edge" }));
+        });
+        nodes.forEach(function (v) {
+          var p = pos[v], g = svgEl("g", { class:nodeClass(s,v) });
+          g.appendChild(svgEl("circle", { cx:p[0], cy:p[1], r:24 }));
+          var name = svgEl("text", { x:p[0], y:p[1] - 5, class:"lcav-name" });
+          name.textContent = String(v);
+          var dep = svgEl("text", { x:p[0], y:p[1] + 12, class:"lcav-depth" });
+          dep.textContent = "d=" + depth[v];
+          g.appendChild(name);
+          g.appendChild(dep);
+          svg.appendChild(g);
+        });
+        target.appendChild(svg);
+      }
+
+      function render() {
+        var s = states[index];
+        byRole("status").textContent = index + " / " + (states.length - 1);
+        byRole("pair").innerHTML = code("(" + s.u + ", " + s.v + ")");
+        byRole("desc").innerHTML = code(s.title);
+        byRole("answer").innerHTML = s.answer ? code("LCA = " + s.answer) : code("-");
+        byRole("prev").disabled = index === 0;
+        byRole("next").disabled = index === states.length - 1;
+        draw(s);
+      }
+
+      byRole("query").addEventListener("click", function () {
+        states = trace(read("u"), read("v"));
+        index = 0;
+        render();
+      });
+      byRole("prev").addEventListener("click", function () { if (index > 0) { index -= 1; render(); } });
+      byRole("next").addEventListener("click", function () { if (index < states.length - 1) { index += 1; render(); } });
+      byRole("reset").addEventListener("click", function () { index = 0; render(); });
+      render();
+    })();
+  </script>
+</div>
+
+</div>
+      
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/computer-science/lowest-common-ancestor.html" class="heading flip-title ellipsis" title="Lowest Common Ancestor">Lowest Common Ancestor</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-mathematics-convexity-of-a-function-and-the-second-derivative-test" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/mathematics/convexity-of-a-function-and-the-second-derivative-test.html" class="flip-title">
         Convexity of a Function and the Second Derivative Test
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Calculus 3.7</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Calculus 3.8</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2025-11-29T00:00:00+09:00">29 Nov 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-calculus/" class="flip-title">Calculus</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/mathematics/convexity-of-a-function-and-the-second-derivative-test.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2025-11-29T00:00:00+09:00">29 Nov 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-calculus/" class="flip-title">Calculus</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -728,38 +1311,64 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="266 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   4 min
-</span>
+<time class="readtime" datetime="PT10M" title="605 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  10 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#convex-and-concave-functions" data-excerpt-toc-id="markdown-toc-convex-and-concave-functions">Convex and Concave Functions</a></li>
+</ul>
 
+<h2 data-excerpt-heading="convex-and-concave-functions">Convex and Concave Functions</h2>
+
+<p>Let $I\subseteq\mathbb{R}$ be an interval.
+A function $f:I\to\mathbb{R}$ is <strong>convex</strong>, or <strong>concave up</strong>, if:</p>
+
+<p>\[
+f((1-t)x+ty)\le(1-t)f(x)+tf(y)
+\qquad(x,y\in I,\ 0\le t\le1)
+\]</p>
+
+<p>Thus the graph lies on or below every chord joining two of its points.
+The function is <strong>concave</strong>, or <strong>concave down</strong>, if the inequality is reversed.
+Equivalently, $f$ is concave if and only if $-f$ is convex.
+If the convexity inequality is strict whenever $x\ne y$ and $0&lt;t&lt;1$, then $f$ is <strong>strictly convex</strong>.
+Strict concavity is defined similarly.</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/mathematics/convexity-of-a-function-and-the-second-derivative-test.html">Convexity of a Function and the Second Derivative Test</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/convexity-of-a-function-and-the-second-derivative-test.html" class="heading flip-title ellipsis" title="Convexity of a Function and the Second Derivative Test">Convexity of a Function and the Second Derivative Test</a>
+</p>
     </footer>
   
 </article>
@@ -771,31 +1380,20 @@
 
 
 
-<article id="post-computer-science-sparse-table" class="page post mb6" role="article">
+<article id="post-computer-science-sparse-table" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/computer-science/sparse-table.html" class="flip-title">
         Sparse Table
-        
       </a>
     </h1>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2025-11-29T00:00:00+09:00">29 Nov 2025</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/sparse-table.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2025-11-29T00:00:00+09:00">29 Nov 2025</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -811,38 +1409,54 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="537 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   8 min
-</span>
+<time class="readtime" datetime="PT14M" title="879 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  14 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#introduction" data-excerpt-toc-id="markdown-toc-introduction">Introduction</a></li>
+</ul>
 
+<h2 data-excerpt-heading="introduction">Introduction</h2>
+
+<p>A <strong>sparse table</strong> is a data structure for static range queries.
+It preprocesses the aggregate values of all intervals whose lengths are powers of two.
+It does not support efficient updates, but it can answer many static queries very fast.</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/sparse-table.html">Sparse Table</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/computer-science/sparse-table.html" class="heading flip-title ellipsis" title="Sparse Table">Sparse Table</a>
+</p>
     </footer>
   
 </article>
@@ -854,34 +1468,22 @@
 
 
 
-<article id="post-mathematics-monotonic-functions-and-the-first-derivative-test" class="page post mb6" role="article">
+<article id="post-mathematics-monotonic-functions-and-the-first-derivative-test" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/mathematics/monotonic-functions-and-the-first-derivative-test.html" class="flip-title">
         Monotonic Functions and the First Derivative Test
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Calculus 3.6</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Calculus 3.7</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2025-11-28T00:00:00+09:00">28 Nov 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-calculus/" class="flip-title">Calculus</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/mathematics/monotonic-functions-and-the-first-derivative-test.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2025-11-28T00:00:00+09:00">28 Nov 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-calculus/" class="flip-title">Calculus</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -897,38 +1499,53 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="122 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   2 min
-</span>
+<time class="readtime" datetime="PT5M" title="304 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  5 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#monotonicity-and-the-first-derivative" data-excerpt-toc-id="markdown-toc-monotonicity-and-the-first-derivative">Monotonicity and the First Derivative</a></li>
+</ul>
 
+<h2 data-excerpt-heading="monotonicity-and-the-first-derivative">Monotonicity and the First Derivative</h2>
+
+<p>As another corollary to the Mean Value Theorem, we can show that the functions with positive derivatives are increasing and those with negative derivatives are decreasing.
+Formally, suppose $f$ is continuous on $[a, b]$ and differentiable on $(a, b)$.</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/mathematics/monotonic-functions-and-the-first-derivative-test.html">Monotonic Functions and the First Derivative Test</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/monotonic-functions-and-the-first-derivative-test.html" class="heading flip-title ellipsis" title="Monotonic Functions and the First Derivative Test">Monotonic Functions and the First Derivative Test</a>
+</p>
     </footer>
   
 </article>
@@ -940,31 +1557,20 @@
 
 
 
-<article id="post-computer-science-strongly-connected-components" class="page post mb6" role="article">
+<article id="post-computer-science-strongly-connected-components" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/computer-science/strongly-connected-components.html" class="flip-title">
         Strongly Connected Components
-        
       </a>
     </h1>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2025-11-28T00:00:00+09:00">28 Nov 2025</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/strongly-connected-components.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2025-11-28T00:00:00+09:00">28 Nov 2025</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -980,38 +1586,53 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="1693 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   28 min
-</span>
+<time class="readtime" datetime="PT33M" title="1983 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  33 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#introduction" data-excerpt-toc-id="markdown-toc-introduction">Introduction</a></li>
+</ul>
 
+<h2 data-excerpt-heading="introduction">Introduction</h2>
+
+<p>In the theory of directed graphs, a graph is said to be <strong>strongly connected</strong> if there is a path from each vertex in the graph to every other vertex.
+The <strong>strongly connected components(SCC)</strong> of a directed graph are the maximal partitions of the graph such that each partitioned subgraph is strongly connected.</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/strongly-connected-components.html">Strongly Connected Components</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/computer-science/strongly-connected-components.html" class="heading flip-title ellipsis" title="Strongly Connected Components">Strongly Connected Components</a>
+</p>
     </footer>
   
 </article>
@@ -1023,34 +1644,22 @@
 
 
 
-<article id="post-mathematics-the-mean-value-theorem" class="page post mb6" role="article">
+<article id="post-mathematics-the-mean-value-theorem" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/mathematics/the-mean-value-theorem.html" class="flip-title">
         The Mean Value Theorem
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Calculus 3.5</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Calculus 3.6</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2025-11-27T00:00:00+09:00">27 Nov 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-calculus/" class="flip-title">Calculus</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/mathematics/the-mean-value-theorem.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2025-11-27T00:00:00+09:00">27 Nov 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-calculus/" class="flip-title">Calculus</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -1066,38 +1675,56 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="353 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   5 min
-</span>
+<time class="readtime" datetime="PT5M" title="340 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  5 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#rolles-theorem" data-excerpt-toc-id="markdown-toc-rolles-theorem">Rolle’s Theorem</a></li>
+</ul>
 
+<h2 data-excerpt-heading="rolles-theorem">Rolle’s Theorem</h2>
+
+<p><strong>Rolle’s Theorem</strong> is a Lemma that serves as a foundation for the Mean Value Theorem.</p>
+<blockquote>
+  <p>Let $f$ be a continuous function on the closed interval $[a, b]$ and differentiable on the open interval $(a, b)$.
+If $f(a) = f(b)$, then there exists at least one point $c \in (a, b)$ such that $f^\prime(c) = 0$.</p>
+</blockquote>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/mathematics/the-mean-value-theorem.html">The Mean Value Theorem</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/the-mean-value-theorem.html" class="heading flip-title ellipsis" title="The Mean Value Theorem">The Mean Value Theorem</a>
+</p>
     </footer>
   
 </article>
@@ -1109,31 +1736,20 @@
 
 
 
-<article id="post-computer-science-topological-sorting" class="page post mb6" role="article">
+<article id="post-computer-science-topological-sorting" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/computer-science/topological-sorting.html" class="flip-title">
         Topological Sorting
-        
       </a>
     </h1>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2025-11-27T00:00:00+09:00">27 Nov 2025</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/topological-sorting.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2025-11-27T00:00:00+09:00">27 Nov 2025</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -1149,370 +1765,54 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="1113 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   18 min
-</span>
+<time class="readtime" datetime="PT19M" title="1175 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  19 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#introduction" data-excerpt-toc-id="markdown-toc-introduction">Introduction</a></li>
+</ul>
 
+<h2 data-excerpt-heading="introduction">Introduction</h2>
 
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/topological-sorting.html">Topological Sorting</a>
+<p><strong>Topological sorting</strong> is a linear ordering of the vertices in a <em>directed acyclic graph (DAG)</em> such that for every directed edge
+$u \to v$, vertex $u$ comes before vertex $v$ in the ordering.
+A topological ordering is not unique; there can be multiple valid orderings for a given DAG.</p>
 
-      </p>
-    </footer>
-  
-</article>
-
-
-  
-
-
-
-
-
-<article id="post-computer-science-euler-tour-technique" class="page post mb6" role="article">
-  <header>
-    <h1 class="post-title flip-project-title">
-      <a href="/computer-science/euler-tour-technique.html" class="flip-title">
-        Euler Tour Technique
-        
-      </a>
-    </h1>
-
-    <div class="post-date">
-      
-      <span class="ellipsis mr1">
-        <time datetime="2025-11-26T00:00:00+09:00">26 Nov 2025</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/euler-tour-technique.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
-        <!--
-  Calculate the post's reading time, and display the word count in tooltip
- -->
-
-
-
-<!-- words per minute  -->
-
-
-
-
-
-
-
-
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="346 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   5 min
-</span>
-
-      </span>
-    </div>
+</div>
 
     
     
 
     
-
-
-
-  <div class="hr pb0"></div>
-
-
-  </header>
-
-  
     
-
-
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/euler-tour-technique.html">Euler Tour Technique</a>
-
-      </p>
-    </footer>
-  
-</article>
-
-
-  
-
-
-
-
-
-<article id="post-computer-science-mos-algorithm" class="page post mb6" role="article">
-  <header>
-    <h1 class="post-title flip-project-title">
-      <a href="/computer-science/mos-algorithm.html" class="flip-title">
-        Mo's Algorithm
-        
-      </a>
-    </h1>
-
-    <div class="post-date">
-      
-      <span class="ellipsis mr1">
-        <time datetime="2025-11-12T00:00:00+09:00">12 Nov 2025</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/mos-algorithm.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
-        <!--
-  Calculate the post's reading time, and display the word count in tooltip
- -->
-
-
-
-<!-- words per minute  -->
-
-
-
-
-
-
-
-
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="830 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   13 min
-</span>
-
-      </span>
-    </div>
-
-    
-    
-
-    
-
-
-
-  <div class="hr pb0"></div>
-
-
-  </header>
-
-  
-    
-
-
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/mos-algorithm.html">Mo's Algorithm</a>
-
-      </p>
-    </footer>
-  
-</article>
-
-
-  
-
-
-
-
-
-<article id="post-computer-science-merge-sort-tree" class="page post mb6" role="article">
-  <header>
-    <h1 class="post-title flip-project-title">
-      <a href="/computer-science/merge-sort-tree.html" class="flip-title">
-        Merge Sort Tree
-        
-      </a>
-    </h1>
-
-    <div class="post-date">
-      
-      <span class="ellipsis mr1">
-        <time datetime="2025-11-12T00:00:00+09:00">12 Nov 2025</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/merge-sort-tree.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
-        <!--
-  Calculate the post's reading time, and display the word count in tooltip
- -->
-
-
-
-<!-- words per minute  -->
-
-
-
-
-
-
-
-
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="689 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   11 min
-</span>
-
-      </span>
-    </div>
-
-    
-    
-
-    
-
-
-
-  <div class="hr pb0"></div>
-
-
-  </header>
-
-  
-    
-
-
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/merge-sort-tree.html">Merge Sort Tree</a>
-
-      </p>
-    </footer>
-  
-</article>
-
-
-  
-
-
-
-
-
-<article id="post-computer-science-PS-mertens-trick" class="page post mb6" role="article">
-  <header>
-    <h1 class="post-title flip-project-title">
-      <a href="/computer-science/PS-mertens-trick.html" class="flip-title">
-        PS: Mertens Trick
-        
-      </a>
-    </h1>
-
-    <div class="post-date">
-      
-      <span class="ellipsis mr1">
-        <time datetime="2025-11-11T00:00:00+09:00">11 Nov 2025</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-problem-solving/" class="flip-title">Problem Solving</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/PS-mertens-trick.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
-        <!--
-  Calculate the post's reading time, and display the word count in tooltip
- -->
-
-
-
-<!-- words per minute  -->
-
-
-
-
-
-
-
-
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="1608 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   26 min
-</span>
-
-      </span>
-    </div>
-
-    
-    
-
-    
-
-
-
-  <div class="hr pb0"></div>
-
-
-  </header>
-
-  
-    
-
-
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/PS-mertens-trick.html">PS: Mertens Trick</a>
-
-      </p>
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/computer-science/topological-sorting.html" class="heading flip-title ellipsis" title="Topological Sorting">Topological Sorting</a>
+</p>
     </footer>
   
 </article>
@@ -1581,7 +1881,10 @@
 <script src="/assets/js/hydejack-9.1.6.js" type="module"></script>
 <script src="/assets/js/LEGACY-hydejack-9.1.6.js" nomodule defer></script>
 <script src="/assets/js/sidebar-folder.js"></script>
-<script src="/assets/js/clap-button.js"></script>
+<script src="/assets/js/clap-button.js" defer></script>
+
+  <script src="/assets/js/post-search.js?v=1796291122" defer></script>
+
 <script src="/assets/js/katex.js"></script>
 
   <script src="/assets/js/lightbox.js"></script>
@@ -1607,7 +1910,6 @@
   document
     .getElementById("_pushState")
     .addEventListener("hy-push-state-load", function () {
-      get_clap_count();
       apply_lightbox();
     });
   document
@@ -2065,29 +2367,10 @@
 </template>
 
   
-  
-    <template id="_search-template">
-  <button id="_search" class="nav-btn no-hover">
-    <label class="sr-only" for="_search-input">Search</label>
-    <span class="icon-search"></span>
-  </button>
-  <div id="_search-box">
-    <div class="nav-btn">
-      <span class="icon-search"></span>
-    </div>
-    <input id="_search-input" type="search" class="form-control form-control-lg nav-btn" placeholder="Type something…">
-    <button type="reset" class="nav-btn no-hover">
-      <span class="sr-only">Close</span>
-      <span class="icon-cross"></span>
-    </button>
-  </div>
-  <div id="_hits"></div>
-</template>
-
-  
 </div>
 
 <script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer></script>
 <div class="elfsight-app-72805aa7-c85a-4e3d-ac49-24dba36d6185" data-elfsight-app-lazy></div>
+
 </body>
 </html>

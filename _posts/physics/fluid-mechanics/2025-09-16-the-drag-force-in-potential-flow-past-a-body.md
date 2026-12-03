@@ -7,7 +7,6 @@ categories: physics
 tags: fluid-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -16,6 +15,8 @@ tags: fluid-mechanics
 Let's consider the problem of irrotational, incompressible and ideal fluid flow past a stationary body.
 By shifting to a reference where body is moving with a constant velocity through a fluid at rest at infinity, we can analyze the flow characteristics around the body.
 In this scenario, we denote the velocity of the body as $\b{u}$ and the fluid velocity as $\b{v}$.
+
+<!--more-->
 
 ## Governing Equations
 

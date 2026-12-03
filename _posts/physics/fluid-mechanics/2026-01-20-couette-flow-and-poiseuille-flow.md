@@ -7,7 +7,6 @@ categories: physics
 tags: fluid-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -20,6 +19,8 @@ Assume a steady one-dimensional velocity field
 \\[
 \b{v}=v(y)\hat{\b{x}}.
 \\]
+
+<!--more-->
 
 The equation of continuity is identically satisfied.
 The incompressible Navier--Stokes equation reduces to

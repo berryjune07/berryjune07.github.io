@@ -7,7 +7,6 @@ categories: physics
 tags: elementary-physics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -16,6 +15,8 @@ tags: elementary-physics
 **Measurements** are the process of obtaining the value of a physical quantity.
 Measurements are made with _instruments_, which are calibrated to a standard unit of measurement.
 The value of a measurement is expressed as a number and a unit.
+
+<!--more-->
 
 ## Significant Figures
 

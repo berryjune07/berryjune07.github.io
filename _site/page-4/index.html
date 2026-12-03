@@ -7,6 +7,7 @@
 
 
 
+
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
   
@@ -35,7 +36,7 @@
 <meta name="twitter:card" content="summary">
 <meta property="twitter:title" content="Home">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Jiho Jun"},"description":"noting down my thoughts and experiences","headline":"Home","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/berry.jpg"},"name":"Jiho Jun"},"url":"http://localhost:4000/page-4/"}</script>
+{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Jiho Jun"},"description":"noting down my thoughts and experiences","headline":"Home","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/notebook-logo.png"},"name":"Jiho Jun"},"url":"http://localhost:4000/page-4/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -71,10 +72,10 @@
 <link type="application/atom+xml" rel="alternate" href="http://localhost:4000/feed.xml" title="Jiho's Blog">
 
 
-<link rel="shortcut icon" href="/assets/icons/favicon.ico">
-<link rel="apple-touch-icon" href="/assets/icons/icon-192x192.png">
+<link rel="shortcut icon" href="/assets/icons/notebook.ico">
+<link rel="apple-touch-icon" href="/assets/icons/notebook-192x192.png">
 
-<link rel="manifest" href="/assets/site.webmanifest">
+<link rel="manifest" href="/assets/site.webmanifest?v=notebook">
 
 <link rel="dns-prefetch" href="https://fonts.googleapis.com">
 <link rel="dns-prefetch" href="https://fonts.gstatic.com">
@@ -84,9 +85,6 @@
 
 
 <link rel="preload" href="/assets/img/swipe.svg" as="image" id="_hrefSwipeSVG">
-
-  <link rel="dns-prefetch" href="/assets/js/search-worker-9.1.6.js" as="worker" id="_hrefSearch">
-
 
 
 
@@ -122,13 +120,8 @@
   w._noDrawer = false;
   w._noNavbar = false;
   w._noToc = false;
-  w._noSearch = false;
+  w._noSearch = true;
   w._advertise = false;
-  w._search = {
-    DATA_URL: '/assets/sitedata.json?no-cache',
-    STORAGE_KEY: 'mini-search/',
-    INDEX_KEY: 'index--2026-11-30T21:10:06+09:00',
-  };
 }(window);</script>
 
 <!-- font awesome -->
@@ -149,6 +142,7 @@
   });
 </script>
 
+
 <!--[if gt IE 8]><!---->
 
   
@@ -156,10 +150,16 @@
 
 
 
-<link rel="stylesheet" href="/assets/css/hydejack-9.1.6.css" id="_stylePreload">
+<link rel="stylesheet" href="/assets/css/hydejack-9.1.6.css?v=1796291122" id="_stylePreload">
 <link rel="stylesheet" href="/assets/icomoon/style.css" id="_iconsPreload">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab:700%7CNoto+Sans+KR%7CJetBrains+Mono%7CNanum+Gothic+Coding&amp;display=swap" id="_fontsPreload">
 
+
+
+
+  <style id="_postSearchStyle">#_navbar.post-search-open{transform:none !important}#_navbar.post-search-open .nav-btn-bar>.nav-btn{visibility:hidden}.post-search{position:absolute;z-index:1;inset:0 0 auto;width:auto;margin:0;max-height:var(--post-search-viewport, 100vh);max-height:var(--post-search-viewport, 100dvh);overflow:hidden;border:1px solid var(--border-color);border-top:0;border-radius:0 0 .4rem .4rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.7rem 1.6rem rgba(0,0,0,0.16)}.post-search[hidden]{display:none}.post-search:not([hidden]){display:flex;flex-direction:column;animation:post-search-enter 180ms ease-out}.post-search__fields{display:grid;grid-template-columns:minmax(0, 1fr) auto auto;align-items:center;flex:none;gap:.6rem;min-height:calc(var(--post-search-toolbar-height, 5rem) - 1px);margin:0;padding:.5rem 1rem}.post-search__query,.post-search__scope{position:relative;display:block;min-width:0;margin:0;color:var(--body-color)}.post-search__query .icon-search{position:absolute;inset-inline-start:.7rem;top:50%;transform:translateY(-50%);color:var(--gray);pointer-events:none}.post-search__scope{width:9.25rem}.post-search__scope::after{content:"";position:absolute;inset-inline-end:.85rem;top:50%;width:.42rem;height:.42rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-70%) rotate(45deg);pointer-events:none}.post-search__query input,.post-search__scope select{width:100%;min-height:44px;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:inherit;font:inherit}.post-search__query input{padding:.38rem .6rem .38rem 2.15rem}.post-search__scope select{appearance:none;height:44px;padding:0 1.9rem 0 .65rem;background:color-mix(in srgb, var(--body-bg) 96%, var(--body-color));cursor:pointer;font-size:.875rem;line-height:normal}.post-search__scope select:hover,.post-search__close:hover{background:color-mix(in srgb, var(--body-bg) 91%, var(--body-color))}.post-search__close{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:.3rem;background:transparent;color:var(--gray);cursor:pointer}.post-search__fields :focus-visible{outline:2px solid var(--accent-color);outline-offset:2px}.post-search__status{flex:none;margin:0;padding:.38rem 1rem;border-top:1px solid var(--border-color);color:var(--gray);font-size:.85rem}.post-search__status:empty{display:none}.post-search__results{min-height:0;overflow-y:auto;overscroll-behavior:contain;margin:0;padding:0 1rem;list-style:none}.post-search__results li{padding:.8rem 0;border-top:1px solid var(--border-color);overflow-wrap:anywhere}.post-search__results a{color:var(--body-color);text-decoration:underline;text-decoration-color:var(--accent-color);text-underline-offset:.2em}.post-search__results p{margin:.4rem 0 0;color:var(--gray);font-size:.88rem}.post-search__metadata{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.15rem .85rem;margin-top:.2rem;color:var(--gray);font-size:.8rem;line-height:1.4}.post-search__metadata time{margin-inline-start:auto;white-space:nowrap}@supports (appearance: base-select){.post-search__scope select,.post-search__scope select::picker(select){appearance:base-select}.post-search__scope select{display:flex;align-items:center}.post-search__scope select::picker-icon{display:none}.post-search__scope select::picker(select){margin-top:.25rem;padding:.2rem;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.3rem 1rem rgba(0,0,0,0.15)}.post-search__scope option{padding:.5rem .6rem;border-radius:.2rem;cursor:pointer}.post-search__scope option:checked,.post-search__scope option:hover,.post-search__scope option:focus-visible{background:color-mix(in srgb, var(--body-bg) 89%, var(--body-color))}}@media (max-width: 30rem){.post-search__fields{gap:.35rem;padding-inline:.65rem}}@media (max-width: 22.5rem){.post-search__fields{grid-template-columns:minmax(0, 1fr) auto}.post-search__query{grid-column:1 / -1}.post-search__scope{justify-self:start}}@keyframes post-search-enter{from{transform:translateY(-0.75rem);opacity:0}to{transform:translateY(0);opacity:1}}@media (prefers-reduced-motion: reduce){.post-search:not([hidden]){animation:none}}
+
+</style>
 
 
 
@@ -191,13 +191,13 @@
 
 
 
-<div class="sidebar-bg " style="background:url('/assets/img/busan.jpg') center / cover"></div>
+<div class="sidebar-bg" style="background:center / cover url(/assets/img/note.jpg)"></div>
 
     <div class="sidebar-sticky no-fouc">
   <div class="sidebar-about">
     
       <a class="no-hover" href="/" tabindex="-1">
-        <img src="/assets/img/berry.jpg" class="avatar" alt="Jiho's Blog" width="120" height="120" loading="lazy">
+        <img src="/assets/img/notebook-logo.png" class="avatar" alt="Jiho's Blog" width="120" height="120" loading="lazy">
       </a>
     
     <a class="sidebar-title" href="/"><h2 class="h1">Jiho's Blog</h2></a>
@@ -567,7 +567,7 @@
   
 
   <li>
-    <a href="https://github.com/phylosopher07" title="GitHub" class="no-mark-external">
+    <a href="https://github.com/pianoforte0203" title="GitHub" class="no-mark-external">
       <span class="icon-github"></span>
       <span class="sr-only">GitHub</span>
     </a>
@@ -652,6 +652,34 @@
         <span class="sr-only">Navigation</span>
         <span class="icon-menu"></span>
       </a>
+      
+        <button type="button" class="nav-btn no-hover" id="post-search-open" aria-label="Search posts" aria-controls="post-search" aria-expanded="false">
+          <span class="icon-search" aria-hidden="true"></span>
+        </button>
+        <div class="post-search" id="post-search" hidden data-index-url="/assets/sitedata.json?v=1796291122">
+  <form class="post-search__fields" role="search" aria-label="Search posts">
+    <label class="post-search__query" for="post-search-query">
+      <span class="sr-only">Search query</span>
+      <span class="icon-search" aria-hidden="true"></span>
+      <input type="search" id="post-search-query" placeholder="Search…" autocomplete="off">
+    </label>
+    <label class="post-search__scope" for="post-search-scope">
+      <span class="sr-only">Search in</span>
+      <select id="post-search-scope">
+        <option value="both">Title + Content</option>
+        <option value="title">Title</option>
+        <option value="content">Content</option>
+      </select>
+    </label>
+    <button type="button" class="post-search__close" aria-label="Close search">
+      <span class="icon-cross" aria-hidden="true"></span>
+    </button>
+  </form>
+  <p class="post-search__status" role="status"></p>
+  <ul class="post-search__results"></ul>
+</div>
+
+      
       <div class="nav-span"></div>
     </div>
   </div>
@@ -685,34 +713,1127 @@
 
 
 
-<article id="post-physics-couette-flow-and-poiseuille-flow" class="page post mb6" role="article">
+<article id="post-mathematics-linear-combination-and-independence" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/mathematics/linear-combination-and-independence.html" class="flip-title">
+        Linear Combination and Independence
+      </a>
+    </h1>
+    
+      <p class="post-classification">Linear Algebra 1.3</p>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2026-03-16T00:00:00+09:00">16 Mar 2026</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-linear-algebra/" class="flip-title">Linear Algebra</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT15M" title="914 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  15 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#linear-combination-and-span" data-excerpt-toc-id="markdown-toc-linear-combination-and-span">Linear combination and span</a></li>
+</ul>
+
+<h2 data-excerpt-heading="linear-combination-and-span">Linear combination and span</h2>
+
+<p>Given a subset $S \subseteq V$ of a vector space $V$, a <strong>linear combination</strong> of the vectors in $S$ is any vector that can be expressed as a finite sum of scalar multiples of vectors in $S$.</p>
+
+</div>
+
+    
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/linear-combination-and-independence.html" class="heading flip-title ellipsis" title="Linear Combination and Independence">Linear Combination and Independence</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-computer-science-ternary-search" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/computer-science/ternary-search.html" class="flip-title">
+        Ternary Search
+      </a>
+    </h1>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2026-02-25T00:00:00+09:00">25 Feb 2026</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT13M" title="838 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  13 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#introduction" data-excerpt-toc-id="markdown-toc-introduction">Introduction</a></li>
+</ul>
+
+<h2 data-excerpt-heading="introduction">Introduction</h2>
+
+<p><strong>Ternary search</strong> is an algorithm for optimizing a unimodal function.
+Let $D$ be an ordered domain and let</p>
+
+<p>\[
+f:D\to \mathbb{R}.
+\]</p>
+
+<p>For a maximum problem, $f$ is unimodal if there exists a point $p$ such that $f$ is nondecreasing before $p$ and nonincreasing after $p$.
+Equivalently, the values have only one peak region.
+For a minimum problem, the inequalities are reversed.</p>
+
+</div>
+
+    
+    
+      
+      
+        <div class="post-preview__visualizer">
+<div id="ternary-search-visualizer" class="tsv-panel">
+  <div class="tsv-toolbar">
+    <button type="button" data-action="mode">Discrete</button>
+    <button type="button" data-action="prev">Prev</button>
+    <button type="button" data-action="step">Step</button>
+    <button type="button" data-action="run">Run</button>
+    <button type="button" data-action="reset">Reset</button>
+    <button type="button" data-action="random">Random</button>
+    <span class="tsv-status" data-role="status"></span>
+  </div>
+  <canvas aria-label="Ternary search visualizer"></canvas>
+</div>
+
+<style>
+  .tsv-panel {
+    width: 100%;
+    max-width: 760px;
+    margin: 1.25rem auto;
+    border: 1px solid #d8dee8;
+    border-radius: 8px;
+    background: #f8fafc;
+    overflow: hidden;
+  }
+
+  .tsv-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.65rem;
+    border-bottom: 1px solid #d8dee8;
+    background: #eef3f8;
+  }
+
+  .tsv-toolbar button {
+    border: 1px solid #b9c5d6;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #1f2937;
+    font: inherit;
+    font-size: 0.85rem;
+    line-height: 1;
+    padding: 0.45rem 0.65rem;
+    cursor: pointer;
+  }
+
+  .tsv-toolbar button:hover {
+    background: #e6edf5;
+  }
+
+  .tsv-status {
+    margin-left: auto;
+    color: #475569;
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+
+  .tsv-panel canvas {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #ffffff;
+  }
+</style>
+
+<script>
+(() => {
+  const root = document.getElementById("ternary-search-visualizer");
+  if (!root) return;
+
+  const canvas = root.querySelector("canvas");
+  const ctx = canvas.getContext("2d");
+  const status = root.querySelector("[data-role='status']");
+  const buttons = root.querySelectorAll("button[data-action]");
+  const modeButton = root.querySelector("button[data-action='mode']");
+
+  let mode = "continuous";
+  let step = 0;
+  let timer = null;
+  let states = [];
+
+  let continuousData = {
+    lo: 0,
+    hi: 100,
+    peak: 58,
+    height: 92,
+    curvature: 0.035
+  };
+
+  let discreteData = {
+    values: [9, 15, 23, 34, 48, 63, 79, 91, 84, 72, 55, 39, 26, 18, 11]
+  };
+
+  function f(x) {
+    const d = x - continuousData.peak;
+    return continuousData.height - continuousData.curvature * d * d;
+  }
+
+  function makeContinuousStates() {
+    let l = continuousData.lo;
+    let r = continuousData.hi;
+    const out = [{phase: "start", l, r, m1: null, m2: null, v1: null, v2: null}];
+    while (r - l > 0.8 && out.length < 34) {
+      const m1 = l + (r - l) / 3;
+      const m2 = r - (r - l) / 3;
+      const v1 = f(m1);
+      const v2 = f(m2);
+      out.push({phase: "compare", l, r, m1, m2, v1, v2});
+      if (v1 < v2) {
+        l = m1;
+        out.push({phase: "discard left", l, r, m1, m2, v1, v2});
+      } else {
+        r = m2;
+        out.push({phase: "discard right", l, r, m1, m2, v1, v2});
+      }
+    }
+    out.push({phase: "done", l, r, m1: null, m2: null, v1: null, v2: null});
+    return out;
+  }
+
+  function makeDiscreteStates() {
+    const a = discreteData.values;
+    let l = 0;
+    let r = a.length - 1;
+    const out = [{phase: "start", l, r, m1: null, m2: null}];
+    while (r - l > 3) {
+      const m1 = l + Math.floor((r - l) / 3);
+      const m2 = r - Math.floor((r - l) / 3);
+      out.push({phase: "compare", l, r, m1, m2});
+      if (a[m1] < a[m2]) {
+        l = m1;
+        out.push({phase: "discard left", l, r, m1, m2});
+      } else {
+        r = m2;
+        out.push({phase: "discard right", l, r, m1, m2});
+      }
+    }
+    let best = l;
+    for (let i = l + 1; i <= r; i++) {
+      if (a[i] > a[best]) best = i;
+    }
+    out.push({phase: "scan remainder", l, r, m1: null, m2: null, best});
+    out.push({phase: "done", l, r, m1: null, m2: null, best});
+    return out;
+  }
+
+  function rebuild() {
+    stop();
+    states = mode === "continuous" ? makeContinuousStates() : makeDiscreteStates();
+    step = 0;
+    draw();
+  }
+
+  function randomize() {
+    stop();
+    if (mode === "continuous") {
+      continuousData = {
+        lo: 0,
+        hi: 100,
+        peak: 20 + Math.random() * 60,
+        height: 82 + Math.random() * 16,
+        curvature: 0.025 + Math.random() * 0.025
+      };
+    } else {
+      const n = 12 + Math.floor(Math.random() * 7);
+      const peak = 2 + Math.floor(Math.random() * (n - 4));
+      const values = [];
+      for (let i = 0; i < n; i++) {
+        const d = Math.abs(i - peak);
+        const noise = Math.floor(Math.random() * 3);
+        values.push(92 - d * d * 3 - d * 6 - noise);
+      }
+      discreteData = {values};
+    }
+    rebuild();
+  }
+
+  function fitCanvas() {
+    const ratio = window.devicePixelRatio || 1;
+    const rect = canvas.getBoundingClientRect();
+    canvas.width = Math.max(1, Math.floor(rect.width * ratio));
+    canvas.height = Math.max(1, Math.floor(rect.height * ratio));
+    ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    draw();
+  }
+
+  function drawText(text, x, y, color, size, align) {
+    ctx.fillStyle = color;
+    ctx.font = `${size}px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
+    ctx.textAlign = align || "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText(text, x, y);
+  }
+
+  function drawContinuous(state, rect) {
+    const pad = 46;
+    const top = 38;
+    const bottom = rect.height - 48;
+    const lo = continuousData.lo;
+    const hi = continuousData.hi;
+    const yMin = 0;
+    const yMax = 100;
+    const sx = x => pad + (x - lo) / (hi - lo) * (rect.width - 2 * pad);
+    const sy = y => bottom - (y - yMin) / (yMax - yMin) * (bottom - top);
+
+    ctx.strokeStyle = "#cbd5e1";
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.moveTo(pad, bottom);
+    ctx.lineTo(rect.width - pad, bottom);
+    ctx.stroke();
+
+    ctx.fillStyle = "rgba(148, 163, 184, 0.13)";
+    ctx.fillRect(sx(state.l), top, sx(state.r) - sx(state.l), bottom - top);
+
+    ctx.strokeStyle = "#0f172a";
+    ctx.lineWidth = 2.2;
+    ctx.beginPath();
+    for (let i = 0; i <= 160; i++) {
+      const x = lo + (hi - lo) * i / 160;
+      const y = f(x);
+      if (i === 0) ctx.moveTo(sx(x), sy(y));
+      else ctx.lineTo(sx(x), sy(y));
+    }
+    ctx.stroke();
+
+    drawMarker(state.l, "l", "#dc2626");
+    drawMarker(state.r, "r", "#2563eb");
+
+    if (state.m1 !== null) {
+      drawMarker(state.m1, "m1", "#f97316");
+      drawMarker(state.m2, "m2", "#7c3aed");
+      drawPoint(state.m1, state.v1, "#f97316");
+      drawPoint(state.m2, state.v2, "#7c3aed");
+    }
+
+    ctx.setLineDash([5, 5]);
+    ctx.strokeStyle = "#059669";
+    ctx.lineWidth = 1.5;
+    ctx.beginPath();
+    ctx.moveTo(sx(continuousData.peak), top);
+    ctx.lineTo(sx(continuousData.peak), bottom);
+    ctx.stroke();
+    ctx.setLineDash([]);
+    drawText("peak", sx(continuousData.peak), top + 12, "#059669", 13);
+
+    drawText("continuous ternary search for maximum", rect.width / 2, 20, "#0f172a", 15);
+    drawText("current interval length = " + (state.r - state.l).toFixed(2), rect.width / 2, rect.height - 20, "#475569", 13);
+
+    function drawMarker(x, label, color) {
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(sx(x), top);
+      ctx.lineTo(sx(x), bottom);
+      ctx.stroke();
+      drawText(label, sx(x), bottom + 18, color, 13);
+    }
+
+    function drawPoint(x, y, color) {
+      ctx.beginPath();
+      ctx.arc(sx(x), sy(y), 5, 0, Math.PI * 2);
+      ctx.fillStyle = color;
+      ctx.fill();
+      ctx.strokeStyle = "#ffffff";
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+    }
+  }
+
+  function drawDiscrete(state, rect) {
+    const a = discreteData.values;
+    const pad = 34;
+    const top = 38;
+    const bottom = rect.height - 54;
+    const gap = 6;
+    const maxV = Math.max(...a);
+    const minV = Math.min(0, ...a);
+    const barW = (rect.width - 2 * pad - gap * (a.length - 1)) / a.length;
+
+    drawText("integer ternary search for maximum", rect.width / 2, 20, "#0f172a", 15);
+
+    for (let i = 0; i < a.length; i++) {
+      const x = pad + i * (barW + gap);
+      const h = (a[i] - minV) / (maxV - minV) * (bottom - top);
+      let fill = "#e2e8f0";
+      if (i < state.l || i > state.r) fill = "#f1f5f9";
+      if (i === state.m1) fill = "#fdba74";
+      if (i === state.m2) fill = "#c4b5fd";
+      if ((state.phase === "scan remainder" || state.phase === "done") && i >= state.l && i <= state.r) fill = "#bfdbfe";
+      if (state.best === i) fill = "#86efac";
+
+      ctx.fillStyle = fill;
+      ctx.strokeStyle = "#94a3b8";
+      ctx.lineWidth = 1.2;
+      ctx.fillRect(x, bottom - h, barW, h);
+      ctx.strokeRect(x, bottom - h, barW, h);
+
+      drawText(String(i), x + barW / 2, bottom + 15, "#64748b", 11);
+      if (i === state.l) drawText("l", x + barW / 2, bottom + 31, "#dc2626", 12);
+      if (i === state.r) drawText("r", x + barW / 2, bottom + 31, "#2563eb", 12);
+      if (i === state.m1) drawText("m1", x + barW / 2, bottom - h - 12, "#f97316", 12);
+      if (i === state.m2) drawText("m2", x + barW / 2, bottom - h - 12, "#7c3aed", 12);
+    }
+
+    const text = state.phase === "done"
+      ? "best index = " + state.best + ", value = " + a[state.best]
+      : "shrink while r - l > 3, then scan the remaining candidates";
+    drawText(text, rect.width / 2, rect.height - 20, "#475569", 13);
+  }
+
+  function draw() {
+    if (!states.length) rebuild();
+    const state = states[Math.min(step, states.length - 1)];
+    const rect = canvas.getBoundingClientRect();
+    ctx.clearRect(0, 0, rect.width, rect.height);
+    if (mode === "continuous") drawContinuous(state, rect);
+    else drawDiscrete(state, rect);
+
+    status.textContent = (step + 1) + " / " + states.length + "  " + state.phase;
+    modeButton.textContent = mode === "continuous" ? "Discrete" : "Continuous";
+  }
+
+  function stop() {
+    if (timer) clearInterval(timer);
+    timer = null;
+  }
+
+  buttons.forEach(button => {
+    button.addEventListener("click", () => {
+      const action = button.dataset.action;
+      if (action === "mode") {
+        mode = mode === "continuous" ? "discrete" : "continuous";
+        rebuild();
+        return;
+      }
+      if (action === "prev") {
+        stop();
+        step = Math.max(0, step - 1);
+      } else if (action === "step") {
+        stop();
+        step = Math.min(states.length - 1, step + 1);
+      } else if (action === "run") {
+        if (timer) {
+          stop();
+        } else {
+          timer = setInterval(() => {
+            if (step >= states.length - 1) stop();
+            else {
+              step++;
+              draw();
+            }
+          }, 620);
+        }
+      } else if (action === "reset") {
+        rebuild();
+        return;
+      } else if (action === "random") {
+        randomize();
+        return;
+      }
+      draw();
+    });
+  });
+
+  rebuild();
+  new ResizeObserver(fitCanvas).observe(canvas);
+  fitCanvas();
+})();
+</script>
+
+</div>
+      
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/computer-science/ternary-search.html" class="heading flip-title ellipsis" title="Ternary Search">Ternary Search</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-computer-science-binary-search" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/computer-science/binary-search.html" class="flip-title">
+        Binary Search
+      </a>
+    </h1>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2026-02-17T00:00:00+09:00">17 Feb 2026</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT19M" title="1167 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  19 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#introduction" data-excerpt-toc-id="markdown-toc-introduction">Introduction</a></li>
+</ul>
+
+<h2 data-excerpt-heading="introduction">Introduction</h2>
+
+<p><strong>Binary search</strong> is an algorithm for finding a value or a boundary in an ordered search space.
+The essential condition is monotonicity.
+For a predicate</p>
+
+<p>\[
+P:D\to{\operatorname{false},\operatorname{true}},
+\]</p>
+
+</div>
+
+    
+    
+      
+      
+        <div class="post-preview__visualizer">
+<div id="binary-search-visualizer" class="bsv-panel">
+  <div class="bsv-toolbar">
+    <button type="button" data-action="mode">Real Search</button>
+    <button type="button" data-action="prev">Prev</button>
+    <button type="button" data-action="step">Step</button>
+    <button type="button" data-action="run">Run</button>
+    <button type="button" data-action="reset">Reset</button>
+    <button type="button" data-action="random">Random</button>
+    <span class="bsv-status" data-role="status"></span>
+  </div>
+  <canvas aria-label="Binary search visualizer"></canvas>
+</div>
+
+<style>
+  .bsv-panel {
+    width: 100%;
+    max-width: 760px;
+    margin: 1.25rem auto;
+    border: 1px solid #d8dee8;
+    border-radius: 8px;
+    background: #f8fafc;
+    overflow: hidden;
+  }
+
+  .bsv-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.65rem;
+    border-bottom: 1px solid #d8dee8;
+    background: #eef3f8;
+  }
+
+  .bsv-toolbar button {
+    border: 1px solid #b9c5d6;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #1f2937;
+    font: inherit;
+    font-size: 0.85rem;
+    line-height: 1;
+    padding: 0.45rem 0.65rem;
+    cursor: pointer;
+  }
+
+  .bsv-toolbar button:hover {
+    background: #e6edf5;
+  }
+
+  .bsv-status {
+    margin-left: auto;
+    color: #475569;
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+
+  .bsv-panel canvas {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #ffffff;
+  }
+</style>
+
+<script>
+(() => {
+  const root = document.getElementById("binary-search-visualizer");
+  if (!root) return;
+
+  const canvas = root.querySelector("canvas");
+  const ctx = canvas.getContext("2d");
+  const status = root.querySelector("[data-role='status']");
+  const buttons = root.querySelectorAll("button[data-action]");
+  const modeButton = root.querySelector("button[data-action='mode']");
+
+  let mode = "array";
+  let timer = null;
+  let step = 0;
+  let states = [];
+
+  let arrayData = {
+    a: [2, 4, 7, 7, 9, 13, 18, 21, 28, 35, 35, 42],
+    x: 14
+  };
+
+  let answerData = {
+    lo: 0,
+    hi: 64,
+    threshold: 37.35,
+    eps: 0.25
+  };
+
+  function makeArrayStates() {
+    const a = arrayData.a;
+    const x = arrayData.x;
+    const result = a.findIndex(v => v >= x);
+    let l = -1;
+    let r = a.length;
+    const out = [{phase: "start", l, r, m: null, value: null, result}];
+    while (r - l > 1) {
+      const m = l + Math.floor((r - l) / 2);
+      const ok = a[m] >= x;
+      out.push({phase: ok ? "true" : "false", l, r, m, value: a[m], ok, result});
+      if (ok) r = m;
+      else l = m;
+      out.push({phase: "shrink", l, r, m, value: a[m], ok, result});
+    }
+    out.push({phase: "done", l, r, m: null, value: null, result: r});
+    return out;
+  }
+
+  function makeAnswerStates() {
+    const threshold = answerData.threshold;
+    let l = answerData.lo;
+    let r = answerData.hi;
+    const out = [{phase: "start", l, r, m: null, ok: null, result: threshold}];
+    while (r - l > answerData.eps && out.length < 32) {
+      const m = (l + r) / 2;
+      const ok = m >= threshold;
+      out.push({phase: ok ? "feasible" : "infeasible", l, r, m, ok, result: threshold});
+      if (ok) r = m;
+      else l = m;
+      out.push({phase: "shrink", l, r, m, ok, result: threshold});
+    }
+    out.push({phase: "done", l, r, m: null, ok: null, result: r});
+    return out;
+  }
+
+  function rebuild() {
+    stop();
+    states = mode === "array" ? makeArrayStates() : makeAnswerStates();
+    step = 0;
+    draw();
+  }
+
+  function randomize() {
+    stop();
+    if (mode === "array") {
+      const n = 10 + Math.floor(Math.random() * 5);
+      let v = 1 + Math.floor(Math.random() * 4);
+      const a = [];
+      for (let i = 0; i < n; i++) {
+        v += Math.floor(Math.random() * 6);
+        a.push(v);
+      }
+      arrayData = {
+        a,
+        x: 1 + Math.floor(Math.random() * (v + 8))
+      };
+    } else {
+      const hi = 48 + Math.floor(Math.random() * 40);
+      answerData = {
+        lo: 0,
+        hi,
+        threshold: 1 + Math.random() * (hi - 2),
+        eps: 0.25
+      };
+    }
+    rebuild();
+  }
+
+  function fitCanvas() {
+    const ratio = window.devicePixelRatio || 1;
+    const rect = canvas.getBoundingClientRect();
+    canvas.width = Math.max(1, Math.floor(rect.width * ratio));
+    canvas.height = Math.max(1, Math.floor(rect.height * ratio));
+    ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    draw();
+  }
+
+  function drawText(text, x, y, color, size, align) {
+    ctx.fillStyle = color;
+    ctx.font = `${size}px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
+    ctx.textAlign = align || "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText(text, x, y);
+  }
+
+  function drawArray(state, rect) {
+    const a = arrayData.a;
+    const x = arrayData.x;
+    const pad = 32;
+    const gap = 6;
+    const top = rect.height * 0.35;
+    const cellW = (rect.width - 2 * pad - gap * (a.length - 1)) / a.length;
+    const cellH = Math.min(54, rect.height * 0.18);
+
+    drawText("lower_bound for x = " + x, rect.width / 2, 34, "#0f172a", 16);
+
+    for (let i = 0; i < a.length; i++) {
+      const x0 = pad + i * (cellW + gap);
+      let fill = "#e2e8f0";
+      if (i <= state.l) fill = "#fecaca";
+      if (i >= state.r) fill = "#bfdbfe";
+      if (i === state.m) fill = state.ok ? "#93c5fd" : "#fca5a5";
+      if (state.phase === "done" && i === state.r) fill = "#86efac";
+
+      ctx.fillStyle = fill;
+      ctx.strokeStyle = "#94a3b8";
+      ctx.lineWidth = 1.3;
+      ctx.beginPath();
+      ctx.roundRect(x0, top, cellW, cellH, 6);
+      ctx.fill();
+      ctx.stroke();
+
+      drawText(String(a[i]), x0 + cellW / 2, top + cellH / 2, "#0f172a", 15);
+      drawText(String(i), x0 + cellW / 2, top + cellH + 18, "#64748b", 12);
+    }
+
+    const labelY = top + cellH + 44;
+    if (state.l >= 0) {
+      drawText("l", pad + state.l * (cellW + gap) + cellW / 2, labelY, "#dc2626", 14);
+    }
+    if (state.r < a.length) {
+      drawText("r", pad + state.r * (cellW + gap) + cellW / 2, labelY, "#2563eb", 14);
+    } else {
+      drawText("r=N", rect.width - pad, labelY, "#2563eb", 14, "right");
+    }
+    if (state.m !== null) {
+      drawText("m", pad + state.m * (cellW + gap) + cellW / 2, top - 18, "#0f172a", 14);
+    }
+
+    const resultText = state.phase === "done"
+      ? "answer index = " + state.r
+      : "invariant: P(l)=false, P(r)=true";
+    drawText(resultText, rect.width / 2, rect.height - 34, "#475569", 14);
+  }
+
+  function drawAnswer(state, rect) {
+    const pad = 42;
+    const y = rect.height * 0.48;
+    const w = rect.width - 2 * pad;
+    const lo0 = answerData.lo;
+    const hi0 = answerData.hi;
+    const threshold = answerData.threshold;
+    const scale = w / (hi0 - lo0);
+    const px = v => pad + (v - lo0) * scale;
+
+    drawText("minimum feasible real value", rect.width / 2, 34, "#0f172a", 16);
+
+    ctx.strokeStyle = "#cbd5e1";
+    ctx.lineWidth = 10;
+    ctx.beginPath();
+    ctx.moveTo(pad, y);
+    ctx.lineTo(rect.width - pad, y);
+    ctx.stroke();
+
+    ctx.strokeStyle = "#fecaca";
+    ctx.beginPath();
+    ctx.moveTo(pad, y);
+    ctx.lineTo(px(threshold), y);
+    ctx.stroke();
+
+    ctx.strokeStyle = "#bfdbfe";
+    ctx.beginPath();
+    ctx.moveTo(px(threshold), y);
+    ctx.lineTo(rect.width - pad, y);
+    ctx.stroke();
+
+    ctx.strokeStyle = "#0f172a";
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(px(state.l), y - 28);
+    ctx.lineTo(px(state.l), y + 28);
+    ctx.stroke();
+    drawText("l", px(state.l), y + 46, "#dc2626", 14);
+
+    ctx.beginPath();
+    ctx.moveTo(px(state.r), y - 28);
+    ctx.lineTo(px(state.r), y + 28);
+    ctx.stroke();
+    drawText("r", px(state.r), y + 46, "#2563eb", 14);
+
+    if (state.m !== null) {
+      ctx.strokeStyle = state.ok ? "#2563eb" : "#dc2626";
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(px(state.m), y - 45);
+      ctx.lineTo(px(state.m), y + 45);
+      ctx.stroke();
+      drawText("m=" + state.m.toFixed(2), px(state.m), y - 62, "#0f172a", 14);
+    }
+
+    drawText("false", (pad + px(threshold)) / 2, y - 25, "#dc2626", 13);
+    drawText("true", (px(threshold) + rect.width - pad) / 2, y - 25, "#2563eb", 13);
+    drawText("threshold = " + threshold.toFixed(2), px(threshold), y + 72, "#059669", 14);
+
+    const resultText = state.phase === "done"
+      ? "minimum feasible value ~ " + state.r.toFixed(3)
+      : "ok(x) is false before the boundary and true after it";
+    drawText(resultText, rect.width / 2, rect.height - 34, "#475569", 14);
+  }
+
+  function draw() {
+    if (!states.length) rebuild();
+    const state = states[Math.min(step, states.length - 1)];
+    const rect = canvas.getBoundingClientRect();
+    ctx.clearRect(0, 0, rect.width, rect.height);
+    if (mode === "array") drawArray(state, rect);
+    else drawAnswer(state, rect);
+
+    const label = mode === "array" ? "sorted sequence" : "real answer";
+    status.textContent = (step + 1) + " / " + states.length + "  " + label + "  " + state.phase;
+    modeButton.textContent = mode === "array" ? "Real Search" : "Sorted Array";
+  }
+
+  function stop() {
+    if (timer) clearInterval(timer);
+    timer = null;
+  }
+
+  buttons.forEach(button => {
+    button.addEventListener("click", () => {
+      const action = button.dataset.action;
+      if (action === "mode") {
+        mode = mode === "array" ? "answer" : "array";
+        rebuild();
+        return;
+      }
+      if (action === "prev") {
+        stop();
+        step = Math.max(0, step - 1);
+      } else if (action === "step") {
+        stop();
+        step = Math.min(states.length - 1, step + 1);
+      } else if (action === "run") {
+        if (timer) {
+          stop();
+        } else {
+          timer = setInterval(() => {
+            if (step >= states.length - 1) stop();
+            else {
+              step++;
+              draw();
+            }
+          }, 650);
+        }
+      } else if (action === "reset") {
+        rebuild();
+        return;
+      } else if (action === "random") {
+        randomize();
+        return;
+      }
+      draw();
+    });
+  });
+
+  if (!CanvasRenderingContext2D.prototype.roundRect) {
+    CanvasRenderingContext2D.prototype.roundRect = function(x, y, w, h, r) {
+      const rr = Math.min(r, w / 2, h / 2);
+      this.moveTo(x + rr, y);
+      this.arcTo(x + w, y, x + w, y + h, rr);
+      this.arcTo(x + w, y + h, x, y + h, rr);
+      this.arcTo(x, y + h, x, y, rr);
+      this.arcTo(x, y, x + w, y, rr);
+      return this;
+    };
+  }
+
+  rebuild();
+  new ResizeObserver(fitCanvas).observe(canvas);
+  fitCanvas();
+})();
+</script>
+
+</div>
+      
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/computer-science/binary-search.html" class="heading flip-title ellipsis" title="Binary Search">Binary Search</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-computer-science-heavy-light-decomposition" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/computer-science/heavy-light-decomposition.html" class="flip-title">
+        Heavy-Light Decomposition
+      </a>
+    </h1>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2026-02-12T00:00:00+09:00">12 Feb 2026</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT1M" title="18 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  1 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<p>Heavy-light decomposition partitions a tree into paths so that a path query crosses only logarithmically many of them.</p>
+
+</div>
+
+    
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/computer-science/heavy-light-decomposition.html" class="heading flip-title ellipsis" title="Heavy-Light Decomposition">Heavy-Light Decomposition</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-physics-couette-flow-and-poiseuille-flow" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/physics/couette-flow-and-poiseuille-flow.html" class="flip-title">
         Couette Flow and Poiseuille Flow
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Fluid Mechanics 2.3</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Fluid Mechanics 2.3</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2026-01-20T00:00:00+09:00">20 Jan 2026</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/physics/couette-flow-and-poiseuille-flow.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2026-01-20T00:00:00+09:00">20 Jan 2026</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -728,38 +1849,58 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="547 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   9 min
-</span>
+<time class="readtime" datetime="PT9M" title="543 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  9 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#plane-couette-flow" data-excerpt-toc-id="markdown-toc-plane-couette-flow">Plane Couette Flow</a></li>
+</ul>
 
+<h2 data-excerpt-heading="plane-couette-flow">Plane Couette Flow</h2>
+
+<p>Consider a viscous incompressible fluid between two parallel planes.
+Let the lower plane be $y=0$, the upper plane be $y=h$, and take the $x$-axis in the direction of motion.
+Assume a steady one-dimensional velocity field</p>
+
+<p>\[
+\b{v}=v(y)\hat{\b{x}}.
+\]</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/physics/couette-flow-and-poiseuille-flow.html">Couette Flow and Poiseuille Flow</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/physics/couette-flow-and-poiseuille-flow.html" class="heading flip-title ellipsis" title="Couette Flow and Poiseuille Flow">Couette Flow and Poiseuille Flow</a>
+</p>
     </footer>
   
 </article>
@@ -771,34 +1912,22 @@
 
 
 
-<article id="post-physics-energy-dissipation-in-an-incompressible-fluid" class="page post mb6" role="article">
+<article id="post-physics-energy-dissipation-in-an-incompressible-fluid" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/physics/energy-dissipation-in-an-incompressible-fluid.html" class="flip-title">
         Energy Dissipation in an Incompressible Fluid
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Fluid Mechanics 2.2</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Fluid Mechanics 2.2</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2026-01-19T00:00:00+09:00">19 Jan 2026</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/physics/energy-dissipation-in-an-incompressible-fluid.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2026-01-19T00:00:00+09:00">19 Jan 2026</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -814,38 +1943,57 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="409 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   6 min
-</span>
+<time class="readtime" datetime="PT6M" title="401 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  6 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#kinetic-energy-balance" data-excerpt-toc-id="markdown-toc-kinetic-energy-balance">Kinetic Energy Balance</a></li>
+</ul>
 
+<h2 data-excerpt-heading="kinetic-energy-balance">Kinetic Energy Balance</h2>
+
+<p>Let an incompressible viscous fluid have constant density $\rho$ and shear viscosity $\mu$.
+Then $\div \b{v}=0$, and the viscous part of the stress tensor is</p>
+
+<p>\[
+\varepsilon_{ik}=\mu\left(\pdv{v_i}{x_k}+\pdv{v_k}{x_i}\right).
+\]</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/physics/energy-dissipation-in-an-incompressible-fluid.html">Energy Dissipation in an Incompressible Fluid</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/physics/energy-dissipation-in-an-incompressible-fluid.html" class="heading flip-title ellipsis" title="Energy Dissipation in an Incompressible Fluid">Energy Dissipation in an Incompressible Fluid</a>
+</p>
     </footer>
   
 </article>
@@ -857,34 +2005,22 @@
 
 
 
-<article id="post-mathematics-riemann-sums-and-definite-integrals" class="page post mb6" role="article">
+<article id="post-mathematics-riemann-sums-and-definite-integrals" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/mathematics/riemann-sums-and-definite-integrals.html" class="flip-title">
         Riemann Sums and Definite Integrals
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Calculus 4.1</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Calculus 4.1</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2025-12-17T00:00:00+09:00">17 Dec 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-calculus/" class="flip-title">Calculus</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/mathematics/riemann-sums-and-definite-integrals.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2025-12-17T00:00:00+09:00">17 Dec 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-calculus/" class="flip-title">Calculus</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -900,38 +2036,65 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="357 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   5 min
-</span>
+<time class="readtime" datetime="PT20M" title="1247 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  20 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#riemann-sums" data-excerpt-toc-id="markdown-toc-riemann-sums">Riemann Sums</a></li>
+</ul>
 
+<h2 data-excerpt-heading="riemann-sums">Riemann Sums</h2>
+
+<p>Let $f:[a,b]\to\mathbb{R}$ be bounded, where $a&lt;b$.
+A <strong>partition</strong> of $[a,b]$ is a finite increasing sequence:</p>
+
+<p>\[
+P=(x_0,\ldots,x_n),\qquad
+a=x_0&lt;x_1&lt;\cdots&lt;x_n=b
+\]</p>
+
+<p>Put $\Delta x_i=x_i-x_{i-1}$.
+The <strong>norm</strong>, or <strong>mesh</strong>, of the partition is:</p>
+
+<p>\[
+\norm{P}=\max_{1\le i\le n}\Delta x_i
+\]</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/mathematics/riemann-sums-and-definite-integrals.html">Riemann Sums and Definite Integrals</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/riemann-sums-and-definite-integrals.html" class="heading flip-title ellipsis" title="Riemann Sums and Definite Integrals">Riemann Sums and Definite Integrals</a>
+</p>
     </footer>
   
 </article>
@@ -943,31 +2106,20 @@
 
 
 
-<article id="post-computer-science-fast-fourier-transform" class="page post mb6" role="article">
+<article id="post-computer-science-fast-fourier-transform" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/computer-science/fast-fourier-transform.html" class="flip-title">
         Fast Fourier Transform
-        
       </a>
     </h1>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2025-12-17T00:00:00+09:00">17 Dec 2025</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/fast-fourier-transform.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2025-12-17T00:00:00+09:00">17 Dec 2025</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -983,38 +2135,484 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="223 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   3 min
-</span>
+<time class="readtime" datetime="PT18M" title="1118 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  18 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#introduction" data-excerpt-toc-id="markdown-toc-introduction">Introduction</a></li>
+</ul>
 
+<h2 data-excerpt-heading="introduction">Introduction</h2>
+
+<p>The <strong>discrete Fourier transform(DFT)</strong> changes a sequence from coefficient form to value form at roots of unity.
+The <strong>fast Fourier transform(FFT)</strong> is an algorithm which computes the DFT in $O(N\log N)$ time.</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/fast-fourier-transform.html">Fast Fourier Transform</a>
+      
+      
+        <div class="post-preview__visualizer">
 
-      </p>
+<div id="fft-demo" class="fftv-root">
+  <style>
+    #fft-demo { width: 100%; max-width: 860px; margin: 1.25rem auto; border: 1px solid #d8dee8; border-radius: 8px; background: #f8fafc; color: #1f2937; overflow: hidden; }
+    #fft-demo * { box-sizing: border-box; }
+    #fft-demo .fftv-stack { display: grid; gap: 0; }
+    #fft-demo .fftv-svg-wrap { width: 100%; padding: 0.75rem; background: #ffffff; overflow: hidden; }
+    #fft-demo .fftv-svg-wrap svg { display: block; width: 100%; max-width: 860px; height: auto; margin: 0 auto; }
+    #fft-demo .fftv-status { margin: 0; padding: 0.75rem 0.85rem; border-top: 1px solid #d8dee8; background: #f8fafc; line-height: 1.65; }
+    #fft-demo .fftv-status p { margin: 0; }
+    #fft-demo code { padding: 0.08rem 0.38rem; border-radius: 0.35rem; background: rgba(148,163,184,0.14); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.94em; }
+    #fft-demo .fftv-toolbar { display: grid; gap: 0.55rem; padding: 0.65rem; border-bottom: 1px solid #d8dee8; background: #eef3f8; }
+    #fft-demo .fftv-input-grid { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 0.4rem; }
+    #fft-demo .fftv-input-grid input { width: 100%; min-height: 2rem; border: 1px solid #b9c5d6; border-radius: 6px; background: #fff; color: #1f2937; padding: 0 0.45rem; font: inherit; font-size: 0.85rem; text-align: center; outline: none; appearance: textfield; }
+    #fft-demo .fftv-input-grid input:focus { border-color: #64748b; box-shadow: 0 0 0 3px rgba(100,116,139,0.18); }
+    #fft-demo .fftv-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+    #fft-demo .fftv-actions button { appearance: none; display: inline-flex; align-items: center; justify-content: center; min-height: 2rem; border: 1px solid #b9c5d6; background: #ffffff; color: #1f2937; border-radius: 6px; padding: 0.45rem 0.65rem; font: inherit; font-size: 0.85rem; line-height: 1; cursor: pointer; white-space: nowrap; }
+    #fft-demo .fftv-actions button:hover { background: #e6edf5; }
+    #fft-demo .fftv-actions button:disabled { opacity: 0.45; cursor: not-allowed; }
+    #fft-demo .fftv-counter { margin-left: auto; color: #475569; font-size: 0.85rem; white-space: nowrap; }
+    #fft-demo .fftv-info { display: grid; gap: 0.35rem; padding: 0.75rem 0.85rem; border-top: 1px solid #d8dee8; line-height: 1.65; }
+    #fft-demo .fftv-line { overflow-wrap: anywhere; }
+    #fft-demo .fftv-legend { display: grid; gap: 0.35rem; padding: 0.75rem 0.85rem; border-top: 1px solid #d8dee8; background: #ffffff; font-size: 0.9em; line-height: 1.55; }
+    #fft-demo .fftv-legend-item { display: flex; gap: 0.55rem; align-items: center; }
+    #fft-demo .fftv-swatch { width: 0.95rem; height: 0.95rem; border-radius: 999px; flex: 0 0 auto; border: 2px solid transparent; }
+    #fft-demo .fftv-swatch-active { background: #dbeafe; border-color: #2563eb; }
+    #fft-demo .fftv-swatch-output { background: #fef3c7; border-color: #d97706; }
+    #fft-demo .fftv-swatch-muted { background: #f8fafc; border-color: #94a3b8; }
+    #fft-demo .fftv-link { fill: none; stroke: #94a3b8; stroke-width: 1.5; opacity: 0.35; }
+    #fft-demo .fftv-link-active { fill: none; stroke: #2563eb; stroke-width: 2.2; opacity: 0.72; }
+    #fft-demo .fftv-link-output { fill: none; stroke: #d97706; stroke-width: 2.2; opacity: 0.72; }
+    #fft-demo .fftv-node rect { fill: #f8fafc; stroke: #94a3b8; stroke-width: 1.5; rx: 6; ry: 6; }
+    #fft-demo .fftv-node-active rect { fill: #dbeafe; stroke: #2563eb; stroke-width: 2.1; }
+    #fft-demo .fftv-node-output rect { fill: #fef3c7; stroke: #d97706; stroke-width: 2.1; }
+    #fft-demo .fftv-node-future rect { fill: #ffffff; stroke: #cbd5e1; stroke-dasharray: 4 3; }
+    #fft-demo .fftv-node text { fill: #111827; font-family: Helvetica, Arial, sans-serif; font-size: 12px; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+    #fft-demo .fftv-node-future text { fill: #94a3b8; }
+    #fft-demo .fftv-label { fill: #111827; font-family: Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+    #fft-demo .fftv-index { fill: #64748b; font-family: Helvetica, Arial, sans-serif; font-size: 11px; text-anchor: end; dominant-baseline: central; }
+    @media (max-width: 640px) {
+      #fft-demo .fftv-input-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      #fft-demo .fftv-actions button { flex: 1 1 8.5rem; }
+    }
+  </style>
+
+  <div class="fftv-stack">
+    <div class="fftv-toolbar">
+      <div class="fftv-input-grid" data-role="inputs"></div>
+      <div class="fftv-actions">
+        <button type="button" data-role="apply">Apply</button>
+        <button type="button" data-role="prev">Prev</button>
+        <button type="button" data-role="next">Step</button>
+        <button type="button" data-role="run">Run</button>
+        <button type="button" data-role="reset">Reset</button>
+        <span class="fftv-counter">Step <span data-role="counter"></span></span>
+      </div>
+    </div>
+    <div class="fftv-svg-wrap" data-role="svg"></div>
+    <div class="fftv-status" data-role="status"></div>
+    <div class="fftv-info">
+      <div class="fftv-line">
+<strong>Block length:</strong> <span data-role="length"></span>
+</div>
+      <div class="fftv-line">
+<strong>Twiddle factors:</strong> <span data-role="twiddle"></span>
+</div>
+    </div>
+    <div class="fftv-legend">
+      <div class="fftv-legend-item">
+<span class="fftv-swatch fftv-swatch-active"></span> Values read by the current permutation or butterfly stage</div>
+      <div class="fftv-legend-item">
+<span class="fftv-swatch fftv-swatch-output"></span> Values written by the current stage</div>
+      <div class="fftv-legend-item">
+<span class="fftv-swatch fftv-swatch-muted"></span> Values not yet computed at the current step</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var root = document.getElementById("fft-demo");
+      if (!root) return;
+
+      function byRole(name) {
+        return root.querySelector('[data-role="' + name + '"]');
+      }
+
+      function esc(s) {
+        return String(s)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+      }
+
+      function html(s) {
+        return "<p>" + esc(s).replace(/`([^`]+)`/g, "<code>$1</code>") + "</p>";
+      }
+
+      function c(re, im) {
+        return { re: re, im: im || 0 };
+      }
+
+      function add(a, b) {
+        return c(a.re + b.re, a.im + b.im);
+      }
+
+      function sub(a, b) {
+        return c(a.re - b.re, a.im - b.im);
+      }
+
+      function mul(a, b) {
+        return c(a.re * b.re - a.im * b.im, a.re * b.im + a.im * b.re);
+      }
+
+      function rootOfUnity(len, j) {
+        var ang = 2 * Math.PI * j / len;
+        return c(Math.cos(ang), Math.sin(ang));
+      }
+
+      function copyVec(v) {
+        return v.map(function (x) { return c(x.re, x.im); });
+      }
+
+      function bitReverse(x, bits) {
+        var y = 0;
+        for (var i = 0; i < bits; i++) {
+          y = (y << 1) | (x & 1);
+          x >>= 1;
+        }
+        return y;
+      }
+
+      function round(x) {
+        if (Math.abs(x) < 1e-9) x = 0;
+        var r = Math.round(x);
+        if (Math.abs(x - r) < 1e-9) return String(r);
+        return (Math.round(x * 100) / 100).toFixed(2);
+      }
+
+      function formatComplex(z) {
+        var reZero = Math.abs(z.re) < 1e-9;
+        var imZero = Math.abs(z.im) < 1e-9;
+        if (reZero && imZero) return "0";
+        if (imZero) return round(z.re);
+        var imAbs = Math.abs(z.im);
+        var imText = Math.abs(imAbs - 1) < 1e-9 ? "i" : round(imAbs) + "i";
+        if (reZero) return (z.im < 0 ? "-" : "") + imText;
+        return round(z.re) + (z.im < 0 ? "-" : "+") + imText;
+      }
+
+      function makeStates(values) {
+        var n = 8;
+        var bits = 3;
+        var initial = values.map(function (x) { return c(x, 0); });
+        var rev = new Array(n);
+        for (var i = 0; i < n; i++) rev[bitReverse(i, bits)] = initial[i];
+
+        var states = [
+          {
+            title: "Initial coefficients",
+            desc: "The input is the coefficient vector before any permutation.",
+            len: "-",
+            twiddle: "-",
+            columns: [{ label: "a", values: initial }],
+            active: [],
+            output: [],
+            links: []
+          },
+          {
+            title: "Bit-reversal permutation",
+            desc: "Move each index to the position obtained by reversing its binary representation.",
+            len: "-",
+            twiddle: "-",
+            columns: [{ label: "a", values: initial }, { label: "rev", values: rev }],
+            active: Array.from({ length: n }, function (_, i) { return "0-" + i; }),
+            output: Array.from({ length: n }, function (_, i) { return "1-" + bitReverse(i, bits); }),
+            links: Array.from({ length: n }, function (_, i) {
+              return { fromCol: 0, fromRow: i, toCol: 1, toRow: bitReverse(i, bits), kind: "active" };
+            })
+          }
+        ];
+
+        var cur = copyVec(rev);
+        var labels = ["a", "rev"];
+        var columns = [{ label: "a", values: initial }, { label: "rev", values: rev }];
+
+        for (var len = 2; len <= n; len <<= 1) {
+          var next = copyVec(cur);
+          var half = len >> 1;
+          var inCol = columns.length - 1;
+          var outCol = columns.length;
+          var links = [];
+          var active = [];
+          var output = [];
+          var twiddles = [];
+
+          for (var s = 0; s < n; s += len) {
+            for (var j = 0; j < half; j++) {
+              var top = s + j;
+              var bottom = s + j + half;
+              var w = rootOfUnity(len, j);
+              var u = cur[top];
+              var v = mul(cur[bottom], w);
+              next[top] = add(u, v);
+              next[bottom] = sub(u, v);
+              active.push(inCol + "-" + top, inCol + "-" + bottom);
+              output.push(outCol + "-" + top, outCol + "-" + bottom);
+              links.push({ fromCol: inCol, fromRow: top, toCol: outCol, toRow: top, kind: "output" });
+              links.push({ fromCol: inCol, fromRow: bottom, toCol: outCol, toRow: top, kind: "active" });
+              links.push({ fromCol: inCol, fromRow: top, toCol: outCol, toRow: bottom, kind: "active" });
+              links.push({ fromCol: inCol, fromRow: bottom, toCol: outCol, toRow: bottom, kind: "output" });
+              twiddles.push("w_" + len + "^" + j);
+            }
+          }
+
+          cur = next;
+          labels.push("len " + len);
+          columns.push({ label: len === n ? "DFT" : "len " + len, values: copyVec(cur) });
+          states.push({
+            title: "Butterflies of length " + len,
+            desc: "For each block, apply `(u,v) -> (u + wv, u - wv)` with the proper root of unity.",
+            len: String(len),
+            twiddle: twiddles.filter(function (x, i, a) { return a.indexOf(x) === i; }).join(", "),
+            columns: columns.map(function (col) { return { label: col.label, values: copyVec(col.values) }; }),
+            active: active,
+            output: output,
+            links: links
+          });
+        }
+
+        var allColumns = states[states.length - 1].columns.map(function (col) {
+          return { label: col.label, values: copyVec(col.values) };
+        });
+        states.forEach(function (state) {
+          state.visibleMax = state.columns.length - 1;
+          state.columns = allColumns;
+        });
+        return states;
+      }
+
+      var svgNS = "http://www.w3.org/2000/svg";
+      var defaults = [3, 1, 4, 1, 5, 9, 2, 6];
+      var states = makeStates(defaults);
+      var index = 0;
+      var timer = null;
+
+      function svgEl(name, attrs) {
+        var el = document.createElementNS(svgNS, name);
+        Object.keys(attrs || {}).forEach(function (k) {
+          el.setAttribute(k, attrs[k]);
+        });
+        return el;
+      }
+
+      function has(arr, x) {
+        return arr.indexOf(x) !== -1;
+      }
+
+      function nodeClass(col, row, maxCol, state) {
+        var key = col + "-" + row;
+        if (col > maxCol) return "fftv-node fftv-node-future";
+        if (has(state.output, key)) return "fftv-node fftv-node-output";
+        if (has(state.active, key)) return "fftv-node fftv-node-active";
+        return "fftv-node";
+      }
+
+      function draw(state) {
+        var target = byRole("svg");
+        target.innerHTML = "";
+        var svg = svgEl("svg", { viewBox: "0 0 900 390", role: "img", "aria-label": "FFT butterfly stages" });
+        var cols = state.columns;
+        var maxCol = state.visibleMax;
+        var x0 = 78;
+        var dx = 190;
+        var y0 = 62;
+        var dy = 39;
+        var boxW = 84;
+        var boxH = 26;
+
+        for (var r = 0; r < 8; r++) {
+          var idx = svgEl("text", { x: 28, y: y0 + r * dy, class: "fftv-index" });
+          idx.textContent = String(r);
+          svg.appendChild(idx);
+        }
+
+        for (var cidx = 0; cidx < cols.length; cidx++) {
+          var label = svgEl("text", { x: x0 + cidx * dx, y: 24, class: "fftv-label" });
+          label.textContent = cols[cidx].label;
+          svg.appendChild(label);
+        }
+
+        state.links.forEach(function (e) {
+          var x1 = x0 + e.fromCol * dx + boxW / 2;
+          var y1 = y0 + e.fromRow * dy;
+          var x2 = x0 + e.toCol * dx - boxW / 2;
+          var y2 = y0 + e.toRow * dy;
+          var mid = (x1 + x2) / 2;
+          var path = svgEl("path", {
+            d: "M " + x1 + " " + y1 + " C " + mid + " " + y1 + ", " + mid + " " + y2 + ", " + x2 + " " + y2,
+            class: e.kind === "output" ? "fftv-link-output" : "fftv-link-active"
+          });
+          svg.appendChild(path);
+        });
+
+        cols.forEach(function (col, cidx) {
+          for (var r = 0; r < 8; r++) {
+            var x = x0 + cidx * dx;
+            var y = y0 + r * dy;
+            var g = svgEl("g", { class: nodeClass(cidx, r, maxCol, state) });
+            g.appendChild(svgEl("rect", { x: x - boxW / 2, y: y - boxH / 2, width: boxW, height: boxH }));
+            var t = svgEl("text", { x: x, y: y });
+            t.textContent = cidx <= maxCol ? formatComplex(col.values[r]) : "";
+            g.appendChild(t);
+            svg.appendChild(g);
+          }
+        });
+
+        target.appendChild(svg);
+      }
+
+      function readValues() {
+        return Array.from(root.querySelectorAll('[data-role^="input-"]')).map(function (input) {
+          var x = Number(input.value);
+          return Number.isFinite(x) ? x : 0;
+        });
+      }
+
+      function makeInputs() {
+        var box = byRole("inputs");
+        box.innerHTML = "";
+        defaults.forEach(function (v, i) {
+          var input = document.createElement("input");
+          input.type = "number";
+          input.step = "1";
+          input.min = "-99";
+          input.max = "99";
+          input.value = String(v);
+          input.setAttribute("aria-label", "Coefficient a" + i);
+          input.title = "a" + i;
+          input.setAttribute("data-role", "input-" + i);
+          box.appendChild(input);
+        });
+      }
+
+      function render() {
+        var state = states[index];
+        byRole("counter").textContent = index + " / " + (states.length - 1);
+        byRole("status").innerHTML = html("Step " + index + ": " + state.title + ". " + state.desc);
+        byRole("length").innerHTML = "<code>" + esc(state.len) + "</code>";
+        byRole("twiddle").innerHTML = "<code>" + esc(state.twiddle) + "</code>";
+        byRole("prev").disabled = index === 0;
+        byRole("next").disabled = index === states.length - 1;
+        byRole("run").textContent = timer ? "Pause" : "Run";
+        draw(state);
+      }
+
+      function recompute() {
+        stopRun();
+        states = makeStates(readValues());
+        index = 0;
+        render();
+      }
+
+      function reset() {
+        var inputs = root.querySelectorAll('[data-role^="input-"]');
+        defaults.forEach(function (v, i) { inputs[i].value = String(v); });
+        recompute();
+      }
+
+      function stopRun() {
+        if (timer) clearInterval(timer);
+        timer = null;
+        var button = byRole("run");
+        if (button) button.textContent = "Run";
+      }
+
+      function stepForward() {
+        if (index >= states.length - 1) {
+          stopRun();
+          return false;
+        }
+        index += 1;
+        render();
+        if (index >= states.length - 1) stopRun();
+        return true;
+      }
+
+      function toggleRun() {
+        if (timer) {
+          stopRun();
+          return;
+        }
+        if (index >= states.length - 1) {
+          index = 0;
+          render();
+        }
+        timer = setInterval(stepForward, 720);
+        byRole("run").textContent = "Pause";
+      }
+
+      function start() {
+        if (root.dataset.initialized === "true") return;
+        root.dataset.initialized = "true";
+        makeInputs();
+        byRole("apply").addEventListener("click", recompute);
+        byRole("prev").addEventListener("click", function () {
+          stopRun();
+          if (index > 0) {
+            index -= 1;
+            render();
+          }
+        });
+        byRole("next").addEventListener("click", function () {
+          stopRun();
+          stepForward();
+        });
+        byRole("run").addEventListener("click", toggleRun);
+        byRole("reset").addEventListener("click", reset);
+        render();
+      }
+
+      start();
+    })();
+  </script>
+</div>
+
+</div>
+      
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/computer-science/fast-fourier-transform.html" class="heading flip-title ellipsis" title="Fast Fourier Transform">Fast Fourier Transform</a>
+</p>
     </footer>
   
 </article>
@@ -1026,34 +2624,22 @@
 
 
 
-<article id="post-physics-viscous-fluids-and-the-navier-stokes-equation" class="page post mb6" role="article">
+<article id="post-physics-viscous-fluids-and-the-navier-stokes-equation" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/physics/viscous-fluids-and-the-navier-stokes-equation.html" class="flip-title">
         Viscous Fluids and the Navier–Stokes Equation
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Fluid Mechanics 2.1</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Fluid Mechanics 2.1</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2025-12-15T00:00:00+09:00">15 Dec 2025</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/physics/viscous-fluids-and-the-navier-stokes-equation.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2025-12-15T00:00:00+09:00">15 Dec 2025</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -1069,38 +2655,66 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="1401 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   23 min
-</span>
+<time class="readtime" datetime="PT23M" title="1401 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  23 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#viscous-stress-tensor" data-excerpt-toc-id="markdown-toc-viscous-stress-tensor">Viscous stress tensor</a></li>
+</ul>
 
+<h2 data-excerpt-heading="viscous-stress-tensor">Viscous stress tensor</h2>
+
+<p>Let’s now study the effect of energy dissipation, occurring during the motion of a fluid, on that motion itself.
+This process is the result of the thermodynamic irreversibility of the motion, which is due to internal friction(viscosity) and thermal conduction.
+Here, we will study the effect of viscosity on the motion of a fluid.
+<a href="/physics/ideal-fluids-and-the-equation-of-continuity.html#momentum">Remind</a>
+that the equation of motion can be written as:</p>
+
+<p>\[
+\pdv{(\rho \b{v})}{t} + \div \b{\Pi} = \b{f}
+\]</p>
+
+<p>where $\b{\Pi}$ is the momentum flux density tensor:</p>
+
+<p>\[
+\b{\Pi} = p \b{I} + \rho \b{v} \otimes \b{v}
+\]</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/physics/viscous-fluids-and-the-navier-stokes-equation.html">Viscous Fluids and the Navier–Stokes Equation</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/physics/viscous-fluids-and-the-navier-stokes-equation.html" class="heading flip-title ellipsis" title="Viscous Fluids and the Navier–Stokes Equation">Viscous Fluids and the Navier–Stokes Equation</a>
+</p>
     </footer>
   
 </article>
@@ -1112,31 +2726,20 @@
 
 
 
-<article id="post-computer-science-boj23205" class="page post mb6" role="article">
+<article id="post-computer-science-boj23205" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/computer-science/boj23205.html" class="flip-title">
         [BOJ 23205] What’s Our Vector, Victor?
-        
       </a>
     </h1>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2025-12-09T00:00:00+09:00">09 Dec 2025</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-problem-solving/" class="flip-title">Problem Solving</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/boj23205.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2025-12-09T00:00:00+09:00">09 Dec 2025</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-problem-solving/" class="flip-title">Problem Solving</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -1152,376 +2755,70 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="393 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   6 min
-</span>
+<time class="readtime" datetime="PT6M" title="381 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  6 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
-
-
-  <div class="hr pb0"></div>
-
-
-  </header>
-
-  
-    <p><a href="https://www.acmicpc.net/problem/23205">[BOJ 23205] What’s Our Vector, Victor?</a></p>
-
-
-
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/boj23205.html">[BOJ 23205] What’s Our Vector, Victor?</a>
-
-      </p>
-    </footer>
-  
-</article>
 
 
   
-
-
-
-
-
-<article id="post-computer-science-boj26194" class="page post mb6" role="article">
-  <header>
-    <h1 class="post-title flip-project-title">
-      <a href="/computer-science/boj26194.html" class="flip-title">
-        [BOJ 26194] Money Laundering
-        
-      </a>
-    </h1>
-
-    <div class="post-date">
-      
-      <span class="ellipsis mr1">
-        <time datetime="2025-12-06T00:00:00+09:00">06 Dec 2025</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-problem-solving/" class="flip-title">Problem Solving</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/boj26194.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
-        <!--
-  Calculate the post's reading time, and display the word count in tooltip
- -->
-
-
-
-<!-- words per minute  -->
-
-
-
-
-
-
-
-
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="680 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   11 min
-</span>
-
-      </span>
-    </div>
-
-    
-    
-
-    
-
-
-
-  <div class="hr pb0"></div>
-
-
-  </header>
-
-  
-    <p><a href="https://www.acmicpc.net/problem/26194">[BOJ 26194] Money Laundering</a></p>
-
-
-
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/boj26194.html">[BOJ 26194] Money Laundering</a>
-
-      </p>
-    </footer>
-  
-</article>
-
-
-  
-
-
-
-
-
-<article id="post-computer-science-boj7139" class="page post mb6" role="article">
-  <header>
-    <h1 class="post-title flip-project-title">
-      <a href="/computer-science/boj7139.html" class="flip-title">
-        [BOJ 7139] Toll
-        
-      </a>
-    </h1>
-
-    <div class="post-date">
-      
-      <span class="ellipsis mr1">
-        <time datetime="2025-12-04T00:00:00+09:00">04 Dec 2025</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-problem-solving/" class="flip-title">Problem Solving</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/boj7139.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
-        <!--
-  Calculate the post's reading time, and display the word count in tooltip
- -->
-
-
-
-<!-- words per minute  -->
-
-
-
-
-
-
-
-
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="1748 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   29 min
-</span>
-
-      </span>
-    </div>
-
-    
-    
-
-    
-
-
-
-  <div class="hr pb0"></div>
-
-
-  </header>
-
-  
-    <p><a href="https://www.acmicpc.net/problem/7139">[BOJ 7139] Toll</a></p>
-
-
-
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/boj7139.html">[BOJ 7139] Toll</a>
-
-      </p>
-    </footer>
-  
-</article>
-
-
-  
-
-
-
-
-
-<article id="post-mathematics-antiderivatives-and-indefinite-integrals" class="page post mb6" role="article">
-  <header>
-    <h1 class="post-title flip-project-title">
-      <a href="/mathematics/antiderivatives-and-indefinite-integrals.html" class="flip-title">
-        Antiderivatives and Indefinite Integrals
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Calculus 3.8</span>
-        
-      </a>
-    </h1>
-
-    <div class="post-date">
-      
-      <span class="ellipsis mr1">
-        <time datetime="2025-11-30T00:00:00+09:00">30 Nov 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-calculus/" class="flip-title">Calculus</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/mathematics/antiderivatives-and-indefinite-integrals.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
-        <!--
-  Calculate the post's reading time, and display the word count in tooltip
- -->
-
-
-
-<!-- words per minute  -->
-
-
-
-
-
-
-
-
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="308 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   5 min
-</span>
-
-      </span>
-    </div>
-
-    
-    
-
-    
-
-
-
-  <div class="hr pb0"></div>
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<p><a href="https://www.acmicpc.net/problem/23205">[BOJ 23205] What’s Our Vector, Victor?</a></p>
 
+<ul hidden>
+  <li><a href="#task" data-excerpt-toc-id="markdown-toc-task">Task</a></li>
+</ul>
 
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/mathematics/antiderivatives-and-indefinite-integrals.html">Antiderivatives and Indefinite Integrals</a>
+<h2 data-excerpt-heading="task">Task</h2>
 
-      </p>
-    </footer>
-  
-</article>
+<p>For $\b{x}=(x_1,\ldots,x_D)\in\mathbb{R}^D$, define
+$\abs{\b{x}}:=\sqrt{\sum_{j=1}^{D}x_j^2}$.</p>
 
+<p>$N$ vectors $\b{x}_1,\ldots,\b{x}_N\in\mathbb{R}^D$ are given, along with
+$N$ nonnegative real numbers $e_1,\ldots,e_N \in \mathbb{R}_{\geq 0}$.
+Here, $e_i$ is the Euclidean distance from $\b{x}_i$ to a deleted vector.
+Define the set of all vectors consistent with the training results by</p>
 
-  
+<p>\[
+\mathcal{S} :=
+\Set{
+\b{y}\in\mathbb{R}^D |
+\abs{\b{y}-\b{x}_i}=e_i
+\quad
+(1\leq i\leq N)
+}
+\]</p>
 
-
-
-
-
-<article id="post-computer-science-lowest-common-ancestor" class="page post mb6" role="article">
-  <header>
-    <h1 class="post-title flip-project-title">
-      <a href="/computer-science/lowest-common-ancestor.html" class="flip-title">
-        Lowest Common Ancestor
-        
-      </a>
-    </h1>
-
-    <div class="post-date">
-      
-      <span class="ellipsis mr1">
-        <time datetime="2025-11-30T00:00:00+09:00">30 Nov 2025</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/lowest-common-ancestor.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
-        <!--
-  Calculate the post's reading time, and display the word count in tooltip
- -->
-
-
-
-<!-- words per minute  -->
-
-
-
-
-
-
-
-
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="1051 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   17 min
-</span>
-
-      </span>
-    </div>
+</div>
 
     
     
 
     
-
-
-
-  <div class="hr pb0"></div>
-
-
-  </header>
-
-  
     
-
-
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/lowest-common-ancestor.html">Lowest Common Ancestor</a>
-
-      </p>
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/computer-science/boj23205.html" class="heading flip-title ellipsis" title="[BOJ 23205] What’s Our Vector, Victor?">[BOJ 23205] What’s Our Vector, Victor?</a>
+</p>
     </footer>
   
 </article>
@@ -1590,7 +2887,10 @@
 <script src="/assets/js/hydejack-9.1.6.js" type="module"></script>
 <script src="/assets/js/LEGACY-hydejack-9.1.6.js" nomodule defer></script>
 <script src="/assets/js/sidebar-folder.js"></script>
-<script src="/assets/js/clap-button.js"></script>
+<script src="/assets/js/clap-button.js" defer></script>
+
+  <script src="/assets/js/post-search.js?v=1796291122" defer></script>
+
 <script src="/assets/js/katex.js"></script>
 
   <script src="/assets/js/lightbox.js"></script>
@@ -1616,7 +2916,6 @@
   document
     .getElementById("_pushState")
     .addEventListener("hy-push-state-load", function () {
-      get_clap_count();
       apply_lightbox();
     });
   document
@@ -2074,29 +3373,10 @@
 </template>
 
   
-  
-    <template id="_search-template">
-  <button id="_search" class="nav-btn no-hover">
-    <label class="sr-only" for="_search-input">Search</label>
-    <span class="icon-search"></span>
-  </button>
-  <div id="_search-box">
-    <div class="nav-btn">
-      <span class="icon-search"></span>
-    </div>
-    <input id="_search-input" type="search" class="form-control form-control-lg nav-btn" placeholder="Type something…">
-    <button type="reset" class="nav-btn no-hover">
-      <span class="sr-only">Close</span>
-      <span class="icon-cross"></span>
-    </button>
-  </div>
-  <div id="_hits"></div>
-</template>
-
-  
 </div>
 
 <script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer></script>
 <div class="elfsight-app-72805aa7-c85a-4e3d-ac49-24dba36d6185" data-elfsight-app-lazy></div>
+
 </body>
 </html>

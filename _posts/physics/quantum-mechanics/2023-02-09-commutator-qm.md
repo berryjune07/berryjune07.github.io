@@ -14,7 +14,6 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 
 > Commutators not only imply the non-commutativity of operators. You should look further.
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -22,6 +21,8 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 
 For operators $\hat{A}$ and $\hat{B}$ acting on wavefunctions,
 the following operator is called the **commutator** of $\hat{A}$ and $\hat{B}$.
+
+<!--more-->
 
 \\[
 \comm{\hat{A}}{\hat{B}} \coloneqq \hat{A}\hat{B}-\hat{B}\hat{A}

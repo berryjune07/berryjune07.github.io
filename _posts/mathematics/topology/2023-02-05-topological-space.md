@@ -12,7 +12,6 @@ image:
 from **「Topology」**: _James R. Munkres_
 {:.figcaption}
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -22,6 +21,8 @@ from **「Topology」**: _James R. Munkres_
 be measured by a numeric distance. More specifically, a topological space is a set whose elements are called **points**,
 along with an additional structure called a **topology**, which can be defined as a set of neighbourhoods for
 each point that satisfy some axioms formalizing the concept of closeness.
+
+<!--more-->
 
 Given a set $X$, a set $\mathcal{T}\sub\mathcal{P}(X)$ is called the **topology** if it satifies following conditions. 
 If then, we call the pair $(X,\mathcal{T})$ a topological space.

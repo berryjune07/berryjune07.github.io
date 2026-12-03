@@ -6,7 +6,6 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -14,6 +13,8 @@ tags: algorithms
 
 **Rotating calipers** is a technique for scanning pairs of supporting lines of a convex polygon.
 It is used after computing the [convex hull](/computer-science/convex-hull-algorithm.html) of the given point set.
+
+<!--more-->
 
 Let
 
@@ -61,7 +62,9 @@ The maximum of these values is the squared diameter.
 
 The visualizer below shows the edge, the antipodal vertex, and the best segment found so far.
 
+<!-- feed-visualizer:start -->
 {% include_relative includes/rotating-calipers.html %}
+<!-- feed-visualizer:end -->
 
 ## Proof of Correctness
 

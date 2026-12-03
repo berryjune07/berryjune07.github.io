@@ -7,7 +7,6 @@ categories: mathematics
 tags: statistics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -21,6 +20,8 @@ x & ; 0 \le x \le 1 \nl
 1 & ; x > 1
 \end{cases}
 \\]
+
+<!--more-->
 
 ## Common Discrete Distributions
 

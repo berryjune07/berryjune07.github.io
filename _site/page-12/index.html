@@ -7,6 +7,7 @@
 
 
 
+
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
   
@@ -35,7 +36,7 @@
 <meta name="twitter:card" content="summary">
 <meta property="twitter:title" content="Home">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Jiho Jun"},"description":"noting down my thoughts and experiences","headline":"Home","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/berry.jpg"},"name":"Jiho Jun"},"url":"http://localhost:4000/page-12/"}</script>
+{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Jiho Jun"},"description":"noting down my thoughts and experiences","headline":"Home","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/notebook-logo.png"},"name":"Jiho Jun"},"url":"http://localhost:4000/page-12/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -71,10 +72,10 @@
 <link type="application/atom+xml" rel="alternate" href="http://localhost:4000/feed.xml" title="Jiho's Blog">
 
 
-<link rel="shortcut icon" href="/assets/icons/favicon.ico">
-<link rel="apple-touch-icon" href="/assets/icons/icon-192x192.png">
+<link rel="shortcut icon" href="/assets/icons/notebook.ico">
+<link rel="apple-touch-icon" href="/assets/icons/notebook-192x192.png">
 
-<link rel="manifest" href="/assets/site.webmanifest">
+<link rel="manifest" href="/assets/site.webmanifest?v=notebook">
 
 <link rel="dns-prefetch" href="https://fonts.googleapis.com">
 <link rel="dns-prefetch" href="https://fonts.gstatic.com">
@@ -84,9 +85,6 @@
 
 
 <link rel="preload" href="/assets/img/swipe.svg" as="image" id="_hrefSwipeSVG">
-
-  <link rel="dns-prefetch" href="/assets/js/search-worker-9.1.6.js" as="worker" id="_hrefSearch">
-
 
 
 
@@ -122,13 +120,8 @@
   w._noDrawer = false;
   w._noNavbar = false;
   w._noToc = false;
-  w._noSearch = false;
+  w._noSearch = true;
   w._advertise = false;
-  w._search = {
-    DATA_URL: '/assets/sitedata.json?no-cache',
-    STORAGE_KEY: 'mini-search/',
-    INDEX_KEY: 'index--2026-11-30T21:10:06+09:00',
-  };
 }(window);</script>
 
 <!-- font awesome -->
@@ -149,6 +142,7 @@
   });
 </script>
 
+
 <!--[if gt IE 8]><!---->
 
   
@@ -156,10 +150,16 @@
 
 
 
-<link rel="stylesheet" href="/assets/css/hydejack-9.1.6.css" id="_stylePreload">
+<link rel="stylesheet" href="/assets/css/hydejack-9.1.6.css?v=1796291122" id="_stylePreload">
 <link rel="stylesheet" href="/assets/icomoon/style.css" id="_iconsPreload">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab:700%7CNoto+Sans+KR%7CJetBrains+Mono%7CNanum+Gothic+Coding&amp;display=swap" id="_fontsPreload">
 
+
+
+
+  <style id="_postSearchStyle">#_navbar.post-search-open{transform:none !important}#_navbar.post-search-open .nav-btn-bar>.nav-btn{visibility:hidden}.post-search{position:absolute;z-index:1;inset:0 0 auto;width:auto;margin:0;max-height:var(--post-search-viewport, 100vh);max-height:var(--post-search-viewport, 100dvh);overflow:hidden;border:1px solid var(--border-color);border-top:0;border-radius:0 0 .4rem .4rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.7rem 1.6rem rgba(0,0,0,0.16)}.post-search[hidden]{display:none}.post-search:not([hidden]){display:flex;flex-direction:column;animation:post-search-enter 180ms ease-out}.post-search__fields{display:grid;grid-template-columns:minmax(0, 1fr) auto auto;align-items:center;flex:none;gap:.6rem;min-height:calc(var(--post-search-toolbar-height, 5rem) - 1px);margin:0;padding:.5rem 1rem}.post-search__query,.post-search__scope{position:relative;display:block;min-width:0;margin:0;color:var(--body-color)}.post-search__query .icon-search{position:absolute;inset-inline-start:.7rem;top:50%;transform:translateY(-50%);color:var(--gray);pointer-events:none}.post-search__scope{width:9.25rem}.post-search__scope::after{content:"";position:absolute;inset-inline-end:.85rem;top:50%;width:.42rem;height:.42rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-70%) rotate(45deg);pointer-events:none}.post-search__query input,.post-search__scope select{width:100%;min-height:44px;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:inherit;font:inherit}.post-search__query input{padding:.38rem .6rem .38rem 2.15rem}.post-search__scope select{appearance:none;height:44px;padding:0 1.9rem 0 .65rem;background:color-mix(in srgb, var(--body-bg) 96%, var(--body-color));cursor:pointer;font-size:.875rem;line-height:normal}.post-search__scope select:hover,.post-search__close:hover{background:color-mix(in srgb, var(--body-bg) 91%, var(--body-color))}.post-search__close{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:.3rem;background:transparent;color:var(--gray);cursor:pointer}.post-search__fields :focus-visible{outline:2px solid var(--accent-color);outline-offset:2px}.post-search__status{flex:none;margin:0;padding:.38rem 1rem;border-top:1px solid var(--border-color);color:var(--gray);font-size:.85rem}.post-search__status:empty{display:none}.post-search__results{min-height:0;overflow-y:auto;overscroll-behavior:contain;margin:0;padding:0 1rem;list-style:none}.post-search__results li{padding:.8rem 0;border-top:1px solid var(--border-color);overflow-wrap:anywhere}.post-search__results a{color:var(--body-color);text-decoration:underline;text-decoration-color:var(--accent-color);text-underline-offset:.2em}.post-search__results p{margin:.4rem 0 0;color:var(--gray);font-size:.88rem}.post-search__metadata{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.15rem .85rem;margin-top:.2rem;color:var(--gray);font-size:.8rem;line-height:1.4}.post-search__metadata time{margin-inline-start:auto;white-space:nowrap}@supports (appearance: base-select){.post-search__scope select,.post-search__scope select::picker(select){appearance:base-select}.post-search__scope select{display:flex;align-items:center}.post-search__scope select::picker-icon{display:none}.post-search__scope select::picker(select){margin-top:.25rem;padding:.2rem;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.3rem 1rem rgba(0,0,0,0.15)}.post-search__scope option{padding:.5rem .6rem;border-radius:.2rem;cursor:pointer}.post-search__scope option:checked,.post-search__scope option:hover,.post-search__scope option:focus-visible{background:color-mix(in srgb, var(--body-bg) 89%, var(--body-color))}}@media (max-width: 30rem){.post-search__fields{gap:.35rem;padding-inline:.65rem}}@media (max-width: 22.5rem){.post-search__fields{grid-template-columns:minmax(0, 1fr) auto}.post-search__query{grid-column:1 / -1}.post-search__scope{justify-self:start}}@keyframes post-search-enter{from{transform:translateY(-0.75rem);opacity:0}to{transform:translateY(0);opacity:1}}@media (prefers-reduced-motion: reduce){.post-search:not([hidden]){animation:none}}
+
+</style>
 
 
 
@@ -191,13 +191,13 @@
 
 
 
-<div class="sidebar-bg " style="background:url('/assets/img/busan.jpg') center / cover"></div>
+<div class="sidebar-bg" style="background:center / cover url(/assets/img/note.jpg)"></div>
 
     <div class="sidebar-sticky no-fouc">
   <div class="sidebar-about">
     
       <a class="no-hover" href="/" tabindex="-1">
-        <img src="/assets/img/berry.jpg" class="avatar" alt="Jiho's Blog" width="120" height="120" loading="lazy">
+        <img src="/assets/img/notebook-logo.png" class="avatar" alt="Jiho's Blog" width="120" height="120" loading="lazy">
       </a>
     
     <a class="sidebar-title" href="/"><h2 class="h1">Jiho's Blog</h2></a>
@@ -567,7 +567,7 @@
   
 
   <li>
-    <a href="https://github.com/phylosopher07" title="GitHub" class="no-mark-external">
+    <a href="https://github.com/pianoforte0203" title="GitHub" class="no-mark-external">
       <span class="icon-github"></span>
       <span class="sr-only">GitHub</span>
     </a>
@@ -652,6 +652,34 @@
         <span class="sr-only">Navigation</span>
         <span class="icon-menu"></span>
       </a>
+      
+        <button type="button" class="nav-btn no-hover" id="post-search-open" aria-label="Search posts" aria-controls="post-search" aria-expanded="false">
+          <span class="icon-search" aria-hidden="true"></span>
+        </button>
+        <div class="post-search" id="post-search" hidden data-index-url="/assets/sitedata.json?v=1796291122">
+  <form class="post-search__fields" role="search" aria-label="Search posts">
+    <label class="post-search__query" for="post-search-query">
+      <span class="sr-only">Search query</span>
+      <span class="icon-search" aria-hidden="true"></span>
+      <input type="search" id="post-search-query" placeholder="Search…" autocomplete="off">
+    </label>
+    <label class="post-search__scope" for="post-search-scope">
+      <span class="sr-only">Search in</span>
+      <select id="post-search-scope">
+        <option value="both">Title + Content</option>
+        <option value="title">Title</option>
+        <option value="content">Content</option>
+      </select>
+    </label>
+    <button type="button" class="post-search__close" aria-label="Close search">
+      <span class="icon-cross" aria-hidden="true"></span>
+    </button>
+  </form>
+  <p class="post-search__status" role="status"></p>
+  <ul class="post-search__results"></ul>
+</div>
+
+      
       <div class="nav-span"></div>
     </div>
   </div>
@@ -685,34 +713,389 @@
 
 
 
-<article id="post-mathematics-one-sided-limits" class="page post mb6" role="article">
+<article id="post-mathematics-random-variables-and-distribution-functions" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/mathematics/random-variables-and-distribution-functions.html" class="flip-title">
+        Random Variables and Distribution Functions
+      </a>
+    </h1>
+    
+      <p class="post-classification">Statistics 1.4</p>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2025-06-24T00:00:00+09:00">24 Jun 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-statistics/" class="flip-title">Statistics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT7M" title="470 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  7 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#random-variables" data-excerpt-toc-id="markdown-toc-random-variables">Random Variables</a></li>
+</ul>
+
+<h2 data-excerpt-heading="random-variables">Random Variables</h2>
+
+<p>A <strong>random variable</strong>  is a function that assigns a real number to each outcome in a sample space.
+$X: S \to \mathbb{R}$ is a most common notation for a random variable, where $S$ is the sample space.</p>
+
+</div>
+
+    
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/random-variables-and-distribution-functions.html" class="heading flip-title ellipsis" title="Random Variables and Distribution Functions">Random Variables and Distribution Functions</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-mathematics-conditional-probability-and-independence" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/mathematics/conditional-probability-and-independence.html" class="flip-title">
+        Conditional Probability and Independence
+      </a>
+    </h1>
+    
+      <p class="post-classification">Statistics 1.3</p>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2025-06-24T00:00:00+09:00">24 Jun 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-statistics/" class="flip-title">Statistics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT4M" title="287 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  4 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#conditional-probability" data-excerpt-toc-id="markdown-toc-conditional-probability">Conditional Probability</a></li>
+</ul>
+
+<h2 data-excerpt-heading="conditional-probability">Conditional Probability</h2>
+
+<p>If $A$ and $B$ are two events (where $B$ is not an empty event), the <strong>conditional probability</strong> of $A$ given $B$ is defined as the probability of $A$ occurring under the condition that $B$ has occurred.
+\[
+P(A | B) = \frac{P(A \cap B)}{P(B)}
+\]</p>
+<ul>
+  <li>$ P(A| A) = 1$</li>
+  <li>If $A$ and $B$ are disjoint, $P(A| B) = P(B| A) = 0$</li>
+</ul>
+
+</div>
+
+    
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/conditional-probability-and-independence.html" class="heading flip-title ellipsis" title="Conditional Probability and Independence">Conditional Probability and Independence</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-mathematics-basic-probability-theory" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/mathematics/basic-probability-theory.html" class="flip-title">
+        Basic Probability Theory
+      </a>
+    </h1>
+    
+      <p class="post-classification">Statistics 1.2</p>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2025-06-23T00:00:00+09:00">23 Jun 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-statistics/" class="flip-title">Statistics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT10M" title="655 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  10 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#axiomatic-foundations-of-probability" data-excerpt-toc-id="markdown-toc-axiomatic-foundations-of-probability">Axiomatic Foundations of Probability</a></li>
+</ul>
+
+<h2 data-excerpt-heading="axiomatic-foundations-of-probability">Axiomatic Foundations of Probability</h2>
+
+<p>When an experiment is performed, the realization of the experiment is an outcome in the sample space.
+If the experiment is repeated, the outcomes may vary.
+The <strong>probability</strong> of an event is a measure of how likely that event is to occur.</p>
+
+</div>
+
+    
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/basic-probability-theory.html" class="heading flip-title ellipsis" title="Basic Probability Theory">Basic Probability Theory</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-mathematics-continuity-of-a-function" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/mathematics/continuity-of-a-function.html" class="flip-title">
+        Continuity
+      </a>
+    </h1>
+    
+      <p class="post-classification">Calculus 2.3</p>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2025-05-26T00:00:00+09:00">26 May 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-calculus/" class="flip-title">Calculus</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT20M" title="1210 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  20 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#continuity-at-a-point" data-excerpt-toc-id="markdown-toc-continuity-at-a-point">Continuity at a Point</a></li>
+</ul>
+
+<h2 data-excerpt-heading="continuity-at-a-point">Continuity at a Point</h2>
+
+<p>Let $a$ be a point that is either an interior point or an endpoint of the domain of a function $f$.
+The function $f$ is said to be <strong>continuous at $a$</strong> if</p>
+
+<p>\[
+\lim_{x \to a} f(x) = f(a)
+\]</p>
+
+</div>
+
+    
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/continuity-of-a-function.html" class="heading flip-title ellipsis" title="Continuity">Continuity</a>
+</p>
+    </footer>
+  
+</article>
+
+
+  
+
+
+
+
+
+<article id="post-mathematics-one-sided-limits" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/mathematics/one-sided-limits.html" class="flip-title">
         One-Sided Limits
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Calculus 2.2</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Calculus 2.2</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2025-05-22T00:00:00+09:00">22 May 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-calculus/" class="flip-title">Calculus</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/mathematics/one-sided-limits.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2025-05-22T00:00:00+09:00">22 May 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-calculus/" class="flip-title">Calculus</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -728,38 +1111,59 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="332 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   5 min
-</span>
+<time class="readtime" datetime="PT5M" title="325 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  5 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#one-sided-limits" data-excerpt-toc-id="markdown-toc-one-sided-limits">One-Sided Limits</a></li>
+</ul>
 
+<h2 data-excerpt-heading="one-sided-limits">One-Sided Limits</h2>
+
+<p>A <strong>one-sided limit</strong> is a limit that only considers the behavior of a function as it approaches a specific point from one side (either the left or the right).
+There are two types of one-sided limits:</p>
+<ul>
+  <li>
+<strong>Left-Hand Limit</strong>: The limit of a function as the input approaches a certain value from the left side(values less than the point).</li>
+  <li>
+<strong>Right-Hand Limit</strong>: The limit of a function as the input approaches a certain value from the right side(values greater than the point).</li>
+</ul>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/mathematics/one-sided-limits.html">One-Sided Limits</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/one-sided-limits.html" class="heading flip-title ellipsis" title="One-Sided Limits">One-Sided Limits</a>
+</p>
     </footer>
   
 </article>
@@ -771,34 +1175,22 @@
 
 
 
-<article id="post-mathematics-a-limit-of-a-function" class="page post mb6" role="article">
+<article id="post-mathematics-a-limit-of-a-function" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/mathematics/a-limit-of-a-function.html" class="flip-title">
         A Limit of a Function
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Calculus 2.1</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Calculus 2.1</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2025-05-12T00:00:00+09:00">12 May 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-calculus/" class="flip-title">Calculus</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/mathematics/a-limit-of-a-function.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2025-05-12T00:00:00+09:00">12 May 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-calculus/" class="flip-title">Calculus</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -814,38 +1206,54 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="444 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   7 min
-</span>
+<time class="readtime" datetime="PT13M" title="807 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  13 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#definition-of-limit" data-excerpt-toc-id="markdown-toc-definition-of-limit">Definition of Limit</a></li>
+</ul>
 
+<h2 data-excerpt-heading="definition-of-limit">Definition of Limit</h2>
+
+<p>Suppose we are watching the values of a function $f(x)$ as $x$ approaches a number $a$,
+without actually reaching $a$. This is the basic idea of a limit.
+We can define the limit of a function preciselt using the <strong>epsilon-delta definition</strong>.</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/mathematics/a-limit-of-a-function.html">A Limit of a Function</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/a-limit-of-a-function.html" class="heading flip-title ellipsis" title="A Limit of a Function">A Limit of a Function</a>
+</p>
     </footer>
   
 </article>
@@ -857,34 +1265,22 @@
 
 
 
-<article id="post-mathematics-periodic-and-trigonometric-functions" class="page post mb6" role="article">
+<article id="post-mathematics-periodic-and-trigonometric-functions" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/mathematics/periodic-and-trigonometric-functions.html" class="flip-title">
         Periodic and Trigonometric Functions
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Calculus 1.3</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Calculus 1.3</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2025-04-30T00:00:00+09:00">30 Apr 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-calculus/" class="flip-title">Calculus</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/mathematics/periodic-and-trigonometric-functions.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2025-04-30T00:00:00+09:00">30 Apr 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-calculus/" class="flip-title">Calculus</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -900,38 +1296,71 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="743 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   12 min
-</span>
+<time class="readtime" datetime="PT11M" title="678 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  11 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#periodic-functions" data-excerpt-toc-id="markdown-toc-periodic-functions">Periodic Functions</a></li>
+  <li>
+<a href="#trigonometric-functions" data-excerpt-toc-id="markdown-toc-trigonometric-functions">Trigonometric Functions</a>    <ul>
+      <li><a href="#angle-measurement" data-excerpt-toc-id="markdown-toc-angle-measurement">Angle Measurement</a></li>
+      <li><a href="#sine-and-cosine-functions" data-excerpt-toc-id="markdown-toc-sine-and-cosine-functions">Sine and Cosine Functions</a></li>
+      <li><a href="#the-six-basic-trigonometric-functions" data-excerpt-toc-id="markdown-toc-the-six-basic-trigonometric-functions">The Six Basic Trigonometric Functions</a></li>
+    </ul>
+  </li>
+  <li>
+<a href="#trigonometrical-identities" data-excerpt-toc-id="markdown-toc-trigonometrical-identities">Trigonometrical Identities</a>    <ul>
+      <li><a href="#pythagorean-identities" data-excerpt-toc-id="markdown-toc-pythagorean-identities">Pythagorean Identities</a></li>
+      <li><a href="#shift-identities" data-excerpt-toc-id="markdown-toc-shift-identities">Shift Identities</a></li>
+      <li><a href="#angle-addition-identities" data-excerpt-toc-id="markdown-toc-angle-addition-identities">Angle Addition Identities</a></li>
+      <li><a href="#the-law-of-cosines" data-excerpt-toc-id="markdown-toc-the-law-of-cosines">The Law of Cosines</a></li>
+      <li><a href="#extra-properties" data-excerpt-toc-id="markdown-toc-extra-properties">Extra Properties</a></li>
+    </ul>
+  </li>
+</ul>
 
+<h2 data-excerpt-heading="periodic-functions">Periodic Functions</h2>
+
+<p>A <strong>periodic function</strong> is a function that repeats its values at regular intervals.
+The smallest positive value of $p$ such that $f(x + p) = f(x)$ for all $x$ in the domain of $f$ is called the <strong>period</strong> of the function. (Sometimes, the word “smallest” is omitted)
+The period of a periodic function is the length of one complete cycle of the function.
+Trigonometric functions are the most common examples of periodic functions.</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/mathematics/periodic-and-trigonometric-functions.html">Periodic and Trigonometric Functions</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/periodic-and-trigonometric-functions.html" class="heading flip-title ellipsis" title="Periodic and Trigonometric Functions">Periodic and Trigonometric Functions</a>
+</p>
     </footer>
   
 </article>
@@ -943,34 +1372,22 @@
 
 
 
-<article id="post-mathematics-combining-functions" class="page post mb6" role="article">
+<article id="post-mathematics-combining-functions" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/mathematics/combining-functions.html" class="flip-title">
         Combining Functions
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Calculus 1.2</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Calculus 1.2</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2025-04-30T00:00:00+09:00">30 Apr 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-calculus/" class="flip-title">Calculus</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/mathematics/combining-functions.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2025-04-30T00:00:00+09:00">30 Apr 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-calculus/" class="flip-title">Calculus</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -986,38 +1403,64 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="342 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   5 min
-</span>
+<time class="readtime" datetime="PT7M" title="425 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  7 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#basic-operations-on-functions" data-excerpt-toc-id="markdown-toc-basic-operations-on-functions">Basic Operations on Functions</a></li>
+</ul>
 
+<h2 data-excerpt-heading="basic-operations-on-functions">Basic Operations on Functions</h2>
+
+<p>Like numbers, functions can be combined using basic operations such as addition, subtraction, multiplication, and division.
+If $f$ and $g$ are two functions, we can define new functions on their common domain $D(f) \cap D(g)$ as follows:</p>
+
+<ul>
+  <li>
+<strong>Addition</strong>: $(f+g)(x) = f(x) + g(x)$</li>
+  <li>
+<strong>Subtraction</strong>: $(f-g)(x) = f(x) - g(x)$</li>
+  <li>
+<strong>Multiplication</strong>: $(fg)(x) = f(x)g(x)$</li>
+  <li>
+<strong>Division</strong>: $(f/g)(x) = \frac{f(x)}{g(x)}$ for $g(x) \neq 0$</li>
+</ul>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/mathematics/combining-functions.html">Combining Functions</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/combining-functions.html" class="heading flip-title ellipsis" title="Combining Functions">Combining Functions</a>
+</p>
     </footer>
   
 </article>
@@ -1029,34 +1472,22 @@
 
 
 
-<article id="post-mathematics-set-theory-for-statistics" class="page post mb6" role="article">
+<article id="post-mathematics-set-theory-for-statistics" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/mathematics/set-theory-for-statistics.html" class="flip-title">
         Set Theory for Statistics
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Statistics 1.1</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Statistics 1.1</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2025-04-18T00:00:00+09:00">18 Apr 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-statistics/" class="flip-title">Statistics</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/mathematics/set-theory-for-statistics.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2025-04-18T00:00:00+09:00">18 Apr 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-statistics/" class="flip-title">Statistics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -1072,38 +1503,54 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="600 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   10 min
-</span>
+<time class="readtime" datetime="PT9M" title="578 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  9 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#sample-space-and-events" data-excerpt-toc-id="markdown-toc-sample-space-and-events">Sample Space and Events</a></li>
+</ul>
 
+<h2 data-excerpt-heading="sample-space-and-events">Sample Space and Events</h2>
+
+<p>In statistics, we often deal with experiments or processes that yield outcomes.
+The <strong>sample space</strong> is the set of all possible outcomes of an experiment or process.
+An <strong>event</strong> is a subset of the sample space, representing a specific outcome or a group of outcomes that we are interested in.</p>
+
+</div>
 
     
     
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/mathematics/set-theory-for-statistics.html">Set Theory for Statistics</a>
 
-      </p>
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/set-theory-for-statistics.html" class="heading flip-title ellipsis" title="Set Theory for Statistics">Set Theory for Statistics</a>
+</p>
     </footer>
   
 </article>
@@ -1115,34 +1562,22 @@
 
 
 
-<article id="post-mathematics-functions-and-their-graphs" class="page post mb6" role="article">
+<article id="post-mathematics-functions-and-their-graphs" class="page post post-preview">
   <header>
     <h1 class="post-title flip-project-title">
       <a href="/mathematics/functions-and-their-graphs.html" class="flip-title">
         Functions and Their Graphs
-        
-          <br>
-          <span style="font-size:1.5rem;font-style:italic;"> - Calculus 1.1</span>
-        
       </a>
     </h1>
+    
+      <p class="post-classification">Calculus 1.1</p>
+    
 
-    <div class="post-date">
+    <div class="post-date post-meta">
       
-      <span class="ellipsis mr1">
-        <time datetime="2025-04-15T00:00:00+09:00">15 Apr 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-calculus/" class="flip-title">Calculus</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/mathematics/functions-and-their-graphs.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
+      <span class="post-meta__summary ellipsis"><time datetime="2025-04-15T00:00:00+09:00">15 Apr 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-calculus/" class="flip-title">Calculus</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
         <!--
   Calculate the post's reading time, and display the word count in tooltip
  -->
@@ -1158,370 +1593,52 @@
 
 
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="451 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   7 min
-</span>
+<time class="readtime" datetime="PT7M" title="449 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  7 min
+</time>
 
       </span>
+      
+        
+      
+
     </div>
 
     
     
+    
 
     
 
 
 
-  <div class="hr pb0"></div>
+  
 
 
   </header>
 
   
     
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#functions" data-excerpt-toc-id="markdown-toc-functions">Functions</a></li>
+</ul>
 
+<h2 data-excerpt-heading="functions">Functions</h2>
 
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/mathematics/functions-and-their-graphs.html">Functions and Their Graphs</a>
+<p>A <strong>function</strong> $f$ is a rule that assigns to each element $x$ in a set $D$ exactly one element $y$ in a set $E$. The set $D$ is called the <strong>domain</strong> of the function, and the set $E$ is called the <strong>codomain</strong> of the function.</p>
 
-      </p>
-    </footer>
-  
-</article>
-
-
-  
-
-
-
-
-
-<article id="post-computer-science-lazy-propagation" class="page post mb6" role="article">
-  <header>
-    <h1 class="post-title flip-project-title">
-      <a href="/computer-science/lazy-propagation.html" class="flip-title">
-        Lazy Propagation
-        
-      </a>
-    </h1>
-
-    <div class="post-date">
-      
-      <span class="ellipsis mr1">
-        <time datetime="2024-08-02T00:00:00+09:00">02 Aug 2024</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/lazy-propagation.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
-        <!--
-  Calculate the post's reading time, and display the word count in tooltip
- -->
-
-
-
-<!-- words per minute  -->
-
-
-
-
-
-
-
-
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="1257 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   20 min
-</span>
-
-      </span>
-    </div>
+</div>
 
     
     
 
     
-
-
-
-  <div class="hr pb0"></div>
-
-
-  </header>
-
-  
     
-
-
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/lazy-propagation.html">Lazy Propagation</a>
-
-      </p>
-    </footer>
-  
-</article>
-
-
-  
-
-
-
-
-
-<article id="post-computer-science-segment-tree" class="page post mb6" role="article">
-  <header>
-    <h1 class="post-title flip-project-title">
-      <a href="/computer-science/segment-tree.html" class="flip-title">
-        Segment Tree
-        
-      </a>
-    </h1>
-
-    <div class="post-date">
-      
-      <span class="ellipsis mr1">
-        <time datetime="2024-07-29T00:00:00+09:00">29 Jul 2024</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/computer-science/segment-tree.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
-        <!--
-  Calculate the post's reading time, and display the word count in tooltip
- -->
-
-
-
-<!-- words per minute  -->
-
-
-
-
-
-
-
-
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="1317 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   21 min
-</span>
-
-      </span>
-    </div>
-
-    
-    
-
-    
-
-
-
-  <div class="hr pb0"></div>
-
-
-  </header>
-
-  
-    
-
-
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/computer-science/segment-tree.html">Segment Tree</a>
-
-      </p>
-    </footer>
-  
-</article>
-
-
-  
-
-
-
-
-
-<article id="post-classical-music-ravel-m72" class="page post mb6" role="article">
-  <header>
-    <h1 class="post-title flip-project-title">
-      <a href="/classical-music/ravel-m72.html" class="flip-title">
-        Ravel, La Valse, M.72
-        
-      </a>
-    </h1>
-
-    <div class="post-date">
-      
-      <span class="ellipsis mr1">
-        <time datetime="2024-07-29T00:00:00+09:00">29 Jul 2024</time> in <a href="/classical-music/" class="flip-title">Classical Music</a> on <a href="/tag-ravel/" class="flip-title">Ravel</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/classical-music/ravel-m72.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
-        <!--
-  Calculate the post's reading time, and display the word count in tooltip
- -->
-
-
-
-<!-- words per minute  -->
-
-
-
-
-
-
-
-
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="12 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   1 min
-</span>
-
-      </span>
-    </div>
-
-    
-    
-
-    
-
-
-
-  <div class="hr pb0"></div>
-
-
-  </header>
-
-  
-    
-
-
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/classical-music/ravel-m72.html">Ravel, La Valse, M.72</a>
-
-      </p>
-    </footer>
-  
-</article>
-
-
-  
-
-
-
-
-
-<article id="post-classical-music-rach-op39" class="page post mb6" role="article">
-  <header>
-    <h1 class="post-title flip-project-title">
-      <a href="/classical-music/rach-op39.html" class="flip-title">
-        Rachmaninoff, 9 Etudes-Tableaux, Op. 39
-        
-      </a>
-    </h1>
-
-    <div class="post-date">
-      
-      <span class="ellipsis mr1">
-        <time datetime="2024-07-27T00:00:00+09:00">27 Jul 2024</time> in <a href="/classical-music/" class="flip-title">Classical Music</a> on <a href="/tag-rachmaninoff/" class="flip-title">Rachmaninoff</a>
-      </span>
-      
-        
-      
-
-      <span class="additional-info" style="font-size:1rem">
-          <!--
-        <span class="page-pv">
-          <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000/classical-music/rach-op39.html&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false"/>
-        </span>
-          -->
-        ·
-        <!--
-  Calculate the post's reading time, and display the word count in tooltip
- -->
-
-
-
-<!-- words per minute  -->
-
-
-
-
-
-
-
-
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom" title="12 words">
-  <i class="fa-regular fa-hourglass-half"></i>
-   1 min
-</span>
-
-      </span>
-    </div>
-
-    
-    
-
-    
-
-
-
-  <div class="hr pb0"></div>
-
-
-  </header>
-
-  
-    
-
-
-    
-    
-    <footer>
-      <p class="read-more">
-        Continue reading <a class="heading flip-title" href="/classical-music/rach-op39.html">Rachmaninoff, 9 Etudes-Tableaux, Op. 39</a>
-
-      </p>
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/mathematics/functions-and-their-graphs.html" class="heading flip-title ellipsis" title="Functions and Their Graphs">Functions and Their Graphs</a>
+</p>
     </footer>
   
 </article>
@@ -1590,7 +1707,10 @@
 <script src="/assets/js/hydejack-9.1.6.js" type="module"></script>
 <script src="/assets/js/LEGACY-hydejack-9.1.6.js" nomodule defer></script>
 <script src="/assets/js/sidebar-folder.js"></script>
-<script src="/assets/js/clap-button.js"></script>
+<script src="/assets/js/clap-button.js" defer></script>
+
+  <script src="/assets/js/post-search.js?v=1796291122" defer></script>
+
 <script src="/assets/js/katex.js"></script>
 
   <script src="/assets/js/lightbox.js"></script>
@@ -1616,7 +1736,6 @@
   document
     .getElementById("_pushState")
     .addEventListener("hy-push-state-load", function () {
-      get_clap_count();
       apply_lightbox();
     });
   document
@@ -2074,29 +2193,10 @@
 </template>
 
   
-  
-    <template id="_search-template">
-  <button id="_search" class="nav-btn no-hover">
-    <label class="sr-only" for="_search-input">Search</label>
-    <span class="icon-search"></span>
-  </button>
-  <div id="_search-box">
-    <div class="nav-btn">
-      <span class="icon-search"></span>
-    </div>
-    <input id="_search-input" type="search" class="form-control form-control-lg nav-btn" placeholder="Type something…">
-    <button type="reset" class="nav-btn no-hover">
-      <span class="sr-only">Close</span>
-      <span class="icon-cross"></span>
-    </button>
-  </div>
-  <div id="_hits"></div>
-</template>
-
-  
 </div>
 
 <script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer></script>
 <div class="elfsight-app-72805aa7-c85a-4e3d-ac49-24dba36d6185" data-elfsight-app-lazy></div>
+
 </body>
 </html>

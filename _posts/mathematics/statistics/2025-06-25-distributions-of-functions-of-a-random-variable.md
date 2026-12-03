@@ -7,7 +7,6 @@ categories: mathematics
 tags: statistics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -15,6 +14,8 @@ tags: statistics
 
 If $X$ is a random variable with cdf $F_X(x)$, then any function of $X$, say $Y = g(X)$, is also a random variable.
 We can describe the probabilistic behavior of $Y$ in terms of $X$ and $g$.
+
+<!--more-->
 
 \\[
 P(Y \in A) = P( g(X) \in A ) = P(X \in g^{-1}(A))

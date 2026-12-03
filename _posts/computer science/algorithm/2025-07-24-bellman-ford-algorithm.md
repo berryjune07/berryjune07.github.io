@@ -6,7 +6,6 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -15,6 +14,8 @@ tags: algorithms
 The **Bellman--Ford algorithm** is a dynamic programming algorithm used to find the shortest paths from a single source vertex to all other vertices in a weighted graph.
 It can handle graphs with negative edge weights, making it more versatile than Dijkstra's algorithm, which cannot handle negative weights.
 Although it is slower than Dijkstra's algorithm, it can also detect negative weight cycles, which Dijkstra's algorithm cannot do.
+
+<!--more-->
 
 ## Explanation
 
@@ -37,7 +38,9 @@ The interactive demo below uses the edge order
 
 Each step performs one full pass over all edges.
 
+<!-- feed-visualizer:start -->
 {% include_relative includes/bellman-ford.html %}
+<!-- feed-visualizer:end -->
 
 Here $V=5$, so the algorithm performs $V-1=4$ full relaxation passes.
 Even after these passes, the edge $(C,D,5)$ can still be relaxed.

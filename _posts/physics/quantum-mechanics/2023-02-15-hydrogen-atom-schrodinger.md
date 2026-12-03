@@ -14,7 +14,6 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 
 > A naive but quite accurate model of hydrogen.
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -23,6 +22,8 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 The Schrödinger equation allows one to calculate the stationary states and also the time evolution of quantum systems.
 Exact analytical answers are available for the non-relativistic **hydrogen atoms** and also for the **hydrogen-like atoms**
 (atom or ion consisting an only electron), such as $\ce{H}$, $\ce{He+}$, $\ce{Li^2+}$, $\ce{Be^3+}$, etc.
+
+<!--more-->
 
 ## Schrödinger equation
 

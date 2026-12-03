@@ -1,8 +1,13 @@
-{% if page.applause_button %}
-<applause-button class="mb6"
-    color={{ site.accent_color | default:'rgb(79,177,186)' }}
-    url={{ post.url | absolute_url }} >
-  </applause-button>
+{% if page.applause_button and site.applause_api %}
+  <div class="post-applause" data-applause-api="{{ site.applause_api | escape }}"
+       data-post-url="{{ page.url | absolute_url | escape }}" hidden>
+    <button type="button" class="post-applause__button">
+      <i class="fa-solid fa-hands-clapping" aria-hidden="true"></i>
+      <span>Applaud</span>
+      <span class="post-applause__count" data-applause-count hidden></span>
+    </button>
+    <p class="post-applause__status" role="status"></p>
+  </div>
 {% else %}
     <hr class="dingbat related mb6" />
 {% endif %}

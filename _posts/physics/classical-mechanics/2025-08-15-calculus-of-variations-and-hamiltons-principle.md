@@ -7,13 +7,14 @@ categories: physics
 tags: classical-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
 ## Calculus of Variations
 
 **Calculus of variations** is a field of mathematical analysis that deals with maximizing or minimizing functionals, which are mappings from a set of functions to the real numbers. It is used to find the function that optimizes a given quantity, often subject to certain constraints.
+
+<!--more-->
 
 ### Fundamental Lemma of the Calculus of Variations
 

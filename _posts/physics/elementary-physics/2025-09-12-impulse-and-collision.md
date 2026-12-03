@@ -7,7 +7,6 @@ categories: physics
 tags: elementary-physics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -18,6 +17,8 @@ tags: elementary-physics
 \\[
 \b{J} = \int_{t_1}^{t_2} \b{F}(t) \, \dd{t}
 \\]
+
+<!--more-->
 
 Its units are Newton seconds ($\text{N} \cdot \text{s}$) or kilogram meters per second ($\text{kg} \cdot \text{m/s}$), 
 which are equivalent to the units of momentum.

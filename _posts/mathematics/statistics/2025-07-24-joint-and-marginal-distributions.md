@@ -7,7 +7,6 @@ categories: mathematics
 tags: statistics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -15,6 +14,8 @@ tags: statistics
 
 A **multidimensional random variable** is a vector of random variables, each representing a different dimension or aspect of the data.
 An *$n$-dimensional random variable* is a vector of $n$ random variables, or interpreted as a function from a sample space to $\mathbb{R}^n$.
+
+<!--more-->
 
 ## Joint Distribution
 

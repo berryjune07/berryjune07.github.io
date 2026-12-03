@@ -6,7 +6,6 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -17,6 +16,8 @@ which may represent, for example, road networks. It is a greedy algorithm that b
 The algorithm maintains a _priority queue_ of nodes to explore, always expanding the node with the smallest known distance from the source.
 Commonly used in routing and navigation systems, Dijkstra's algorithm is efficient for graphs with non-negative edge weights.
 
+<!--more-->
+
 ## Explanation
 
 1. Initialize the distance to the source node to 0 and all other nodes to infinity. Add the source node to the priority queue.
@@ -26,7 +27,9 @@ Commonly used in routing and navigation systems, Dijkstra's algorithm is efficie
 - If this distance is smaller than the known distance to the neighbor, update the neighbor's distance and add it to the priority queue.
 3. The algorithm terminates when all nodes have been processed, and the shortest path from the source to each node is known.
 
+<!-- feed-visualizer:start -->
 {% include_relative includes/dijkstra.html %}
+<!-- feed-visualizer:end -->
 
 ## Proof of Correctness
 

@@ -7,7 +7,6 @@ categories: mathematics
 tags: linear-algebra
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -21,6 +20,8 @@ there exist unique ordered $n$-tuples of scalars $(a_1, \dots, a_n)$ such that
 \\[
 \b{v} = \sum_{i=1}^n a_i \b{v}_i
 \\]
+
+<!--more-->
 
 ## Coordinate Map and Coordinate Matrix
 

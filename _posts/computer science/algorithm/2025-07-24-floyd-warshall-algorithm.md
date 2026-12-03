@@ -6,7 +6,6 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -15,6 +14,8 @@ tags: algorithms
 The **Floyd--Warshall algorithm** is a dynamic programming algorithm used to find the shortest paths between all pairs of vertices in a weighted graph.
 It can handle graphs with positive and negative-edge weights but does not work with graphs containing negative cycles.
 The algorithm is particularly useful for dense graphs and is often used in network routing protocols.
+
+<!--more-->
 
 ## Explanation
 
@@ -33,7 +34,9 @@ At step $k$, the matrix allows paths whose internal vertices are contained in th
 A,B,C,D.
 \\]
 
+<!-- feed-visualizer:start -->
 {% include_relative includes/floyd-warshall.html %}
+<!-- feed-visualizer:end -->
 
 For example, when $k=C$, the entry from $B$ to $D$ improves because
 

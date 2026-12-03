@@ -7,7 +7,6 @@ categories: physics
 tags: fluid-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -20,6 +19,8 @@ is periodic with period $T$:
 \\[
 \b{v}(\b{r},t+T)=\b{v}(\b{r},t).
 \\]
+
+<!--more-->
 
 As $\mathrm{Re}$ is increased, this periodic motion may lose stability and be
 replaced by a new periodic motion with period $2T$:

@@ -1,19 +1,20 @@
 ---
 layout: post
 title: "Antiderivatives and Indefinite Integrals"
-subtitle: "cal3.8"
-classification: "Calculus 3.8"
+subtitle: "cal3.9"
+classification: "Calculus 3.9"
 categories: mathematics
 tags: calculus
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
 ## Antiderivatives
 
 A function $F$ is called an **antiderivative** of $f$ on an interval $I$ if $F^\prime(x) = f(x)$ for all $x$ in $I$.
+
+<!--more-->
 
 We can easily find that the antiderivative is not unique. From the [corollary of the MVT](/mathematics/the-mean-value-theorem.html#corollary),
 functions with same derivatives can differ by a constant. Thus, if $F(x)$ is an antiderivative of $f(x)$, $F(x)+C$ is also an antiderivative of $f(x)$ for an arbitrary constant $C$.

@@ -7,7 +7,6 @@ categories: mathematics
 tags: calculus
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -17,6 +16,8 @@ A **periodic function** is a function that repeats its values at regular interva
 The smallest positive value of $p$ such that $f(x + p) = f(x)$ for all $x$ in the domain of $f$ is called the **period** of the function. (Sometimes, the word "smallest" is omitted)
 The period of a periodic function is the length of one complete cycle of the function.
 Trigonometric functions are the most common examples of periodic functions.
+
+<!--more-->
 
 ## Trigonometric Functions
 

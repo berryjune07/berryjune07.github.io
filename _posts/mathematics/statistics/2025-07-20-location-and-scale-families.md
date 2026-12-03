@@ -7,7 +7,6 @@ categories: mathematics
 tags: statistics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -25,3 +24,5 @@ Therefore, if the random variable $Z$ has a pdf $f(z)$, then the random variable
 Then we have:
  - $\mathrm{E}[X] = \sigma \mathrm{E}[Z] + \mu$
  - $\mathrm{Var}[X] = \sigma^2 \mathrm{Var}[Z]$
+
+<!--more-->

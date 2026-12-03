@@ -7,7 +7,6 @@ categories: physics
 tags: fluid-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -28,6 +27,8 @@ Then
 (\b{v}\cdot\grad)\b{v}\sim \frac{u^2}{l},\qquad
 \nu\laplacian\b{v}\sim \frac{\nu u}{l^2}.
 \\]
+
+<!--more-->
 
 The ratio of these terms is $\mathrm{Re}$
 

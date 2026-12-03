@@ -7,7 +7,6 @@ categories: mathematics
 tags: linear-algebra
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -16,6 +15,8 @@ tags: linear-algebra
 Let $V$ and $W$ be vector spaces over a field $F$. A function $T: V \to W$ is called a **linear transformation** if for all $\mathbf{u}, \mathbf{v} \in V$ and all scalars $c \in F$, the following properties hold:
 - **Additivity**: $T(\mathbf{u} + \mathbf{v}) = T(\mathbf{u}) + T(\mathbf{v})$
 - **Homogeneity**: $T(c\mathbf{u}) = cT(\mathbf{u})$
+
+<!--more-->
 
 Then we naturally have the following properties:
 

@@ -7,7 +7,6 @@ categories: physics
 tags: elementary-physics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -17,6 +16,8 @@ tags: elementary-physics
 It is a fundamental property of matter and is invariant under any change of frame of reference.
 Mass of an object is often denoted by the symbol $m$.
 SI unit of mass is the kilogram ($\mathrm{kg}$).
+
+<!--more-->
 
 ## Momentum
 

@@ -14,7 +14,6 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 
 > More accurate model of hydrogen in classical quantum mechanics.
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -22,6 +21,8 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 
 The **fine structure** describes the splitting of the spectral lines of atoms due to
 _electron spin_ and _relativistic corrections_ to the non-relativistic Schrödinger equation, by usin _time-independent perturbation theory_.
+
+<!--more-->
 
 ## Kinetic energy relativistic correction
 

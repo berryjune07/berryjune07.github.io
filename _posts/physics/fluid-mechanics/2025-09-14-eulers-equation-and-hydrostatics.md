@@ -7,7 +7,6 @@ categories: physics
 tags: fluid-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -15,6 +14,8 @@ tags: fluid-mechanics
 
 In fluid dynamics, Euler's equation describes the motion of an ideal fluid.
 We'll use the equations derived in the [previous section](ideal-fluids-and-the-equation-of-continuity.html) to arrive at Euler's equation.
+
+<!--more-->
 
 First, from the continuity equation for mass, we have:
 

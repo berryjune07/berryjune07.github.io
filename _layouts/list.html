@@ -91,21 +91,21 @@ layout: page
 {% assign posts_latest = posts_oldest | reverse %}
 
 <div class="post-sort-controls" role="group" aria-label="Sort posts">
-  <button type="button" class="post-sort-button is-active" data-sort="latest" aria-label="Sort by latest">
+  <button type="button" class="post-sort-button" data-sort="latest" aria-label="Newest first" title="Newest first"
+          aria-pressed="true" aria-controls="list-view-latest">
     <span class="post-sort-icon fa-solid fa-arrow-down-short-wide" aria-hidden="true"></span>
-    <span class="sr-only">Latest</span>
   </button>
-  <button type="button" class="post-sort-button" data-sort="oldest" aria-label="Sort by oldest">
+  <button type="button" class="post-sort-button" data-sort="oldest" aria-label="Oldest first" title="Oldest first"
+          aria-pressed="false" aria-controls="list-view-oldest">
     <span class="post-sort-icon fa-solid fa-arrow-up-wide-short" aria-hidden="true"></span>
-    <span class="sr-only">Oldest</span>
   </button>
 </div>
 
-<div class="post-sort-list is-active" data-sort-list="latest">
+<div id="list-view-latest" class="post-sort-list is-active" data-sort-list="latest">
   {% include_cached components/post-list-grouped.html posts=posts_latest list_group_by=list_group_by list_entry=list_entry heading_class="hr-bottom" no_groups=page.no_groups %}
 </div>
 
-<div class="post-sort-list" data-sort-list="oldest">
+<div id="list-view-oldest" class="post-sort-list" data-sort-list="oldest">
   {% include_cached components/post-list-grouped.html posts=posts_oldest list_group_by=list_group_by list_entry=list_entry heading_class="hr-bottom" no_groups=page.no_groups %}
 </div>
 
@@ -120,7 +120,7 @@ layout: page
     if (!btn) return;
     var sort = btn.getAttribute('data-sort');
     buttons.forEach(function (button) {
-      button.classList.toggle('is-active', button === btn);
+      button.setAttribute('aria-pressed', String(button === btn));
     });
     lists.forEach(function (list) {
       list.classList.toggle('is-active', list.getAttribute('data-sort-list') === sort);

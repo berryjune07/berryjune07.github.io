@@ -7,7 +7,6 @@ categories: physics
 tags: classical-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -22,6 +21,8 @@ Suppose that their mutual interaction depends only on the relative displacement
 
 and not on the absolute position of the pair in space.
 We introduce the center of mass coordinate
+
+<!--more-->
 
 \\[
 \b{R} = \frac{m_1 \b{r}_1 + m_2 \b{r}_2}{m_1 + m_2}

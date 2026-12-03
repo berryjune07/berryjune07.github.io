@@ -7,7 +7,6 @@ categories: physics
 tags: fluid-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -18,6 +17,8 @@ In fluid dynamics, **vorticity** is a measure of the local rotation of fluid ele
 \\[
 \bs{\omega} = \curl \b{v}
 \\]
+
+<!--more-->
 
 Circulation, on the other hand, is a measure of the total "twisting" or "rotational" motion of the fluid around a closed loop. It is defined as the line integral of the velocity field around a closed curve $C$:
 

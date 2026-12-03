@@ -7,7 +7,6 @@ categories: physics
 tags: classical-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -38,6 +37,8 @@ h(\b{q}, \dot{\b{q}}, t) &= \sum_i \dot{q}_i \pdv{L}{\dot{q}_i} - L \nl
 &= \dot{\b{q}} \cdot \b{p} - L
 \end{align\*}
 \\]
+
+<!--more-->
 
 Thus, we have
 

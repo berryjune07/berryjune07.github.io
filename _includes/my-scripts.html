@@ -1,5 +1,8 @@
 <script src="/assets/js/sidebar-folder.js"></script>
-<script src="/assets/js/clap-button.js"></script>
+<script src="{{ '/assets/js/clap-button.js' | relative_url }}" defer></script>
+{% unless site.hydejack.no_search %}
+  <script src="{{ '/assets/js/post-search.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+{% endunless %}
 <script src="/assets/js/katex.js"></script>
 {% if site.lightbox %}
   <script src="/assets/js/lightbox.js"></script>
@@ -25,7 +28,6 @@
   document
     .getElementById("_pushState")
     .addEventListener("hy-push-state-load", function () {
-      get_clap_count();
       apply_lightbox();
     });
   document

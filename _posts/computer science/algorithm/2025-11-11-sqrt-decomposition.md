@@ -6,7 +6,6 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -16,6 +15,8 @@ tags: algorithms
 **Sqrt decomposition** (also called **block decomposition**) is a powerful algorithmic technique used to optimize query and update operations on arrays or sequences.
 The idea is to divide the array into blocks of size approximately $\sqrt{N}$ and perform operations on each block independently.
 In most cases it is slower than using a segment tree, but in some cases it can be faster than a segment tree.
+
+<!--more-->
 
 ## Explanation
 

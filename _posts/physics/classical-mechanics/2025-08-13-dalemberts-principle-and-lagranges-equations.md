@@ -7,7 +7,6 @@ categories: physics
 tags: classical-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -17,6 +16,8 @@ In a system of particles, a **virtual displacement** is an infinitesimal change 
 that is consistent with the constraints at a given instant in time. It does not correspond to an actual motion of the system but rather represents a hypothetical change in position.
 Therefore, to distinguish between actual displacements and virtual displacements, we denote actual displacements by
 $\dd{\b{r}}$ and virtual displacements by $\delta \b{r}$.
+
+<!--more-->
 
 Suppose the system is in _equilibrium_, so that the net force on each particle is zero.
 Then, the total **virtual work** done by the forces during any virtual displacement is zero. This is expressed mathematically as:

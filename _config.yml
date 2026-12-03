@@ -1,15 +1,11 @@
 # Config
 # ========================================================================================
 
-# Uncomment and set the URL of your site (with protocol, e.g. `https://`)
-# NOTE: You don't need to provide this property when hosting on GitHub Pages or Netlify.
-# url:                   https://lazyren.github.io
+# Public origin for canonical URLs, the feed, and the sitemap.
+url:                   https://pianoforte0203.github.io
 
-# Uncomment and set the "base URL" of your site.
-# When your site is in a subdirectory, set to `/<name of directory>`,
-# with a leading `/` but no trailing `/`. Use the empty string '' otherwise.
-# NOTE: You don't need to provide this property when hosting on GitHub Pages or Netlify.
-# baseurl:               ''
+# This user site is published at the root of the GitHub Pages domain.
+baseurl:               ''
 
 
 # General settings
@@ -39,7 +35,7 @@ keywords:              ["Development", "C++", "Rust", "Jekyll"]
 # A (square) logo for your site.
 # If provided, it will be shown at the top of the sidebar.
 # It also used by the `jekyll-seo-tag` plugin.
-logo:                  /assets/img/berry.jpg
+logo:                  /assets/img/notebook-logo.png
 
 # This should be the same author as first entry in `_data/authors.yml`.
 author:
@@ -49,7 +45,7 @@ author:
   picture:             /assets/img/avatar.jpg
   social:
     linkedin:
-    github:            berryjune07
+    github:            pianoforte0203
     stackoverflow:
     email:             pianoforte0203@gmail.com
 
@@ -155,8 +151,14 @@ defaults:
       type:            posts
     values:
       comments:        true
-      # https://applause-button.com/
       applause_button: true
+
+  # The feed reads rendered visualizers from these posts during incremental builds.
+  - scope:
+      path:            "_posts/computer science/algorithm"
+      type:            posts
+    values:
+      regenerate:      true
 
   # `jekyll-seo-tag` will mark collection outputs as `BlogPosting`,
   # but we want them to be `WebPage`s:
@@ -188,6 +190,9 @@ kramdown:
 
 mermaid: true
 
+# Community endpoint supported by the Applause Button project.
+applause_api:          https://applause.chabouis.fr
+
 # Set your Google Analytics id to receive `pageview` events.
 # To remove Google Analytics from your page, remove the line below.
 google_analytics:
@@ -215,7 +220,7 @@ comments:
 # Make sure all variables are set properly. Check below link for detail.
 # https://giscus.vercel.app/
 giscus:
-  repo: berryjune07/berryjune07.github.io            # <gh-username>/<repo>
+  repo: pianoforte0203/pianoforte0203.github.io            # <gh-username>/<repo>
   repo_id: R_kgDOIzH5VQ
   category: General
   category_id: DIC_kwDOIzH5Vc4CUUyX
@@ -400,7 +405,7 @@ plugins:
 # Repository
 #--------------------------------------------------------------------------------
 
-repository: berryjune07/berryjune07.github.io
+repository: pianoforte0203/pianoforte0203.github.io
 
 
 # SEO Tag

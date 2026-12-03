@@ -14,7 +14,6 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 
 > The fundamental limit of measurements.
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -29,6 +28,8 @@ For an arbitrary _Hermitian operator_ $\hat{L}$ we can associate a _standard dev
 &= \Brktop{\psi}{(\hat{L}-\expct{\hat{L}})^2}{\psi} \nl
 &= \Brkt{(\hat{L}-\expct{\hat{L}})\psi}{(\hat{L}-\expct{\hat{L}})\psi}
 \end{align\*} \\]
+
+<!--more-->
 
 Using $\hat{\delta}_L=\hat{L}-\expct{\hat{L}}$, we can write it simply.
 

@@ -6,7 +6,6 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -14,6 +13,8 @@ tags: algorithms
 
 A **persistent segment tree** is the versioned form of a segment tree.
 It preserves old roots after updates, so queries can be made on any previous version.
+
+<!--more-->
 
 The structure is still a segment tree over a monoid $(M,\ast,e)$.
 Persistence changes the memory model, not the algebra:
@@ -53,7 +54,9 @@ The new version is valid because its copied path has been recomputed exactly as 
 The visualizer below shows path copying.
 It uses symbolic node values because the essential idea is structural: which nodes are copied and which subtrees are shared.
 
+<!-- feed-visualizer:start -->
 {% include_relative includes/persistent-segment-tree.html %}
+<!-- feed-visualizer:end -->
 
 ## Complexity
 

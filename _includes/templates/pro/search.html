@@ -1,22 +1,23 @@
-<template id="_search-template">
-  <button id="_search" class="nav-btn no-hover">
-    <label class="sr-only" for="_search-input">{{ site.data.strings.search | default:"Search" }}</label>
-    <span class="icon-search"></span>
-  </button>
-  <div id="_search-box">
-    <div class="nav-btn">
-      <span class="icon-search"></span>
-    </div>
-    <input
-      id="_search-input"
-      type="search"
-      class="form-control form-control-lg nav-btn"
-      placeholder="{{ site.data.strings.search_placeholder | default:'Type something...'}}"
-    />
-    <button type="reset" class="nav-btn no-hover">
-      <span class="sr-only">{{ site.data.strings.close | default:"Close" }}</span>
-      <span class="icon-cross"></span>
+<div class="post-search" id="post-search" hidden
+     data-index-url="{{ '/assets/sitedata.json' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <form class="post-search__fields" role="search" aria-label="Search posts">
+    <label class="post-search__query" for="post-search-query">
+      <span class="sr-only">Search query</span>
+      <span class="icon-search" aria-hidden="true"></span>
+      <input type="search" id="post-search-query" placeholder="Search…" autocomplete="off">
+    </label>
+    <label class="post-search__scope" for="post-search-scope">
+      <span class="sr-only">Search in</span>
+      <select id="post-search-scope">
+        <option value="both">Title + Content</option>
+        <option value="title">Title</option>
+        <option value="content">Content</option>
+      </select>
+    </label>
+    <button type="button" class="post-search__close" aria-label="Close search">
+      <span class="icon-cross" aria-hidden="true"></span>
     </button>
-  </div>
-  <div id="_hits"></div>
-</template>
+  </form>
+  <p class="post-search__status" role="status"></p>
+  <ul class="post-search__results"></ul>
+</div>

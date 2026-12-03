@@ -3,6 +3,7 @@ layout: tag-list
 type: tag
 title: Number Theory
 slug: number-theory
+default_sort: toc
 category: mathematics
 sidebar: true
 description: >

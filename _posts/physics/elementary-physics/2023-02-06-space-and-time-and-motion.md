@@ -7,7 +7,6 @@ categories: physics
 tags: elementary-physics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -15,6 +14,8 @@ tags: elementary-physics
 
 **Space** is the boundless three-dimensional extent in which objects and events occur and have relative position and direction.
 There are three main coordinate systems used to describe space: Cartesian, cylindrical and spherical coordinates.
+
+<!--more-->
 
 ### Coordinate Systems
 

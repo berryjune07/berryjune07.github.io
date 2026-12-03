@@ -6,7 +6,6 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -14,6 +13,8 @@ tags: algorithms
 
 A **Fenwick tree**, or **binary indexed tree**, is a data structure for prefix queries and point updates.
 It is more compact than a segment tree and is especially convenient when every query is reducible to prefix aggregates.
+
+<!--more-->
 
 Let $(G,\ast,e)$ be an abelian group.
 Given an array
@@ -74,7 +75,9 @@ This walks through the Fenwick intervals that cover $p$.
 
 The visualizer below shows both the prefix decomposition and the update path.
 
+<!-- feed-visualizer:start -->
 {% include_relative includes/fenwick-tree.html %}
+<!-- feed-visualizer:end -->
 
 ## Proof of Correctness
 

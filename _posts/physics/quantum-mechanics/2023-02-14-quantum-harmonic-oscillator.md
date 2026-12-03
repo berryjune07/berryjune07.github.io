@@ -14,7 +14,6 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 
 > Quantum Harmonic Oscillator
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -23,6 +22,8 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 **Quantum Harmonic Oscillator** is a system that has a harmonic potential.
 It is one of the most important systems in quantum mechanics, and it is also a system that can be solved exactly.
 Since it is applied to many situations and also used as a model for quantum field theory, it is important to deeply understand the QHO.
+
+<!--more-->
 
 Let's start with the Schrödinger equation for the 1-dimensional QHO.
 

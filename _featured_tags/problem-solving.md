@@ -3,6 +3,7 @@ layout: tag-list
 type: tag
 title: Problem Solving
 slug: problem-solving
+default_sort: newest
 category: computer-science
 sidebar: true
 description: >

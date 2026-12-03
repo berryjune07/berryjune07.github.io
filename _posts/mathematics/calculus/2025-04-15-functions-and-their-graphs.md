@@ -7,13 +7,15 @@ categories: mathematics
 tags: calculus
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
 ## Functions
 
 A **function** $f$ is a rule that assigns to each element $x$ in a set $D$ exactly one element $y$ in a set $E$. The set $D$ is called the **domain** of the function, and the set $E$ is called the **codomain** of the function.
+
+<!--more-->
+
 The notation $f(x)=y$ indicates that $y$ is the image of $x$ under the function $f$. The set of all images of elements in the domain is called the **range** of the function, and is denoted by $Y=f(D)$.
 The following is the most common representation of a function:
 

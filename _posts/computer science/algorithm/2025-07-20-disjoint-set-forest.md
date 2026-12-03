@@ -6,7 +6,6 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -17,6 +16,8 @@ It supports three main operations:
 1. **Add**: Add a new tree to the forest.
 2. **Union**: Merge two trees into one.
 3. **Find**: Determine which tree a particular element belongs to.
+
+<!--more-->
 
 This data structure is particularly useful in applications such as network connectivity, clustering, and Kruskal's algorithm for finding the Minimum Spanning Tree (MST).
 
@@ -30,7 +31,9 @@ And also let's denote the node as the form `value:parent:rank`, where `value` is
 The interactive demo below starts with nodes `1` through `6` and lets you apply **union by rank** and **path compression** yourself.
 Start with six singleton sets and modify the forest directly.
 
+<!-- feed-visualizer:start -->
 {% include_relative includes/disjoint-set-forest.html %}
+<!-- feed-visualizer:end -->
 
 Now we will seek what _path compression_ and _union by rank_ are, and how they help to optimize the `find` and `union` operations.
 Path compression enables us to find the representative(or root) of a tree in nearly constant time by flattening the structure of the tree whenever we perform a `find` operation.

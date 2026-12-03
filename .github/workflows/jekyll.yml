@@ -1,5 +1,3 @@
-# .github/workflows/deploy.yml
-
 name: Deploy to GitHub Pages
 
 on:
@@ -23,10 +21,21 @@ jobs:
       - name: Checkout source code
         uses: actions/checkout@v4
 
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.1'
+          bundler-cache: true
+
+      - name: Build with Jekyll
+        env:
+          JEKYLL_ENV: production
+        run: bundle exec jekyll build
+
       - name: Upload _site folder
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./_site    # 로컬에서 만든 _site 디렉터리를 업로드
+          path: ./_site
 
       - name: Deploy to GitHub Pages
         id: deployment

@@ -7,7 +7,6 @@ categories: physics
 tags: fluid-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -17,6 +16,8 @@ tags: fluid-mechanics
 **Fluids** are substances that can flow and take the shape of their container, such as liquids and gases.
 Specifically, fluids are defined as substances that cannot resist shear stress, meaning they deform continuously under the application of a shear force.
 It is also stated that their Mohr circle is a point.
+
+<!--more-->
 
 Since the phenomena considered in fluid mechanics are mostly macroscopic, the fluid is treated as a continuous medium, ignoring its molecular structure.
 This approach is known as the _continuum hypothesis_.

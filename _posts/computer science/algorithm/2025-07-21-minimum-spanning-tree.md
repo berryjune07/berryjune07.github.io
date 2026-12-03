@@ -6,7 +6,6 @@ categories: computer-science
 tags: algorithms
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -16,6 +15,8 @@ A **Minimum Spanning Tree (MST)** of a connected, undirected graph is a spanning
 A spanning tree is a subgraph that includes all the vertices of the original graph and is a tree (i.e., it is connected and has no cycles).
 The MST is useful in various applications, such as network design, clustering, and optimization problems.
 There are two popular algorithms to find the MST: **Kruskal's Algorithm** and **Prim's Algorithm**.
+
+<!--more-->
 
 ## Kruskal's Algorithm
 
@@ -36,7 +37,9 @@ The edges are considered in the following order:
 (C,D,3),(B,D,4),(B,C,5),(A,B,6),(A,D,8),(A,C,10)
 \\]
 
+<!-- feed-visualizer:start -->
 {% include_relative includes/minimum-spanning-tree-kruskal.html %}
+<!-- feed-visualizer:end -->
 
 Kruskal's algorithm accepts $(C,D,3)$ and $(B,D,4)$ first.
 The edge $(B,C,5)$ is skipped because its endpoints are already in the same connected component.
@@ -192,7 +195,9 @@ Prim's Algorithm is another greedy algorithm that finds the MST by growing the t
 The interactive demo below shows Prim's algorithm on the same graph, starting from $A$.
 At every step, the algorithm chooses the minimum-weight edge crossing from the current tree to the outside.
 
+<!-- feed-visualizer:start -->
 {% include_relative includes/minimum-spanning-tree-prim.html %}
+<!-- feed-visualizer:end -->
 
 For this graph, it accepts
 

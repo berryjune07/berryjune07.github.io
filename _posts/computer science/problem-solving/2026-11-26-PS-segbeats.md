@@ -6,7 +6,10 @@ categories: computer-science
 tags: problem-solving
 ---
 
+These problems apply segment tree beats to range updates and queries, starting with range caps and queries for the maximum and sum.
+
 <!--more-->
+
 * this unordered seed list will be replaced by the toc
 {:toc}
 

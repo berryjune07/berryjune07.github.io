@@ -14,13 +14,14 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 
 > The position and momentum operators.
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
 ## Momentum space
 
 We've seen that the wavefunction in position space is given by as follows, where $\ket{\alpha}$ is an arbitrary state vector.
+
+<!--more-->
 
 \\[ \hat{\b{x}}\ket{\b{x}\rq} = \b{x}\rq\ket{\b{x}\rq} \\]
 \\[ \psi_\alpha(\b{x}) = \brkt{\b{x}}{\alpha} \\]

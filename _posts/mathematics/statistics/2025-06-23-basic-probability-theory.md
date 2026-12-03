@@ -7,7 +7,6 @@ categories: mathematics
 tags: statistics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -16,6 +15,8 @@ tags: statistics
 When an experiment is performed, the realization of the experiment is an outcome in the sample space.
 If the experiment is repeated, the outcomes may vary.
 The **probability** of an event is a measure of how likely that event is to occur.
+
+<!--more-->
 
 ### Sigma-Algebra
 

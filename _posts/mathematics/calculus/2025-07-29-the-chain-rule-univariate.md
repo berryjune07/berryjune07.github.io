@@ -7,7 +7,6 @@ categories: mathematics
 tags: calculus
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -19,6 +18,8 @@ If $f$ and $g$ are functions such that $f$ is differentiable at $g(x)$ and $g$ i
 \\[
 (f \circ g)\'(x) = f\'(g(x)) \cdot g\'(x)
 \\]
+
+<!--more-->
 
 Denoting $y=g(x), z=f(y)$, we can express the chain rule as:
 

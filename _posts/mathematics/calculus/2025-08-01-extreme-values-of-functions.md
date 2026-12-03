@@ -1,13 +1,12 @@
 ---
 layout: post
 title: "Extreme Values of Functions"
-subtitle: "cal3.4"
-classification: "Calculus 3.4"
+subtitle: "cal3.5"
+classification: "Calculus 3.5"
 categories: mathematics
 tags: calculus
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -17,6 +16,8 @@ Let $f$ be a function with domain $D$. Then $f$ has an **absolute maximum** valu
 $f(x) \le f(c)$ for all $x \in D$. Similarly, $f$ has an **absolute minimum** value on $D$ at a point $c$ if 
 $f(x) \ge f(c)$ for all $x \in D$. Maximum and minimum values are collectively referred to as **extreme values**.
 Absolute maxima and minima are also called **global** maxima and minima.
+
+<!--more-->
 
 ## Extreme Value Theorem
 

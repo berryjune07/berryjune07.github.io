@@ -7,7 +7,6 @@ categories: mathematics
 tags: calculus
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -24,6 +23,8 @@ if, for every number $\epsilon > 0$, there exists a number $M$ such that
 \\[
 x > M \implies |f(x) - L| < \epsilon
 \\]
+
+<!--more-->
 
 Similarly, we say that $f(x)$ has the limit $L$ as $x$ approaches negative infinity and write
 

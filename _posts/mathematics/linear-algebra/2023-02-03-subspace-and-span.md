@@ -7,7 +7,6 @@ categories: mathematics
 tags: linear-algebra
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -15,6 +14,8 @@ tags: linear-algebra
 
 If $V$ is vector space over $F$ and $W$ is a subset of $V$, then $W$ is a **linear subspace** of $V$ if 
 $W$ is a vector space over $F$ under the operations of $V$.
+
+<!--more-->
 
 Equivalently, a nonempty subset $W$ is a subspace of $V$ if arbitrary linear combinations of some vectors of $W$
 are also an element of $W$.

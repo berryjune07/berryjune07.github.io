@@ -7,7 +7,6 @@ categories: physics
 tags: fluid-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -23,6 +22,8 @@ The hydrodynamical problem is then specified, apart from the dimensionless shape
 \\[
 \nu,\qquad u,\qquad l.
 \\]
+
+<!--more-->
 
 Their dimensions are
 

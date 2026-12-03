@@ -12,7 +12,6 @@ image:
 from **「Geometrical Methods of Mathematical Physics」**: _Bernard F. Schutz_
 {:.figcaption}
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -20,6 +19,8 @@ from **「Geometrical Methods of Mathematical Physics」**: _Bernard F. Schutz_
 A **topological manifold** is a _second countable Hausdorff space_ that is locally homeomorphic to Euclidean space.
 * $X$ is second countable Hausdorff space
 * $ \forall x\in X,\; \exist N\in\mathcal{N}_x \;\text{s.t.}$ $N$ and $\R^n$ are homeomorphic
+
+<!--more-->
 
 If then, $X$ is an **$n$-dimensional topological manifold**.
 

@@ -7,7 +7,6 @@ categories: mathematics
 tags: calculus
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -20,6 +19,8 @@ L(x) = f(a) + f\'(a)(x - a)
 \\]
 
 This linear function $L(x)$ approximates the value of $f(x)$ near $x = a$. The point $x = a$ is called the _center_ of the approximation.
+
+<!--more-->
 
 ## Differentials
 

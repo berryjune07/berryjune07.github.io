@@ -4,7 +4,7 @@ basics:
   picture: /assets/img/piano.png
   email: "pianoforte0203@gmail.com"
   phone: "(+82) 10-9124-8985"
-  website: "https://berryjune07.github.io"
+  website: "https://pianoforte0203.github.io"
   summary: >
     Hello, I'm Jiho Jun from South Korea. <br>
     I'm a freshman at Seoul National University (SNU). <br>
@@ -17,8 +17,8 @@ basics:
     region: "Hwasung"
   profiles:
     - network: "Github"
-      username: "berryjune07"
-      url: "https://github.com/berryjune07"
+      username: "pianoforte0203"
+      url: "https://github.com/pianoforte0203"
     - network: "Facebook"
       username: Jiho Jun
       url: "https://www.facebook.com/profile.php?id=100078342350761"

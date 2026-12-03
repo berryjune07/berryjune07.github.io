@@ -4,7 +4,7 @@
 
 {% if image.background %}
   {% capture bg_style %}background:{{ image.background }}{% endcapture %}
-  {% capture bg_class %}sidebar-bg {% if image.overlay %}sidebar-overlay{% endif %}{% endcapture %}
+  {% capture bg_class %}sidebar-bg{% if image.overlay == 'night' %} sidebar-bg--night{% elsif image.overlay %} sidebar-overlay{% endif %}{% endcapture %}
 {% else %}
   {% assign bg_color = theme_color | default:site.theme_color | default:color %}
   {% capture bg_style %}background-color:{{ bg_color }};{% if image != 'none' %}background-image:url({% include_cached smart-url url=image %}){% endif %}{% endcapture %}

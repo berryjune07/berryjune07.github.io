@@ -3,6 +3,7 @@ layout: tag-list
 type: tag
 title: Rachmaninoff
 slug: rachmaninoff
+default_sort: newest
 category: classical-music
 sidebar: true
 description: >

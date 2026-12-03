@@ -6,6 +6,10 @@
   {% include_cached head/styles-inline.html %}
 {% endif %}
 
+{% unless site.hydejack.no_search %}
+  <style id="_postSearchStyle">{% include_cached head/css/search %}</style>
+{% endunless %}
+
 {% unless site.hydejack.no_page_style %}
   {% include_cached head/page-style.html color=include.color theme_color=include.theme_color %}
 {% endunless %}

@@ -15,9 +15,7 @@
   {% assign read_time = min_time %}
 {% endunless %}
 
-<!-- return element -->
-<span class="readtime" data-toggle="tooltip" data-placement="bottom"
-      title="{{ words }} words">
-  <i class="fa-regular fa-hourglass-half"></i>
-  {{ " " }}{{- read_time -}}{{" min"}}
-</span>
+<time class="readtime" datetime="PT{{ read_time }}M" title="{{ words }} words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  {{ read_time }}&nbsp;min
+</time>

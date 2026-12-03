@@ -3,6 +3,7 @@ layout: tag-list
 type: tag
 title: Classical Electromagnetism
 slug: classical-electromagnetism
+default_sort: newest
 category: physics
 sidebar: true
 description: >

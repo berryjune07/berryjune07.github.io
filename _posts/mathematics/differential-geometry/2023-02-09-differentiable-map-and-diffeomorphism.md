@@ -12,7 +12,6 @@ image:
 from **「Geometrical Methods of Mathematical Physics」**: _Bernard F. Schutz_
 {:.figcaption}
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -21,6 +20,8 @@ Given an $m$-dimensional differentiable manifold $M$ and an $n$-dimensional diff
 we can think of a function $f$ from $M$ to $N$.
 If the function from a local coordinate of $M$ to a local coordinate of $N$ is differentiable,
 $f$ is called a **differentiable map**.
+
+<!--more-->
 
 * $ \exist(U,\varphi)\in\mathcal{A}_M,\; (V,\psi)\in\mathcal{A}_N $
 * $ \psi\circ f\circ\varphi^{-1} : \varphi(U)\to\psi(V) \;\text{is}\; C^k \Rightarrow f\in C^k(M,N) $

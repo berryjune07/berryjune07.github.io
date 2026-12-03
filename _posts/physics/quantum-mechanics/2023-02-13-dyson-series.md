@@ -14,7 +14,6 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 
 > The position and momentum operators.
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -24,6 +23,8 @@ As we have seen [here](/physics/dynamical-pictures-of-qm.html), the time evoluti
 if the hamiltonian of the system is time-independent. The time propagator is given by
 
 \\[ \hat{\mathcal{U}}(t,t_0) = \exp\left[ -\frac{i(t-t_0)}{\hbar} \hat{H} \right] \\]
+
+<!--more-->
 
 If the hamiltonian is time-dependent but still commutes with itself at different times,
 the following equation holds.

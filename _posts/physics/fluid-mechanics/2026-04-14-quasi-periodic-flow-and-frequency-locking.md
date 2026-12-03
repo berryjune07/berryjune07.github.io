@@ -7,7 +7,6 @@ categories: physics
 tags: fluid-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -23,6 +22,8 @@ velocity may be written schematically as
 \qquad
 \b{V}(\b{r},\phi+2\pi)=\b{V}(\b{r},\phi).
 \\]
+
+<!--more-->
 
 The motion is a limit cycle in the phase space of the fluid.
 Increasing $\mathrm{Re}$ further may destabilize this periodic motion. A

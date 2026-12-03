@@ -14,7 +14,6 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 
 > Several equivalent pictures to interpret quantum mechanics.
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -24,6 +23,8 @@ The **time-evolution operator** $U(t,t_0)$ is defined as the operator which acts
 to produce the ket at some other time $t$:
 * $ \ket{\Psi(t)}=\hat{U}(t,t_0)\ket{\Psi(t_0)} $
 * $ \bra{\Psi(t)}=\bra{\Psi(t_0)}\hat{U}^\dag(t,t_0) $
+
+<!--more-->
 
 ### Properties
 

@@ -7,7 +7,6 @@ categories: mathematics
 tags: calculus
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -16,6 +15,8 @@ tags: calculus
 Suppose we are watching the values of a function $f(x)$ as $x$ approaches a number $a$,
 without actually reaching $a$. This is the basic idea of a limit.
 We can define the limit of a function preciselt using the **epsilon-delta definition**.
+
+<!--more-->
 
 Let $f$ be a function defined on an open interval $I$ containing $a$ (except possibly at $a$ itself).
 We say that the limit of $f(x)$ as $x$ approaches $a$ is $L$, and we write

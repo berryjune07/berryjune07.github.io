@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This repository is `berryjune07/berryjune07.github.io`, the source for **Jiho's Blog**. Treat it as a long-term academic notebook, not as a generic Jekyll demo site. The visible site identity is scholarly and personal: mathematics, physics, computer science, and classical music notes written in a compact, textbook-like style.
+This repository is `pianoforte0203/pianoforte0203.github.io`, the source for **Jiho's Blog**. Treat it as a long-term academic notebook, not as a generic Jekyll demo site. The visible site identity is scholarly and personal: mathematics, physics, computer science, and classical music notes written in a compact, textbook-like style.
 
 These instructions apply to the entire repository unless a more specific `AGENTS.md` is added in a subdirectory.
 

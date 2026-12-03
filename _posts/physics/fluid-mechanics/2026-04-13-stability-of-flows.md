@@ -7,7 +7,6 @@ categories: physics
 tags: fluid-mechanics
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc 
 {:toc}
 
@@ -17,6 +16,8 @@ For a prescribed steady viscous-flow problem, an exact steady solution of the
 Navier-Stokes equation may exist formally for every $\mathrm{Re}$. Such a
 solution is physically observed only if it is stable. That is, every
 sufficiently small perturbation must decay in time.
+
+<!--more-->
 
 Let the steady solution be $\b{v}_0(\b{r})$, $p_0(\b{r})$, and write
 

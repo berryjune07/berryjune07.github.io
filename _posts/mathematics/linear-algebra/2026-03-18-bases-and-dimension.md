@@ -7,7 +7,6 @@ categories: mathematics
 tags: linear-algebra
 ---
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -19,6 +18,8 @@ For $S \subset V$, the following are equivalent:
 2. Every nonzero vector $\b{v} \in V$ is an essentially unique linear combination of vectors in $S$.
 3. $S$ is a **minimal spanning set** of $V$, that is, $S$ spans $V$ but no proper subset of $S$ spans $V$.
 4. $S$ is a **maximal linearly independent set**, that is, $S$ is linearly independent but no proper superset of $S$ is linearly independent.
+
+<!--more-->
 
 A set of vectors satisfying any of the above equivalent conditions is called a **basis** of $V$.
 

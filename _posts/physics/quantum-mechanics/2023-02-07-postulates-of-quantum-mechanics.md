@@ -14,7 +14,6 @@ from **「Modern Quantum Mechanics」**: _Sakurai, J. J._
 
 > The fundamental postulates to describe quantum mechanics.
 
-<!--more-->
 * this unordered seed list will be replaced by the toc
 {:toc}
 
@@ -25,6 +24,8 @@ of nature at the scale of atoms and subatomic particles.
 Classical physics, the collection of theories that existed before the advent of quantum mechanics,
 describes many aspects of nature at an ordinary (macroscopic) scale,
 but is not sufficient for describing them at small (_atomic and subatomic_) scales.
+
+<!--more-->
 
 ## The postulates of quantum mechanics
 
