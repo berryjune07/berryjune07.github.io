@@ -94,7 +94,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
 
 
-  <link rel="stylesheet" href="/assets/css/lightbox.css">
+  <link rel="stylesheet" href="/assets/css/lightbox.css?v=1796404284">
 
 
 
@@ -135,12 +135,8 @@
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/contrib/mhchem.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/contrib/mathtex-script-type.min.js"></script>
 
-<script src="/assets/js/katex.js"></script>
-<script>
-  document.addEventListener("DOMContentLoaded", function() {
-    render_KaTeX();
-  });
-</script>
+<script defer src="/assets/js/katex.js?v=1796404284"></script>
+
 
 
 <!--[if gt IE 8]><!---->
@@ -150,14 +146,14 @@
 
 
 
-<link rel="stylesheet" href="/assets/css/hydejack-9.1.6.css?v=1796327936" id="_stylePreload">
+<link rel="stylesheet" href="/assets/css/hydejack-9.1.6.css?v=1796404284" id="_stylePreload">
 <link rel="stylesheet" href="/assets/icomoon/style.css" id="_iconsPreload">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab:700%7CNoto+Sans+KR%7CJetBrains+Mono%7CNanum+Gothic+Coding&amp;display=swap" id="_fontsPreload">
 
 
 
 
-  <style id="_postSearchStyle">#_navbar.post-search-open{transform:none !important}#_navbar.post-search-open .nav-btn-bar>.nav-btn{visibility:hidden}.post-search{position:absolute;z-index:1;inset:0 0 auto;width:auto;margin:0;max-height:var(--post-search-viewport, 100vh);max-height:var(--post-search-viewport, 100dvh);overflow:hidden;border:1px solid var(--border-color);border-top:0;border-radius:0 0 .4rem .4rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.7rem 1.6rem rgba(0,0,0,0.16);transition:background-color var(--theme-fade-timing, 0s),border-color var(--theme-fade-timing, 0s),color var(--theme-fade-timing, 0s)}.post-search[hidden]{display:none}.post-search:not([hidden]){display:flex;flex-direction:column;animation:post-search-enter 180ms ease-out}.post-search__fields{display:grid;grid-template-columns:minmax(0, 1fr) auto auto;align-items:center;flex:none;gap:.6rem;min-height:calc(var(--post-search-toolbar-height, 5rem) - 1px);margin:0;padding:.5rem 1rem}.post-search__query,.post-search__scope{position:relative;display:block;min-width:0;margin:0;color:var(--body-color)}.post-search__query .icon-search{position:absolute;inset-inline-start:.7rem;top:50%;transform:translateY(-50%);color:var(--gray);pointer-events:none;transition:color var(--theme-fade-timing, 0s)}.post-search__scope{width:9.25rem}.post-search__scope::after{content:"";position:absolute;inset-inline-end:.85rem;top:50%;width:.42rem;height:.42rem;border-right:2px solid var(--body-color);border-bottom:2px solid var(--body-color);transform:translateY(-70%) rotate(45deg);pointer-events:none;transition:border-color var(--theme-fade-timing, 0s)}.post-search__query input,.post-search__scope select{width:100%;min-height:44px;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:inherit;font:inherit;transition:background-color var(--theme-fade-timing, 0s),border-color var(--theme-fade-timing, 0s),color var(--theme-fade-timing, 0s)}.post-search__query input{padding:.38rem .6rem .38rem 2.15rem}.post-search__scope select{appearance:none;height:44px;padding:0 1.9rem 0 .65rem;background:color-mix(in srgb, var(--body-bg) 96%, var(--body-color));cursor:pointer;font-size:.875rem;line-height:normal}.post-search__scope select:hover,.post-search__close:hover{background:color-mix(in srgb, var(--body-bg) 91%, var(--body-color))}.post-search__close{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:.3rem;background:transparent;color:var(--gray);cursor:pointer;transition:background-color var(--theme-fade-timing, 0s),color var(--theme-fade-timing, 0s)}.post-search__fields :focus-visible{outline:2px solid var(--accent-color);outline-offset:2px}.post-search__status{flex:none;margin:0;padding:.38rem 1rem;border-top:1px solid var(--border-color);color:var(--gray);font-size:.85rem;transition:border-color var(--theme-fade-timing, 0s),color var(--theme-fade-timing, 0s)}.post-search__status:empty{display:none}.post-search__results{min-height:0;overflow-y:auto;overscroll-behavior:contain;margin:0;padding:0 1rem;list-style:none}.post-search__results li{padding:.8rem 0;border-top:1px solid var(--border-color);overflow-wrap:anywhere;transition:border-color var(--theme-fade-timing, 0s)}.post-search__results a{color:var(--body-color);text-decoration:underline;text-decoration-color:var(--accent-color);text-underline-offset:.2em}.post-search__results p{margin:.4rem 0 0;color:var(--gray);font-size:.88rem}.post-search__metadata{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.15rem .85rem;margin-top:.2rem;color:var(--gray);font-size:.8rem;line-height:1.4}.post-search__metadata time{margin-inline-start:auto;white-space:nowrap}@supports (appearance: base-select){.post-search__scope select,.post-search__scope select::picker(select){appearance:base-select}.post-search__scope select{display:flex;align-items:center}.post-search__scope select::picker-icon{display:none}.post-search__scope select::picker(select){margin-top:.25rem;padding:.2rem;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.3rem 1rem rgba(0,0,0,0.15);transition:background-color var(--theme-fade-timing, 0s),border-color var(--theme-fade-timing, 0s),color var(--theme-fade-timing, 0s)}.post-search__scope option{padding:.5rem .6rem;border-radius:.2rem;cursor:pointer;transition:background-color var(--theme-fade-timing, 0s)}.post-search__scope option:checked,.post-search__scope option:hover,.post-search__scope option:focus-visible{background:color-mix(in srgb, var(--body-bg) 89%, var(--body-color))}}@media (max-width: 30rem){.post-search__fields{gap:.35rem;padding-inline:.65rem}}@media (max-width: 22.5rem){.post-search__fields{grid-template-columns:minmax(0, 1fr) auto}.post-search__query{grid-column:1 / -1}.post-search__scope{justify-self:start}}@keyframes post-search-enter{from{transform:translateY(-0.75rem);opacity:0}to{transform:translateY(0);opacity:1}}@media (prefers-reduced-motion: reduce){.post-search:not([hidden]){animation:none}}
+  <style id="_postSearchStyle">#_navbar.post-search-open{transform:none !important}#_navbar.post-search-open .nav-btn-bar>.nav-btn{visibility:hidden}.post-search{position:absolute;z-index:1;inset:0 0 auto;width:auto;margin:0;max-height:var(--post-search-viewport, 100vh);max-height:var(--post-search-viewport, 100dvh);overflow:hidden;border:1px solid var(--border-color);border-top:0;border-radius:0 0 .4rem .4rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.7rem 1.6rem rgba(0,0,0,0.16);transition:background-color 0s,border-color 0s,color 0s}:where(.theme-fading) .post-search{transition:background-color var(--theme-fade-timing),border-color var(--theme-fade-timing),color var(--theme-fade-timing)}.post-search[hidden]{display:none}.post-search:not([hidden]){display:flex;flex-direction:column;animation:post-search-enter 180ms ease-out}.post-search__fields{display:grid;grid-template-columns:minmax(0, 1fr) auto auto;align-items:center;flex:none;gap:.6rem;min-height:calc(var(--post-search-toolbar-height, 5rem) - 1px);margin:0;padding:.5rem 1rem}.post-search__query,.post-search__scope{position:relative;display:block;min-width:0;margin:0;color:var(--body-color)}.post-search__query .icon-search{position:absolute;inset-inline-start:.7rem;top:50%;transform:translateY(-50%);color:var(--gray);pointer-events:none;transition:color 0s}:where(.theme-fading) .post-search__query .icon-search{transition:color var(--theme-fade-timing)}.post-search__scope{width:9.25rem}.post-search__scope::after{content:"";position:absolute;inset-inline-end:.85rem;top:50%;width:.42rem;height:.42rem;border-right:2px solid var(--body-color);border-bottom:2px solid var(--body-color);transform:translateY(-70%) rotate(45deg);pointer-events:none;transition:border-color 0s}:where(.theme-fading) .post-search__scope::after{transition:border-color var(--theme-fade-timing)}.post-search__query input,.post-search__scope select{width:100%;min-height:44px;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:inherit;font:inherit;transition:background-color 0s,border-color 0s,color 0s}:where(.theme-fading) .post-search__query input,:where(.theme-fading) .post-search__scope select{transition:background-color var(--theme-fade-timing),border-color var(--theme-fade-timing),color var(--theme-fade-timing)}.post-search__query input{padding:.38rem .6rem .38rem 2.15rem}.post-search__shortcut{display:none;position:absolute;inset-inline-end:.7rem;top:50%;transform:translateY(-50%);color:var(--gray);font:inherit;font-size:.75rem;white-space:nowrap;pointer-events:none;transition:color 0s}:where(.theme-fading) .post-search__shortcut{transition:color var(--theme-fade-timing)}.post-search__scope select{appearance:none;height:44px;padding:0 1.9rem 0 .65rem;background:color-mix(in srgb, var(--body-bg) 96%, var(--body-color));cursor:pointer;font-size:.875rem;line-height:normal}.post-search__scope select:hover,.post-search__close:hover{background:color-mix(in srgb, var(--body-bg) 91%, var(--body-color))}.post-search__close{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:.3rem;background:transparent;color:var(--gray);cursor:pointer;transition:background-color 0s,color 0s}:where(.theme-fading) .post-search__close{transition:background-color var(--theme-fade-timing),color var(--theme-fade-timing)}.post-search__fields :focus-visible{outline:2px solid var(--accent-color);outline-offset:2px}.post-search__status{flex:none;margin:0;padding:.38rem 1rem;border-top:1px solid var(--border-color);color:var(--gray);font-size:.85rem;transition:border-color 0s,color 0s}:where(.theme-fading) .post-search__status{transition:border-color var(--theme-fade-timing),color var(--theme-fade-timing)}.post-search__status:empty{display:none}.post-search__results{min-height:0;overflow-y:auto;overscroll-behavior:contain;margin:0;padding:0 1rem;list-style:none}.post-search__results li{padding:.8rem 0;border-top:1px solid var(--border-color);overflow-wrap:anywhere;transition:border-color 0s}:where(.theme-fading) .post-search__results li{transition:border-color var(--theme-fade-timing)}.post-search__results a{color:var(--body-color);text-decoration:underline;text-decoration-color:var(--accent-color);text-underline-offset:.2em}.post-search__results p{margin:.4rem 0 0;color:var(--gray);font-size:.88rem}.post-search__metadata{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.15rem .85rem;margin-top:.2rem;color:var(--gray);font-size:.8rem;line-height:1.4}.post-search__metadata time{margin-inline-start:auto;white-space:nowrap}@media (min-width: 42rem) and (hover: hover) and (pointer: fine){.post-search__shortcut{display:block}.post-search__query input{padding-inline-end:4rem}}@supports (appearance: base-select){.post-search__scope select,.post-search__scope select::picker(select){appearance:base-select}.post-search__scope select{display:flex;align-items:center}.post-search__scope select::picker-icon{display:none}.post-search__scope select::picker(select){margin-top:.25rem;padding:.2rem;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.3rem 1rem rgba(0,0,0,0.15);transition:background-color 0s,border-color 0s,color 0s}:where(.theme-fading) .post-search__scope select::picker(select){transition:background-color var(--theme-fade-timing),border-color var(--theme-fade-timing),color var(--theme-fade-timing)}.post-search__scope option{padding:.5rem .6rem;border-radius:.2rem;cursor:pointer;transition:background-color 0s}:where(.theme-fading) .post-search__scope option{transition:background-color var(--theme-fade-timing)}.post-search__scope option:checked,.post-search__scope option:hover,.post-search__scope option:focus-visible{background:color-mix(in srgb, var(--body-bg) 89%, var(--body-color))}}@media (max-width: 30rem){.post-search__fields{gap:.35rem;padding-inline:.65rem}}@media (max-width: 22.5rem){.post-search__fields{grid-template-columns:minmax(0, 1fr) auto}.post-search__query{grid-column:1 / -1}.post-search__scope{justify-self:start}}@keyframes post-search-enter{from{transform:translateY(-0.75rem);opacity:0}to{transform:translateY(0);opacity:1}}@media (prefers-reduced-motion: reduce){.post-search:not([hidden]){animation:none}}
 
 </style>
 
@@ -653,15 +649,16 @@
         <span class="icon-menu"></span>
       </a>
       
-        <button type="button" class="nav-btn no-hover" id="post-search-open" aria-label="Search posts" aria-controls="post-search" aria-expanded="false">
+        <button type="button" class="nav-btn no-hover" id="post-search-open" aria-label="Search posts" aria-controls="post-search" aria-expanded="false" aria-keyshortcuts="Control+K">
           <span class="icon-search" aria-hidden="true"></span>
         </button>
-        <div class="post-search" id="post-search" hidden data-index-url="/assets/sitedata.json?v=1796327936">
+        <div class="post-search" id="post-search" hidden data-index-url="/assets/sitedata.json?v=1796404284">
   <form class="post-search__fields" role="search" aria-label="Search posts">
     <label class="post-search__query" for="post-search-query">
       <span class="sr-only">Search query</span>
       <span class="icon-search" aria-hidden="true"></span>
       <input type="search" id="post-search-query" placeholder="Search…" autocomplete="off">
+      <kbd class="post-search__shortcut" aria-hidden="true">Ctrl + K</kbd>
     </label>
     <label class="post-search__scope" for="post-search-scope">
       <span class="sr-only">Search in</span>
@@ -705,6 +702,593 @@
   
 
 
+
+
+  
+
+
+
+
+
+<article id="post-computer-science-minimum-spanning-tree" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/computer-science/minimum-spanning-tree.html" class="flip-title">
+        Minimum Spanning Tree
+      </a>
+    </h1>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2025-07-21T00:00:00+09:00">21 Jul 2025</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT25M" title="1525 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  25 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#introduction" data-excerpt-toc-id="markdown-toc-introduction">Introduction</a></li>
+</ul>
+
+<h2 data-excerpt-heading="introduction">Introduction</h2>
+
+<p>A <strong>Minimum Spanning Tree (MST)</strong> of a connected, undirected graph is a spanning tree that has the minimum possible total edge weight.
+A spanning tree is a subgraph that includes all the vertices of the original graph and is a tree (i.e., it is connected and has no cycles).
+The MST is useful in various applications, such as network design, clustering, and optimization problems.
+There are two popular algorithms to find the MST: <strong>Kruskal’s Algorithm</strong> and <strong>Prim’s Algorithm</strong>.</p>
+
+</div>
+
+    
+    
+      
+      
+        <div class="post-preview__visualizer">
+
+<div id="mst-kruskal-demo" class="mstkv-root">
+  <style>
+    #mst-kruskal-demo { width: 100%; max-width: 760px; margin: 1.25rem auto; border: 1px solid #d8dee8; border-radius: 8px; background: #f8fafc; color: #1f2937; overflow: hidden; }
+    #mst-kruskal-demo * { box-sizing: border-box; }
+    #mst-kruskal-demo .mstkv-stack { display: grid; gap: 0; }
+    #mst-kruskal-demo .mstkv-graph { width: 100%; padding: 0.75rem; background: #ffffff; overflow: hidden; }
+    #mst-kruskal-demo .mstkv-graph svg { display: block; width: 100%; max-width: 620px; height: auto; margin: 0 auto; }
+    #mst-kruskal-demo .mstkv-status { margin: 0; padding: 0.75rem 0.85rem; border-top: 1px solid #d8dee8; background: #f8fafc; line-height: 1.65; }
+    #mst-kruskal-demo .mstkv-status p { margin: 0; }
+    #mst-kruskal-demo code { padding: 0.08rem 0.38rem; border-radius: 0.35rem; background: rgba(148,163,184,0.14); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.94em; }
+    #mst-kruskal-demo .mstkv-controls-shell { padding: 0.65rem; border-bottom: 1px solid #d8dee8; background: #eef3f8; }
+    #mst-kruskal-demo .mstkv-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; }
+    #mst-kruskal-demo .mstkv-controls button { appearance: none; display: inline-flex; align-items: center; justify-content: center; min-height: 2rem; border: 1px solid #b9c5d6; background: #ffffff; color: #1f2937; border-radius: 6px; padding: 0.45rem 0.65rem; font: inherit; font-size: 0.85rem; line-height: 1; cursor: pointer; white-space: nowrap; }
+    #mst-kruskal-demo .mstkv-controls button:hover { background: #e6edf5; }
+    #mst-kruskal-demo .mstkv-controls button:disabled { opacity: 0.45; cursor: not-allowed; }
+    #mst-kruskal-demo .mstkv-counter { margin-left: auto; color: #475569; font-size: 0.85rem; white-space: nowrap; }
+    #mst-kruskal-demo .mstkv-info { display: grid; gap: 0.45rem; padding: 0.75rem 0.85rem; border-top: 1px solid #d8dee8; line-height: 1.65; }
+    #mst-kruskal-demo .mstkv-line { overflow-x: auto; white-space: nowrap; }
+    #mst-kruskal-demo .mstkv-edge { stroke: #64748b; stroke-width: 2.2; }
+    #mst-kruskal-demo .mstkv-edge-tree { stroke: #2563eb; stroke-width: 4; }
+    #mst-kruskal-demo .mstkv-edge-current { stroke: #dc2626; stroke-width: 5; }
+    #mst-kruskal-demo .mstkv-edge-rejected { stroke: #94a3b8; stroke-width: 3; stroke-dasharray: 7 6; }
+    #mst-kruskal-demo .mstkv-edge-label-bg { fill: #ffffff; stroke: rgba(100,116,139,0.35); stroke-width: 1; }
+    #mst-kruskal-demo .mstkv-edge-label { fill: #111827; font-family: Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+    #mst-kruskal-demo .mstkv-node circle { fill: #f8fafc; stroke: #475569; stroke-width: 2.5; }
+    #mst-kruskal-demo .mstkv-node-current circle { fill: #fee2e2; stroke: #dc2626; stroke-width: 4; }
+    #mst-kruskal-demo .mstkv-node-selected circle { fill: #dbeafe; stroke: #2563eb; }
+    #mst-kruskal-demo .mstkv-node text { fill: #111827; font-family: Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 700; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+    #mst-kruskal-demo .mstkv-legend { display: grid; gap: 0.35rem; padding: 0.75rem 0.85rem; border-top: 1px solid #d8dee8; background: #ffffff; font-size: 0.9em; line-height: 1.55; }
+    #mst-kruskal-demo .mstkv-legend-item { display: flex; gap: 0.55rem; align-items: center; }
+    #mst-kruskal-demo .mstkv-swatch { width: 0.95rem; height: 0.95rem; border-radius: 999px; flex: 0 0 auto; border: 2px solid transparent; }
+    #mst-kruskal-demo .mstkv-swatch-current { background: #fee2e2; border-color: #dc2626; }
+    #mst-kruskal-demo .mstkv-swatch-tree { background: #dbeafe; border-color: #2563eb; }
+    #mst-kruskal-demo .mstkv-swatch-rejected { background: #f8fafc; border-color: #94a3b8; }
+  </style>
+
+  <div class="mstkv-stack">
+    <div class="mstkv-controls-shell">
+      <div class="mstkv-controls">
+        <button type="button" data-role="prev">Prev</button>
+        <button type="button" data-role="next">Step</button>
+        <button type="button" data-role="run">Run</button>
+        <button type="button" data-role="reset">Reset</button>
+        <span class="mstkv-counter">Step <span data-role="counter"></span></span>
+      </div>
+    </div>
+    <div class="mstkv-graph" data-role="graph"></div>
+    <div class="mstkv-status" data-role="status"></div>
+    <div class="mstkv-info">
+      <div class="mstkv-line">
+<strong>Sorted edges:</strong> <span data-role="sorted"></span>
+</div>
+      <div class="mstkv-line">
+<strong>Accepted edges:</strong> <span data-role="accepted"></span>
+</div>
+      <div class="mstkv-line">
+<strong>Components:</strong> <span data-role="components"></span>
+</div>
+    </div>
+    <div class="mstkv-legend">
+      <div class="mstkv-legend-item">
+<span class="mstkv-swatch mstkv-swatch-current"></span> Edge currently considered</div>
+      <div class="mstkv-legend-item">
+<span class="mstkv-swatch mstkv-swatch-tree"></span> Edge accepted into the forest</div>
+      <div class="mstkv-legend-item">
+<span class="mstkv-swatch mstkv-swatch-rejected"></span> Edge rejected because it forms a cycle</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var root = document.getElementById("mst-kruskal-demo");
+      if (!root) return;
+      function byRole(name) { return root.querySelector('[data-role="' + name + '"]'); }
+      function esc(s) { return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+      function html(s) { return "<p>" + esc(s).replace(/`([^`]+)`/g,"<code>$1</code>") + "</p>"; }
+      function key(a,b) { return a < b ? a + "-" + b : b + "-" + a; }
+      function has(a,x) { return a.indexOf(x) !== -1; }
+      function copy(a) { return a.slice(); }
+      var svgNS = "http://www.w3.org/2000/svg";
+      var vertices = ["A","B","C","D"];
+      var edges = [
+        { u:"C", v:"D", w:3 },
+        { u:"B", v:"D", w:4 },
+        { u:"B", v:"C", w:5, label:[302,158] },
+        { u:"A", v:"B", w:6 },
+        { u:"A", v:"D", w:8, label:[302,202] },
+        { u:"A", v:"C", w:10 }
+      ];
+      var pos = { A:[115,85], B:[425,85], C:[115,275], D:[425,275] };
+      function edgeKey(e) { return key(e.u,e.v); }
+      function edgeText(e) { return "(" + e.u + "," + e.v + "," + e.w + ")"; }
+      function keysText(keys) {
+        if (!keys.length) return "<code>-</code>";
+        return "<code>" + keys.map(function (k) {
+          return edgeText(edges.filter(function (e) { return edgeKey(e) === k; })[0]);
+        }).join(", ") + "</code>";
+      }
+      function find(parent,x) { if (parent[x] !== x) parent[x] = find(parent,parent[x]); return parent[x]; }
+      function componentText(parent) {
+        var groups = {};
+        vertices.forEach(function (v) {
+          var r = find(parent,v);
+          if (!groups[r]) groups[r] = [];
+          groups[r].push(v);
+        });
+        return Object.keys(groups).map(function (r) { return "{" + groups[r].join(",") + "}"; }).join(", ");
+      }
+      function selectedFromEdges(edgeKeys) {
+        var out = [];
+        edgeKeys.forEach(function (k) {
+          var e = edges.filter(function (x) { return edgeKey(x) === k; })[0];
+          if (!has(out,e.u)) out.push(e.u);
+          if (!has(out,e.v)) out.push(e.v);
+        });
+        return out;
+      }
+      function makeState(title, desc, current, accepted, rejected, selected, components) {
+        return { title:title, desc:desc, current:current ? edgeKey(current) : null, accepted:copy(accepted), rejected:copy(rejected), selected:copy(selected), components:components };
+      }
+      function buildStates() {
+        var parent = {}, accepted = [], rejected = [], states = [];
+        vertices.forEach(function (v) { parent[v] = v; });
+        states.push(makeState("Initial forest", "Start with singleton components and scan the sorted edge list.", null, accepted, rejected, [], componentText(parent)));
+        edges.some(function (e) {
+          var ru = find(parent,e.u), rv = find(parent,e.v);
+          if (ru !== rv) {
+            parent[rv] = ru;
+            accepted.push(edgeKey(e));
+            states.push(makeState("Accept " + edgeText(e), "The endpoints of `" + edgeText(e) + "` are in different components. Add it to the forest.", e, accepted, rejected, selectedFromEdges(accepted), componentText(parent)));
+          } else {
+            rejected.push(edgeKey(e));
+            states.push(makeState("Reject " + edgeText(e), "The endpoints of `" + edgeText(e) + "` are already connected. Adding it would create a cycle.", e, accepted, rejected, selectedFromEdges(accepted), componentText(parent)));
+          }
+          return accepted.length === vertices.length - 1;
+        });
+        states.push(makeState("Finished", "The forest has `|V|-1` accepted edges, hence it is a spanning tree.", null, accepted, rejected, vertices, componentText(parent)));
+        return states;
+      }
+      var states = buildStates(), index = 0, timer = null;
+      function svgEl(name, attrs) {
+        var el = document.createElementNS(svgNS,name);
+        Object.keys(attrs || {}).forEach(function (k) { el.setAttribute(k,attrs[k]); });
+        return el;
+      }
+      function edgeClass(s,e) {
+        var k = edgeKey(e);
+        if (s.current === k) return "mstkv-edge mstkv-edge-current";
+        if (has(s.accepted,k)) return "mstkv-edge mstkv-edge-tree";
+        if (has(s.rejected,k)) return "mstkv-edge mstkv-edge-rejected";
+        return "mstkv-edge";
+      }
+      function nodeClass(s,v) {
+        if (s.current) {
+          var e = edges.filter(function (x) { return edgeKey(x) === s.current; })[0];
+          if (e && (e.u === v || e.v === v)) return "mstkv-node mstkv-node-current";
+        }
+        if (has(s.selected,v)) return "mstkv-node mstkv-node-selected";
+        return "mstkv-node";
+      }
+      function draw(s) {
+        var target = byRole("graph");
+        target.innerHTML = "";
+        var svg = svgEl("svg", { viewBox:"0 0 540 360", role:"img", "aria-label":"Kruskal algorithm visualizer" });
+        edges.forEach(function (e) {
+          var a = pos[e.u], b = pos[e.v];
+          svg.appendChild(svgEl("line", { x1:a[0], y1:a[1], x2:b[0], y2:b[1], class:edgeClass(s,e), "stroke-linecap":"round" }));
+        });
+        edges.forEach(function (e) {
+          var a = pos[e.u], b = pos[e.v], x = e.label ? e.label[0] : (a[0]+b[0])/2, y = e.label ? e.label[1] : (a[1]+b[1])/2;
+          svg.appendChild(svgEl("rect", { x:x-13, y:y-11, width:26, height:22, rx:5, ry:5, class:"mstkv-edge-label-bg" }));
+          var t = svgEl("text", { x:x, y:y, class:"mstkv-edge-label" });
+          t.textContent = String(e.w);
+          svg.appendChild(t);
+        });
+        vertices.forEach(function (v) {
+          var p = pos[v], g = svgEl("g", { class:nodeClass(s,v) });
+          g.appendChild(svgEl("circle", { cx:p[0], cy:p[1], r:25 }));
+          var t = svgEl("text", { x:p[0], y:p[1] });
+          t.textContent = v;
+          g.appendChild(t);
+          svg.appendChild(g);
+        });
+        target.appendChild(svg);
+      }
+      function render() {
+        var s = states[index], last = states.length - 1;
+        byRole("counter").textContent = index + " / " + last;
+        byRole("status").innerHTML = html("Step " + index + ": " + s.title + ". " + s.desc);
+        byRole("sorted").innerHTML = "<code>" + edges.map(edgeText).join(", ") + "</code>";
+        byRole("accepted").innerHTML = keysText(s.accepted);
+        byRole("components").innerHTML = "<code>" + esc(s.components) + "</code>";
+        byRole("prev").disabled = index === 0;
+        byRole("next").disabled = index === last;
+        byRole("run").textContent = timer ? "Pause" : "Run";
+        draw(s);
+      }
+      function stopRun() {
+        if (timer) clearInterval(timer);
+        timer = null;
+        var button = byRole("run");
+        if (button) button.textContent = "Run";
+      }
+      function stepForward() {
+        if (index >= states.length - 1) {
+          stopRun();
+          return false;
+        }
+        index += 1;
+        render();
+        if (index >= states.length - 1) stopRun();
+        return true;
+      }
+      function toggleRun() {
+        if (timer) {
+          stopRun();
+          return;
+        }
+        if (index >= states.length - 1) {
+          index = 0;
+          render();
+        }
+        timer = setInterval(stepForward, 800);
+        byRole("run").textContent = "Pause";
+      }
+      function start() {
+        if (root.dataset.initialized === "true") return;
+        root.dataset.initialized = "true";
+        byRole("prev").addEventListener("click", function () { stopRun(); if (index > 0) { index -= 1; render(); } });
+        byRole("next").addEventListener("click", function () { stopRun(); stepForward(); });
+        byRole("run").addEventListener("click", toggleRun);
+        byRole("reset").addEventListener("click", function () { stopRun(); index = 0; render(); });
+        render();
+      }
+      if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start, { once:true });
+      else start();
+    })();
+  </script>
+</div>
+
+</div>
+      
+    
+      
+      
+        <div class="post-preview__visualizer">
+
+<div id="mst-prim-demo" class="mstpv-root">
+  <style>
+    #mst-prim-demo { width: 100%; max-width: 760px; margin: 1.25rem auto; border: 1px solid #d8dee8; border-radius: 8px; background: #f8fafc; color: #1f2937; overflow: hidden; }
+    #mst-prim-demo * { box-sizing: border-box; }
+    #mst-prim-demo .mstpv-stack { display: grid; gap: 0; }
+    #mst-prim-demo .mstpv-graph { width: 100%; padding: 0.75rem; background: #ffffff; overflow: hidden; }
+    #mst-prim-demo .mstpv-graph svg { display: block; width: 100%; max-width: 620px; height: auto; margin: 0 auto; }
+    #mst-prim-demo .mstpv-status { margin: 0; padding: 0.75rem 0.85rem; border-top: 1px solid #d8dee8; background: #f8fafc; line-height: 1.65; }
+    #mst-prim-demo .mstpv-status p { margin: 0; }
+    #mst-prim-demo code { padding: 0.08rem 0.38rem; border-radius: 0.35rem; background: rgba(148,163,184,0.14); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.94em; }
+    #mst-prim-demo .mstpv-controls-shell { padding: 0.65rem; border-bottom: 1px solid #d8dee8; background: #eef3f8; }
+    #mst-prim-demo .mstpv-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; }
+    #mst-prim-demo .mstpv-controls button { appearance: none; display: inline-flex; align-items: center; justify-content: center; min-height: 2rem; border: 1px solid #b9c5d6; background: #ffffff; color: #1f2937; border-radius: 6px; padding: 0.45rem 0.65rem; font: inherit; font-size: 0.85rem; line-height: 1; cursor: pointer; white-space: nowrap; }
+    #mst-prim-demo .mstpv-controls button:hover { background: #e6edf5; }
+    #mst-prim-demo .mstpv-controls button:disabled { opacity: 0.45; cursor: not-allowed; }
+    #mst-prim-demo .mstpv-counter { margin-left: auto; color: #475569; font-size: 0.85rem; white-space: nowrap; }
+    #mst-prim-demo .mstpv-info { display: grid; gap: 0.45rem; padding: 0.75rem 0.85rem; border-top: 1px solid #d8dee8; line-height: 1.65; }
+    #mst-prim-demo .mstpv-line { overflow-x: auto; white-space: nowrap; }
+    #mst-prim-demo .mstpv-edge { stroke: #64748b; stroke-width: 2.2; }
+    #mst-prim-demo .mstpv-edge-frontier { stroke: #d97706; stroke-width: 3.2; }
+    #mst-prim-demo .mstpv-edge-tree { stroke: #2563eb; stroke-width: 4; }
+    #mst-prim-demo .mstpv-edge-current { stroke: #dc2626; stroke-width: 5; }
+    #mst-prim-demo .mstpv-edge-label-bg { fill: #ffffff; stroke: rgba(100,116,139,0.35); stroke-width: 1; }
+    #mst-prim-demo .mstpv-edge-label { fill: #111827; font-family: Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+    #mst-prim-demo .mstpv-node circle { fill: #f8fafc; stroke: #475569; stroke-width: 2.5; }
+    #mst-prim-demo .mstpv-node-selected circle { fill: #dbeafe; stroke: #2563eb; }
+    #mst-prim-demo .mstpv-node-current circle { fill: #fee2e2; stroke: #dc2626; stroke-width: 4; }
+    #mst-prim-demo .mstpv-node text { fill: #111827; font-family: Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 700; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+    #mst-prim-demo .mstpv-legend { display: grid; gap: 0.35rem; padding: 0.75rem 0.85rem; border-top: 1px solid #d8dee8; background: #ffffff; font-size: 0.9em; line-height: 1.55; }
+    #mst-prim-demo .mstpv-legend-item { display: flex; gap: 0.55rem; align-items: center; }
+    #mst-prim-demo .mstpv-swatch { width: 0.95rem; height: 0.95rem; border-radius: 999px; flex: 0 0 auto; border: 2px solid transparent; }
+    #mst-prim-demo .mstpv-swatch-current { background: #fee2e2; border-color: #dc2626; }
+    #mst-prim-demo .mstpv-swatch-tree { background: #dbeafe; border-color: #2563eb; }
+    #mst-prim-demo .mstpv-swatch-frontier { background: #fef3c7; border-color: #d97706; }
+  </style>
+
+  <div class="mstpv-stack">
+    <div class="mstpv-controls-shell">
+      <div class="mstpv-controls">
+        <button type="button" data-role="prev">Prev</button>
+        <button type="button" data-role="next">Step</button>
+        <button type="button" data-role="run">Run</button>
+        <button type="button" data-role="reset">Reset</button>
+        <span class="mstpv-counter">Step <span data-role="counter"></span></span>
+      </div>
+    </div>
+    <div class="mstpv-graph" data-role="graph"></div>
+    <div class="mstpv-status" data-role="status"></div>
+    <div class="mstpv-info">
+      <div class="mstpv-line">
+<strong>Selected vertices:</strong> <span data-role="selected"></span>
+</div>
+      <div class="mstpv-line">
+<strong>Accepted edges:</strong> <span data-role="accepted"></span>
+</div>
+      <div class="mstpv-line">
+<strong>Priority queue:</strong> <span data-role="queue"></span>
+</div>
+    </div>
+    <div class="mstpv-legend">
+      <div class="mstpv-legend-item">
+<span class="mstpv-swatch mstpv-swatch-current"></span> Edge currently chosen from the priority queue</div>
+      <div class="mstpv-legend-item">
+<span class="mstpv-swatch mstpv-swatch-tree"></span> Selected vertex or accepted edge</div>
+      <div class="mstpv-legend-item">
+<span class="mstpv-swatch mstpv-swatch-frontier"></span> Edge crossing from the tree to the outside</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var root = document.getElementById("mst-prim-demo");
+      if (!root) return;
+      function byRole(name) { return root.querySelector('[data-role="' + name + '"]'); }
+      function esc(s) { return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+      function html(s) { return "<p>" + esc(s).replace(/`([^`]+)`/g,"<code>$1</code>") + "</p>"; }
+      function key(a,b) { return a < b ? a + "-" + b : b + "-" + a; }
+      function has(a,x) { return a.indexOf(x) !== -1; }
+      function copy(a) { return a.slice(); }
+      var svgNS = "http://www.w3.org/2000/svg";
+      var vertices = ["A","B","C","D"];
+      var edges = [
+        { u:"C", v:"D", w:3 },
+        { u:"B", v:"D", w:4 },
+        { u:"B", v:"C", w:5, label:[302,158] },
+        { u:"A", v:"B", w:6 },
+        { u:"A", v:"D", w:8, label:[302,202] },
+        { u:"A", v:"C", w:10 }
+      ];
+      var pos = { A:[115,85], B:[425,85], C:[115,275], D:[425,275] };
+      function edgeKey(e) { return key(e.u,e.v); }
+      function edgeText(e) { return "(" + e.u + "," + e.v + "," + e.w + ")"; }
+      function keysText(keys) {
+        if (!keys.length) return "<code>-</code>";
+        return "<code>" + keys.map(function (k) {
+          return edgeText(edges.filter(function (e) { return edgeKey(e) === k; })[0]);
+        }).join(", ") + "</code>";
+      }
+      function queueText(queue) {
+        if (!queue.length) return "<code>-</code>";
+        return "<code>" + queue.slice().sort(function (a,b) {
+          return a.edge.w - b.edge.w || edgeText(a.edge).localeCompare(edgeText(b.edge));
+        }).map(function (x) { return edgeText(x.edge); }).join(", ") + "</code>";
+      }
+      function frontierKeys(queue, selected) {
+        return queue.filter(function (x) {
+          var left = has(selected,x.edge.u);
+          var right = has(selected,x.edge.v);
+          return left !== right;
+        }).map(function (x) { return edgeKey(x.edge); });
+      }
+      function makeState(title, desc, current, accepted, selected, queue) {
+        return { title:title, desc:desc, current:current ? edgeKey(current) : null, accepted:copy(accepted), selected:copy(selected), queue:queue.slice(), frontier:frontierKeys(queue,selected) };
+      }
+      function buildStates() {
+        var states = [], selected = ["A"], accepted = [];
+        var queue = [
+          { edge:edges[3], to:"B" },
+          { edge:edges[4], to:"D" },
+          { edge:edges[5], to:"C" }
+        ];
+        function pushFrom(v) {
+          edges.forEach(function (e) {
+            var other = null;
+            if (e.u === v) other = e.v;
+            if (e.v === v) other = e.u;
+            if (other && !has(selected,other)) queue.push({ edge:e, to:other });
+          });
+        }
+        states.push(makeState("Start at A", "The current tree contains only `A`. Insert all edges incident to `A`.", null, accepted, selected, queue));
+        while (accepted.length < vertices.length - 1) {
+          queue.sort(function (a,b) { return a.edge.w - b.edge.w || edgeText(a.edge).localeCompare(edgeText(b.edge)); });
+          var item = queue.shift();
+          if (has(selected,item.to)) continue;
+          accepted.push(edgeKey(item.edge));
+          selected.push(item.to);
+          pushFrom(item.to);
+          queue = queue.filter(function (x) { return !has(selected,x.to); });
+          states.push(makeState("Accept " + edgeText(item.edge), "This is the minimum edge crossing from the current tree to an unselected vertex.", item.edge, accepted, selected, queue));
+        }
+        states.push(makeState("Finished", "All vertices are selected, and the accepted edges form a spanning tree.", null, accepted, selected, []));
+        return states;
+      }
+      var states = buildStates(), index = 0, timer = null;
+      function svgEl(name, attrs) {
+        var el = document.createElementNS(svgNS,name);
+        Object.keys(attrs || {}).forEach(function (k) { el.setAttribute(k,attrs[k]); });
+        return el;
+      }
+      function edgeClass(s,e) {
+        var k = edgeKey(e);
+        if (s.current === k) return "mstpv-edge mstpv-edge-current";
+        if (has(s.accepted,k)) return "mstpv-edge mstpv-edge-tree";
+        if (has(s.frontier,k)) return "mstpv-edge mstpv-edge-frontier";
+        return "mstpv-edge";
+      }
+      function nodeClass(s,v) {
+        if (s.current) {
+          var e = edges.filter(function (x) { return edgeKey(x) === s.current; })[0];
+          if (e && (e.u === v || e.v === v)) return "mstpv-node mstpv-node-current";
+        }
+        if (has(s.selected,v)) return "mstpv-node mstpv-node-selected";
+        return "mstpv-node";
+      }
+      function draw(s) {
+        var target = byRole("graph");
+        target.innerHTML = "";
+        var svg = svgEl("svg", { viewBox:"0 0 540 360", role:"img", "aria-label":"Prim algorithm visualizer" });
+        edges.forEach(function (e) {
+          var a = pos[e.u], b = pos[e.v];
+          svg.appendChild(svgEl("line", { x1:a[0], y1:a[1], x2:b[0], y2:b[1], class:edgeClass(s,e), "stroke-linecap":"round" }));
+        });
+        edges.forEach(function (e) {
+          var a = pos[e.u], b = pos[e.v], x = e.label ? e.label[0] : (a[0]+b[0])/2, y = e.label ? e.label[1] : (a[1]+b[1])/2;
+          svg.appendChild(svgEl("rect", { x:x-13, y:y-11, width:26, height:22, rx:5, ry:5, class:"mstpv-edge-label-bg" }));
+          var t = svgEl("text", { x:x, y:y, class:"mstpv-edge-label" });
+          t.textContent = String(e.w);
+          svg.appendChild(t);
+        });
+        vertices.forEach(function (v) {
+          var p = pos[v], g = svgEl("g", { class:nodeClass(s,v) });
+          g.appendChild(svgEl("circle", { cx:p[0], cy:p[1], r:25 }));
+          var t = svgEl("text", { x:p[0], y:p[1] });
+          t.textContent = v;
+          g.appendChild(t);
+          svg.appendChild(g);
+        });
+        target.appendChild(svg);
+      }
+      function render() {
+        var s = states[index], last = states.length - 1;
+        byRole("counter").textContent = index + " / " + last;
+        byRole("status").innerHTML = html("Step " + index + ": " + s.title + ". " + s.desc);
+        byRole("selected").innerHTML = "<code>{" + s.selected.join(",") + "}</code>";
+        byRole("accepted").innerHTML = keysText(s.accepted);
+        byRole("queue").innerHTML = queueText(s.queue);
+        byRole("prev").disabled = index === 0;
+        byRole("next").disabled = index === last;
+        byRole("run").textContent = timer ? "Pause" : "Run";
+        draw(s);
+      }
+      function stopRun() {
+        if (timer) clearInterval(timer);
+        timer = null;
+        var button = byRole("run");
+        if (button) button.textContent = "Run";
+      }
+      function stepForward() {
+        if (index >= states.length - 1) {
+          stopRun();
+          return false;
+        }
+        index += 1;
+        render();
+        if (index >= states.length - 1) stopRun();
+        return true;
+      }
+      function toggleRun() {
+        if (timer) {
+          stopRun();
+          return;
+        }
+        if (index >= states.length - 1) {
+          index = 0;
+          render();
+        }
+        timer = setInterval(stepForward, 800);
+        byRole("run").textContent = "Pause";
+      }
+      function start() {
+        if (root.dataset.initialized === "true") return;
+        root.dataset.initialized = "true";
+        byRole("prev").addEventListener("click", function () { stopRun(); if (index > 0) { index -= 1; render(); } });
+        byRole("next").addEventListener("click", function () { stopRun(); stepForward(); });
+        byRole("run").addEventListener("click", toggleRun);
+        byRole("reset").addEventListener("click", function () { stopRun(); index = 0; render(); });
+        render();
+      }
+      if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start, { once:true });
+      else start();
+    })();
+  </script>
+</div>
+
+</div>
+      
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/computer-science/minimum-spanning-tree.html" class="heading flip-title ellipsis" title="Minimum Spanning Tree">Minimum Spanning Tree</a>
+</p>
+    </footer>
+  
+</article>
 
 
   
@@ -2001,95 +2585,6 @@ It is defined as:</p>
 </article>
 
 
-  
-
-
-
-
-
-<article id="post-mathematics-distributions-of-functions-of-a-random-variable" class="page post post-preview">
-  <header>
-    <h1 class="post-title flip-project-title">
-      <a href="/mathematics/distributions-of-functions-of-a-random-variable.html" class="flip-title">
-        Distributions of Functions of a Random Variable
-      </a>
-    </h1>
-    
-      <p class="post-classification">Statistics 2.1</p>
-    
-
-    <div class="post-date post-meta">
-      
-      <span class="post-meta__summary ellipsis"><time datetime="2025-06-25T00:00:00+09:00">25 Jun 2025</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-statistics/" class="flip-title">Statistics</a></span>
-      <span class="post-meta__reading-time">
-        <span aria-hidden="true">·</span>
-        <!--
-  Calculate the post's reading time, and display the word count in tooltip
- -->
-
-
-
-<!-- words per minute  -->
-
-
-
-
-
-
-
-
-<time class="readtime" datetime="PT13M" title="832 words">
-  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
-  13 min
-</time>
-
-      </span>
-      
-        
-      
-
-    </div>
-
-    
-    
-    
-
-    
-
-
-
-  
-
-
-  </header>
-
-  
-    
-    <div class="post-preview__excerpt">
-<ul hidden>
-  <li><a href="#transformation-of-random-variables" data-excerpt-toc-id="markdown-toc-transformation-of-random-variables">Transformation of Random Variables</a></li>
-</ul>
-
-<h2 data-excerpt-heading="transformation-of-random-variables">Transformation of Random Variables</h2>
-
-<p>If $X$ is a random variable with cdf $F_X(x)$, then any function of $X$, say $Y = g(X)$, is also a random variable.
-We can describe the probabilistic behavior of $Y$ in terms of $X$ and $g$.</p>
-
-</div>
-
-    
-    
-
-    
-    
-    <footer class="post-preview__footer">
-      <p class="read-more">Continue reading <a href="/mathematics/distributions-of-functions-of-a-random-variable.html" class="heading flip-title ellipsis" title="Distributions of Functions of a Random Variable">Distributions of Functions of a Random Variable</a>
-</p>
-    </footer>
-  
-</article>
-
-
 
 
   <h2 class="sr-only">Pagination</h2>
@@ -2182,6 +2677,8 @@ We can describe the probabilistic behavior of $Y$ in terms of $X$ and $g$.</p>
       const summary = document.createElement("summary");
       summary.className = "heading";
       summary.textContent = label;
+      const chapterContent = document.createElement("div");
+      chapterContent.className = "tag-toc__chapter-content";
       const list = document.createElement("ul");
       list.className = "tag-toc__entries";
 
@@ -2194,7 +2691,8 @@ We can describe the probabilistic behavior of $Y$ in terms of $X$ and $g$.</p>
         }
         list.append(item);
       }
-      details.append(summary, list);
+      chapterContent.append(list);
+      details.append(summary, chapterContent);
       return details;
     }
 
@@ -2257,6 +2755,15 @@ We can describe the probabilistic behavior of $Y$ in terms of $X$ and $g$.</p>
   var root = document.documentElement;
   var frame;
   var timer;
+  var duration;
+
+  function readDuration() {
+    return parseFloat(window.getComputedStyle(root).getPropertyValue('--theme-fade-duration')) || 0;
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    duration = readDuration();
+  }, { once: true });
 
   document.addEventListener('hydejack-dark-mode-toggle', function () {
     root.classList.add('theme-fading');
@@ -2265,10 +2772,9 @@ We can describe the probabilistic behavior of $Y$ in terms of $X$ and $g$.</p>
 
     /* Wait for the shared fade to start before scheduling cleanup. */
     frame = window.requestAnimationFrame(function () {
-      var duration = parseFloat(window.getComputedStyle(root).getPropertyValue('--theme-fade-duration')) || 0;
       timer = window.setTimeout(function () {
         root.classList.remove('theme-fading');
-      }, duration + 50);
+      }, (duration || readDuration()) + 50);
     });
   });
 })();
@@ -2277,40 +2783,45 @@ We can describe the probabilistic behavior of $Y$ in terms of $X$ and $g$.</p>
   <!--[if gt IE 10]><!---->
 <script nomodule>!function(){var t,n=document.createElement("script");!("noModule"in n)&&"onbeforeload"in n&&(t=!1,document.addEventListener("beforeload",function(e){if(e.target===n)t=!0;else if(!e.target.hasAttribute("nomodule")||!t)return;e.preventDefault()},!0),n.type="module",n.src=".",document.head.appendChild(n),n.remove())}();
 </script>
-<script src="/assets/js/hydejack-9.1.6.js" type="module"></script>
-<script src="/assets/js/LEGACY-hydejack-9.1.6.js" nomodule defer></script>
+<script src="/assets/js/hydejack-9.1.6.js?v=1796404284" type="module"></script>
+<script src="/assets/js/LEGACY-hydejack-9.1.6.js?v=1796404284" nomodule defer></script>
 <script src="/assets/js/sidebar-folder.js"></script>
 <script src="/assets/js/clap-button.js" defer></script>
+<script src="/assets/js/horizontal-wheel.js?v=1796404284" defer></script>
 
-  <script src="/assets/js/post-search.js?v=1796327936" defer></script>
+  <script src="/assets/js/giscus-theme.js?v=1796404284" defer></script>
 
-<script src="/assets/js/katex.js"></script>
 
-  <script src="/assets/js/lightbox.js"></script>
+  <script src="/assets/js/post-search.js?v=1796404284" defer></script>
+
+
+  <script src="/assets/js/lightbox.js?v=1796404284" defer></script>
 
 
 <script type="module">
-  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
-  let config = {
-    startOnLoad: true,
-    fontFamily: "JetBrains Mono",
-    theme: "neutral"
-  };
-  mermaid.initialize(config);
-  mermaid.run({ querySelector: ".language-mermaid" });
-  document
-    .getElementById("_pushState")
-    .addEventListener("hy-push-state-after", function () {
-      mermaid.run({ querySelector: ".language-mermaid" });
+  let mermaidReady;
+
+  async function renderDiagrams() {
+    const nodes = Array.from(document.querySelectorAll("#_main .language-mermaid, #_main .mermaid"));
+    if (!nodes.length) return;
+
+    mermaidReady ??= import("https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs").then(({ default: mermaid }) => {
+      mermaid.initialize({ startOnLoad: false, fontFamily: "JetBrains Mono", theme: "neutral" });
+      return mermaid;
     });
+    try {
+      const mermaid = await mermaidReady;
+      await mermaid.run({ nodes: nodes.filter(node => node.isConnected) });
+    } catch (error) {
+      console.error("Could not render Mermaid diagrams", error);
+    }
+  }
+
+  document.getElementById("_pushState").addEventListener("hy-push-state-after", renderDiagrams);
+  renderDiagrams();
 </script>
 
 <script>
-  document
-    .getElementById("_pushState")
-    .addEventListener("hy-push-state-load", function () {
-      apply_lightbox();
-    });
   document
     .getElementById("_pushState")
     .addEventListener("hy-push-state-after", function () {

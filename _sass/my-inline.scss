@@ -1,19 +1,18 @@
 // You can add CSS rules here that will be inlined into each document.
-:root.theme-fading {
-  --theme-fade-duration: 1000ms;
-  --theme-fade-timing: var(--theme-fade-duration) ease;
+@import "theme-fade-settings";
 
-  body {
-    @include theme-color-transition(background-color);
-  }
+:root {
+  --theme-fade-duration: #{$theme-fade-duration};
+  --theme-fade-easing: #{$theme-fade-easing};
+  --theme-fade-timing: var(--theme-fade-duration) var(--theme-fade-easing);
+}
 
-  .nav-btn {
-    @include theme-color-transition(background-color border-color color);
-  }
+:where(.theme-fading) .nav-btn {
+  transition: background-color var(--theme-fade-timing), border-color var(--theme-fade-timing), color var(--theme-fade-timing);
 }
 
 body::before {
-  @include theme-color-transition(background-color);
+  transition: background-color var(--theme-fade-timing);
 }
 
 .sidebar a {

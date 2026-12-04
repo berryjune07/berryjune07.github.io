@@ -1,35 +1,40 @@
 <script src="/assets/js/sidebar-folder.js"></script>
 <script src="{{ '/assets/js/clap-button.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/horizontal-wheel.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+{% if site.comments.provider == 'giscus' and site.giscus.repo %}
+  <script src="{{ '/assets/js/giscus-theme.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+{% endif %}
 {% unless site.hydejack.no_search %}
   <script src="{{ '/assets/js/post-search.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 {% endunless %}
-<script src="/assets/js/katex.js"></script>
 {% if site.lightbox %}
-  <script src="/assets/js/lightbox.js"></script>
+  <script src="{{ '/assets/js/lightbox.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 {% endif %}
 
 <script type="module">
-  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
-  let config = {
-    startOnLoad: true,
-    fontFamily: "JetBrains Mono",
-    theme: "neutral"
-  };
-  mermaid.initialize(config);
-  mermaid.run({ querySelector: ".language-mermaid" });
-  document
-    .getElementById("_pushState")
-    .addEventListener("hy-push-state-after", function () {
-      mermaid.run({ querySelector: ".language-mermaid" });
+  let mermaidReady;
+
+  async function renderDiagrams() {
+    const nodes = Array.from(document.querySelectorAll("#_main .language-mermaid, #_main .mermaid"));
+    if (!nodes.length) return;
+
+    mermaidReady ??= import("https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs").then(({ default: mermaid }) => {
+      mermaid.initialize({ startOnLoad: false, fontFamily: "JetBrains Mono", theme: "neutral" });
+      return mermaid;
     });
+    try {
+      const mermaid = await mermaidReady;
+      await mermaid.run({ nodes: nodes.filter(node => node.isConnected) });
+    } catch (error) {
+      console.error("Could not render Mermaid diagrams", error);
+    }
+  }
+
+  document.getElementById("_pushState").addEventListener("hy-push-state-after", renderDiagrams);
+  renderDiagrams();
 </script>
 
 <script>
-  document
-    .getElementById("_pushState")
-    .addEventListener("hy-push-state-load", function () {
-      apply_lightbox();
-    });
   document
     .getElementById("_pushState")
     .addEventListener("hy-push-state-after", function () {

@@ -1,5 +1,146 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="3.9.2">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-04T04:58:56+09:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">Jiho’s Blog</title><subtitle>noting down my thoughts and experiences
-</subtitle><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><entry><title type="html">Derivatives and Antiderivatives of Trigonometric and Hyperbolic Functions</title><link href="http://localhost:4000/mathematics/derivatives-and-antiderivatives-of-trigonometric-and-hyperbolic-functions.html" rel="alternate" type="text/html" title="Derivatives and Antiderivatives of Trigonometric and Hyperbolic Functions" /><published>2026-12-04T00:00:00+09:00</published><updated>2026-12-04T00:00:00+09:00</updated><id>http://localhost:4000/mathematics/derivatives-and-antiderivatives-of-trigonometric-and-hyperbolic-functions</id><content type="html" xml:base="http://localhost:4000/mathematics/derivatives-and-antiderivatives-of-trigonometric-and-hyperbolic-functions.html">&lt;ul id=&quot;markdown-toc&quot;&gt;
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="3.9.2">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-05T02:11:24+09:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">Jiho’s Blog</title><subtitle>noting down my thoughts and experiences
+</subtitle><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><entry><title type="html">Improper Integrals</title><link href="http://localhost:4000/mathematics/improper-integrals.html" rel="alternate" type="text/html" title="Improper Integrals" /><published>2026-12-05T00:00:00+09:00</published><updated>2026-12-05T00:00:00+09:00</updated><id>http://localhost:4000/mathematics/improper-integrals</id><content type="html" xml:base="http://localhost:4000/mathematics/improper-integrals.html">&lt;!--more--&gt;
+&lt;ul id=&quot;markdown-toc&quot;&gt;
+  &lt;li&gt;&lt;a href=&quot;#infinite-intervals&quot; id=&quot;markdown-toc-infinite-intervals&quot;&gt;Infinite Intervals&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;#singularities-at-finite-points&quot; id=&quot;markdown-toc-singularities-at-finite-points&quot;&gt;Singularities at Finite Points&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;#convergence-tests&quot; id=&quot;markdown-toc-convergence-tests&quot;&gt;Convergence Tests&lt;/a&gt;    &lt;ul&gt;
+      &lt;li&gt;&lt;a href=&quot;#power-integrals&quot; id=&quot;markdown-toc-power-integrals&quot;&gt;Power Integrals&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href=&quot;#direct-comparison-test&quot; id=&quot;markdown-toc-direct-comparison-test&quot;&gt;Direct Comparison Test&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href=&quot;#limit-comparison-test&quot; id=&quot;markdown-toc-limit-comparison-test&quot;&gt;Limit Comparison Test&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href=&quot;#absolute-and-conditional-convergence&quot; id=&quot;markdown-toc-absolute-and-conditional-convergence&quot;&gt;Absolute and Conditional Convergence&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id=&quot;infinite-intervals&quot;&gt;Infinite Intervals&lt;/h2&gt;
+
+&lt;p&gt;Let $f$ be Riemann integrable on every bounded subinterval of $[a,\infty)$. Define the &lt;strong&gt;improper integral&lt;/strong&gt; by&lt;/p&gt;
+
+&lt;p&gt;\[
+\int_a^\infty f(x)\dd{x}
+=\lim_{R\to\infty}\int_a^R f(x)\dd{x},
+\]&lt;/p&gt;
+
+&lt;p&gt;provided the limit exists and is finite. In this case the integral &lt;strong&gt;converges&lt;/strong&gt;. Otherwise it &lt;strong&gt;diverges&lt;/strong&gt;. For an interval unbounded to the left, use&lt;/p&gt;
+
+&lt;p&gt;\[
+\int_{-\infty}^b f(x)\dd{x}
+=\lim_{L\to-\infty}\int_L^b f(x)\dd{x}.
+\]&lt;/p&gt;
+
+&lt;p&gt;If $f$ is Riemann integrable on every bounded interval of $\mathbb{R}$, choose any $c\in\mathbb{R}$ and define&lt;/p&gt;
+
+&lt;p&gt;\[
+\int_{-\infty}^\infty f(x)\dd{x}
+=\int_{-\infty}^c f(x)\dd{x}+\int_c^\infty f(x)\dd{x}
+\]&lt;/p&gt;
+
+&lt;p&gt;when both integrals on the right converge separately. Changing $c$ transfers a finite integral from one term to the other by additivity, so the sum is independent of $c$.&lt;/p&gt;
+
+&lt;h2 id=&quot;singularities-at-finite-points&quot;&gt;Singularities at Finite Points&lt;/h2&gt;
+
+&lt;p&gt;Suppose $f$ is Riemann integrable on every closed subinterval that avoids a singular endpoint. For a singularity at $a$ or $b$, respectively, define&lt;/p&gt;
+
+&lt;p&gt;\[
+\int_a^b f(x)\dd{x}
+=\lim_{s\to a^+}\int_s^b f(x)\dd{x},
+\]&lt;/p&gt;
+
+&lt;p&gt;\[
+\int_a^b f(x)\dd{x}
+=\lim_{t\to b^-}\int_a^t f(x)\dd{x}.
+\]&lt;/p&gt;
+
+&lt;p&gt;Each formula assumes the other endpoint is regular. Convergence again means that the corresponding limit exists as a real number.&lt;/p&gt;
+
+&lt;p&gt;If $c\in(a,b)$ is a singular point, split the integral at $c$ and take the limits independently:&lt;/p&gt;
+
+&lt;p&gt;\[
+\int_a^b f(x)\dd{x}
+=\lim_{s\to c^-}\int_a^s f(x)\dd{x}
++\lim_{t\to c^+}\int_t^b f(x)\dd{x}.
+\]&lt;/p&gt;
+
+&lt;p&gt;The integral converges when both limits are finite. With finitely many singularities or more than one improper endpoint, divide the interval into pieces with at most one improper endpoint each and require convergence on every piece.&lt;/p&gt;
+
+&lt;h2 id=&quot;convergence-tests&quot;&gt;Convergence Tests&lt;/h2&gt;
+
+&lt;h3 id=&quot;power-integrals&quot;&gt;Power Integrals&lt;/h3&gt;
+
+&lt;p&gt;For $p\ne1$, the power rule gives&lt;/p&gt;
+
+&lt;p&gt;\[
+\int_1^R x^{-p}\dd{x}=\frac{R^{1-p}-1}{1-p},
+\qquad
+\int_\varepsilon^1 x^{-p}\dd{x}=\frac{1-\varepsilon^{1-p}}{1-p}.
+\]&lt;/p&gt;
+
+&lt;p&gt;For $p=1$ the corresponding expressions are $\ln R$ and $-\ln\varepsilon$, both of which diverge at their improper endpoints. Thus&lt;/p&gt;
+
+&lt;p&gt;\[
+\int_1^\infty x^{-p}\dd{x}=\frac{1}{p-1}\quad(p&amp;gt;1),
+\qquad
+\int_0^1 x^{-p}\dd{x}=\frac{1}{1-p}\quad(p&amp;lt;1).
+\]&lt;/p&gt;
+
+&lt;p&gt;The inequalities $p&amp;gt;1$ and $p&amp;lt;1$ are necessary and sufficient for convergence of the respective integrals.&lt;/p&gt;
+
+&lt;h3 id=&quot;direct-comparison-test&quot;&gt;Direct Comparison Test&lt;/h3&gt;
+
+&lt;p&gt;Let $f$ and $g$ be Riemann integrable on every bounded subinterval of $[a,\infty)$, and suppose $0\le f(x)\le g(x)$ for all $x\ge A$ with $A\ge a$.&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;If $\int_a^\infty g(x)\dd{x}$ converges, then $\int_a^\infty f(x)\dd{x}$ converges.&lt;/li&gt;
+  &lt;li&gt;If $\int_a^\infty f(x)\dd{x}$ diverges, then $\int_a^\infty g(x)\dd{x}$ diverges.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;em&gt;Proof.&lt;/em&gt;
+The integral over $[a,A]$ is finite. For $R&amp;gt;A$,&lt;/p&gt;
+
+&lt;p&gt;\[
+0\le\int_A^R f(x)\dd{x}\le\int_A^R g(x)\dd{x}.
+\]&lt;/p&gt;
+
+&lt;p&gt;If the integral of $g$ converges, the integrals of $f$ over $[A,R]$ are bounded above and nondecreasing in $R$, so they have a finite limit. The divergence statement is the contrapositive. For a finite improper endpoint, the same argument applies to truncations approaching that endpoint.&lt;/p&gt;
+
+&lt;h3 id=&quot;limit-comparison-test&quot;&gt;Limit Comparison Test&lt;/h3&gt;
+
+&lt;p&gt;Suppose $f$ and $g$ are nonnegative near the improper endpoint, with $g&amp;gt;0$ there. At $+\infty$, if&lt;/p&gt;
+
+&lt;p&gt;\[
+\lim_{x\to\infty}\frac{f(x)}{g(x)}=L,\qquad 0&amp;lt;L&amp;lt;\infty,
+\]&lt;/p&gt;
+
+&lt;p&gt;then their improper integrals converge or diverge together.&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Proof.&lt;/em&gt;
+For all sufficiently large $x$,&lt;/p&gt;
+
+&lt;p&gt;\[
+\frac{L}{2}g(x)\le f(x)\le\frac{3L}{2}g(x),
+\]&lt;/p&gt;
+
+&lt;p&gt;so direct comparison applies in both directions. The same proof works with a one-sided limit at a finite singularity. When $L=0$, convergence of the integral of $g$ implies convergence of that of $f$. When $L=+\infty$, divergence of the integral of $g$ implies divergence of that of $f$. In these two cases use $f\le g$ or $f\ge g$, respectively, sufficiently close to the endpoint.&lt;/p&gt;
+
+&lt;h3 id=&quot;absolute-and-conditional-convergence&quot;&gt;Absolute and Conditional Convergence&lt;/h3&gt;
+
+&lt;p&gt;An improper integral of $f$ &lt;strong&gt;converges absolutely&lt;/strong&gt; if the corresponding integral of $\abs{f}$ converges. Both $f_+=\max(f,0)$ and $f_-=\max(-f,0)$ are bounded above by $\abs{f}$. By direct comparison their integrals converge, and hence so does the integral of $f=f_+-f_-$.&lt;/p&gt;
+
+&lt;p&gt;An integral &lt;strong&gt;converges conditionally&lt;/strong&gt; if it converges and the integral of $\abs{f}$ diverges. To see how this occurs, take $q(x)=\sin x$ or $q(x)=\cos(2x)$, and let $Q$ be a bounded antiderivative of $q$. By &lt;a href=&quot;/mathematics/integration-by-substitution.html#integration-by-parts&quot;&gt;integration by parts&lt;/a&gt;,&lt;/p&gt;
+
+&lt;p&gt;\[
+\int_1^R\frac{q(x)}{x}\dd{x}
+=\left[\frac{Q(x)}{x}\right]_1^R+\int_1^R\frac{Q(x)}{x^2}\dd{x}.
+\]&lt;/p&gt;
+
+&lt;p&gt;The boundary term has a limit, and the last integral converges absolutely by comparison with a constant multiple of $x^{-2}$. Thus both choices of $q$ give convergent integrals. On the other hand, since $\abs{\sin x}\ge\sin^2 x$,&lt;/p&gt;
+
+&lt;p&gt;\[
+\int_1^R\frac{\abs{\sin x}}{x}\dd{x}
+\ge \frac12\ln R-\frac12\int_1^R\frac{\cos(2x)}{x}\dd{x}.
+\]&lt;/p&gt;
+
+&lt;p&gt;The right-hand side tends to $+\infty$. Therefore $\int_1^\infty(\sin x)/x\dd{x}$ converges conditionally.&lt;/p&gt;</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="mathematics" /><category term="calculus" /><summary type="html"></summary></entry><entry><title type="html">Derivatives and Antiderivatives of Trigonometric and Hyperbolic Functions</title><link href="http://localhost:4000/mathematics/derivatives-and-antiderivatives-of-trigonometric-and-hyperbolic-functions.html" rel="alternate" type="text/html" title="Derivatives and Antiderivatives of Trigonometric and Hyperbolic Functions" /><published>2026-12-04T00:00:00+09:00</published><updated>2026-12-04T00:00:00+09:00</updated><id>http://localhost:4000/mathematics/derivatives-and-antiderivatives-of-trigonometric-and-hyperbolic-functions</id><content type="html" xml:base="http://localhost:4000/mathematics/derivatives-and-antiderivatives-of-trigonometric-and-hyperbolic-functions.html">&lt;ul id=&quot;markdown-toc&quot;&gt;
   &lt;li&gt;&lt;a href=&quot;#trigonometric-functions&quot; id=&quot;markdown-toc-trigonometric-functions&quot;&gt;Trigonometric Functions&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;#inverse-trigonometric-functions&quot; id=&quot;markdown-toc-inverse-trigonometric-functions&quot;&gt;Inverse Trigonometric Functions&lt;/a&gt;    &lt;ul&gt;
       &lt;li&gt;&lt;a href=&quot;#branches-and-derivatives&quot; id=&quot;markdown-toc-branches-and-derivatives&quot;&gt;Branches and Derivatives&lt;/a&gt;&lt;/li&gt;
@@ -470,7 +611,9 @@ For $x\ne\pm a$, the two formulas for $1/(a^2-x^2)$ reduce to $\dfrac{1}{2a}\ln\
     &lt;/ul&gt;
   &lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;#the-natural-exponential-function&quot; id=&quot;markdown-toc-the-natural-exponential-function&quot;&gt;The Natural Exponential Function&lt;/a&gt;    &lt;ul&gt;
+      &lt;li&gt;&lt;a href=&quot;#the-constant-e&quot; id=&quot;markdown-toc-the-constant-e&quot;&gt;The Constant $e$&lt;/a&gt;&lt;/li&gt;
       &lt;li&gt;&lt;a href=&quot;#definition-and-laws&quot; id=&quot;markdown-toc-definition-and-laws&quot;&gt;Definition and Laws&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href=&quot;#agreement-with-real-powers&quot; id=&quot;markdown-toc-agreement-with-real-powers&quot;&gt;Agreement with Real Powers&lt;/a&gt;&lt;/li&gt;
       &lt;li&gt;&lt;a href=&quot;#differentiation-and-integration-1&quot; id=&quot;markdown-toc-differentiation-and-integration-1&quot;&gt;Differentiation and Integration&lt;/a&gt;&lt;/li&gt;
     &lt;/ul&gt;
   &lt;/li&gt;
@@ -549,20 +692,56 @@ For $x\ne\pm a$, the two formulas for $1/(a^2-x^2)$ reduce to $\dfrac{1}{2a}\ln\
 
 &lt;h2 id=&quot;the-natural-exponential-function&quot;&gt;The Natural Exponential Function&lt;/h2&gt;
 
-&lt;h3 id=&quot;definition-and-laws&quot;&gt;Definition and Laws&lt;/h3&gt;
+&lt;h3 id=&quot;the-constant-e&quot;&gt;The Constant $e$&lt;/h3&gt;
 
-&lt;p&gt;The &lt;strong&gt;natural exponential function&lt;/strong&gt; is the inverse of $\ln$. We write $\exp x=e^x$ and set $e=\exp 1$, so $\ln e=1$. The inverse identities are&lt;/p&gt;
+&lt;p&gt;The &lt;strong&gt;natural base&lt;/strong&gt; $e$ is the positive real number satisfying&lt;/p&gt;
 
 &lt;p&gt;\[
-\ln(e^x)=x\quad(x\in\mathbb{R}),\qquad
-e^{\ln x}=x\quad(x&amp;gt;0).
+\ln e=\int_1^e\frac{\dd{t}}{t}=1.
 \]&lt;/p&gt;
 
-&lt;p&gt;The product law for $\ln$ gives $\ln(e^x e^y)=x+y$. Applying $\exp$ yields&lt;/p&gt;
+&lt;p&gt;Such a number exists because $\ln$ has range $\mathbb{R}$, and it is unique because $\ln$ is strictly increasing. Since $\ln 1=0$, we also have $e&amp;gt;1$.&lt;/p&gt;
+
+&lt;h3 id=&quot;definition-and-laws&quot;&gt;Definition and Laws&lt;/h3&gt;
+
+&lt;p&gt;Define the &lt;strong&gt;natural exponential function&lt;/strong&gt; $\exp:\mathbb{R}\to(0,\infty)$ as the inverse of $\ln$. Its inverse identities are&lt;/p&gt;
 
 &lt;p&gt;\[
-e^{x+y}=e^xe^y,\qquad e^0=1,\qquad
-e^{-x}=\frac{1}{e^x}.
+\ln(\exp x)=x\quad(x\in\mathbb{R}),\qquad
+\exp(\ln x)=x\quad(x&amp;gt;0).
+\]&lt;/p&gt;
+
+&lt;p&gt;The product law gives $\ln(\exp x\cdot\exp y)=x+y$. Applying $\exp$ and using $\ln 1=0$ yields&lt;/p&gt;
+
+&lt;p&gt;\[
+\exp(x+y)=\exp x\cdot\exp y,
+\qquad
+\exp 0=1,
+\qquad
+\exp(-x)=\frac{1}{\exp x}.
+\]&lt;/p&gt;
+
+&lt;h3 id=&quot;agreement-with-real-powers&quot;&gt;Agreement with Real Powers&lt;/h3&gt;
+
+&lt;p&gt;For rational $r=m/n$, where $m,n\in\mathbb{Z}$ and $n&amp;gt;0$, the power $e^r$ is the positive $n$th root of $e^m$. Since $(e^r)^n=e^m$,&lt;/p&gt;
+
+&lt;p&gt;\[
+n\ln(e^r)=m\ln e=m.
+\]&lt;/p&gt;
+
+&lt;p&gt;Thus $\ln(e^r)=r$ and $e^r=\exp(r)$ for every rational $r$.&lt;/p&gt;
+
+&lt;p&gt;To extend the rational powers to a real exponent $x$, let $(r_n)$ be any sequence of rationals tending to $x$. By &lt;a href=&quot;/mathematics/inverse-functions-and-their-derivatives.html#monotonicity-and-continuity&quot;&gt;continuity of the inverse&lt;/a&gt;,&lt;/p&gt;
+
+&lt;p&gt;\[
+\lim_{n\to\infty}e^{r_n}
+=\lim_{n\to\infty}\exp(r_n)=\exp(x).
+\]&lt;/p&gt;
+
+&lt;p&gt;The limit is independent of the rational sequence, so it defines the real power $e^x$. Every continuous extension of the rational powers must take this value at $x$, by density of $\mathbb{Q}$. Therefore&lt;/p&gt;
+
+&lt;p&gt;\[
+\exp(x)=e^x\qquad(x\in\mathbb{R}).
 \]&lt;/p&gt;
 
 &lt;h3 id=&quot;differentiation-and-integration-1&quot;&gt;Differentiation and Integration&lt;/h3&gt;
@@ -584,14 +763,13 @@ e^{-x}=\frac{1}{e^x}.
 
 &lt;h3 id=&quot;exponentials-and-logarithms-to-base-a&quot;&gt;Exponentials and Logarithms to Base $a$&lt;/h3&gt;
 
-&lt;p&gt;For $a&amp;gt;0$ and $x\in\mathbb{R}$, define&lt;/p&gt;
+&lt;p&gt;For any $a&amp;gt;0$, the rational power law gives $a^r=e^{r\ln a}$ for rational $r$. Since the right-hand side is continuous in the exponent, the same rational limit construction gives&lt;/p&gt;
 
 &lt;p&gt;\[
-a^x=e^{x\ln a}.
+a^x=e^{x\ln a}\qquad(x\in\mathbb{R}).
 \]&lt;/p&gt;
 
-&lt;p&gt;This agrees with the usual rational powers by the rational power law for $\ln$.
-The exponential law and this definition give $a^{x+y}=a^xa^y$ and $(a^x)^y=a^{xy}$ for real $x,y$.&lt;/p&gt;
+&lt;p&gt;The exponential law and this definition give $a^{x+y}=a^xa^y$ and $(a^x)^y=a^{xy}$ for real $x,y$.&lt;/p&gt;
 
 &lt;p&gt;For $a\ne1$, the function $x\mapsto a^x$ is a bijection from $\mathbb{R}$ to $(0,\infty)$. It is increasing for $a&amp;gt;1$ and decreasing for $0&amp;lt;a&amp;lt;1$. Its inverse is the &lt;strong&gt;logarithm to base $a$&lt;/strong&gt;, given by&lt;/p&gt;
 
@@ -641,7 +819,12 @@ If the exponent also varies, then for differentiable $u=u(x)&amp;gt;0$ and $v=v(
 \lim_{h\to0}(1+xh)^{1/h}=e^x.
 \]&lt;/p&gt;
 
-&lt;p&gt;Taking $h=1/n$ gives $\lim_{n\to\infty}(1+x/n)^n=e^x$. In particular, $e=\lim_{n\to\infty}(1+1/n)^n$.&lt;/p&gt;</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="mathematics" /><category term="calculus" /><summary type="html">Natural Logarithms Integral Definition Natural Logarithms Integral Definition For $x&amp;gt;0$, define the natural logarithm by \[ \ln x=\int_1^x \frac{\dd{t}}{t}. \] By Part 1 of the Fundamental Theorem of Calculus, $(\ln x)^\prime=1/x$. Thus $\ln$ is strictly increasing on $(0,\infty)$, and $\ln 1=0$.</summary></entry><entry><title type="html">Volumes, Arc Length, and Centroids</title><link href="http://localhost:4000/mathematics/volumes-arc-length-and-centroids.html" rel="alternate" type="text/html" title="Volumes, Arc Length, and Centroids" /><published>2026-12-02T00:00:00+09:00</published><updated>2026-12-02T00:00:00+09:00</updated><id>http://localhost:4000/mathematics/volumes-arc-length-and-centroids</id><content type="html" xml:base="http://localhost:4000/mathematics/volumes-arc-length-and-centroids.html">&lt;ul id=&quot;markdown-toc&quot;&gt;
+&lt;p&gt;Taking $h=1/n$ gives $\lim_{n\to\infty}(1+x/n)^n=e^x$. In particular, setting $x=1$ gives the two limit forms of $e$.&lt;/p&gt;
+
+&lt;p&gt;\[
+e=\lim_{h\to0}(1+h)^{1/h}
+=\lim_{n\to\infty}\left(1+\frac1n\right)^n.
+\]&lt;/p&gt;</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="mathematics" /><category term="calculus" /><summary type="html">Natural Logarithms Integral Definition Natural Logarithms Integral Definition For $x&amp;gt;0$, define the natural logarithm by \[ \ln x=\int_1^x \frac{\dd{t}}{t}. \] By Part 1 of the Fundamental Theorem of Calculus, $(\ln x)^\prime=1/x$. Thus $\ln$ is strictly increasing on $(0,\infty)$, and $\ln 1=0$.</summary></entry><entry><title type="html">Volumes, Arc Length, and Centroids</title><link href="http://localhost:4000/mathematics/volumes-arc-length-and-centroids.html" rel="alternate" type="text/html" title="Volumes, Arc Length, and Centroids" /><published>2026-12-02T00:00:00+09:00</published><updated>2026-12-02T00:00:00+09:00</updated><id>http://localhost:4000/mathematics/volumes-arc-length-and-centroids</id><content type="html" xml:base="http://localhost:4000/mathematics/volumes-arc-length-and-centroids.html">&lt;ul id=&quot;markdown-toc&quot;&gt;
   &lt;li&gt;&lt;a href=&quot;#volumes&quot; id=&quot;markdown-toc-volumes&quot;&gt;Volumes&lt;/a&gt;    &lt;ul&gt;
       &lt;li&gt;&lt;a href=&quot;#cross-sections&quot; id=&quot;markdown-toc-cross-sections&quot;&gt;Cross Sections&lt;/a&gt;&lt;/li&gt;
       &lt;li&gt;&lt;a href=&quot;#disks-and-washers&quot; id=&quot;markdown-toc-disks-and-washers&quot;&gt;Disks and Washers&lt;/a&gt;&lt;/li&gt;
@@ -3722,485 +3905,4 @@ Thus we use the same weighted edge potential:&lt;/p&gt;
 &lt;p&gt;The same argument gives $\Psi_0=O(Nh)$ and $\Delta\Psi_t\le6hP_t-H_t$.
 Updating historical fields and composing history coefficients require only constant work per visit.
 Therefore, the total time complexity is $O(Nh+Mh^2)$,
-with $O(h)$ time per query and $O(N)$ memory.&lt;/p&gt;</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="computer-science" /><category term="problem-solving" /><summary type="html">These problems apply segment tree beats to range updates and queries, starting with range caps and queries for the maximum and sum.</summary></entry><entry><title type="html">Segment Tree Beats</title><link href="http://localhost:4000/computer-science/segment-tree-beats.html" rel="alternate" type="text/html" title="Segment Tree Beats" /><published>2026-11-25T00:00:00+09:00</published><updated>2026-11-25T00:00:00+09:00</updated><id>http://localhost:4000/computer-science/segment-tree-beats</id><content type="html" xml:base="http://localhost:4000/computer-science/segment-tree-beats.html">&lt;ul id=&quot;markdown-toc&quot;&gt;
-  &lt;li&gt;&lt;a href=&quot;#introduction&quot; id=&quot;markdown-toc-introduction&quot;&gt;Introduction&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;#explanation&quot; id=&quot;markdown-toc-explanation&quot;&gt;Explanation&lt;/a&gt;    &lt;ul&gt;
-      &lt;li&gt;&lt;a href=&quot;#summaries-and-lazy-tags&quot; id=&quot;markdown-toc-summaries-and-lazy-tags&quot;&gt;Summaries and Lazy Tags&lt;/a&gt;&lt;/li&gt;
-      &lt;li&gt;&lt;a href=&quot;#partial-conversion&quot; id=&quot;markdown-toc-partial-conversion&quot;&gt;Partial Conversion&lt;/a&gt;&lt;/li&gt;
-      &lt;li&gt;&lt;a href=&quot;#lazy-propagation&quot; id=&quot;markdown-toc-lazy-propagation&quot;&gt;Lazy Propagation&lt;/a&gt;&lt;/li&gt;
-      &lt;li&gt;&lt;a href=&quot;#an-absorbing-extension&quot; id=&quot;markdown-toc-an-absorbing-extension&quot;&gt;An Absorbing Extension&lt;/a&gt;&lt;/li&gt;
-      &lt;li&gt;&lt;a href=&quot;#algebraic-representation-and-efficiency&quot; id=&quot;markdown-toc-algebraic-representation-and-efficiency&quot;&gt;Algebraic Representation and Efficiency&lt;/a&gt;&lt;/li&gt;
-    &lt;/ul&gt;
-  &lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;#proof-of-correctness&quot; id=&quot;markdown-toc-proof-of-correctness&quot;&gt;Proof of Correctness&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;#complexity&quot; id=&quot;markdown-toc-complexity&quot;&gt;Complexity&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;#code&quot; id=&quot;markdown-toc-code&quot;&gt;Code&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;#applications&quot; id=&quot;markdown-toc-applications&quot;&gt;Applications&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h2 id=&quot;introduction&quot;&gt;Introduction&lt;/h2&gt;
-
-&lt;p&gt;&lt;strong&gt;Segment Tree Beats&lt;/strong&gt; is a technique used to solve problems that involve range queries and updates on arrays,
-particularly when the operations are more complex than simple sum or minimum/maximum queries.
-It is an extension of the segment tree with lazy propagation, designed to handle more advanced operations efficiently.
-Read posts on &lt;a href=&quot;/computer-science/segment-tree.html&quot;&gt;segment tree&lt;/a&gt; and &lt;a href=&quot;/computer-science/lazy-propagation.html&quot;&gt;lazy propagation&lt;/a&gt;
-for a prerequisite understanding of the concepts.&lt;/p&gt;
-
-&lt;!--more--&gt;
-
-&lt;h2 id=&quot;explanation&quot;&gt;Explanation&lt;/h2&gt;
-
-&lt;h3 id=&quot;summaries-and-lazy-tags&quot;&gt;Summaries and Lazy Tags&lt;/h3&gt;
-
-&lt;p&gt;Suppose that $X$, a space of elements of a certain type, is given.
-Then $(X^\ast, \Vert, \varepsilon)$ is a monoid, where $X^\ast$ is the set of
-all finite sequences of elements of $X$, $\Vert$ is the concatenation operation,
-and $\varepsilon$ is the empty sequence.
-Also, $\mathcal{T}$ is a set of all given updates on $X$:
-for $T \in \mathcal{T}$, $T: X \to X$ is a function that updates an element of $X$ into another element of $X$.
-Then naturally $T^\ast: X^\ast \to X^\ast$ is defined as:&lt;/p&gt;
-
-&lt;p&gt;\[
-[T^\ast A ]_i = T(A_i) \qquad (A \in X^\ast, 1 \le i \le \abs{A})
-\]&lt;/p&gt;
-
-&lt;p&gt;To handle these updates efficiently, we should define a monoid $(\mathcal{S}, \oplus, e_\mathcal{S})$,
-where $\mathcal{S}$ is a space of summaries of $X^\ast$ which will be stored in the segment tree nodes,
-$\oplus$ is a binary operation that combines two summaries, and $e_\mathcal{S}$ is the identity element of the operation $\oplus$.
-We only require $\Phi(X^\ast)\subseteq\mathcal{S}$; some algebraic states of $\mathcal{S}$ may not represent an actual sequence.
-Thus, we need to define a monoid homomorphism $\Phi: (X^\ast, \Vert, \varepsilon) \to (\mathcal{S}, \oplus, e_\mathcal{S})$ that satisfies the following properties:&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;$\Phi(\varepsilon) = e_\mathcal{S}$&lt;/li&gt;
-  &lt;li&gt;$\Phi(A \Vert B) = \Phi(A) \oplus \Phi(B)$&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;In other words, $\Phi$ is a sequence summarizing function.
-Now, we should transform the update functions $T \in \mathcal{T}$ into a lazy tag to use the lazy propagation technique.
-We then again need to define a monoid $(\mathcal{L}, \odot, e_\mathcal{L})$, where $\mathcal{L}$ is a space of lazy tags,
-$\odot$ is a binary operation that combines two lazy tags, and $e_\mathcal{L}$ is the identity element of the operation $\odot$.
-Each lazy tag $l \in \mathcal{L}$ acts on a summary $s \in \mathcal{S}$ to produce another summary,
-so it can be mapped to a function $\lambda_l: \mathcal{S} \to \mathcal{S}$, which is an endomorphism of the monoid $(\mathcal{S}, \oplus, e_\mathcal{S})$.&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;$\lambda_{e_\mathcal{L}} = \text{id}_{\mathcal{S}}$&lt;/li&gt;
-  &lt;li&gt;$\lambda_{l_2 \odot l_1} = \lambda_{l_2} \circ \lambda_{l_1}$&lt;/li&gt;
-  &lt;li&gt;$\lambda_l(e_\mathcal{S}) = e_\mathcal{S}$&lt;/li&gt;
-  &lt;li&gt;$\lambda_l(s_1 \oplus s_2) = \lambda_l(s_1) \oplus \lambda_l(s_2)$&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;Here $l_2\odot l_1$ means that $l_1$ is applied first, and $l_2$ afterward.
-Thus the action is specified by a monoid homomorphism:&lt;/p&gt;
-
-&lt;p&gt;\[
-\rho:\mathcal{L}\to\operatorname{End}(\mathcal{S}),\qquad
-\rho(l)=\lambda_l
-\]&lt;/p&gt;
-
-&lt;p&gt;The two homomorphisms are:&lt;/p&gt;
-
-&lt;p&gt;\[
-(X^\ast, \Vert, \varepsilon) \xrightarrow{\Phi} (\mathcal{S}, \oplus, e_\mathcal{S}), \qquad
-(\mathcal{L}, \odot, e_\mathcal{L}) \xrightarrow{\rho}
-(\operatorname{End}(\mathcal{S}), \circ, \operatorname{id}_{\mathcal{S}})
-\]&lt;/p&gt;
-
-&lt;p&gt;Now we should map the update functions $T \in \mathcal{T}$ to lazy tags $l \in \mathcal{L}$.
-However, here we face a major problem: unlike the case of simple updates, the update functions $T$ may not be converted to lazy tags $l$ in a straightforward manner.
-More specifically, those conversions may exist mathematically, but could be very inefficient to compute in practice:
-some update functions $T$ may require a lot of information about the elements of $X$ to compute the corresponding lazy tag $l$,
-so the size of the summary space, lazy tag space, and the time complexity of the operations may become too large to handle.
-To overcome this problem, we use a technique called &lt;strong&gt;segment tree beats&lt;/strong&gt;.&lt;/p&gt;
-
-&lt;h3 id=&quot;partial-conversion&quot;&gt;Partial Conversion&lt;/h3&gt;
-
-&lt;p&gt;First, we define:&lt;/p&gt;
-
-&lt;p&gt;\[
-X_s \coloneqq \Set{x \in X | \exists A \in \Phi^{-1}(s), x \in A} \qquad (s \in \mathcal{S})
-\]&lt;/p&gt;
-
-&lt;p&gt;Then we define a lazy tag conversion function $C: \mathcal{T} \times \mathcal{S} \rightharpoonup \mathcal{L}$, which is a partial function.
-Let’s denote the domain of $C$ by $D \coloneqq \text{dom}(C) \subseteq \mathcal{T} \times \mathcal{S}$.
-Then we require that for any $(T, s) \in D$, for all $x\in X_s$:&lt;/p&gt;
-
-&lt;p&gt;\[
-\lambda_{C(T, s)}(\Phi([x])) = \Phi([T(x)])
-\]&lt;/p&gt;
-
-&lt;p&gt;In other words, the converted lazy tag $C(T, s)$ should act on every possible element $x$ in the summary $s$ in the same way as the original update function $T$.
-Then we can define a following new update function:&lt;/p&gt;
-
-&lt;p&gt;\[
-\widehat{\mathcal{T}}: D \to \mathcal{S}: (T, s) \mapsto \lambda_{C(T, s)}(s)
-\]&lt;/p&gt;
-
-&lt;p&gt;We require conversion to succeed on every singleton summary $\Phi([x])$.
-At a fully covered node with summary $s$, there are two cases:&lt;/p&gt;
-
-&lt;ol&gt;
-  &lt;li&gt;$(T,s)\in D$: apply the lazy tag $C(T,s)$ and stop.&lt;/li&gt;
-  &lt;li&gt;$(T,s)\notin D$: push the pending tag, recursively update both children, and merge their summaries.&lt;/li&gt;
-&lt;/ol&gt;
-
-&lt;p&gt;We call these nodes &lt;strong&gt;easy&lt;/strong&gt; and &lt;strong&gt;hard&lt;/strong&gt;, respectively.
-At a partially covered node, we push and recurse as in ordinary lazy propagation.
-At a disjoint node, we return immediately.
-Since every leaf is easy, the recursion always terminates.&lt;/p&gt;
-
-&lt;p&gt;Finally, we should find a potential function $\Psi: \text{Tree} \to \mathbb{R}_{\ge 0}$
-which pays for the extra recursion at hard nodes.
-The potential is problem-specific; it may depend on a node’s distinct values, numerical width, or its relation to its parent.
-It is used only for the complexity proof and need not be stored in the tree.
-Summarizing the above discussion, the data structure is expressed as follows:&lt;/p&gt;
-
-&lt;p&gt;\[
-\operatorname{Beats}=
-\Big( X, (\mathcal{S}, \oplus, e_\mathcal{S}), \Phi, \mathcal{T},
-(\mathcal{L}, \odot, e_\mathcal{L}), \rho, C, \Psi \Big)
-\]&lt;/p&gt;
-
-&lt;p&gt;The remaining notation is derived:&lt;/p&gt;
-
-&lt;p&gt;\[
-\lambda_l=\rho(l),\qquad D=\operatorname{dom}C,\qquad
-\widehat{\mathcal{T}}(T,s)=\lambda_{C(T,s)}(s)
-\]&lt;/p&gt;
-
-&lt;p&gt;Thus the tuple retains the point space, the two monoids, the summary map, the update family,
-the lazy action, the conversion map, and the potential.&lt;/p&gt;
-
-&lt;h3 id=&quot;lazy-propagation&quot;&gt;Lazy Propagation&lt;/h3&gt;
-
-&lt;p&gt;Let $s_v$ be the stored summary and $p_v$ the pending lazy tag of a node $v$.
-The tag $p_v$ has already been applied to $s_v$, but has not been propagated to its children.
-For every internal node, we maintain:&lt;/p&gt;
-
-&lt;p&gt;\[
-s_v=\lambda_{p_v}(s_{2v}\oplus s_{2v+1})
-\]&lt;/p&gt;
-
-&lt;p&gt;Applying a converted tag $l$ to the whole node gives:&lt;/p&gt;
-
-&lt;p&gt;\[
-s_v\gets\lambda_l(s_v),\qquad p_v\gets l\odot p_v
-\]&lt;/p&gt;
-
-&lt;p&gt;Before accessing the children, we push:&lt;/p&gt;
-
-&lt;p&gt;\[
-\begin{align*}
-s_{2v}&amp;amp;\gets\lambda_{p_v}(s_{2v}), &amp;amp; p_{2v}&amp;amp;\gets p_v\odot p_{2v}, \nl
-s_{2v+1}&amp;amp;\gets\lambda_{p_v}(s_{2v+1}), &amp;amp; p_{2v+1}&amp;amp;\gets p_v\odot p_{2v+1}, \nl
-&amp;amp;&amp;amp;p_v&amp;amp;\gets e_\mathcal{L}
-\end{align*}
-\]&lt;/p&gt;
-
-&lt;p&gt;The same tag is sent to both children. We do not run $C$ again while pushing:
-conversion concerns a new update $T$, whereas a pending tag already has an exact summary action.
-After recursively updating the children, we set $s_v=s_{2v}\oplus s_{2v+1}$.&lt;/p&gt;
-
-&lt;h3 id=&quot;an-absorbing-extension&quot;&gt;An Absorbing Extension&lt;/h3&gt;
-
-&lt;p&gt;The condition $\lambda_l\in\operatorname{End}(\mathcal{S})$ is a global condition.
-A formula which is correct only when the node passes an easy-case test does not by itself define an endomorphism.
-For example, changing only the maximum class requires information about which input values the tag is allowed to act on.&lt;/p&gt;
-
-&lt;p&gt;Suppose that $\mathcal{S}_0=\Phi(X^\ast)$ is the ordinary summary monoid.
-We can extend it by an absorbing element $\bot$:&lt;/p&gt;
-
-&lt;p&gt;\[
-\mathcal{S}=\mathcal{S}_0\sqcup\{\bot\},\qquad
-\bot\oplus s=s\oplus\bot=\bot
-\]&lt;/p&gt;
-
-&lt;p&gt;Let a tag $l$ describe a point transformation $f_l:Y_l\to X$ on an allowed set $Y_l\subseteq X$.
-Assume that the summary determines whether every point is in $Y_l$, and determines the exact transformed summary when this is true.
-Define:&lt;/p&gt;
-
-&lt;p&gt;\[
-\lambda_l(s)=
-\begin{cases}
-e_\mathcal{S} &amp;amp;; s=e_\mathcal{S} \nl
-\Phi(f_l^\ast A) &amp;amp;; s=\Phi(A),\ A\in Y_l^\ast \nl
-\bot &amp;amp;; \text{otherwise}
-\end{cases}
-\]&lt;/p&gt;
-
-&lt;p&gt;In particular, $\lambda_l(\bot)=\bot$.
-The middle expression must be independent of the choice of $A$ representing $s$.
-Then $\lambda_l$ is a total endomorphism of $\mathcal{S}$.&lt;/p&gt;
-
-&lt;p&gt;&lt;em&gt;Proof.&lt;/em&gt;
-If either input summary is rejected, their concatenation contains a disallowed point and is also rejected.
-Both sides of the endomorphism law are $\bot$.
-Otherwise, pointwise transformation commutes with concatenation:&lt;/p&gt;
-
-&lt;p&gt;\[
-\begin{align*}
-\lambda_l(\Phi(A)\oplus\Phi(B))
-&amp;amp;=\Phi(f_l^\ast(A\Vert B)) \nl
-&amp;amp;=\Phi(f_l^\ast A\Vert f_l^\ast B) \nl
-&amp;amp;=\lambda_l(\Phi(A))\oplus\lambda_l(\Phi(B)).
-\end{align*}
-\]&lt;/p&gt;
-
-&lt;p&gt;The empty summary and $\bot$ satisfy the same law by definition.&lt;/p&gt;
-
-&lt;hr /&gt;
-
-&lt;p&gt;Tag composition must retain the allowed inputs as well as their outputs:&lt;/p&gt;
-
-&lt;p&gt;\[
-Y_{l_2\odot l_1}
-=\Set{x\in Y_{l_1}\mid f_{l_1}(x)\in Y_{l_2}},\qquad
-f_{l_2\odot l_1}=f_{l_2}\circ f_{l_1}
-\]&lt;/p&gt;
-
-&lt;p&gt;If these partial transformations have constant-size records closed under composition,
-we obtain a lazy tag monoid satisfying the required action law.
-Converted tags are valid on every point of the actual node, and therefore on every point of either child.
-Thus $\bot$ is never stored during execution.&lt;/p&gt;
-
-&lt;h3 id=&quot;algebraic-representation-and-efficiency&quot;&gt;Algebraic Representation and Efficiency&lt;/h3&gt;
-
-&lt;p&gt;The algebraic conditions alone do not imply an efficient algorithm.
-For arbitrary pointwise updates, we could choose $\mathcal{S}=X^\ast$, $\Phi=\operatorname{id}$,
-and let a lazy tag be the entire chronological list of updates.
-Every pointwise update preserves concatenation, so this is an endomorphic representation.
-However, summaries and tags may grow arbitrarily large.&lt;/p&gt;
-
-&lt;p&gt;Conversely, some queries cannot be recovered from constant-size mergeable summaries.
-Consider exact distinct-count queries over values in $[1:2n]$.
-For every $n$-element subset $U$, let $A_U$ list its elements.
-If $U\neq V$ and $\Phi(A_U)=\Phi(A_V)$, choose $z\in U\setminus V$.
-Then:&lt;/p&gt;
-
-&lt;p&gt;\[
-\Phi(A_U\Vert[z])=\Phi(A_U)\oplus\Phi([z])
-=\Phi(A_V)\oplus\Phi([z])=\Phi(A_V\Vert[z])
-\]&lt;/p&gt;
-
-&lt;p&gt;But the two sequences have $n$ and $n+1$ distinct values.
-Thus at least $\binom{2n}{n}$ summaries are necessary, requiring:&lt;/p&gt;
-
-&lt;p&gt;\[
-\log_2\binom{2n}{n}\ge n
-\]&lt;/p&gt;
-
-&lt;p&gt;bits in the worst case. In particular, $O(1)$ words of $O(\log n)$ bits do not suffice.
-This concerns queries answered from the summary alone; it does not exclude queries which inspect descendants.&lt;/p&gt;
-
-&lt;h2 id=&quot;proof-of-correctness&quot;&gt;Proof of Correctness&lt;/h2&gt;
-
-&lt;p&gt;First, we show that the singleton conversion condition gives the correct update on an entire easy node.&lt;/p&gt;
-
-&lt;p&gt;&lt;em&gt;Proof.&lt;/em&gt;
-Let $A=[a_1,\ldots,a_k]$ and suppose that $(T,\Phi(A))\in D$.
-Write $l=C(T,\Phi(A))$.
-Since every $a_i\in X_{\Phi(A)}$, we have:&lt;/p&gt;
-
-&lt;p&gt;\[
-\begin{align*}
-\widehat{\mathcal{T}}(T,\Phi(A))
-&amp;amp;=\lambda_l\left(\bigoplus_{i=1}^k\Phi([a_i])\right) \nl
-&amp;amp;=\bigoplus_{i=1}^k\lambda_l(\Phi([a_i])) \nl
-&amp;amp;=\bigoplus_{i=1}^k\Phi([T(a_i)]) \nl
-&amp;amp;=\Phi(T^\ast A).
-\end{align*}
-\]&lt;/p&gt;
-
-&lt;p&gt;For $A=\varepsilon$, the result follows from $\lambda_l(e_\mathcal{S})=e_\mathcal{S}$.&lt;/p&gt;
-
-&lt;hr /&gt;
-
-&lt;p&gt;Applying a tag preserves the lazy invariant because:&lt;/p&gt;
-
-&lt;p&gt;\[
-\lambda_l(s_v)
-=\lambda_l\bigl(\lambda_{p_v}(s_{2v}\oplus s_{2v+1})\bigr)
-=\lambda_{l\odot p_v}(s_{2v}\oplus s_{2v+1})
-\]&lt;/p&gt;
-
-&lt;p&gt;Pushing also preserves it, since:&lt;/p&gt;
-
-&lt;p&gt;\[
-\lambda_{p_v}(s_{2v}\oplus s_{2v+1})
-=\lambda_{p_v}(s_{2v})\oplus\lambda_{p_v}(s_{2v+1})
-\]&lt;/p&gt;
-
-&lt;p&gt;Thus an easy node is updated exactly.
-At a hard or partially covered node, pushing makes the children available with the correct summaries.
-Inductively, their recursive updates are correct, and merging them gives the correct parent summary.
-Every leaf is easy, so this proves correctness of the range update.&lt;/p&gt;
-
-&lt;p&gt;A range query returns the stored summary at fully covered nodes and merges a disjoint ordered cover of the query interval.
-By the homomorphism property of $\Phi$, this is the correct summary of the queried sequence.&lt;/p&gt;
-
-&lt;h2 id=&quot;complexity&quot;&gt;Complexity&lt;/h2&gt;
-
-&lt;p&gt;Let $N$ be the array size and $M$ the total number of operations. Define:&lt;/p&gt;
-
-&lt;p&gt;\[
-h=\max(1,\lceil\log_2N\rceil)
-\]&lt;/p&gt;
-
-&lt;p&gt;Assume that summaries and lazy tags use $O(1)$ words, and that merge, conversion, tag composition,
-and tag application each take $O(1)$ time.
-All arithmetic is assumed to fit the word model.
-Building the tree takes $O(N)$ time and $O(N)$ memory.
-A range query takes $O(h)$ time, as in ordinary lazy propagation.&lt;/p&gt;
-
-&lt;p&gt;For the $t$-th update, let $P_t$ be the number of partially covered nodes and $H_t$ the number of fully covered hard nodes.
-Only these nodes recurse into their children, so the work is:&lt;/p&gt;
-
-&lt;p&gt;\[
-O(P_t+H_t+1)
-\]&lt;/p&gt;
-
-&lt;p&gt;There are at most two partially covered nodes at each depth. Thus $P_t=O(h)$.
-The extra term $H_t$ can be large for one update, so we need an amortized analysis.
-Suppose that a nonnegative potential satisfies:&lt;/p&gt;
-
-&lt;p&gt;\[
-\Psi_t-\Psi_{t-1}\le b_t-H_t
-\]&lt;/p&gt;
-
-&lt;p&gt;where $b_t$ bounds the potential increase caused by the update.
-Summing over all updates gives:&lt;/p&gt;
-
-&lt;p&gt;\[
-\sum_t H_t
-\le\Psi_0-\Psi_{\mathrm{final}}+\sum_t b_t
-\le\Psi_0+\sum_t b_t
-\]&lt;/p&gt;
-
-&lt;p&gt;Therefore, including construction and queries, the total time is:&lt;/p&gt;
-
-&lt;p&gt;\[
-O\left(N+Mh+\Psi_0+\sum_t b_t\right)
-\]&lt;/p&gt;
-
-&lt;p&gt;For example, $\Psi_0=O(Nh)$ and $b_t=O(h)$ give $O((N+M)h)$ total time.
-If $b_t=O(h^2)$ instead, the bound becomes $O(Nh+Mh^2)$.
-Other problems have an additional factor depending on the numerical range or the word size.
-There is no single amortized bound for every segment tree beats problem.&lt;/p&gt;
-
-&lt;p&gt;The potential is evaluated on the logical array after all pending updates, including those not yet pushed to descendants.
-Queries and pushes change only the representation of this array, so they do not change the potential.&lt;/p&gt;
-
-&lt;h2 id=&quot;code&quot;&gt;Code&lt;/h2&gt;
-
-&lt;p&gt;Let’s see the sample code in the same &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;Node&lt;/code&gt; style as the ordinary segment tree.
-&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;Update::convert&lt;/code&gt; returns &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;optional&amp;lt;Lazy&amp;gt;&lt;/code&gt;: a tag for an easy node, and &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;nullopt&lt;/code&gt; for a hard node.
-An update which changes nothing should return the identity tag.&lt;/p&gt;
-
-&lt;div class=&quot;language-cpp highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;k&quot;&gt;struct&lt;/span&gt; &lt;span class=&quot;nc&quot;&gt;Lazy&lt;/span&gt; &lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;
-    &lt;span class=&quot;p&quot;&gt;...&lt;/span&gt;
-    &lt;span class=&quot;k&quot;&gt;static&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Lazy&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;identity&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;();&lt;/span&gt;
-    &lt;span class=&quot;k&quot;&gt;static&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Lazy&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;compose&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;k&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Lazy&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;amp;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;newer&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;k&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Lazy&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;amp;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;older&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;);&lt;/span&gt;
-    &lt;span class=&quot;kt&quot;&gt;bool&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;is_identity&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;()&lt;/span&gt; &lt;span class=&quot;k&quot;&gt;const&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;;&lt;/span&gt;
-&lt;span class=&quot;p&quot;&gt;};&lt;/span&gt;
-
-&lt;span class=&quot;k&quot;&gt;struct&lt;/span&gt; &lt;span class=&quot;nc&quot;&gt;Node&lt;/span&gt; &lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;
-    &lt;span class=&quot;p&quot;&gt;...&lt;/span&gt;
-    &lt;span class=&quot;k&quot;&gt;static&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Node&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;identity&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;();&lt;/span&gt;
-    &lt;span class=&quot;k&quot;&gt;static&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Node&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;merge&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;k&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Node&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;amp;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;a&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;k&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Node&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;amp;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;b&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;);&lt;/span&gt;
-    &lt;span class=&quot;kt&quot;&gt;void&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;apply_lazy&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;k&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Lazy&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;amp;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;lz&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;);&lt;/span&gt;
-&lt;span class=&quot;p&quot;&gt;};&lt;/span&gt;
-
-&lt;span class=&quot;k&quot;&gt;struct&lt;/span&gt; &lt;span class=&quot;nc&quot;&gt;Update&lt;/span&gt; &lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;
-    &lt;span class=&quot;p&quot;&gt;...&lt;/span&gt;
-    &lt;span class=&quot;n&quot;&gt;optional&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;Lazy&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;gt;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;convert&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;k&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Node&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;amp;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;s&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;k&quot;&gt;const&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;;&lt;/span&gt;
-&lt;span class=&quot;p&quot;&gt;};&lt;/span&gt;
-
-&lt;span class=&quot;k&quot;&gt;template&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&quot;k&quot;&gt;class&lt;/span&gt; &lt;span class=&quot;nc&quot;&gt;Node&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;k&quot;&gt;class&lt;/span&gt; &lt;span class=&quot;nc&quot;&gt;Lazy&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;k&quot;&gt;class&lt;/span&gt; &lt;span class=&quot;nc&quot;&gt;Update&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;&amp;gt;&lt;/span&gt;
-&lt;span class=&quot;k&quot;&gt;struct&lt;/span&gt; &lt;span class=&quot;nc&quot;&gt;SegTreeBeats&lt;/span&gt; &lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;
-    &lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;n&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;;&lt;/span&gt;
-    &lt;span class=&quot;n&quot;&gt;vector&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;Node&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;gt;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;tree&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;;&lt;/span&gt;
-    &lt;span class=&quot;n&quot;&gt;vector&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;Lazy&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;gt;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;lazy&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;;&lt;/span&gt;
-
-    &lt;span class=&quot;n&quot;&gt;SegTreeBeats&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;k&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;vector&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;Node&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;gt;&amp;amp;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;a&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;
-        &lt;span class=&quot;n&quot;&gt;n&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;a&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;size&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;()&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;-&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;;&lt;/span&gt; &lt;span class=&quot;c1&quot;&gt;// 1-indexed, n &amp;gt;= 1&lt;/span&gt;
-        &lt;span class=&quot;n&quot;&gt;tree&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;assign&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;4&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;*&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;n&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;+&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;5&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Node&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;::&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;identity&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;());&lt;/span&gt;
-        &lt;span class=&quot;n&quot;&gt;lazy&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;assign&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;4&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;*&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;n&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;+&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;5&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Lazy&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;::&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;identity&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;());&lt;/span&gt;
-        &lt;span class=&quot;n&quot;&gt;build&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;n&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;a&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;);&lt;/span&gt;
-    &lt;span class=&quot;p&quot;&gt;}&lt;/span&gt;
-
-    &lt;span class=&quot;kt&quot;&gt;void&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;pull&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;
-        &lt;span class=&quot;n&quot;&gt;tree&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;[&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;]&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Node&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;::&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;merge&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;tree&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;[&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;lt;&amp;lt;&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;],&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;tree&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;[&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;lt;&amp;lt;&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;|&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;]);&lt;/span&gt;
-    &lt;span class=&quot;p&quot;&gt;}&lt;/span&gt;
-
-    &lt;span class=&quot;kt&quot;&gt;void&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;build&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;l&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;r&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;k&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;vector&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;Node&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;gt;&amp;amp;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;a&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;
-        &lt;span class=&quot;k&quot;&gt;if&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;l&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;==&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;r&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;
-            &lt;span class=&quot;n&quot;&gt;tree&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;[&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;]&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;a&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;[&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;l&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;];&lt;/span&gt;
-            &lt;span class=&quot;k&quot;&gt;return&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;;&lt;/span&gt;
-        &lt;span class=&quot;p&quot;&gt;}&lt;/span&gt;
-        &lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;m&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;l&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;+&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;r&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;gt;&amp;gt;&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;;&lt;/span&gt;
-        &lt;span class=&quot;n&quot;&gt;build&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;lt;&amp;lt;&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;l&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;m&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;a&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;);&lt;/span&gt;
-        &lt;span class=&quot;n&quot;&gt;build&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;lt;&amp;lt;&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;|&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;m&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;+&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;r&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;a&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;);&lt;/span&gt;
-        &lt;span class=&quot;n&quot;&gt;pull&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;);&lt;/span&gt;
-    &lt;span class=&quot;p&quot;&gt;}&lt;/span&gt;
-
-    &lt;span class=&quot;kt&quot;&gt;void&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;apply&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;k&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Lazy&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;amp;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;lz&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;
-        &lt;span class=&quot;n&quot;&gt;tree&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;[&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;].&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;apply_lazy&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;lz&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;);&lt;/span&gt;
-        &lt;span class=&quot;n&quot;&gt;lazy&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;[&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;]&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Lazy&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;::&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;compose&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;lz&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;lazy&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;[&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;]);&lt;/span&gt;
-    &lt;span class=&quot;p&quot;&gt;}&lt;/span&gt;
-
-    &lt;span class=&quot;kt&quot;&gt;void&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;push&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;
-        &lt;span class=&quot;k&quot;&gt;if&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;lazy&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;[&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;].&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;is_identity&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;())&lt;/span&gt; &lt;span class=&quot;k&quot;&gt;return&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;;&lt;/span&gt;
-        &lt;span class=&quot;n&quot;&gt;apply&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;lt;&amp;lt;&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;lazy&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;[&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;]);&lt;/span&gt;
-        &lt;span class=&quot;n&quot;&gt;apply&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;lt;&amp;lt;&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;|&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;lazy&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;[&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;]);&lt;/span&gt;
-        &lt;span class=&quot;n&quot;&gt;lazy&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;[&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;]&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Lazy&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;::&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;identity&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;();&lt;/span&gt;
-    &lt;span class=&quot;p&quot;&gt;}&lt;/span&gt;
-
-    &lt;span class=&quot;kt&quot;&gt;void&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;update&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;l&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;r&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;ql&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;qr&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;k&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Update&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;amp;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;op&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;
-        &lt;span class=&quot;k&quot;&gt;if&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;qr&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;lt;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;l&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;||&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;r&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;lt;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;ql&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;k&quot;&gt;return&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;;&lt;/span&gt;
-        &lt;span class=&quot;k&quot;&gt;if&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;ql&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;lt;=&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;l&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;amp;&amp;amp;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;r&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;lt;=&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;qr&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;
-            &lt;span class=&quot;k&quot;&gt;auto&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;tag&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;op&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;convert&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;tree&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;[&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;]);&lt;/span&gt;
-            &lt;span class=&quot;k&quot;&gt;if&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;tag&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;
-                &lt;span class=&quot;n&quot;&gt;apply&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;*&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;tag&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;);&lt;/span&gt;
-                &lt;span class=&quot;k&quot;&gt;return&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;;&lt;/span&gt;
-            &lt;span class=&quot;p&quot;&gt;}&lt;/span&gt;
-        &lt;span class=&quot;p&quot;&gt;}&lt;/span&gt;
-        &lt;span class=&quot;n&quot;&gt;assert&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;l&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;!=&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;r&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;);&lt;/span&gt; &lt;span class=&quot;c1&quot;&gt;// conversion must succeed at a leaf&lt;/span&gt;
-        &lt;span class=&quot;n&quot;&gt;push&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;);&lt;/span&gt;
-        &lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;m&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;l&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;+&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;r&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;gt;&amp;gt;&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;;&lt;/span&gt;
-        &lt;span class=&quot;n&quot;&gt;update&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;lt;&amp;lt;&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;l&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;m&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;ql&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;qr&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;op&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;);&lt;/span&gt;
-        &lt;span class=&quot;n&quot;&gt;update&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;lt;&amp;lt;&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;|&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;m&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;+&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;r&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;ql&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;qr&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;op&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;);&lt;/span&gt;
-        &lt;span class=&quot;n&quot;&gt;pull&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;);&lt;/span&gt;
-    &lt;span class=&quot;p&quot;&gt;}&lt;/span&gt;
-
-    &lt;span class=&quot;n&quot;&gt;Node&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;query&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;l&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;r&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;ql&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;qr&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;
-        &lt;span class=&quot;k&quot;&gt;if&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;qr&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;lt;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;l&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;||&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;r&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;lt;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;ql&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;k&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Node&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;::&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;identity&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;();&lt;/span&gt;
-        &lt;span class=&quot;k&quot;&gt;if&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;ql&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;lt;=&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;l&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;amp;&amp;amp;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;r&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;lt;=&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;qr&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;k&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;tree&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;[&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;];&lt;/span&gt;
-        &lt;span class=&quot;n&quot;&gt;push&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;);&lt;/span&gt;
-        &lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;m&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;l&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;+&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;r&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;gt;&amp;gt;&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;;&lt;/span&gt;
-        &lt;span class=&quot;k&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Node&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;::&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;merge&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;
-            &lt;span class=&quot;n&quot;&gt;query&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;lt;&amp;lt;&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;l&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;m&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;ql&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;qr&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;),&lt;/span&gt;
-            &lt;span class=&quot;n&quot;&gt;query&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;nd&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;lt;&amp;lt;&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;|&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;m&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;+&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;r&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;ql&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;qr&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt;
-        &lt;span class=&quot;p&quot;&gt;);&lt;/span&gt;
-    &lt;span class=&quot;p&quot;&gt;}&lt;/span&gt;
-
-    &lt;span class=&quot;kt&quot;&gt;void&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;update&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;l&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;r&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;k&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;Update&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;amp;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;op&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;
-        &lt;span class=&quot;n&quot;&gt;update&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;n&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;l&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;r&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;op&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;);&lt;/span&gt;
-    &lt;span class=&quot;p&quot;&gt;}&lt;/span&gt;
-
-    &lt;span class=&quot;n&quot;&gt;Node&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;query&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;l&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;kt&quot;&gt;int&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;r&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;p&quot;&gt;{&lt;/span&gt;
-        &lt;span class=&quot;k&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;query&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;n&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;l&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;r&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;);&lt;/span&gt;
-    &lt;span class=&quot;p&quot;&gt;}&lt;/span&gt;
-&lt;span class=&quot;p&quot;&gt;};&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
-
-&lt;p&gt;The template only handles traversal and propagation.
-The summary, tag representation, conversion test, and potential must be constructed for the particular problem.&lt;/p&gt;
-
-&lt;h2 id=&quot;applications&quot;&gt;Applications&lt;/h2&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;Range chmin with maximum and sum queries&lt;/li&gt;
-  &lt;li&gt;Range addition and floor division&lt;/li&gt;
-  &lt;li&gt;Range bitwise AND/OR with maximum queries&lt;/li&gt;
-  &lt;li&gt;Range addition and integer square root&lt;/li&gt;
-  &lt;li&gt;Range clamps with change counts or historical extrema&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;We discuss these constructions in &lt;a href=&quot;/computer-science/PS-segbeats.html&quot;&gt;&lt;strong&gt;PS: Segment Tree Beats&lt;/strong&gt;&lt;/a&gt;.&lt;/p&gt;</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="computer-science" /><category term="algorithms" /><summary type="html">Introduction Introduction Segment Tree Beats is a technique used to solve problems that involve range queries and updates on arrays, particularly when the operations are more complex than simple sum or minimum/maximum queries. It is an extension of the segment tree with lazy propagation, designed to handle more advanced operations efficiently. Read posts on segment tree and lazy propagation for a prerequisite understanding of the concepts.</summary></entry></feed>
+with $O(h)$ time per query and $O(N)$ memory.&lt;/p&gt;</content><author><name>Jiho Jun</name><email>pianoforte0203@gmail.com</email></author><category term="computer-science" /><category term="problem-solving" /><summary type="html">These problems apply segment tree beats to range updates and queries, starting with range caps and queries for the maximum and sum.</summary></entry></feed>

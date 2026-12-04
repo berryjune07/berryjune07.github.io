@@ -99,6 +99,20 @@
     padding: .38rem .6rem .38rem 2.15rem;
   }
 
+  &__shortcut {
+    display: none;
+    position: absolute;
+    inset-inline-end: .7rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--gray);
+    font: inherit;
+    font-size: .75rem;
+    white-space: nowrap;
+    pointer-events: none;
+    @include theme-color-transition(color);
+  }
+
   &__scope select {
     appearance: none;
     height: 44px;
@@ -191,6 +205,16 @@
       margin-inline-start: auto;
       white-space: nowrap;
     }
+  }
+}
+
+@media (min-width: 42rem) and (hover: hover) and (pointer: fine) {
+  .post-search__shortcut {
+    display: block;
+  }
+
+  .post-search__query input {
+    padding-inline-end: 4rem;
   }
 }
 

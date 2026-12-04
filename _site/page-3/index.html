@@ -94,7 +94,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
 
 
-  <link rel="stylesheet" href="/assets/css/lightbox.css">
+  <link rel="stylesheet" href="/assets/css/lightbox.css?v=1796404284">
 
 
 
@@ -135,12 +135,8 @@
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/contrib/mhchem.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/contrib/mathtex-script-type.min.js"></script>
 
-<script src="/assets/js/katex.js"></script>
-<script>
-  document.addEventListener("DOMContentLoaded", function() {
-    render_KaTeX();
-  });
-</script>
+<script defer src="/assets/js/katex.js?v=1796404284"></script>
+
 
 
 <!--[if gt IE 8]><!---->
@@ -150,14 +146,14 @@
 
 
 
-<link rel="stylesheet" href="/assets/css/hydejack-9.1.6.css?v=1796327936" id="_stylePreload">
+<link rel="stylesheet" href="/assets/css/hydejack-9.1.6.css?v=1796404284" id="_stylePreload">
 <link rel="stylesheet" href="/assets/icomoon/style.css" id="_iconsPreload">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab:700%7CNoto+Sans+KR%7CJetBrains+Mono%7CNanum+Gothic+Coding&amp;display=swap" id="_fontsPreload">
 
 
 
 
-  <style id="_postSearchStyle">#_navbar.post-search-open{transform:none !important}#_navbar.post-search-open .nav-btn-bar>.nav-btn{visibility:hidden}.post-search{position:absolute;z-index:1;inset:0 0 auto;width:auto;margin:0;max-height:var(--post-search-viewport, 100vh);max-height:var(--post-search-viewport, 100dvh);overflow:hidden;border:1px solid var(--border-color);border-top:0;border-radius:0 0 .4rem .4rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.7rem 1.6rem rgba(0,0,0,0.16);transition:background-color var(--theme-fade-timing, 0s),border-color var(--theme-fade-timing, 0s),color var(--theme-fade-timing, 0s)}.post-search[hidden]{display:none}.post-search:not([hidden]){display:flex;flex-direction:column;animation:post-search-enter 180ms ease-out}.post-search__fields{display:grid;grid-template-columns:minmax(0, 1fr) auto auto;align-items:center;flex:none;gap:.6rem;min-height:calc(var(--post-search-toolbar-height, 5rem) - 1px);margin:0;padding:.5rem 1rem}.post-search__query,.post-search__scope{position:relative;display:block;min-width:0;margin:0;color:var(--body-color)}.post-search__query .icon-search{position:absolute;inset-inline-start:.7rem;top:50%;transform:translateY(-50%);color:var(--gray);pointer-events:none;transition:color var(--theme-fade-timing, 0s)}.post-search__scope{width:9.25rem}.post-search__scope::after{content:"";position:absolute;inset-inline-end:.85rem;top:50%;width:.42rem;height:.42rem;border-right:2px solid var(--body-color);border-bottom:2px solid var(--body-color);transform:translateY(-70%) rotate(45deg);pointer-events:none;transition:border-color var(--theme-fade-timing, 0s)}.post-search__query input,.post-search__scope select{width:100%;min-height:44px;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:inherit;font:inherit;transition:background-color var(--theme-fade-timing, 0s),border-color var(--theme-fade-timing, 0s),color var(--theme-fade-timing, 0s)}.post-search__query input{padding:.38rem .6rem .38rem 2.15rem}.post-search__scope select{appearance:none;height:44px;padding:0 1.9rem 0 .65rem;background:color-mix(in srgb, var(--body-bg) 96%, var(--body-color));cursor:pointer;font-size:.875rem;line-height:normal}.post-search__scope select:hover,.post-search__close:hover{background:color-mix(in srgb, var(--body-bg) 91%, var(--body-color))}.post-search__close{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:.3rem;background:transparent;color:var(--gray);cursor:pointer;transition:background-color var(--theme-fade-timing, 0s),color var(--theme-fade-timing, 0s)}.post-search__fields :focus-visible{outline:2px solid var(--accent-color);outline-offset:2px}.post-search__status{flex:none;margin:0;padding:.38rem 1rem;border-top:1px solid var(--border-color);color:var(--gray);font-size:.85rem;transition:border-color var(--theme-fade-timing, 0s),color var(--theme-fade-timing, 0s)}.post-search__status:empty{display:none}.post-search__results{min-height:0;overflow-y:auto;overscroll-behavior:contain;margin:0;padding:0 1rem;list-style:none}.post-search__results li{padding:.8rem 0;border-top:1px solid var(--border-color);overflow-wrap:anywhere;transition:border-color var(--theme-fade-timing, 0s)}.post-search__results a{color:var(--body-color);text-decoration:underline;text-decoration-color:var(--accent-color);text-underline-offset:.2em}.post-search__results p{margin:.4rem 0 0;color:var(--gray);font-size:.88rem}.post-search__metadata{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.15rem .85rem;margin-top:.2rem;color:var(--gray);font-size:.8rem;line-height:1.4}.post-search__metadata time{margin-inline-start:auto;white-space:nowrap}@supports (appearance: base-select){.post-search__scope select,.post-search__scope select::picker(select){appearance:base-select}.post-search__scope select{display:flex;align-items:center}.post-search__scope select::picker-icon{display:none}.post-search__scope select::picker(select){margin-top:.25rem;padding:.2rem;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.3rem 1rem rgba(0,0,0,0.15);transition:background-color var(--theme-fade-timing, 0s),border-color var(--theme-fade-timing, 0s),color var(--theme-fade-timing, 0s)}.post-search__scope option{padding:.5rem .6rem;border-radius:.2rem;cursor:pointer;transition:background-color var(--theme-fade-timing, 0s)}.post-search__scope option:checked,.post-search__scope option:hover,.post-search__scope option:focus-visible{background:color-mix(in srgb, var(--body-bg) 89%, var(--body-color))}}@media (max-width: 30rem){.post-search__fields{gap:.35rem;padding-inline:.65rem}}@media (max-width: 22.5rem){.post-search__fields{grid-template-columns:minmax(0, 1fr) auto}.post-search__query{grid-column:1 / -1}.post-search__scope{justify-self:start}}@keyframes post-search-enter{from{transform:translateY(-0.75rem);opacity:0}to{transform:translateY(0);opacity:1}}@media (prefers-reduced-motion: reduce){.post-search:not([hidden]){animation:none}}
+  <style id="_postSearchStyle">#_navbar.post-search-open{transform:none !important}#_navbar.post-search-open .nav-btn-bar>.nav-btn{visibility:hidden}.post-search{position:absolute;z-index:1;inset:0 0 auto;width:auto;margin:0;max-height:var(--post-search-viewport, 100vh);max-height:var(--post-search-viewport, 100dvh);overflow:hidden;border:1px solid var(--border-color);border-top:0;border-radius:0 0 .4rem .4rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.7rem 1.6rem rgba(0,0,0,0.16);transition:background-color 0s,border-color 0s,color 0s}:where(.theme-fading) .post-search{transition:background-color var(--theme-fade-timing),border-color var(--theme-fade-timing),color var(--theme-fade-timing)}.post-search[hidden]{display:none}.post-search:not([hidden]){display:flex;flex-direction:column;animation:post-search-enter 180ms ease-out}.post-search__fields{display:grid;grid-template-columns:minmax(0, 1fr) auto auto;align-items:center;flex:none;gap:.6rem;min-height:calc(var(--post-search-toolbar-height, 5rem) - 1px);margin:0;padding:.5rem 1rem}.post-search__query,.post-search__scope{position:relative;display:block;min-width:0;margin:0;color:var(--body-color)}.post-search__query .icon-search{position:absolute;inset-inline-start:.7rem;top:50%;transform:translateY(-50%);color:var(--gray);pointer-events:none;transition:color 0s}:where(.theme-fading) .post-search__query .icon-search{transition:color var(--theme-fade-timing)}.post-search__scope{width:9.25rem}.post-search__scope::after{content:"";position:absolute;inset-inline-end:.85rem;top:50%;width:.42rem;height:.42rem;border-right:2px solid var(--body-color);border-bottom:2px solid var(--body-color);transform:translateY(-70%) rotate(45deg);pointer-events:none;transition:border-color 0s}:where(.theme-fading) .post-search__scope::after{transition:border-color var(--theme-fade-timing)}.post-search__query input,.post-search__scope select{width:100%;min-height:44px;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:inherit;font:inherit;transition:background-color 0s,border-color 0s,color 0s}:where(.theme-fading) .post-search__query input,:where(.theme-fading) .post-search__scope select{transition:background-color var(--theme-fade-timing),border-color var(--theme-fade-timing),color var(--theme-fade-timing)}.post-search__query input{padding:.38rem .6rem .38rem 2.15rem}.post-search__shortcut{display:none;position:absolute;inset-inline-end:.7rem;top:50%;transform:translateY(-50%);color:var(--gray);font:inherit;font-size:.75rem;white-space:nowrap;pointer-events:none;transition:color 0s}:where(.theme-fading) .post-search__shortcut{transition:color var(--theme-fade-timing)}.post-search__scope select{appearance:none;height:44px;padding:0 1.9rem 0 .65rem;background:color-mix(in srgb, var(--body-bg) 96%, var(--body-color));cursor:pointer;font-size:.875rem;line-height:normal}.post-search__scope select:hover,.post-search__close:hover{background:color-mix(in srgb, var(--body-bg) 91%, var(--body-color))}.post-search__close{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:.3rem;background:transparent;color:var(--gray);cursor:pointer;transition:background-color 0s,color 0s}:where(.theme-fading) .post-search__close{transition:background-color var(--theme-fade-timing),color var(--theme-fade-timing)}.post-search__fields :focus-visible{outline:2px solid var(--accent-color);outline-offset:2px}.post-search__status{flex:none;margin:0;padding:.38rem 1rem;border-top:1px solid var(--border-color);color:var(--gray);font-size:.85rem;transition:border-color 0s,color 0s}:where(.theme-fading) .post-search__status{transition:border-color var(--theme-fade-timing),color var(--theme-fade-timing)}.post-search__status:empty{display:none}.post-search__results{min-height:0;overflow-y:auto;overscroll-behavior:contain;margin:0;padding:0 1rem;list-style:none}.post-search__results li{padding:.8rem 0;border-top:1px solid var(--border-color);overflow-wrap:anywhere;transition:border-color 0s}:where(.theme-fading) .post-search__results li{transition:border-color var(--theme-fade-timing)}.post-search__results a{color:var(--body-color);text-decoration:underline;text-decoration-color:var(--accent-color);text-underline-offset:.2em}.post-search__results p{margin:.4rem 0 0;color:var(--gray);font-size:.88rem}.post-search__metadata{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.15rem .85rem;margin-top:.2rem;color:var(--gray);font-size:.8rem;line-height:1.4}.post-search__metadata time{margin-inline-start:auto;white-space:nowrap}@media (min-width: 42rem) and (hover: hover) and (pointer: fine){.post-search__shortcut{display:block}.post-search__query input{padding-inline-end:4rem}}@supports (appearance: base-select){.post-search__scope select,.post-search__scope select::picker(select){appearance:base-select}.post-search__scope select{display:flex;align-items:center}.post-search__scope select::picker-icon{display:none}.post-search__scope select::picker(select){margin-top:.25rem;padding:.2rem;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.3rem 1rem rgba(0,0,0,0.15);transition:background-color 0s,border-color 0s,color 0s}:where(.theme-fading) .post-search__scope select::picker(select){transition:background-color var(--theme-fade-timing),border-color var(--theme-fade-timing),color var(--theme-fade-timing)}.post-search__scope option{padding:.5rem .6rem;border-radius:.2rem;cursor:pointer;transition:background-color 0s}:where(.theme-fading) .post-search__scope option{transition:background-color var(--theme-fade-timing)}.post-search__scope option:checked,.post-search__scope option:hover,.post-search__scope option:focus-visible{background:color-mix(in srgb, var(--body-bg) 89%, var(--body-color))}}@media (max-width: 30rem){.post-search__fields{gap:.35rem;padding-inline:.65rem}}@media (max-width: 22.5rem){.post-search__fields{grid-template-columns:minmax(0, 1fr) auto}.post-search__query{grid-column:1 / -1}.post-search__scope{justify-self:start}}@keyframes post-search-enter{from{transform:translateY(-0.75rem);opacity:0}to{transform:translateY(0);opacity:1}}@media (prefers-reduced-motion: reduce){.post-search:not([hidden]){animation:none}}
 
 </style>
 
@@ -653,15 +649,16 @@
         <span class="icon-menu"></span>
       </a>
       
-        <button type="button" class="nav-btn no-hover" id="post-search-open" aria-label="Search posts" aria-controls="post-search" aria-expanded="false">
+        <button type="button" class="nav-btn no-hover" id="post-search-open" aria-label="Search posts" aria-controls="post-search" aria-expanded="false" aria-keyshortcuts="Control+K">
           <span class="icon-search" aria-hidden="true"></span>
         </button>
-        <div class="post-search" id="post-search" hidden data-index-url="/assets/sitedata.json?v=1796327936">
+        <div class="post-search" id="post-search" hidden data-index-url="/assets/sitedata.json?v=1796404284">
   <form class="post-search__fields" role="search" aria-label="Search posts">
     <label class="post-search__query" for="post-search-query">
       <span class="sr-only">Search query</span>
       <span class="icon-search" aria-hidden="true"></span>
       <input type="search" id="post-search-query" placeholder="Search…" autocomplete="off">
+      <kbd class="post-search__shortcut" aria-hidden="true">Ctrl + K</kbd>
     </label>
     <label class="post-search__scope" for="post-search-scope">
       <span class="sr-only">Search in</span>
@@ -705,6 +702,102 @@
   
 
 
+
+
+  
+
+
+
+
+
+<article id="post-physics-the-viscosity-of-suspensions" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/physics/the-viscosity-of-suspensions.html" class="flip-title">
+        The Viscosity of Suspensions
+      </a>
+    </h1>
+    
+      <p class="post-classification">Fluid Mechanics 2.7</p>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2026-04-04T00:00:00+09:00">04 Apr 2026</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-fluid-mechanics/" class="flip-title">Fluid Mechanics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT12M" title="722 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  12 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<ul hidden>
+  <li><a href="#dilute-suspension" data-excerpt-toc-id="markdown-toc-dilute-suspension">Dilute Suspension</a></li>
+  <li><a href="#disturbance-by-one-sphere" data-excerpt-toc-id="markdown-toc-disturbance-by-one-sphere">Disturbance by One Sphere</a></li>
+  <li><a href="#mean-stress" data-excerpt-toc-id="markdown-toc-mean-stress">Mean Stress</a></li>
+  <li><a href="#non-spherical-particles" data-excerpt-toc-id="markdown-toc-non-spherical-particles">Non-spherical Particles</a></li>
+  <li><a href="#range-of-validity" data-excerpt-toc-id="markdown-toc-range-of-validity">Range of Validity</a></li>
+</ul>
+
+<h2 data-excerpt-heading="dilute-suspension">Dilute Suspension</h2>
+
+<p>Consider a fluid containing many small rigid particles.
+If the characteristic length of the observed motion is large compared with the particle radius, the mixture may be
+regarded as a homogeneous medium.
+Its viscosity is then not the viscosity $\mu_0$ of the pure liquid, but an effective viscosity
+$\mu_{\mathrm{eff}}$.</p>
+
+</div>
+
+    
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/physics/the-viscosity-of-suspensions.html" class="heading flip-title ellipsis" title="The Viscosity of Suspensions">The Viscosity of Suspensions</a>
+</p>
+    </footer>
+  
+</article>
 
 
   
@@ -2334,503 +2427,6 @@ s=s_0s_1\cdots s_{m-1},
 </article>
 
 
-  
-
-
-
-
-
-<article id="post-computer-science-rotating-calipers" class="page post post-preview">
-  <header>
-    <h1 class="post-title flip-project-title">
-      <a href="/computer-science/rotating-calipers.html" class="flip-title">
-        Rotating Calipers
-      </a>
-    </h1>
-    
-
-    <div class="post-date post-meta">
-      
-      <span class="post-meta__summary ellipsis"><time datetime="2026-03-17T00:00:00+09:00">17 Mar 2026</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a></span>
-      <span class="post-meta__reading-time">
-        <span aria-hidden="true">·</span>
-        <!--
-  Calculate the post's reading time, and display the word count in tooltip
- -->
-
-
-
-<!-- words per minute  -->
-
-
-
-
-
-
-
-
-<time class="readtime" datetime="PT14M" title="848 words">
-  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
-  14 min
-</time>
-
-      </span>
-      
-        
-      
-
-    </div>
-
-    
-    
-    
-
-    
-
-
-
-  
-
-
-  </header>
-
-  
-    
-    <div class="post-preview__excerpt">
-<ul hidden>
-  <li><a href="#introduction" data-excerpt-toc-id="markdown-toc-introduction">Introduction</a></li>
-</ul>
-
-<h2 data-excerpt-heading="introduction">Introduction</h2>
-
-<p><strong>Rotating calipers</strong> is a technique for scanning pairs of supporting lines of a convex polygon.
-It is used after computing the <a href="/computer-science/convex-hull-algorithm.html">convex hull</a> of the given point set.</p>
-
-</div>
-
-    
-    
-      
-      
-        <div class="post-preview__visualizer">
-<div id="rotating-calipers-visualizer" class="rcv-panel">
-  <div class="rcv-toolbar">
-    <button type="button" data-action="prev">Prev</button>
-    <button type="button" data-action="step">Step</button>
-    <button type="button" data-action="run">Run</button>
-    <button type="button" data-action="reset">Reset</button>
-    <button type="button" data-action="random">Random</button>
-    <span class="rcv-status" data-role="status"></span>
-  </div>
-  <canvas aria-label="Rotating calipers diameter visualizer"></canvas>
-</div>
-
-<style>
-  .rcv-panel {
-    width: 100%;
-    max-width: 760px;
-    margin: 1.25rem auto;
-    border: 1px solid #d8dee8;
-    border-radius: 8px;
-    background: #f8fafc;
-    overflow: hidden;
-  }
-
-  .rcv-toolbar {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.45rem;
-    padding: 0.65rem;
-    border-bottom: 1px solid #d8dee8;
-    background: #eef3f8;
-  }
-
-  .rcv-toolbar button {
-    border: 1px solid #b9c5d6;
-    border-radius: 6px;
-    background: #ffffff;
-    color: #1f2937;
-    font: inherit;
-    font-size: 0.85rem;
-    line-height: 1;
-    padding: 0.45rem 0.65rem;
-    cursor: pointer;
-  }
-
-  .rcv-toolbar button:hover {
-    background: #e6edf5;
-  }
-
-  .rcv-status {
-    margin-left: auto;
-    color: #475569;
-    font-size: 0.85rem;
-    white-space: nowrap;
-  }
-
-  .rcv-panel canvas {
-    display: block;
-    width: 100%;
-    aspect-ratio: 16 / 10;
-    background: #ffffff;
-    cursor: crosshair;
-  }
-</style>
-
-<script>
-(() => {
-  const root = document.getElementById("rotating-calipers-visualizer");
-  if (!root) return;
-
-  const canvas = root.querySelector("canvas");
-  const ctx = canvas.getContext("2d");
-  const status = root.querySelector("[data-role='status']");
-  const buttons = root.querySelectorAll("button[data-action]");
-
-  let points = [
-    {x: 14, y: 20}, {x: 20, y: 70}, {x: 34, y: 88}, {x: 58, y: 83},
-    {x: 80, y: 61}, {x: 88, y: 28}, {x: 63, y: 10}, {x: 31, y: 12},
-    {x: 44, y: 45}, {x: 67, y: 49}, {x: 51, y: 28}
-  ];
-
-  let hull = [];
-  let states = [];
-  let step = 0;
-  let timer = null;
-  let view = {scale: 1, ox: 0, oy: 0, h: 1};
-
-  function sub(a, b) {
-    return {x: a.x - b.x, y: a.y - b.y};
-  }
-
-  function cross(a, b) {
-    return a.x * b.y - a.y * b.x;
-  }
-
-  function ccw(a, b, c) {
-    return cross(sub(b, a), sub(c, a));
-  }
-
-  function dist2(a, b) {
-    const dx = a.x - b.x;
-    const dy = a.y - b.y;
-    return dx * dx + dy * dy;
-  }
-
-  function clonePoint(p) {
-    return {x: p.x, y: p.y};
-  }
-
-  function clonePair(pair) {
-    return pair ? [clonePoint(pair[0]), clonePoint(pair[1])] : null;
-  }
-
-  function convexHull(input) {
-    const pts = input
-      .slice()
-      .sort((a, b) => a.x === b.x ? a.y - b.y : a.x - b.x);
-    const unique = [];
-    for (const p of pts) {
-      const last = unique[unique.length - 1];
-      if (!last || last.x !== p.x || last.y !== p.y) unique.push(p);
-    }
-    if (unique.length <= 1) return unique.map(clonePoint);
-
-    const lower = [];
-    for (const p of unique) {
-      while (lower.length >= 2 && ccw(lower[lower.length - 2], lower[lower.length - 1], p) <= 0) {
-        lower.pop();
-      }
-      lower.push(p);
-    }
-
-    const upper = [];
-    for (let i = unique.length - 1; i >= 0; i--) {
-      const p = unique[i];
-      while (upper.length >= 2 && ccw(upper[upper.length - 2], upper[upper.length - 1], p) <= 0) {
-        upper.pop();
-      }
-      upper.push(p);
-    }
-
-    lower.pop();
-    upper.pop();
-    return lower.concat(upper).map(clonePoint);
-  }
-
-  function buildStates() {
-    hull = convexHull(points);
-    states = [];
-    step = 0;
-
-    const n = hull.length;
-    if (n === 0) {
-      states.push({phase: "empty", best: null, bestDist: 0});
-      return;
-    }
-    if (n === 1) {
-      states.push({phase: "point", i: 0, j: 0, best: [hull[0], hull[0]], bestDist: 0});
-      return;
-    }
-    if (n === 2) {
-      states.push({phase: "segment", i: 0, j: 1, best: [hull[0], hull[1]], bestDist: dist2(hull[0], hull[1])});
-      return;
-    }
-
-    const area = (i, j) => {
-      const ni = (i + 1) % n;
-      return cross(sub(hull[ni], hull[i]), sub(hull[j], hull[i]));
-    };
-
-    let j = 1;
-    let bestDist = 0;
-    let best = [hull[0], hull[0]];
-
-    const updateBest = (a, b) => {
-      const d = dist2(a, b);
-      if (d > bestDist) {
-        bestDist = d;
-        best = [a, b];
-      }
-    };
-
-    for (let i = 0; i < n; i++) {
-      const ni = (i + 1) % n;
-      let guard = 0;
-      while (area(i, (j + 1) % n) > area(i, j) && guard < n + 1) {
-        states.push({
-          phase: "advance",
-          i,
-          j,
-          next: (j + 1) % n,
-          best: clonePair(best),
-          bestDist
-        });
-        j = (j + 1) % n;
-        guard++;
-      }
-
-      updateBest(hull[i], hull[j]);
-      updateBest(hull[ni], hull[j]);
-      states.push({
-        phase: "check",
-        i,
-        j,
-        next: null,
-        best: clonePair(best),
-        bestDist
-      });
-    }
-  }
-
-  function fitCanvas() {
-    const ratio = window.devicePixelRatio || 1;
-    const rect = canvas.getBoundingClientRect();
-    canvas.width = Math.max(1, Math.floor(rect.width * ratio));
-    canvas.height = Math.max(1, Math.floor(rect.height * ratio));
-    ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
-    draw();
-  }
-
-  function computeView(all) {
-    const rect = canvas.getBoundingClientRect();
-    const pad = 30;
-    if (!all.length) {
-      view = {scale: 1, ox: pad, oy: pad, h: rect.height};
-      return;
-    }
-
-    const minX = Math.min(...all.map(p => p.x));
-    const maxX = Math.max(...all.map(p => p.x));
-    const minY = Math.min(...all.map(p => p.y));
-    const maxY = Math.max(...all.map(p => p.y));
-    const w = Math.max(1, maxX - minX);
-    const h = Math.max(1, maxY - minY);
-    const scale = Math.min((rect.width - 2 * pad) / w, (rect.height - 2 * pad) / h);
-    view = {
-      scale,
-      ox: pad - minX * scale + ((rect.width - 2 * pad) - w * scale) / 2,
-      oy: pad - minY * scale + ((rect.height - 2 * pad) - h * scale) / 2,
-      h: rect.height
-    };
-  }
-
-  function sx(p) {
-    return view.ox + p.x * view.scale;
-  }
-
-  function sy(p) {
-    return view.h - (view.oy + p.y * view.scale);
-  }
-
-  function worldFromEvent(event) {
-    const rect = canvas.getBoundingClientRect();
-    const x = (event.clientX - rect.left - view.ox) / view.scale;
-    const y = ((rect.height - (event.clientY - rect.top)) - view.oy) / view.scale;
-    return {
-      x: Math.max(0, Math.min(100, x)),
-      y: Math.max(0, Math.min(100, y))
-    };
-  }
-
-  function drawPoint(p, fill, radius) {
-    ctx.beginPath();
-    ctx.arc(sx(p), sy(p), radius, 0, Math.PI * 2);
-    ctx.fillStyle = fill;
-    ctx.fill();
-    ctx.strokeStyle = "#ffffff";
-    ctx.lineWidth = 1.5;
-    ctx.stroke();
-  }
-
-  function drawSegment(a, b, color, width) {
-    ctx.strokeStyle = color;
-    ctx.lineWidth = width;
-    ctx.beginPath();
-    ctx.moveTo(sx(a), sy(a));
-    ctx.lineTo(sx(b), sy(b));
-    ctx.stroke();
-  }
-
-  function drawLineThrough(p, dir, color) {
-    const len = 1000;
-    const norm = Math.hypot(dir.x, dir.y) || 1;
-    const ux = dir.x / norm;
-    const uy = dir.y / norm;
-    const a = {x: p.x - ux * len, y: p.y - uy * len};
-    const b = {x: p.x + ux * len, y: p.y + uy * len};
-    ctx.strokeStyle = color;
-    ctx.lineWidth = 1.4;
-    ctx.setLineDash([6, 6]);
-    ctx.beginPath();
-    ctx.moveTo(sx(a), sy(a));
-    ctx.lineTo(sx(b), sy(b));
-    ctx.stroke();
-    ctx.setLineDash([]);
-  }
-
-  function drawPolygon(poly) {
-    if (!poly.length) return;
-    ctx.fillStyle = "rgba(148, 163, 184, 0.14)";
-    ctx.strokeStyle = "#334155";
-    ctx.lineWidth = 2.2;
-    ctx.beginPath();
-    ctx.moveTo(sx(poly[0]), sy(poly[0]));
-    for (let i = 1; i < poly.length; i++) ctx.lineTo(sx(poly[i]), sy(poly[i]));
-    ctx.closePath();
-    ctx.fill();
-    ctx.stroke();
-  }
-
-  function draw() {
-    if (!states.length) buildStates();
-    const state = states[Math.min(step, states.length - 1)];
-    const rect = canvas.getBoundingClientRect();
-    computeView(points);
-    ctx.clearRect(0, 0, rect.width, rect.height);
-
-    for (const p of points) drawPoint(p, "#94a3b8", 3.7);
-    drawPolygon(hull);
-
-    if (hull.length >= 2 && state.i !== undefined && state.j !== undefined) {
-      const n = hull.length;
-      const ni = (state.i + 1) % n;
-      const edge = sub(hull[ni], hull[state.i]);
-      drawLineThrough(hull[state.i], edge, "rgba(220, 38, 38, 0.55)");
-      drawLineThrough(hull[state.j], edge, "rgba(37, 99, 235, 0.55)");
-      drawSegment(hull[state.i], hull[ni], "#dc2626", 4);
-      drawPoint(hull[state.j], "#2563eb", 6);
-      if (state.next !== null && state.next !== undefined) drawPoint(hull[state.next], "#f59e0b", 5.5);
-    }
-
-    if (state.best) drawSegment(state.best[0], state.best[1], "#059669", 3.5);
-    for (const p of hull) drawPoint(p, "#0f172a", 4.5);
-
-    const best = state.bestDist ? Math.sqrt(state.bestDist).toFixed(2) : "0.00";
-    status.textContent = (step + 1) + " / " + states.length + "  " + state.phase + "  d=" + best;
-  }
-
-  function stop() {
-    if (timer) clearInterval(timer);
-    timer = null;
-  }
-
-  function rebuild() {
-    stop();
-    buildStates();
-    draw();
-  }
-
-  function randomPoints() {
-    const next = [];
-    for (let i = 0; i < 15; i++) {
-      next.push({
-        x: 8 + Math.random() * 84,
-        y: 8 + Math.random() * 84
-      });
-    }
-    points = next;
-    rebuild();
-  }
-
-  buttons.forEach(button => {
-    button.addEventListener("click", () => {
-      const action = button.dataset.action;
-      if (action === "prev") {
-        stop();
-        step = Math.max(0, step - 1);
-      } else if (action === "step") {
-        stop();
-        step = Math.min(states.length - 1, step + 1);
-      } else if (action === "run") {
-        if (timer) {
-          stop();
-        } else {
-          timer = setInterval(() => {
-            if (step >= states.length - 1) stop();
-            else {
-              step++;
-              draw();
-            }
-          }, 560);
-        }
-      } else if (action === "reset") {
-        rebuild();
-        return;
-      } else if (action === "random") {
-        randomPoints();
-        return;
-      }
-      draw();
-    });
-  });
-
-  canvas.addEventListener("click", event => {
-    points.push(worldFromEvent(event));
-    rebuild();
-  });
-
-  buildStates();
-  new ResizeObserver(fitCanvas).observe(canvas);
-  fitCanvas();
-})();
-</script>
-
-</div>
-      
-    
-
-    
-    
-    <footer class="post-preview__footer">
-      <p class="read-more">Continue reading <a href="/computer-science/rotating-calipers.html" class="heading flip-title ellipsis" title="Rotating Calipers">Rotating Calipers</a>
-</p>
-    </footer>
-  
-</article>
-
-
 
 
   <h2 class="sr-only">Pagination</h2>
@@ -2923,6 +2519,8 @@ It is used after computing the <a href="/computer-science/convex-hull-algorithm.
       const summary = document.createElement("summary");
       summary.className = "heading";
       summary.textContent = label;
+      const chapterContent = document.createElement("div");
+      chapterContent.className = "tag-toc__chapter-content";
       const list = document.createElement("ul");
       list.className = "tag-toc__entries";
 
@@ -2935,7 +2533,8 @@ It is used after computing the <a href="/computer-science/convex-hull-algorithm.
         }
         list.append(item);
       }
-      details.append(summary, list);
+      chapterContent.append(list);
+      details.append(summary, chapterContent);
       return details;
     }
 
@@ -2998,6 +2597,15 @@ It is used after computing the <a href="/computer-science/convex-hull-algorithm.
   var root = document.documentElement;
   var frame;
   var timer;
+  var duration;
+
+  function readDuration() {
+    return parseFloat(window.getComputedStyle(root).getPropertyValue('--theme-fade-duration')) || 0;
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    duration = readDuration();
+  }, { once: true });
 
   document.addEventListener('hydejack-dark-mode-toggle', function () {
     root.classList.add('theme-fading');
@@ -3006,10 +2614,9 @@ It is used after computing the <a href="/computer-science/convex-hull-algorithm.
 
     /* Wait for the shared fade to start before scheduling cleanup. */
     frame = window.requestAnimationFrame(function () {
-      var duration = parseFloat(window.getComputedStyle(root).getPropertyValue('--theme-fade-duration')) || 0;
       timer = window.setTimeout(function () {
         root.classList.remove('theme-fading');
-      }, duration + 50);
+      }, (duration || readDuration()) + 50);
     });
   });
 })();
@@ -3018,40 +2625,45 @@ It is used after computing the <a href="/computer-science/convex-hull-algorithm.
   <!--[if gt IE 10]><!---->
 <script nomodule>!function(){var t,n=document.createElement("script");!("noModule"in n)&&"onbeforeload"in n&&(t=!1,document.addEventListener("beforeload",function(e){if(e.target===n)t=!0;else if(!e.target.hasAttribute("nomodule")||!t)return;e.preventDefault()},!0),n.type="module",n.src=".",document.head.appendChild(n),n.remove())}();
 </script>
-<script src="/assets/js/hydejack-9.1.6.js" type="module"></script>
-<script src="/assets/js/LEGACY-hydejack-9.1.6.js" nomodule defer></script>
+<script src="/assets/js/hydejack-9.1.6.js?v=1796404284" type="module"></script>
+<script src="/assets/js/LEGACY-hydejack-9.1.6.js?v=1796404284" nomodule defer></script>
 <script src="/assets/js/sidebar-folder.js"></script>
 <script src="/assets/js/clap-button.js" defer></script>
+<script src="/assets/js/horizontal-wheel.js?v=1796404284" defer></script>
 
-  <script src="/assets/js/post-search.js?v=1796327936" defer></script>
+  <script src="/assets/js/giscus-theme.js?v=1796404284" defer></script>
 
-<script src="/assets/js/katex.js"></script>
 
-  <script src="/assets/js/lightbox.js"></script>
+  <script src="/assets/js/post-search.js?v=1796404284" defer></script>
+
+
+  <script src="/assets/js/lightbox.js?v=1796404284" defer></script>
 
 
 <script type="module">
-  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
-  let config = {
-    startOnLoad: true,
-    fontFamily: "JetBrains Mono",
-    theme: "neutral"
-  };
-  mermaid.initialize(config);
-  mermaid.run({ querySelector: ".language-mermaid" });
-  document
-    .getElementById("_pushState")
-    .addEventListener("hy-push-state-after", function () {
-      mermaid.run({ querySelector: ".language-mermaid" });
+  let mermaidReady;
+
+  async function renderDiagrams() {
+    const nodes = Array.from(document.querySelectorAll("#_main .language-mermaid, #_main .mermaid"));
+    if (!nodes.length) return;
+
+    mermaidReady ??= import("https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs").then(({ default: mermaid }) => {
+      mermaid.initialize({ startOnLoad: false, fontFamily: "JetBrains Mono", theme: "neutral" });
+      return mermaid;
     });
+    try {
+      const mermaid = await mermaidReady;
+      await mermaid.run({ nodes: nodes.filter(node => node.isConnected) });
+    } catch (error) {
+      console.error("Could not render Mermaid diagrams", error);
+    }
+  }
+
+  document.getElementById("_pushState").addEventListener("hy-push-state-after", renderDiagrams);
+  renderDiagrams();
 </script>
 
 <script>
-  document
-    .getElementById("_pushState")
-    .addEventListener("hy-push-state-load", function () {
-      apply_lightbox();
-    });
   document
     .getElementById("_pushState")
     .addEventListener("hy-push-state-after", function () {

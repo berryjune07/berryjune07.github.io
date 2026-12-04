@@ -1,0 +1,1775 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+
+
+
+
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+
+
+
+
+
+
+  
+    
+<!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Improper Integrals | Jiho’s Blog</title>
+<meta name="generator" content="Jekyll v3.9.2">
+<meta property="og:title" content="Improper Integrals">
+<meta name="author" content="Jiho Jun">
+<meta property="og:locale" content="en">
+<meta name="description" content="noting down my thoughts and experiences">
+<meta property="og:description" content="noting down my thoughts and experiences">
+<link rel="canonical" href="http://localhost:4000/mathematics/improper-integrals.html">
+<meta property="og:url" content="http://localhost:4000/mathematics/improper-integrals.html">
+<meta property="og:site_name" content="Jiho’s Blog">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-05T00:00:00+09:00">
+<meta name="twitter:card" content="summary">
+<meta property="twitter:title" content="Improper Integrals">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Jiho Jun"},"dateModified":"2026-12-05T00:00:00+09:00","datePublished":"2026-12-05T00:00:00+09:00","description":"noting down my thoughts and experiences","headline":"Improper Integrals","mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/mathematics/improper-integrals.html"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/notebook-logo.png"},"name":"Jiho Jun"},"url":"http://localhost:4000/mathematics/improper-integrals.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  
+
+  
+    <meta name="keywords" content="Development,C++,Rust,Jekyll">
+  
+
+
+
+  <meta name="theme-color" content="rgb(31,55,75)">
+
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+
+<meta name="mobile-web-app-capable" content="yes">
+
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Jiho's Blog">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+<meta name="application-name" content="Jiho's Blog">
+
+<meta name="generator" content="Hydejack v9.1.6">
+
+
+
+<link rel="alternate" href="http://localhost:4000/mathematics/improper-integrals.html" hreflang="en">
+
+<link type="application/atom+xml" rel="alternate" href="http://localhost:4000/feed.xml" title="Jiho's Blog">
+
+
+<link rel="shortcut icon" href="/assets/icons/notebook.ico">
+<link rel="apple-touch-icon" href="/assets/icons/notebook-192x192.png">
+
+<link rel="manifest" href="/assets/site.webmanifest?v=notebook">
+
+<link rel="dns-prefetch" href="https://fonts.googleapis.com">
+<link rel="dns-prefetch" href="https://fonts.gstatic.com">
+
+
+  <link rel="dns-prefetch" href="https://www.google-analytics.com">
+
+
+<link rel="preload" href="/assets/img/swipe.svg" as="image" id="_hrefSwipeSVG">
+
+
+
+
+
+<!-- For sidebar folder -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+
+
+  <link rel="stylesheet" href="/assets/css/lightbox.css?v=1796404284">
+
+
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script defer src="https://www.googletagmanager.com/gtag/js?id=G-VMBTN8BX5P"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", function(event) {
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+
+        gtag('js', new Date());
+        gtag('config', 'G-VMBTN8BX5P');
+    });
+</script>
+
+<script>!function(r,c){"use strict";function a(e,t,n,o){e.addEventListener?e.addEventListener(t,n,o):e.attachEvent?e.attachEvent("on"+t,n):e["on"+t]=n}r.loadJS=function(e,t){var n=c.createElement("script"),e=(n.src=e,t&&a(n,"load",t,{once:!0}),c.scripts[0]);return e.parentNode.insertBefore(n,e),n},r._loaded=!1,r.loadJSDeferred=function(e,t){var n=c.createElement("script");function o(){r._loaded=!0,t&&a(n,"load",t,{once:!0});var e=c.scripts[0];e.parentNode.insertBefore(n,e)}return n.src=e,r._loaded?o():a(r,"load",o,{once:!0}),n},r.setRel=r.setRelStylesheet=function(e){a(c.getElementById(e),"load",function(){this.rel="stylesheet"},{once:!0})}}(window,document);
+!function(a){"use strict";var b=function(b,c,d){function e(a){return h.body?a():void setTimeout(function(){e(a)})}function f(){i.addEventListener&&i.removeEventListener("load",f),i.media=d||"all"}var g,h=a.document,i=h.createElement("link");if(c)g=c;else{var j=(h.body||h.getElementsByTagName("head")[0]).childNodes;g=j[j.length-1]}var k=h.styleSheets;i.rel="stylesheet",i.href=b,i.media="only x",e(function(){g.parentNode.insertBefore(i,c?g:g.nextSibling)});var l=function(a){for(var b=i.href,c=k.length;c--;)if(k[c].href===b)return a();setTimeout(function(){l(a)})};return i.addEventListener&&i.addEventListener("load",f),i.onloadcssdefined=l,l(f),i};"undefined"!=typeof exports?exports.loadCSS=b:a.loadCSS=b}("undefined"!=typeof global?global:this);
+!function(a){if(a.loadCSS){var b=loadCSS.relpreload={};if(b.support=function(){try{return a.document.createElement("link").relList.supports("preload")}catch(b){return!1}},b.poly=function(){for(var b=a.document.getElementsByTagName("link"),c=0;c<b.length;c++){var d=b[c];"preload"===d.rel&&"style"===d.getAttribute("as")&&(a.loadCSS(d.href,d,d.getAttribute("media")),d.rel=null)}},!b.support()){b.poly();var c=a.setInterval(b.poly,300);a.addEventListener&&a.addEventListener("load",function(){b.poly(),a.clearInterval(c)}),a.attachEvent&&a.attachEvent("onload",function(){a.clearInterval(c)})}}}(this);
+!function(w) {
+  w._baseURL = '/';
+  w._publicPath = '/assets/js/';
+  w._noPushState = false;
+  w._noDrawer = false;
+  w._noNavbar = false;
+  w._noToc = false;
+  w._noSearch = true;
+  w._advertise = false;
+}(window);</script>
+
+<!-- font awesome -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.1/css/all.min.css">
+
+<!-- KATEX -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/contrib/auto-render.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/contrib/copy-tex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/contrib/mhchem.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/contrib/mathtex-script-type.min.js"></script>
+
+<script defer src="/assets/js/katex.js?v=1796404284"></script>
+
+
+
+<!--[if gt IE 8]><!---->
+
+  
+
+
+
+
+<link rel="stylesheet" href="/assets/css/hydejack-9.1.6.css?v=1796404284" id="_stylePreload">
+<link rel="stylesheet" href="/assets/icomoon/style.css" id="_iconsPreload">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab:700%7CNoto+Sans+KR%7CJetBrains+Mono%7CNanum+Gothic+Coding&amp;display=swap" id="_fontsPreload">
+
+
+
+
+  <style id="_postSearchStyle">#_navbar.post-search-open{transform:none !important}#_navbar.post-search-open .nav-btn-bar>.nav-btn{visibility:hidden}.post-search{position:absolute;z-index:1;inset:0 0 auto;width:auto;margin:0;max-height:var(--post-search-viewport, 100vh);max-height:var(--post-search-viewport, 100dvh);overflow:hidden;border:1px solid var(--border-color);border-top:0;border-radius:0 0 .4rem .4rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.7rem 1.6rem rgba(0,0,0,0.16);transition:background-color 0s,border-color 0s,color 0s}:where(.theme-fading) .post-search{transition:background-color var(--theme-fade-timing),border-color var(--theme-fade-timing),color var(--theme-fade-timing)}.post-search[hidden]{display:none}.post-search:not([hidden]){display:flex;flex-direction:column;animation:post-search-enter 180ms ease-out}.post-search__fields{display:grid;grid-template-columns:minmax(0, 1fr) auto auto;align-items:center;flex:none;gap:.6rem;min-height:calc(var(--post-search-toolbar-height, 5rem) - 1px);margin:0;padding:.5rem 1rem}.post-search__query,.post-search__scope{position:relative;display:block;min-width:0;margin:0;color:var(--body-color)}.post-search__query .icon-search{position:absolute;inset-inline-start:.7rem;top:50%;transform:translateY(-50%);color:var(--gray);pointer-events:none;transition:color 0s}:where(.theme-fading) .post-search__query .icon-search{transition:color var(--theme-fade-timing)}.post-search__scope{width:9.25rem}.post-search__scope::after{content:"";position:absolute;inset-inline-end:.85rem;top:50%;width:.42rem;height:.42rem;border-right:2px solid var(--body-color);border-bottom:2px solid var(--body-color);transform:translateY(-70%) rotate(45deg);pointer-events:none;transition:border-color 0s}:where(.theme-fading) .post-search__scope::after{transition:border-color var(--theme-fade-timing)}.post-search__query input,.post-search__scope select{width:100%;min-height:44px;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:inherit;font:inherit;transition:background-color 0s,border-color 0s,color 0s}:where(.theme-fading) .post-search__query input,:where(.theme-fading) .post-search__scope select{transition:background-color var(--theme-fade-timing),border-color var(--theme-fade-timing),color var(--theme-fade-timing)}.post-search__query input{padding:.38rem .6rem .38rem 2.15rem}.post-search__shortcut{display:none;position:absolute;inset-inline-end:.7rem;top:50%;transform:translateY(-50%);color:var(--gray);font:inherit;font-size:.75rem;white-space:nowrap;pointer-events:none;transition:color 0s}:where(.theme-fading) .post-search__shortcut{transition:color var(--theme-fade-timing)}.post-search__scope select{appearance:none;height:44px;padding:0 1.9rem 0 .65rem;background:color-mix(in srgb, var(--body-bg) 96%, var(--body-color));cursor:pointer;font-size:.875rem;line-height:normal}.post-search__scope select:hover,.post-search__close:hover{background:color-mix(in srgb, var(--body-bg) 91%, var(--body-color))}.post-search__close{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:.3rem;background:transparent;color:var(--gray);cursor:pointer;transition:background-color 0s,color 0s}:where(.theme-fading) .post-search__close{transition:background-color var(--theme-fade-timing),color var(--theme-fade-timing)}.post-search__fields :focus-visible{outline:2px solid var(--accent-color);outline-offset:2px}.post-search__status{flex:none;margin:0;padding:.38rem 1rem;border-top:1px solid var(--border-color);color:var(--gray);font-size:.85rem;transition:border-color 0s,color 0s}:where(.theme-fading) .post-search__status{transition:border-color var(--theme-fade-timing),color var(--theme-fade-timing)}.post-search__status:empty{display:none}.post-search__results{min-height:0;overflow-y:auto;overscroll-behavior:contain;margin:0;padding:0 1rem;list-style:none}.post-search__results li{padding:.8rem 0;border-top:1px solid var(--border-color);overflow-wrap:anywhere;transition:border-color 0s}:where(.theme-fading) .post-search__results li{transition:border-color var(--theme-fade-timing)}.post-search__results a{color:var(--body-color);text-decoration:underline;text-decoration-color:var(--accent-color);text-underline-offset:.2em}.post-search__results p{margin:.4rem 0 0;color:var(--gray);font-size:.88rem}.post-search__metadata{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.15rem .85rem;margin-top:.2rem;color:var(--gray);font-size:.8rem;line-height:1.4}.post-search__metadata time{margin-inline-start:auto;white-space:nowrap}@media (min-width: 42rem) and (hover: hover) and (pointer: fine){.post-search__shortcut{display:block}.post-search__query input{padding-inline-end:4rem}}@supports (appearance: base-select){.post-search__scope select,.post-search__scope select::picker(select){appearance:base-select}.post-search__scope select{display:flex;align-items:center}.post-search__scope select::picker-icon{display:none}.post-search__scope select::picker(select){margin-top:.25rem;padding:.2rem;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.3rem 1rem rgba(0,0,0,0.15);transition:background-color 0s,border-color 0s,color 0s}:where(.theme-fading) .post-search__scope select::picker(select){transition:background-color var(--theme-fade-timing),border-color var(--theme-fade-timing),color var(--theme-fade-timing)}.post-search__scope option{padding:.5rem .6rem;border-radius:.2rem;cursor:pointer;transition:background-color 0s}:where(.theme-fading) .post-search__scope option{transition:background-color var(--theme-fade-timing)}.post-search__scope option:checked,.post-search__scope option:hover,.post-search__scope option:focus-visible{background:color-mix(in srgb, var(--body-bg) 89%, var(--body-color))}}@media (max-width: 30rem){.post-search__fields{gap:.35rem;padding-inline:.65rem}}@media (max-width: 22.5rem){.post-search__fields{grid-template-columns:minmax(0, 1fr) auto}.post-search__query{grid-column:1 / -1}.post-search__scope{justify-self:start}}@keyframes post-search-enter{from{transform:translateY(-0.75rem);opacity:0}to{transform:translateY(0);opacity:1}}@media (prefers-reduced-motion: reduce){.post-search:not([hidden]){animation:none}}
+
+</style>
+
+
+
+<!--<![endif]-->
+
+
+
+
+
+</head>
+
+<body class="no-break-layout no-large-headings">
+  
+<script>
+  window._sunrise = 6;
+  window._sunset =  18;
+  !function(e,s){var d="light-mode",o="dark-mode",a=(new Date).getHours();"matchMedia"in e&&e.matchMedia("(prefers-color-scheme)")||(e=(a=a<=e._sunrise||a>=e._sunset?o:d)==o?d:o,s.body.classList.add(a),s.body.classList.remove(e))}(window,document);
+
+</script>
+
+
+
+<hy-push-state id="_pushState" replace-selector="#_main" link-selector="a[href]:not([href^='/assets/']):not(.external):not(.no-push-state)" script-selector="script" duration="500" hashchange>
+  
+  
+  <div id="_navbar" class="navbar fixed-top">
+  <div class="content">
+    <span class="sr-only">Jump to:</span>
+    <div class="nav-btn-bar">
+      <a id="_menu" class="nav-btn no-hover" href="#_drawer--opened">
+        <span class="sr-only">Navigation</span>
+        <span class="icon-menu"></span>
+      </a>
+      
+        <button type="button" class="nav-btn no-hover" id="post-search-open" aria-label="Search posts" aria-controls="post-search" aria-expanded="false" aria-keyshortcuts="Control+K">
+          <span class="icon-search" aria-hidden="true"></span>
+        </button>
+        <div class="post-search" id="post-search" hidden data-index-url="/assets/sitedata.json?v=1796404284">
+  <form class="post-search__fields" role="search" aria-label="Search posts">
+    <label class="post-search__query" for="post-search-query">
+      <span class="sr-only">Search query</span>
+      <span class="icon-search" aria-hidden="true"></span>
+      <input type="search" id="post-search-query" placeholder="Search…" autocomplete="off">
+      <kbd class="post-search__shortcut" aria-hidden="true">Ctrl + K</kbd>
+    </label>
+    <label class="post-search__scope" for="post-search-scope">
+      <span class="sr-only">Search in</span>
+      <select id="post-search-scope">
+        <option value="both">Title + Content</option>
+        <option value="title">Title</option>
+        <option value="content">Content</option>
+      </select>
+    </label>
+    <button type="button" class="post-search__close" aria-label="Close search">
+      <span class="icon-cross" aria-hidden="true"></span>
+    </button>
+  </form>
+  <p class="post-search__status" role="status"></p>
+  <ul class="post-search__results"></ul>
+</div>
+
+      
+      <div class="nav-span"></div>
+    </div>
+  </div>
+</div>
+<hr class="sr-only" hidden>
+
+  <main id="_main" class="content layout-post" role="main">
+  <nav id="breadcrumbs" class="screen-only"><ul>
+  
+  
+    <li><a href="/">home</a></li>
+    
+      <li>
+        
+          <span>/</span>
+          
+          
+          <a href="/mathematics/">mathematics</a>
+        
+      </li>
+    
+      <li>
+        
+          <span>/</span>
+          <span>improper-integrals.html</span>
+        
+      </li>
+    
+  
+</ul></nav>
+
+  
+
+
+
+
+
+
+
+
+
+
+<article id="post-mathematics-improper-integrals" class="page post post-full">
+  <header>
+    <h1 class="post-title flip-project-title">
+      
+        Improper Integrals
+      
+    </h1>
+    
+      <p class="post-classification">Calculus 5.3</p>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2026-12-05T00:00:00+09:00">05 Dec 2026</time> in <a href="/mathematics/" class="flip-title">Mathematics</a> on <a href="/tag-calculus/" class="flip-title">Calculus</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT10M" title="649 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  10 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+
+    
+
+
+
+  <div class="hr pb0"></div>
+
+
+  </header>
+
+  
+    <!--more-->
+<ul id="markdown-toc">
+  <li><a href="#infinite-intervals" id="markdown-toc-infinite-intervals">Infinite Intervals</a></li>
+  <li><a href="#singularities-at-finite-points" id="markdown-toc-singularities-at-finite-points">Singularities at Finite Points</a></li>
+  <li>
+<a href="#convergence-tests" id="markdown-toc-convergence-tests">Convergence Tests</a>    <ul>
+      <li><a href="#power-integrals" id="markdown-toc-power-integrals">Power Integrals</a></li>
+      <li><a href="#direct-comparison-test" id="markdown-toc-direct-comparison-test">Direct Comparison Test</a></li>
+      <li><a href="#limit-comparison-test" id="markdown-toc-limit-comparison-test">Limit Comparison Test</a></li>
+      <li><a href="#absolute-and-conditional-convergence" id="markdown-toc-absolute-and-conditional-convergence">Absolute and Conditional Convergence</a></li>
+    </ul>
+  </li>
+</ul>
+
+<h2 id="infinite-intervals">Infinite Intervals</h2>
+
+<p>Let $f$ be Riemann integrable on every bounded subinterval of $[a,\infty)$. Define the <strong>improper integral</strong> by</p>
+
+<p>\[
+\int_a^\infty f(x)\dd{x}
+=\lim_{R\to\infty}\int_a^R f(x)\dd{x},
+\]</p>
+
+<p>provided the limit exists and is finite. In this case the integral <strong>converges</strong>. Otherwise it <strong>diverges</strong>. For an interval unbounded to the left, use</p>
+
+<p>\[
+\int_{-\infty}^b f(x)\dd{x}
+=\lim_{L\to-\infty}\int_L^b f(x)\dd{x}.
+\]</p>
+
+<p>If $f$ is Riemann integrable on every bounded interval of $\mathbb{R}$, choose any $c\in\mathbb{R}$ and define</p>
+
+<p>\[
+\int_{-\infty}^\infty f(x)\dd{x}
+=\int_{-\infty}^c f(x)\dd{x}+\int_c^\infty f(x)\dd{x}
+\]</p>
+
+<p>when both integrals on the right converge separately. Changing $c$ transfers a finite integral from one term to the other by additivity, so the sum is independent of $c$.</p>
+
+<h2 id="singularities-at-finite-points">Singularities at Finite Points</h2>
+
+<p>Suppose $f$ is Riemann integrable on every closed subinterval that avoids a singular endpoint. For a singularity at $a$ or $b$, respectively, define</p>
+
+<p>\[
+\int_a^b f(x)\dd{x}
+=\lim_{s\to a^+}\int_s^b f(x)\dd{x},
+\]</p>
+
+<p>\[
+\int_a^b f(x)\dd{x}
+=\lim_{t\to b^-}\int_a^t f(x)\dd{x}.
+\]</p>
+
+<p>Each formula assumes the other endpoint is regular. Convergence again means that the corresponding limit exists as a real number.</p>
+
+<p>If $c\in(a,b)$ is a singular point, split the integral at $c$ and take the limits independently:</p>
+
+<p>\[
+\int_a^b f(x)\dd{x}
+=\lim_{s\to c^-}\int_a^s f(x)\dd{x}
++\lim_{t\to c^+}\int_t^b f(x)\dd{x}.
+\]</p>
+
+<p>The integral converges when both limits are finite. With finitely many singularities or more than one improper endpoint, divide the interval into pieces with at most one improper endpoint each and require convergence on every piece.</p>
+
+<h2 id="convergence-tests">Convergence Tests</h2>
+
+<h3 id="power-integrals">Power Integrals</h3>
+
+<p>For $p\ne1$, the power rule gives</p>
+
+<p>\[
+\int_1^R x^{-p}\dd{x}=\frac{R^{1-p}-1}{1-p},
+\qquad
+\int_\varepsilon^1 x^{-p}\dd{x}=\frac{1-\varepsilon^{1-p}}{1-p}.
+\]</p>
+
+<p>For $p=1$ the corresponding expressions are $\ln R$ and $-\ln\varepsilon$, both of which diverge at their improper endpoints. Thus</p>
+
+<p>\[
+\int_1^\infty x^{-p}\dd{x}=\frac{1}{p-1}\quad(p&gt;1),
+\qquad
+\int_0^1 x^{-p}\dd{x}=\frac{1}{1-p}\quad(p&lt;1).
+\]</p>
+
+<p>The inequalities $p&gt;1$ and $p&lt;1$ are necessary and sufficient for convergence of the respective integrals.</p>
+
+<h3 id="direct-comparison-test">Direct Comparison Test</h3>
+
+<p>Let $f$ and $g$ be Riemann integrable on every bounded subinterval of $[a,\infty)$, and suppose $0\le f(x)\le g(x)$ for all $x\ge A$ with $A\ge a$.</p>
+
+<ul>
+  <li>If $\int_a^\infty g(x)\dd{x}$ converges, then $\int_a^\infty f(x)\dd{x}$ converges.</li>
+  <li>If $\int_a^\infty f(x)\dd{x}$ diverges, then $\int_a^\infty g(x)\dd{x}$ diverges.</li>
+</ul>
+
+<p><em>Proof.</em>
+The integral over $[a,A]$ is finite. For $R&gt;A$,</p>
+
+<p>\[
+0\le\int_A^R f(x)\dd{x}\le\int_A^R g(x)\dd{x}.
+\]</p>
+
+<p>If the integral of $g$ converges, the integrals of $f$ over $[A,R]$ are bounded above and nondecreasing in $R$, so they have a finite limit. The divergence statement is the contrapositive. For a finite improper endpoint, the same argument applies to truncations approaching that endpoint.</p>
+
+<h3 id="limit-comparison-test">Limit Comparison Test</h3>
+
+<p>Suppose $f$ and $g$ are nonnegative near the improper endpoint, with $g&gt;0$ there. At $+\infty$, if</p>
+
+<p>\[
+\lim_{x\to\infty}\frac{f(x)}{g(x)}=L,\qquad 0&lt;L&lt;\infty,
+\]</p>
+
+<p>then their improper integrals converge or diverge together.</p>
+
+<p><em>Proof.</em>
+For all sufficiently large $x$,</p>
+
+<p>\[
+\frac{L}{2}g(x)\le f(x)\le\frac{3L}{2}g(x),
+\]</p>
+
+<p>so direct comparison applies in both directions. The same proof works with a one-sided limit at a finite singularity. When $L=0$, convergence of the integral of $g$ implies convergence of that of $f$. When $L=+\infty$, divergence of the integral of $g$ implies divergence of that of $f$. In these two cases use $f\le g$ or $f\ge g$, respectively, sufficiently close to the endpoint.</p>
+
+<h3 id="absolute-and-conditional-convergence">Absolute and Conditional Convergence</h3>
+
+<p>An improper integral of $f$ <strong>converges absolutely</strong> if the corresponding integral of $\abs{f}$ converges. Both $f_+=\max(f,0)$ and $f_-=\max(-f,0)$ are bounded above by $\abs{f}$. By direct comparison their integrals converge, and hence so does the integral of $f=f_+-f_-$.</p>
+
+<p>An integral <strong>converges conditionally</strong> if it converges and the integral of $\abs{f}$ diverges. To see how this occurs, take $q(x)=\sin x$ or $q(x)=\cos(2x)$, and let $Q$ be a bounded antiderivative of $q$. By <a href="/mathematics/integration-by-substitution.html#integration-by-parts">integration by parts</a>,</p>
+
+<p>\[
+\int_1^R\frac{q(x)}{x}\dd{x}
+=\left[\frac{Q(x)}{x}\right]_1^R+\int_1^R\frac{Q(x)}{x^2}\dd{x}.
+\]</p>
+
+<p>The boundary term has a limit, and the last integral converges absolutely by comparison with a constant multiple of $x^{-2}$. Thus both choices of $q$ give convergent integrals. On the other hand, since $\abs{\sin x}\ge\sin^2 x$,</p>
+
+<p>\[
+\int_1^R\frac{\abs{\sin x}}{x}\dd{x}
+\ge \frac12\ln R-\frac12\int_1^R\frac{\cos(2x)}{x}\dd{x}.
+\]</p>
+
+<p>The right-hand side tends to $+\infty$. Therefore $\int_1^\infty(\sin x)/x\dd{x}$ converges conditionally.</p>
+
+  
+</article>
+
+
+
+  <div class="post-applause" data-applause-api="https://applause.chabouis.fr" data-post-url="http://localhost:4000/mathematics/improper-integrals.html" hidden>
+    <button type="button" class="post-applause__button">
+      <i class="fa-solid fa-hands-clapping" aria-hidden="true"></i>
+      <span>Applaud</span>
+      <span class="post-applause__count" data-applause-count hidden></span>
+    </button>
+    <p class="post-applause__status" role="status"></p>
+  </div>
+
+
+
+
+
+
+  
+     
+
+
+  <aside class="about related mt4 mb4" role="complementary">
+    
+    
+
+<div class="author mt4">
+  
+
+  
+    
+
+
+<img src="/assets/img/piano.png" alt="Jiho Jun" class="avatar" width="120" height="120" loading="lazy">
+
+  
+
+  
+  
+  <h2 class="page-title hr-bottom">
+    About
+  </h2>
+
+  <p>Hello. <br>
+Please check my <a href="/resume/">Resume</a> to find out more about me!<br></p>
+
+
+
+  <div class="sidebar-social">
+    <span class="sr-only">Social:</span>
+<ul>
+  
+    
+      
+
+
+
+
+    
+      
+
+
+
+  
+
+  
+  
+  
+  
+
+  
+
+  
+
+  <li>
+    <a href="https://github.com/pianoforte0203" title="GitHub" class="no-mark-external">
+      <span class="icon-github"></span>
+      <span class="sr-only">GitHub</span>
+    </a>
+  </li>
+
+
+    
+      
+
+
+
+
+    
+      
+
+
+
+  
+
+  
+  
+  
+  
+
+  
+
+  
+
+  <li>
+    <a href="mailto:pianoforte0203@gmail.com" title="Email" class="no-mark-external">
+      <span class="icon-mail"></span>
+      <span class="sr-only">Email</span>
+    </a>
+  </li>
+
+
+    
+      
+
+
+
+  
+
+  
+  
+  
+  
+
+  
+
+  
+
+  <li>
+    <a href="https://facebook.com/100078342350761" title="Facebook" class="no-mark-external">
+      <span class="icon-facebook"></span>
+      <span class="sr-only">Facebook</span>
+    </a>
+  </li>
+
+
+    
+  
+</ul>
+
+  </div>
+</div>
+
+  </aside>
+
+
+  
+
+  
+    
+
+
+  
+
+  
+    
+
+
+                              <!--<aside class="other-projects related mb0" role="complementary">  <h2>Related Posts</h2>  <div class="columns">          <div class="column column-1-2">                  <article class="project-card">  <a href="/mathematics/derivatives-and-antiderivatives-of-trigonometric-and-hyperbolic-functions.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/mathematics/derivatives-and-antiderivatives-of-trigonometric-and-hyperbolic-functions.html" class="flip-title">Derivatives and Antiderivatives of Trigonometric and Hyperbolic Functions</a>  </h3>      <a class="fill-card no-hover" href="/mathematics/derivatives-and-antiderivatives-of-trigonometric-and-hyperbolic-functions.html" tabindex="-1"><span class="sr-only">Continue reading Derivatives and Antiderivatives of Trigonometric and Hyperbolic Functions</span></a></article>              </div>          <div class="column column-1-2">                  <article class="project-card">  <a href="/mathematics/logarithmic-and-exponential-functions.html" class="no-hover no-print-link flip-project" tabindex="-1">    <div class="project-card-img aspect-ratio sixteen-nine fallback-img">          </div>  </a>  <h3 class="project-card-title flip-project-title">    <a href="/mathematics/logarithmic-and-exponential-functions.html" class="flip-title">Logarithmic and Exponential Functions</a>  </h3>      <a class="fill-card no-hover" href="/mathematics/logarithmic-and-exponential-functions.html" tabindex="-1"><span class="sr-only">Continue reading Logarithmic and Exponential Functions</span></a></article>              </div>      </div></aside>--><aside class="related mb4" role="complementary">  <h2 class="hr-bottom">Related Posts</h2>  <ul class="related-posts">          <li class="h4">  <a href="/mathematics/derivatives-and-antiderivatives-of-trigonometric-and-hyperbolic-functions.html" class="flip-title">    <span>              [Calculus 5.2]            Derivatives and Antiderivatives of Trigonometric and Hyperbolic Functions    </span>  </a>      <time class="faded fine" datetime="2026-12-04T00:00:00+09:00">      04 Dec 2026    </time>  </li>          <li class="h4">  <a href="/mathematics/logarithmic-and-exponential-functions.html" class="flip-title">    <span>              [Calculus 5.1]            Logarithmic and Exponential Functions    </span>  </a>      <time class="faded fine" datetime="2026-12-03T00:00:00+09:00">      03 Dec 2026    </time>  </li>      </ul></aside>
+
+  
+
+  
+    
+<aside class="comments related" role="complementary">
+  <h2 class="hr-bottom">Comments</h2>
+  
+
+  
+  <template data-giscus-embed data-follow-system="true">
+      <script src="https://giscus.app/client.js" data-repo="pianoforte0203/pianoforte0203.github.io" data-repo-id="R_kgDOIzH5VQ" data-category="General" data-category-id="DIC_kwDOIzH5Vc4CUUyX" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="data:text/css,%40import%20url%28%22https%3A%2F%2Fgiscus.app%2Fthemes%2Fdark_dimmed.css%22%29%3B%40import%20url%28%22https%3A%2F%2Fgiscus.app%2Fthemes%2Flight.css%22%29%3B%40import%20url%28%22https%3A%2F%2Fgiscus.app%2Fthemes%2Fdark_dimmed.css%22%29%20%28prefers-color-scheme%3A%20dark%29%3B%40media%20%28prefers-reduced-motion%3A%20no-preference%29%7Bmain%2Cmain%20%2A%2Cmain%20%2A%3A%3Abefore%2Cmain%20%2A%3A%3Aafter%2Cmain%20%3Ais%28.btn%2C%20.form-control%2C%20.form-select%29%7Btransition-property%3Acolor%2C%20background-color%2C%20border-color%2C%20outline-color%2C%20box-shadow%2C%20fill%2C%20stroke%3Btransition-duration%3A1000ms%3Btransition-timing-function%3Aease%7D%7D%0A" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script>
+    </template>
+  
+
+
+</aside>
+
+
+  
+
+  
+<footer class="content" role="contentinfo">
+  <hr>
+  
+    <p><small class="copyright">© 2026. All rights reserved.
+</small></p>
+  
+  
+    <nav class="legal"><small>
+    
+      
+      <a class="heading flip-title" href="/licenses/">LICENSES</a>
+      |
+    
+      
+      <a class="heading flip-title" href="/cookies-policy/">COOKIES POLICY</a>
+      
+    
+    </small></nav>
+  
+  
+  <hr class="sr-only">
+</footer>
+
+
+</main>
+
+  <script>(() => {
+  const navigation = document.getElementById("_pushState");
+  if (!navigation) return;
+
+  function setupTagViews(main) {
+    const views = main.querySelector("[data-tag-post-views]");
+    const controls = views?.querySelector(".post-sort-controls");
+    if (!controls?.hidden) return;
+
+    const book = views.querySelector(".tag-toc");
+    const index = book.querySelector(".tag-toc__entries");
+    const chapterTitles = JSON.parse(book.dataset.chapterTitles || "null") || {};
+    const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: "base" });
+    const series = new Map();
+    const unnumbered = [];
+
+    for (const item of index.children) {
+      const classification = (item.dataset.classification || "").trim();
+      const match = /^(.+?)\s+(\d+(?:\.\d+)*)$/.exec(classification);
+      if (!match) {
+        unnumbered.push({ item, number: "" });
+        continue;
+      }
+
+      const [, seriesName, number] = match;
+      const chapterNumber = Number(number.split(".")[0]);
+      if (!series.has(seriesName)) series.set(seriesName, new Map());
+      const chapters = series.get(seriesName);
+      if (!chapters.has(chapterNumber)) chapters.set(chapterNumber, []);
+      chapters.get(chapterNumber).push({ item, number });
+    }
+
+    function chapter(label, entries, open) {
+      const details = document.createElement("details");
+      details.className = "tag-toc__chapter";
+      details.open = open;
+      const summary = document.createElement("summary");
+      summary.className = "heading";
+      summary.textContent = label;
+      const chapterContent = document.createElement("div");
+      chapterContent.className = "tag-toc__chapter-content";
+      const list = document.createElement("ul");
+      list.className = "tag-toc__entries";
+
+      for (const { item, number } of entries) {
+        if (number.includes(".")) {
+          const sectionNumber = document.createElement("span");
+          sectionNumber.className = "tag-toc__number";
+          sectionNumber.textContent = number;
+          item.prepend(sectionNumber);
+        }
+        list.append(item);
+      }
+      chapterContent.append(list);
+      details.append(summary, chapterContent);
+      return details;
+    }
+
+    const contents = document.createDocumentFragment();
+    let firstChapter = true;
+    for (const seriesName of [...series.keys()].sort(collator.compare)) {
+      if (series.size > 1 || collator.compare(seriesName, book.dataset.tagTitle) !== 0) {
+        const heading = document.createElement("h2");
+        heading.className = "tag-toc__series";
+        heading.textContent = seriesName;
+        contents.append(heading);
+      }
+      const chapters = series.get(seriesName);
+      for (const chapterNumber of [...chapters.keys()].sort((a, b) => a - b)) {
+        const entries = chapters.get(chapterNumber).sort((a, b) => collator.compare(a.number, b.number));
+        const title = chapterTitles[chapterNumber];
+        const label = typeof title === "string" && title.trim()
+          ? "Chapter " + chapterNumber + " — " + title.trim()
+          : "Chapter " + chapterNumber;
+        contents.append(chapter(label, entries, firstChapter));
+        firstChapter = false;
+      }
+    }
+    if (unnumbered.length) {
+      contents.append(chapter(firstChapter ? "A–Z" : "Other notes", unnumbered, firstChapter));
+    }
+    index.replaceWith(contents);
+
+    controls.addEventListener("click", event => {
+      const button = event.target.closest("button[data-sort]");
+      if (!button) return;
+      for (const item of controls.querySelectorAll("button[data-sort]")) {
+        item.setAttribute("aria-pressed", String(item === button));
+      }
+      for (const panel of views.querySelectorAll("[data-sort-list]")) {
+        panel.hidden = panel.dataset.sortList !== button.dataset.sort;
+      }
+    });
+    controls.hidden = false;
+  }
+
+  setupTagViews(navigation);
+
+  /* Prepare the new archive before Hydejack paints the replacement. */
+  new MutationObserver(records => {
+    for (const record of records) {
+      for (const node of record.addedNodes) {
+        if (node.id === "_main") setupTagViews(node);
+      }
+    }
+  }).observe(navigation, { childList: true });
+})();
+</script>
+  <hy-drawer id="_drawer" class="" side="left" threshold="10" noscroll>
+  <header id="_sidebar" class="sidebar" role="banner">
+    
+
+
+
+
+<div class="sidebar-bg" style="background:center / cover url(/assets/img/note.jpg)"></div>
+
+    <div class="sidebar-sticky no-fouc">
+  <div class="sidebar-about">
+    
+      <a class="no-hover" href="/" tabindex="-1">
+        <img src="/assets/img/notebook-logo.png" class="avatar" alt="Jiho's Blog" width="120" height="120" loading="lazy">
+      </a>
+    
+    <a class="sidebar-title" href="/"><h2 class="h1">Jiho's Blog</h2></a>
+    
+    
+      <p class="">
+        <em>Appassionato</em>
+
+      </p>
+    
+  </div>
+
+  <nav class="sidebar-nav heading" role="navigation">
+    <span class="sr-only">Navigation:</span>
+<ul>
+  
+  
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+          <div class="list-wrapper">
+            <a href="/about/" class="sidebar-nav-item">About</a>
+            
+          </div>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+            <input type="checkbox" id="folder-checkbox-10">
+          
+          <div class="list-wrapper">
+            <a href="/mathematics/" class="sidebar-nav-item">Mathematics</a>
+            
+              <button class="spread-btn" onclick="javascript:spread(10)">
+                <label id="spread-icon-10" class="material-icons">arrow_right</label>
+              </button>
+            
+          </div>
+          
+            <ul class="list-body">
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-statistics/">Statistics</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-number-theory/">Number Theory</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-linear-algebra/">Linear Algebra</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-calculus/">Calculus</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-topology/">Topology</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-differential-geometry/">Differential Geometry</a>
+                </li>
+            </ul>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+            <input type="checkbox" id="folder-checkbox-11">
+          
+          <div class="list-wrapper">
+            <a href="/physics/" class="sidebar-nav-item">Physics</a>
+            
+              <button class="spread-btn" onclick="javascript:spread(11)">
+                <label id="spread-icon-11" class="material-icons">arrow_right</label>
+              </button>
+            
+          </div>
+          
+            <ul class="list-body">
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-classical-electromagnetism/">Classical Electromagnetism</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-quantum-mechanics/">Quantum Mechanics</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-fluid-mechanics/">Fluid Mechanics</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-classical-mechanics/">Classical Mechanics</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-elementary-physics/">Elementary Physics</a>
+                </li>
+            </ul>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+            <input type="checkbox" id="folder-checkbox-12">
+          
+          <div class="list-wrapper">
+            <a href="/computer-science/" class="sidebar-nav-item">Computer Science</a>
+            
+              <button class="spread-btn" onclick="javascript:spread(12)">
+                <label id="spread-icon-12" class="material-icons">arrow_right</label>
+              </button>
+            
+          </div>
+          
+            <ul class="list-body">
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-problem-solving/">Problem Solving</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-algorithms/">Algorithms</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-artificial-intelligence/">Artificial Intelligence</a>
+                </li>
+            </ul>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+            <input type="checkbox" id="folder-checkbox-13">
+          
+          <div class="list-wrapper">
+            <a href="/classical-music/" class="sidebar-nav-item">Classical Music</a>
+            
+              <button class="spread-btn" onclick="javascript:spread(13)">
+                <label id="spread-icon-13" class="material-icons">arrow_right</label>
+              </button>
+            
+          </div>
+          
+            <ul class="list-body">
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-ravel/">Ravel</a>
+                </li>
+            
+          
+            
+                <li>
+                  <a class="sidebar-nav-subitem" href="/tag-rachmaninoff/">Rachmaninoff</a>
+                </li>
+            </ul>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+          <div class="list-wrapper">
+            <a href="/posts.html" class="sidebar-nav-item">Posts</a>
+            
+          </div>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+          <div class="list-wrapper">
+            <a href="/tags/" class="sidebar-nav-item">Tags</a>
+            
+          </div>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+          <div class="list-wrapper">
+            <a href="/gallery.html" class="sidebar-nav-item">Gallery</a>
+            
+          </div>
+          
+        </li>
+      
+    
+  
+    
+      
+        
+        
+        <li>
+          
+          <div class="list-wrapper">
+            <a href="/resume/" class="sidebar-nav-item">Resume</a>
+            
+          </div>
+          
+        </li>
+      
+    
+  
+</ul>
+
+  </nav>
+
+  
+  <div class="sidebar-social">
+    <span class="sr-only">Social:</span>
+<ul>
+  
+    
+      
+
+
+
+
+    
+      
+
+
+
+  
+
+  
+  
+  
+  
+
+  
+
+  
+
+  <li>
+    <a href="https://github.com/pianoforte0203" title="GitHub" class="no-mark-external">
+      <span class="icon-github"></span>
+      <span class="sr-only">GitHub</span>
+    </a>
+  </li>
+
+
+    
+      
+
+
+
+
+    
+      
+
+
+
+  
+
+  
+  
+  
+  
+
+  
+
+  
+
+  <li>
+    <a href="mailto:pianoforte0203@gmail.com" title="Email" class="no-mark-external">
+      <span class="icon-mail"></span>
+      <span class="sr-only">Email</span>
+    </a>
+  </li>
+
+
+    
+      
+
+
+
+  
+
+  
+  
+  
+  
+
+  
+
+  
+
+  <li>
+    <a href="https://facebook.com/100078342350761" title="Facebook" class="no-mark-external">
+      <span class="icon-facebook"></span>
+      <span class="sr-only">Facebook</span>
+    </a>
+  </li>
+
+
+    
+  
+</ul>
+
+  </div>
+
+  <!--
+  <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=http://localhost:4000&count_bg=%23000000&title_bg=%23000000&icon=openstreetmap.svg&icon_color=%23E7E7E7&title=Visitors&edge_flat=false"/>
+  -->
+
+</div>
+
+  </header>
+</hy-drawer>
+<hr class="sr-only" hidden>
+
+</hy-push-state>
+
+
+  
+    <script>(function () {
+  var root = document.documentElement;
+  var frame;
+  var timer;
+  var duration;
+
+  function readDuration() {
+    return parseFloat(window.getComputedStyle(root).getPropertyValue('--theme-fade-duration')) || 0;
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    duration = readDuration();
+  }, { once: true });
+
+  document.addEventListener('hydejack-dark-mode-toggle', function () {
+    root.classList.add('theme-fading');
+    window.cancelAnimationFrame(frame);
+    window.clearTimeout(timer);
+
+    /* Wait for the shared fade to start before scheduling cleanup. */
+    frame = window.requestAnimationFrame(function () {
+      timer = window.setTimeout(function () {
+        root.classList.remove('theme-fading');
+      }, (duration || readDuration()) + 50);
+    });
+  });
+})();
+</script>
+  
+  <!--[if gt IE 10]><!---->
+<script nomodule>!function(){var t,n=document.createElement("script");!("noModule"in n)&&"onbeforeload"in n&&(t=!1,document.addEventListener("beforeload",function(e){if(e.target===n)t=!0;else if(!e.target.hasAttribute("nomodule")||!t)return;e.preventDefault()},!0),n.type="module",n.src=".",document.head.appendChild(n),n.remove())}();
+</script>
+<script src="/assets/js/hydejack-9.1.6.js?v=1796404284" type="module"></script>
+<script src="/assets/js/LEGACY-hydejack-9.1.6.js?v=1796404284" nomodule defer></script>
+<script src="/assets/js/sidebar-folder.js"></script>
+<script src="/assets/js/clap-button.js" defer></script>
+<script src="/assets/js/horizontal-wheel.js?v=1796404284" defer></script>
+
+  <script src="/assets/js/giscus-theme.js?v=1796404284" defer></script>
+
+
+  <script src="/assets/js/post-search.js?v=1796404284" defer></script>
+
+
+  <script src="/assets/js/lightbox.js?v=1796404284" defer></script>
+
+
+<script type="module">
+  let mermaidReady;
+
+  async function renderDiagrams() {
+    const nodes = Array.from(document.querySelectorAll("#_main .language-mermaid, #_main .mermaid"));
+    if (!nodes.length) return;
+
+    mermaidReady ??= import("https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs").then(({ default: mermaid }) => {
+      mermaid.initialize({ startOnLoad: false, fontFamily: "JetBrains Mono", theme: "neutral" });
+      return mermaid;
+    });
+    try {
+      const mermaid = await mermaidReady;
+      await mermaid.run({ nodes: nodes.filter(node => node.isConnected) });
+    } catch (error) {
+      console.error("Could not render Mermaid diagrams", error);
+    }
+  }
+
+  document.getElementById("_pushState").addEventListener("hy-push-state-after", renderDiagrams);
+  renderDiagrams();
+</script>
+
+<script>
+  document
+    .getElementById("_pushState")
+    .addEventListener("hy-push-state-after", function () {
+      render_KaTeX();
+    });
+</script>
+
+
+  <script>!function(w, d) {
+    w.ga=w.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
+
+    /**/
+      if (navigator.CookiesOK) {
+        ga('create', 'G-VMBTN8BX5P', 'auto');
+      } else if (d.cookie.indexOf("hy--cookies-ok=true") > -1) {
+        ga('create', 'G-VMBTN8BX5P', {
+          'storage': 'none',
+          'clientId': localStorage ? localStorage.getItem('ga--client-id') : undefined
+        });
+      } else {
+        ga('create', 'G-VMBTN8BX5P', {
+          'storage': 'none'
+        });
+        ga('set', 'forceSSL', true);
+        ga('set', 'anonymizeIp', true);
+      }
+    /**/
+
+    var pushStateEl = d.getElementById('_pushState');
+    var timeoutId;
+    pushStateEl.addEventListener('hy-push-state-load', function() {
+      w.clearTimeout(timeoutId);
+      timeoutId = w.setTimeout(function() {
+        ga('set', 'page', w.location.pathname);
+        ga('send', 'pageview');
+      }, 500);
+    });
+
+    d.addEventListener('hy--cookies-ok', function () {
+      w.ga(function(tracker) {
+        w.ga("set", "anonymizeIp", undefined);
+        localStorage && localStorage.setItem("ga--client-id", tracker.get("clientId"));
+      });
+    });
+
+    w.loadJSDeferred('https://www.google-analytics.com/analytics.js');
+  }(window, document);</script>
+
+
+<script type="module">
+  if ('serviceWorker' in navigator) {
+    /**/
+    navigator.serviceWorker.getRegistration()
+      .then(r => r.unregister())
+      .catch(() => {});
+    /**/
+  }
+</script>
+<!--<![endif]-->
+
+  <!--
+<style>
+:root {
+  --cat-eye-x: 0px;
+  --cat-eye-y: 0px;
+}
+
+#floating-cat {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 130px;
+  height: 130px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+#floating-cat .cat,
+#floating-cat .cat * {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#floating-cat .cat,
+#floating-cat .ears,
+#floating-cat .eyes,
+#floating-cat .muzzle,
+#floating-cat .body,
+#floating-cat .paw,
+#floating-cat .tail,
+#floating-cat .tail-segment {
+  position: relative;
+}
+
+#floating-cat .head,
+#floating-cat .body,
+#floating-cat .paw,
+#floating-cat .tail-segment {
+  background-color: #000;
+}
+
+#floating-cat .left { float: left; }
+#floating-cat .right { float: right; }
+
+#floating-cat .cat {
+  margin-top: 8px;
+  transform: scale(0.45);
+  transform-origin: top right;
+  animation: cat-purr 5s infinite cubic-bezier(0,.75,1,.25);
+}
+
+/* ---------- HEAD ---------- */
+#floating-cat .head {
+  width: 100px;
+  height: 90px;
+  border-radius: 50%;
+  z-index: 100;
+  animation: cat-head-bob 5s infinite ease-in-out;
+}
+
+/* ---------- EARS ---------- */
+#floating-cat .ears {
+  top: -20px;
+  z-index: -100;
+}
+
+#floating-cat .ear {
+  width: 0;
+  height: 0;
+  border-left: 25px solid transparent;
+  border-right: 25px solid transparent;
+  border-bottom: 50px solid #000;
+}
+
+#floating-cat .ear.left {
+  transform: rotate(-20deg) translateX(-10px);
+}
+
+#floating-cat .ear.right {
+  transform: rotate(20deg) translateX(10px);
+}
+
+/* ---------- EYES ---------- */
+#floating-cat .eyes {
+  top: -18px;
+  width: 60%;
+}
+
+#floating-cat .eye {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: #FFD700;
+  animation: cat-eye-blink 5s infinite;
+  position: relative;
+  overflow: hidden;
+}
+
+#floating-cat .pupil {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #000;
+  top: 50%;
+  left: 50%;
+  transform: translate(
+    calc(-50% + var(--cat-eye-x)),
+    calc(-50% + var(--cat-eye-y))
+  );
+  transition: transform 0.05s linear;
+}
+
+/* ---------- MUZZLE ---------- */
+#floating-cat .muzzle {
+  top: 50px;
+}
+
+#floating-cat .nose {
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-top: 10px solid #666;
+}
+
+/* ---------- BODY ---------- */
+#floating-cat .body {
+  width: 200px;
+  height: 120px;
+  border-top-left-radius: 200px;
+  border-top-right-radius: 200px;
+  border-bottom-right-radius: 20px;
+  top: -75px;
+  left: 90px;
+  z-index: -10;
+}
+
+#floating-cat .paw {
+  height: 30px;
+  width: 50px;
+  border-radius: 25px;
+  left: -100px;
+  top: 90px;
+}
+
+/* ---------- TAIL ---------- */
+#floating-cat .tail {
+  left: 178.5px;
+  top: -100px;
+  transform: rotate(90deg);
+}
+
+#floating-cat .tail-segment {
+  height: 20px;
+  width: 30px;
+  border-radius: 25px;
+  top: 0;
+  left: 10px;
+  animation: cat-tail-swish 5s infinite cubic-bezier(.8,0,.2,1);
+}
+
+/* ---------- ANIMATIONS ---------- */
+@keyframes cat-tail-swish {
+  0%,10% {transform: rotate(12deg);}
+  40% {transform: rotate(-5deg);}
+  50% {transform: rotate(5deg);}
+  60% {transform: rotate(-5deg);}
+  100% {transform: rotate(12deg);}
+}
+
+@keyframes cat-head-bob {
+  0%,10% {transform: translate(-15px, 45px);}
+  30%,75% {transform: translate(0, 0);}
+  90%,100% {transform: translate(-15px, 45px);}
+}
+
+@keyframes cat-eye-blink {
+  0%,10%,95%,100% {transform: scaleY(0);}
+  15%,48%,52%,90% {transform: scaleY(1);}
+  50% {transform: scaleY(0);}
+}
+
+@keyframes cat-purr {
+  0%,2%,4%,6%,8%,10%,12%,14%,16%,18%,20%,95%,97%,99% {left: -1px;}
+  1%,3%,5%,7%,9%,11%,13%,15%,17%,19%,21%,94%,96%,98%,100% {left: 0;}
+}
+</style>
+
+<div id="floating-cat" aria-hidden="true">
+  <div class="cat">
+    <div class="head">
+      <div class="ears">
+        <div class="ear left"></div>
+        <div class="ear right"></div>
+      </div>
+
+      <div class="eyes">
+        <div class="eye left"><div class="pupil"></div></div>
+        <div class="eye right"><div class="pupil"></div></div>
+      </div>
+
+      <div class="muzzle">
+        <div class="nose"></div>
+      </div>
+    </div>
+
+    <div class="body">
+      <div class="paw"></div>
+    </div>
+
+    <div class="tail">
+      <div class="tail-segment">
+        <div class="tail-segment">
+          <div class="tail-segment">
+            <div class="tail-segment">
+              <div class="tail-segment">
+                <div class="tail-segment">
+                  <div class="tail-segment">
+                    <div class="tail-segment">
+                      <div class="tail-segment">
+                        <div class="tail-segment">
+                          <div class="tail-segment">
+                            <div class="tail-segment">
+                              <div class="tail-segment">
+                                <div class="tail-segment"></div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var box = document.getElementById('floating-cat');
+  var toc = document.getElementById('markdown-toc');
+  if (!box) return;
+
+  var MAX_OFFSET = 4;
+  var GAP = 12;
+  var MIN_EDGE = 12;
+
+  function hideCat() {
+    box.style.display = 'none';
+  }
+
+  function placeCat() {
+    if (!toc) {
+      hideCat();
+      return;
+    }
+
+    var tocRect = toc.getBoundingClientRect();
+    var width = box.offsetWidth || 0;
+    var height = box.offsetHeight || 0;
+    var scrollX = window.pageXOffset || document.documentElement.scrollLeft || 0;
+    var scrollY = window.pageYOffset || document.documentElement.scrollTop || 0;
+
+    if (!tocRect.width || !tocRect.height || !width || !height) {
+      hideCat();
+      return;
+    }
+
+    var left = tocRect.left + scrollX + (tocRect.width - width) / 2;
+    var maxLeft = scrollX + window.innerWidth - width - MIN_EDGE;
+    var minLeft = scrollX + MIN_EDGE;
+    left = Math.min(Math.max(left, minLeft), maxLeft);
+
+    var top = tocRect.top + scrollY - height - GAP;
+    var minTop = scrollY + MIN_EDGE;
+    top = Math.max(top, minTop);
+
+    box.style.display = 'block';
+    box.style.left = left + 'px';
+    box.style.top = top + 'px';
+  }
+
+  function updateEyes(e) {
+    var rect = box.getBoundingClientRect();
+    var x = e.clientX - rect.left;
+    var y = e.clientY - rect.top;
+
+    var centerX = rect.width / 2;
+    var centerY = rect.height / 2;
+
+    var dx = x - centerX;
+    var dy = y - centerY;
+
+    var dist = Math.hypot(dx, dy) || 1;
+    dx /= dist;
+    dy /= dist;
+
+    root.style.setProperty('--cat-eye-x', dx * MAX_OFFSET + 'px');
+    root.style.setProperty('--cat-eye-y', dy * MAX_OFFSET + 'px');
+  }
+
+  function resetEyes() {
+    root.style.setProperty('--cat-eye-x', '0px');
+    root.style.setProperty('--cat-eye-y', '0px');
+  }
+
+  window.addEventListener('mousemove', updateEyes);
+  window.addEventListener('mouseleave', resetEyes);
+  window.addEventListener('scroll', placeCat, { passive: true });
+  window.addEventListener('resize', placeCat);
+  window.addEventListener('load', placeCat);
+  placeCat();
+  requestAnimationFrame(placeCat);
+})();
+</script>
+-->
+
+
+<div hidden>
+  
+  <h2 class="sr-only">Templates (for web app):</h2>
+
+  <template id="_animation-template">
+  <div class="animation-main fixed-top">
+    <nav id="breadcrumbs" class="screen-only"><ul>
+  
+  
+</ul></nav>
+
+    <div class="content">
+      <div class="page"></div>
+    </div>
+  </div>
+</template>
+
+  <template id="_loading-template">
+  <div class="loading nav-btn fr">
+    <span class="sr-only">Loading…</span>
+    <span class="icon-cog"></span>
+  </div>
+</template>
+
+  <template id="_error-template">
+  <div class="page">
+    <h1 class="page-title">Error</h1>
+    
+    
+    <p class="lead">
+      Sorry, an error occurred while loading <a class="this-link" href=""></a>.
+
+    </p>
+  </div>
+</template>
+
+  <template id="_permalink-template">
+  <a href="#" class="permalink">
+    <span class="sr-only">Permalink</span>
+    <span class="content-hash"></span>
+  </a>
+</template>
+
+  
+    <template id="_cookies-banner-template">
+  <div id="_cookies-banner" class="navbar fixed-bottom CookiesOK">
+    <div class="content">
+      <div class="nav-btn-bar">
+        <small class="faded">
+          <span>This site uses cookies. <a href="/cookies-policy/">Cookies Policy</a>.
+</span>
+          <button id="_cookies-ok" class="btn btn-primary btn-sm">Okay</button>
+        </small>
+      </div>
+    </div>
+  </div>
+</template>
+
+  
+  
+    <template id="_dark-mode-template">
+  <button id="_dark-mode" class="nav-btn no-hover">
+    <span class="sr-only">Dark Mode</span>
+    <span class="icon-brightness-contrast"></span>
+  </button>
+</template>
+
+  
+</div>
+
+<script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer></script>
+<div class="elfsight-app-72805aa7-c85a-4e3d-ac49-24dba36d6185" data-elfsight-app-lazy></div>
+
+</body>
+</html>

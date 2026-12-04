@@ -9461,7 +9461,7 @@ PERFORMANCE OF THIS SOFTWARE.
     }
     var i;
     ((i = regeneratorRuntime.mark(function t() {
-      var n, e, o, i, u, c, a;
+      var n, e, o;
       return regeneratorRuntime.wrap(function (t) {
         for (;;)
           switch ((t.prev = t.next)) {
@@ -9502,36 +9502,8 @@ PERFORMANCE OF THIS SOFTWARE.
                           })
                         ));
                   }),
-                (t.next = 10),
-                Object(r.s)(document, "click")
+                t.stop()
               );
-            case 10:
-              (i = Array.from(document.styleSheets)),
-                (u = i.find(function (t) {
-                  var n;
-                  return (
-                    "_styleInline" ===
-                    (null === (n = t.ownerNode) || void 0 === n ? void 0 : n.id)
-                  );
-                })),
-                (c = i.find(function (t) {
-                  var n;
-                  return (
-                    "_stylePreload" ===
-                    (null === (n = t.ownerNode) || void 0 === n ? void 0 : n.id)
-                  );
-                })),
-                (a = function (t) {
-                  if (t) {
-                    var n = Array.from(t.rules).find(function (t) {
-                      return t.selectorText.startsWith(".color-transition");
-                    });
-                    n &&
-                      (n.style.transition =
-                        "background-color 1s ease, border-color 1s ease");
-                  }
-                })(u),
-                a(c);
             case 16:
             case "end":
               return t.stop();

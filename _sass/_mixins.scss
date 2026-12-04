@@ -25,11 +25,6 @@
   --inv-body-bg: var(--dark-mode-body-bg);
   --scrollbar-color: rgb(101, 101, 101);
   --scrollbar-bg-color: rgb(234, 234, 234);
-
-  .content {
-    -webkit-font-smoothing: initial;
-    -moz-osx-font-smoothing: initial;
-  }
 }
 
 @mixin aspect-ratio($width, $height) {
@@ -58,7 +53,7 @@
 }
 
 .color-transition {
-  transition: none;
+  transition: background-color var(--theme-fade-timing), border-color var(--theme-fade-timing);
 }
 
 @import "theme-fade";

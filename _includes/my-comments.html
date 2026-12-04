@@ -39,68 +39,23 @@
 {% elsif provider == "giscus" %}
   {% assign giscus = site.giscus %}
   {% if giscus.repo %}
-    <!--
-    <script type="text/javascript">
-      $(function () {
-        const origin = "https://giscus.app";
-        const iframe = "iframe.giscus-frame";
-        const lightTheme = "light";
-        const darkTheme = "dark_dimmed";
-
-        let giscusAttributes = {
-          "src": "https://giscus.app/client.js",
-          "data-repo": "{{ giscus.repo }}",
-          "data-repo-id": "{{ giscus.repo_id }}",
-          "data-category": "{{ giscus.category }}",
-          "data-category-id": "{{ giscus.category_id }}",
-          "data-mapping": "{{ giscus.mapping }}",
-          "data-strict": "{{ giscus.strict }}",
-          "data-reactions-enabled": "{{ giscus.reactions_enabled }}",
-          "data-emit-metadata": "{{ giscus.emit-metadata }}",
-          "data-input-position": "{{ giscus.input_position }}",
-          "data-theme": "{{ giscus.theme }}",
-          "data-lang": "{{ giscus.lang }}",
-          "data-loading": "{{ giscus.loading }}",
-          "crossorigin": "{{ giscus.crossorigin }}",
-          "async": ""
-        };
-        let giscusScript = document.createElement("script");
-        Object.entries(giscusAttributes).forEach(([key, value]) => giscusScript.setAttribute(key, value));
-        document.getElementById("tail-wrapper").appendChild(giscusScript);
-        addEventListener("message", (event) => {
-          if (event.source === window && event.data &&
-                  event.data.direction === ModeToggle.ID) {
-            /* global theme mode changed */
-            const mode = event.data.message;
-            const theme = (mode === ModeToggle.DARK_MODE ? darkTheme : lightTheme);
-            const message = {
-              setConfig: {
-                theme: theme
-              }
-            };
-            const giscus = document.querySelector(iframe).contentWindow;
-            giscus.postMessage({ giscus: message }, origin);
-          }
-        });
-      });
-    </script>
-    -->
-
-    <script src="https://giscus.app/client.js"
-            data-repo="{{ giscus.repo }}"
-            data-repo-id="{{ giscus.repo_id }}"
-            data-category="{{ giscus.category }}"
-            data-category-id="{{ giscus.category_id }}"
-            data-mapping="{{ giscus.mapping }}"
-            data-strict="{{ giscus.strict }}"
-            data-reactions-enabled="{{ giscus.reactions_enabled }}"
-            data-emit-metadata="{{ giscus.emit-metadata }}"
-            data-input-position="{{ giscus.input_position }}"
-            data-theme="{{ giscus.theme }}"
-            data-lang="{{ giscus.lang }}"
-            data-loading="{{ giscus.loading }}"
-            crossorigin="{{ giscus.crossorigin }}"
-            async>
-    </script>
+    {%- capture giscus_theme_url -%}{% include_cached styles/giscus-theme-url.html light_theme=giscus.theme %}{%- endcapture -%}
+    <template data-giscus-embed data-follow-system="{{ site.hydejack.dark_mode.dynamic | default: false }}">
+      <script src="https://giscus.app/client.js"
+              data-repo="{{ giscus.repo }}"
+              data-repo-id="{{ giscus.repo_id }}"
+              data-category="{{ giscus.category }}"
+              data-category-id="{{ giscus.category_id }}"
+              data-mapping="{{ giscus.mapping }}"
+              data-strict="{{ giscus.strict }}"
+              data-reactions-enabled="{{ giscus.reactions_enabled }}"
+              data-emit-metadata="{{ giscus.emit-metadata }}"
+              data-input-position="{{ giscus.input_position }}"
+              data-theme="{{ giscus_theme_url | strip }}"
+              data-lang="{{ giscus.lang }}"
+              data-loading="{{ giscus.loading }}"
+              crossorigin="{{ giscus.crossorigin }}"
+              async></script>
+    </template>
   {% endif %}
 {% endif %}

@@ -6,9 +6,4 @@
 <script defer src="{{ site.data.katex.contrib.mhchem.js }}"></script>
 <script defer src="{{ site.data.katex.contrib.mathtex-script-type.js }}"></script>
 
-<script src="/assets/js/katex.js"></script>
-<script>
-  document.addEventListener("DOMContentLoaded", function() {
-    render_KaTeX();
-  });
-</script>
+<script defer src="{{ '/assets/js/katex.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

@@ -37,6 +37,8 @@
       const summary = document.createElement("summary");
       summary.className = "heading";
       summary.textContent = label;
+      const chapterContent = document.createElement("div");
+      chapterContent.className = "tag-toc__chapter-content";
       const list = document.createElement("ul");
       list.className = "tag-toc__entries";
 
@@ -49,7 +51,8 @@
         }
         list.append(item);
       }
-      details.append(summary, list);
+      chapterContent.append(list);
+      details.append(summary, chapterContent);
       return details;
     }
 

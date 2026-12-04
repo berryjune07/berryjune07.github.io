@@ -199,11 +199,28 @@
 
 .giscus-frame {
   border: none;
+  color-scheme: light;
+}
+
+:where([data-giscus-embed][data-follow-system="true"] ~ .giscus) .giscus-frame {
+  color-scheme: light dark;
+}
+
+.dark-mode .giscus-frame {
+  color-scheme: dark;
+}
+
+.light-mode .giscus-frame {
+  color-scheme: light;
 }
 
 :root {
   --box-transition-duration: 200ms;
-  --box-color-timing: var(--theme-fade-timing, var(--box-transition-duration) ease);
+  --box-color-timing: var(--box-transition-duration) ease;
+}
+
+:where(.theme-fading) :is(.category-meta__count, .tags-category-card, .tags-category-card__count, .category-tag-cloud, .category-tag-cloud__item, .category-tag-cloud__badge, .tag-category-return, .tag-category-return__icon) {
+  --box-color-timing: var(--theme-fade-timing);
 }
 
 // Resume
@@ -299,8 +316,26 @@ img.centered {
 }
 
 .tag-toc__chapter {
+  --chapter-duration: 260ms;
+  --chapter-easing: cubic-bezier(.3, 0, .25, 1);
   border-bottom: 1px solid var(--border-color);
   @include theme-color-transition(border-color);
+
+  @media (prefers-reduced-motion: reduce) {
+    --chapter-duration: 0ms;
+  }
+
+  &::details-content {
+    display: grid;
+    grid-template-rows: 0fr;
+    overflow: clip;
+    transition: grid-template-rows var(--chapter-duration) var(--chapter-easing),
+      content-visibility var(--chapter-duration) allow-discrete;
+  }
+
+  &[open]::details-content {
+    grid-template-rows: 1fr;
+  }
 
   > summary {
     display: flex;
@@ -324,7 +359,7 @@ img.centered {
       border: solid var(--body-color);
       border-width: 0 1px 1px 0;
       transform: rotate(-45deg);
-      @include theme-color-transition(border-color);
+      @include theme-color-transition(border-color, 0s, (transform var(--chapter-duration) var(--chapter-easing),));
     }
 
     &:hover {
@@ -339,6 +374,11 @@ img.centered {
       transform: rotate(45deg);
     }
   }
+}
+
+.tag-toc__chapter-content {
+  min-block-size: 0;
+  overflow: clip;
 }
 
 .tag-toc__entries {
@@ -472,7 +512,7 @@ code.language-mermaid {
 pre {
   border-color: transparent;
   --code-border-timing: .5s ease;
-  @include theme-color-transition(background-color, 0s, (border-color var(--theme-fade-timing, var(--code-border-timing)),));
+  @include theme-color-transition(background-color border-color, var(--code-border-timing));
 
   &::-webkit-scrollbar {
     height: 8px;
@@ -507,7 +547,7 @@ div.highlight:hover > button {
 }
 
 .pagination-item > * {
-  @include theme-color-transition(background-color, 0s, (border-color var(--theme-fade-timing, 1s ease),));
+  @include theme-color-transition(background-color, 0s, (border-color var(--theme-fade-timing),));
 }
 
 hr.dingbat::after {
@@ -712,15 +752,15 @@ hr.dingbat::after {
   color: var(--accent-color);
 }
 
-table {
+@mixin table-scrollbar($height) {
   border-color: transparent;
   @include theme-color-transition(border-color, .5s ease);
 
   &::-webkit-scrollbar {
-    height: 8px;
+    height: $height;
   }
 
-  &:hover {
+  &:hover, &:focus-visible {
     border-color: var(--gray);
     @include theme-color-transition(border-color, .2s ease);
   }
@@ -732,39 +772,39 @@ table {
     border-right-style: inset;
     border-right-width: calc(100vw + 100vh);
   }
+
+  @supports #{'not selector(::-webkit-scrollbar)'} {
+    scrollbar-width: thin;
+    scrollbar-color: transparent transparent;
+
+    &:hover, &:focus-visible {
+      scrollbar-color: var(--gray) transparent;
+    }
+  }
 }
 
-/*
-KaTeX scrollbar
- */
+table {
+  @include table-scrollbar(8px);
+}
 
 .katex-display {
   padding: 0.25rem !important;
 }
 
 .katex-display > .katex {
+  @include table-scrollbar(7px);
   display: block;
   max-width: 100%;
   overflow-x: auto;
   overflow-y: hidden;
   padding: 0.75rem;
-}
 
-.katex-display > .katex {
-  &::-webkit-scrollbar {
-    height: 13px;
+  .katex-html {
+    min-width: max-content;
   }
-  &::-webkit-scrollbar-track {
-    background-clip: padding-box;
-    border: 1px solid transparent;
-    border-radius: 8px;
-    background-color: var(--scrollbar-bg-color);
-  }
-  &::-webkit-scrollbar-thumb {
-    background-clip: padding-box;
-    border: 4px solid transparent;
-    border-radius: 10px;
-    -webkit-box-shadow: inset 0 0 5px rgba(0, 0, 0, .3);
-    background-color: var(--scrollbar-color);
+
+  &:focus-visible {
+    outline: 2px solid var(--accent-color);
+    outline-offset: -2px;
   }
 }

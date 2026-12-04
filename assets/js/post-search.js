@@ -134,17 +134,29 @@
     if (restoreFocus) openButton.focus({ preventScroll: true });
   }
 
-  openButton.addEventListener("click", () => {
-    navbar.classList.add("post-search-open");
-    openButton.setAttribute("aria-expanded", "true");
-    panel.hidden = false;
-    fitPanel();
+  function openSearch() {
+    const wasClosed = panel.hidden;
+    if (wasClosed) {
+      navbar.classList.add("post-search-open");
+      openButton.setAttribute("aria-expanded", "true");
+      panel.hidden = false;
+      fitPanel();
+    }
     queryInput.focus({ preventScroll: true });
-    search();
-  });
+    if (wasClosed) search();
+  }
+
+  openButton.addEventListener("click", openSearch);
   closeButton.addEventListener("click", () => closeSearch(true));
-  panel.addEventListener("keydown", event => {
-    if (event.key !== "Escape" || event.isComposing || event.defaultPrevented) return;
+  document.addEventListener("keydown", event => {
+    if (event.isComposing || event.defaultPrevented) return;
+    const viewerOpen = !!document.querySelector("#lightbox[open]");
+    if (event.ctrlKey && !event.altKey && !event.metaKey && !event.shiftKey && event.key.toLowerCase() === "k") {
+      event.preventDefault();
+      if (!viewerOpen && !event.repeat) openSearch();
+      return;
+    }
+    if (event.key !== "Escape" || panel.hidden || viewerOpen) return;
     if (CSS.supports("selector(select:open)") && scope.matches(":open")) return;
     event.preventDefault();
     closeSearch(true);

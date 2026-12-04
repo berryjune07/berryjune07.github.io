@@ -77,20 +77,56 @@ In **logarithmic differentiation**, we simplify $\ln\abs{y}$ using the logarithm
 
 ## The Natural Exponential Function
 
-### Definition and Laws
+### The Constant $e$
 
-The **natural exponential function** is the inverse of $\ln$. We write $\exp x=e^x$ and set $e=\exp 1$, so $\ln e=1$. The inverse identities are
+The **natural base** $e$ is the positive real number satisfying
 
 \\[
-\ln(e^x)=x\quad(x\in\mathbb{R}),\qquad
-e^{\ln x}=x\quad(x>0).
+\ln e=\int\_1^e\frac{\dd{t}}{t}=1.
 \\]
 
-The product law for $\ln$ gives $\ln(e^x e^y)=x+y$. Applying $\exp$ yields
+Such a number exists because $\ln$ has range $\mathbb{R}$, and it is unique because $\ln$ is strictly increasing. Since $\ln 1=0$, we also have $e>1$.
+
+### Definition and Laws
+
+Define the **natural exponential function** $\exp:\mathbb{R}\to(0,\infty)$ as the inverse of $\ln$. Its inverse identities are
 
 \\[
-e^{x+y}=e^xe^y,\qquad e^0=1,\qquad
-e^{-x}=\frac{1}{e^x}.
+\ln(\exp x)=x\quad(x\in\mathbb{R}),\qquad
+\exp(\ln x)=x\quad(x>0).
+\\]
+
+The product law gives $\ln(\exp x\cdot\exp y)=x+y$. Applying $\exp$ and using $\ln 1=0$ yields
+
+\\[
+\exp(x+y)=\exp x\cdot\exp y,
+\qquad
+\exp 0=1,
+\qquad
+\exp(-x)=\frac{1}{\exp x}.
+\\]
+
+### Agreement with Real Powers
+
+For rational $r=m/n$, where $m,n\in\mathbb{Z}$ and $n>0$, the power $e^r$ is the positive $n$th root of $e^m$. Since $(e^r)^n=e^m$,
+
+\\[
+n\ln(e^r)=m\ln e=m.
+\\]
+
+Thus $\ln(e^r)=r$ and $e^r=\exp(r)$ for every rational $r$.
+
+To extend the rational powers to a real exponent $x$, let $(r\_n)$ be any sequence of rationals tending to $x$. By [continuity of the inverse](/mathematics/inverse-functions-and-their-derivatives.html#monotonicity-and-continuity),
+
+\\[
+\lim\_{n\to\infty}e^{r\_n}
+=\lim\_{n\to\infty}\exp(r\_n)=\exp(x).
+\\]
+
+The limit is independent of the rational sequence, so it defines the real power $e^x$. Every continuous extension of the rational powers must take this value at $x$, by density of $\mathbb{Q}$. Therefore
+
+\\[
+\exp(x)=e^x\qquad(x\in\mathbb{R}).
 \\]
 
 ### Differentiation and Integration
@@ -112,13 +148,12 @@ For a differentiable function $u=u(x)$, the chain rule now gives
 
 ### Exponentials and Logarithms to Base $a$
 
-For $a>0$ and $x\in\mathbb{R}$, define
+For any $a>0$, the rational power law gives $a^r=e^{r\ln a}$ for rational $r$. Since the right-hand side is continuous in the exponent, the same rational limit construction gives
 
 \\[
-a^x=e^{x\ln a}.
+a^x=e^{x\ln a}\qquad(x\in\mathbb{R}).
 \\]
 
-This agrees with the usual rational powers by the rational power law for $\ln$.
 The exponential law and this definition give $a^{x+y}=a^xa^y$ and $(a^x)^y=a^{xy}$ for real $x,y$.
 
 For $a\ne1$, the function $x\mapsto a^x$ is a bijection from $\mathbb{R}$ to $(0,\infty)$. It is increasing for $a>1$ and decreasing for $0<a<1$. Its inverse is the **logarithm to base $a$**, given by
@@ -169,4 +204,9 @@ For fixed $x\in\mathbb{R}$ and sufficiently small nonzero $h$, write $(1+xh)^{1/
 \lim\_{h\to0}(1+xh)^{1/h}=e^x.
 \\]
 
-Taking $h=1/n$ gives $\lim\_{n\to\infty}(1+x/n)^n=e^x$. In particular, $e=\lim\_{n\to\infty}(1+1/n)^n$.
+Taking $h=1/n$ gives $\lim\_{n\to\infty}(1+x/n)^n=e^x$. In particular, setting $x=1$ gives the two limit forms of $e$.
+
+\\[
+e=\lim\_{h\to0}(1+h)^{1/h}
+=\lim\_{n\to\infty}\left(1+\frac1n\right)^n.
+\\]

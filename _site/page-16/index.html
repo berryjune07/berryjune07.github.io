@@ -94,7 +94,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
 
 
-  <link rel="stylesheet" href="/assets/css/lightbox.css">
+  <link rel="stylesheet" href="/assets/css/lightbox.css?v=1796404284">
 
 
 
@@ -135,12 +135,8 @@
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/contrib/mhchem.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/contrib/mathtex-script-type.min.js"></script>
 
-<script src="/assets/js/katex.js"></script>
-<script>
-  document.addEventListener("DOMContentLoaded", function() {
-    render_KaTeX();
-  });
-</script>
+<script defer src="/assets/js/katex.js?v=1796404284"></script>
+
 
 
 <!--[if gt IE 8]><!---->
@@ -150,14 +146,14 @@
 
 
 
-<link rel="stylesheet" href="/assets/css/hydejack-9.1.6.css?v=1796327936" id="_stylePreload">
+<link rel="stylesheet" href="/assets/css/hydejack-9.1.6.css?v=1796404284" id="_stylePreload">
 <link rel="stylesheet" href="/assets/icomoon/style.css" id="_iconsPreload">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab:700%7CNoto+Sans+KR%7CJetBrains+Mono%7CNanum+Gothic+Coding&amp;display=swap" id="_fontsPreload">
 
 
 
 
-  <style id="_postSearchStyle">#_navbar.post-search-open{transform:none !important}#_navbar.post-search-open .nav-btn-bar>.nav-btn{visibility:hidden}.post-search{position:absolute;z-index:1;inset:0 0 auto;width:auto;margin:0;max-height:var(--post-search-viewport, 100vh);max-height:var(--post-search-viewport, 100dvh);overflow:hidden;border:1px solid var(--border-color);border-top:0;border-radius:0 0 .4rem .4rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.7rem 1.6rem rgba(0,0,0,0.16);transition:background-color var(--theme-fade-timing, 0s),border-color var(--theme-fade-timing, 0s),color var(--theme-fade-timing, 0s)}.post-search[hidden]{display:none}.post-search:not([hidden]){display:flex;flex-direction:column;animation:post-search-enter 180ms ease-out}.post-search__fields{display:grid;grid-template-columns:minmax(0, 1fr) auto auto;align-items:center;flex:none;gap:.6rem;min-height:calc(var(--post-search-toolbar-height, 5rem) - 1px);margin:0;padding:.5rem 1rem}.post-search__query,.post-search__scope{position:relative;display:block;min-width:0;margin:0;color:var(--body-color)}.post-search__query .icon-search{position:absolute;inset-inline-start:.7rem;top:50%;transform:translateY(-50%);color:var(--gray);pointer-events:none;transition:color var(--theme-fade-timing, 0s)}.post-search__scope{width:9.25rem}.post-search__scope::after{content:"";position:absolute;inset-inline-end:.85rem;top:50%;width:.42rem;height:.42rem;border-right:2px solid var(--body-color);border-bottom:2px solid var(--body-color);transform:translateY(-70%) rotate(45deg);pointer-events:none;transition:border-color var(--theme-fade-timing, 0s)}.post-search__query input,.post-search__scope select{width:100%;min-height:44px;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:inherit;font:inherit;transition:background-color var(--theme-fade-timing, 0s),border-color var(--theme-fade-timing, 0s),color var(--theme-fade-timing, 0s)}.post-search__query input{padding:.38rem .6rem .38rem 2.15rem}.post-search__scope select{appearance:none;height:44px;padding:0 1.9rem 0 .65rem;background:color-mix(in srgb, var(--body-bg) 96%, var(--body-color));cursor:pointer;font-size:.875rem;line-height:normal}.post-search__scope select:hover,.post-search__close:hover{background:color-mix(in srgb, var(--body-bg) 91%, var(--body-color))}.post-search__close{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:.3rem;background:transparent;color:var(--gray);cursor:pointer;transition:background-color var(--theme-fade-timing, 0s),color var(--theme-fade-timing, 0s)}.post-search__fields :focus-visible{outline:2px solid var(--accent-color);outline-offset:2px}.post-search__status{flex:none;margin:0;padding:.38rem 1rem;border-top:1px solid var(--border-color);color:var(--gray);font-size:.85rem;transition:border-color var(--theme-fade-timing, 0s),color var(--theme-fade-timing, 0s)}.post-search__status:empty{display:none}.post-search__results{min-height:0;overflow-y:auto;overscroll-behavior:contain;margin:0;padding:0 1rem;list-style:none}.post-search__results li{padding:.8rem 0;border-top:1px solid var(--border-color);overflow-wrap:anywhere;transition:border-color var(--theme-fade-timing, 0s)}.post-search__results a{color:var(--body-color);text-decoration:underline;text-decoration-color:var(--accent-color);text-underline-offset:.2em}.post-search__results p{margin:.4rem 0 0;color:var(--gray);font-size:.88rem}.post-search__metadata{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.15rem .85rem;margin-top:.2rem;color:var(--gray);font-size:.8rem;line-height:1.4}.post-search__metadata time{margin-inline-start:auto;white-space:nowrap}@supports (appearance: base-select){.post-search__scope select,.post-search__scope select::picker(select){appearance:base-select}.post-search__scope select{display:flex;align-items:center}.post-search__scope select::picker-icon{display:none}.post-search__scope select::picker(select){margin-top:.25rem;padding:.2rem;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.3rem 1rem rgba(0,0,0,0.15);transition:background-color var(--theme-fade-timing, 0s),border-color var(--theme-fade-timing, 0s),color var(--theme-fade-timing, 0s)}.post-search__scope option{padding:.5rem .6rem;border-radius:.2rem;cursor:pointer;transition:background-color var(--theme-fade-timing, 0s)}.post-search__scope option:checked,.post-search__scope option:hover,.post-search__scope option:focus-visible{background:color-mix(in srgb, var(--body-bg) 89%, var(--body-color))}}@media (max-width: 30rem){.post-search__fields{gap:.35rem;padding-inline:.65rem}}@media (max-width: 22.5rem){.post-search__fields{grid-template-columns:minmax(0, 1fr) auto}.post-search__query{grid-column:1 / -1}.post-search__scope{justify-self:start}}@keyframes post-search-enter{from{transform:translateY(-0.75rem);opacity:0}to{transform:translateY(0);opacity:1}}@media (prefers-reduced-motion: reduce){.post-search:not([hidden]){animation:none}}
+  <style id="_postSearchStyle">#_navbar.post-search-open{transform:none !important}#_navbar.post-search-open .nav-btn-bar>.nav-btn{visibility:hidden}.post-search{position:absolute;z-index:1;inset:0 0 auto;width:auto;margin:0;max-height:var(--post-search-viewport, 100vh);max-height:var(--post-search-viewport, 100dvh);overflow:hidden;border:1px solid var(--border-color);border-top:0;border-radius:0 0 .4rem .4rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.7rem 1.6rem rgba(0,0,0,0.16);transition:background-color 0s,border-color 0s,color 0s}:where(.theme-fading) .post-search{transition:background-color var(--theme-fade-timing),border-color var(--theme-fade-timing),color var(--theme-fade-timing)}.post-search[hidden]{display:none}.post-search:not([hidden]){display:flex;flex-direction:column;animation:post-search-enter 180ms ease-out}.post-search__fields{display:grid;grid-template-columns:minmax(0, 1fr) auto auto;align-items:center;flex:none;gap:.6rem;min-height:calc(var(--post-search-toolbar-height, 5rem) - 1px);margin:0;padding:.5rem 1rem}.post-search__query,.post-search__scope{position:relative;display:block;min-width:0;margin:0;color:var(--body-color)}.post-search__query .icon-search{position:absolute;inset-inline-start:.7rem;top:50%;transform:translateY(-50%);color:var(--gray);pointer-events:none;transition:color 0s}:where(.theme-fading) .post-search__query .icon-search{transition:color var(--theme-fade-timing)}.post-search__scope{width:9.25rem}.post-search__scope::after{content:"";position:absolute;inset-inline-end:.85rem;top:50%;width:.42rem;height:.42rem;border-right:2px solid var(--body-color);border-bottom:2px solid var(--body-color);transform:translateY(-70%) rotate(45deg);pointer-events:none;transition:border-color 0s}:where(.theme-fading) .post-search__scope::after{transition:border-color var(--theme-fade-timing)}.post-search__query input,.post-search__scope select{width:100%;min-height:44px;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:inherit;font:inherit;transition:background-color 0s,border-color 0s,color 0s}:where(.theme-fading) .post-search__query input,:where(.theme-fading) .post-search__scope select{transition:background-color var(--theme-fade-timing),border-color var(--theme-fade-timing),color var(--theme-fade-timing)}.post-search__query input{padding:.38rem .6rem .38rem 2.15rem}.post-search__shortcut{display:none;position:absolute;inset-inline-end:.7rem;top:50%;transform:translateY(-50%);color:var(--gray);font:inherit;font-size:.75rem;white-space:nowrap;pointer-events:none;transition:color 0s}:where(.theme-fading) .post-search__shortcut{transition:color var(--theme-fade-timing)}.post-search__scope select{appearance:none;height:44px;padding:0 1.9rem 0 .65rem;background:color-mix(in srgb, var(--body-bg) 96%, var(--body-color));cursor:pointer;font-size:.875rem;line-height:normal}.post-search__scope select:hover,.post-search__close:hover{background:color-mix(in srgb, var(--body-bg) 91%, var(--body-color))}.post-search__close{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:.3rem;background:transparent;color:var(--gray);cursor:pointer;transition:background-color 0s,color 0s}:where(.theme-fading) .post-search__close{transition:background-color var(--theme-fade-timing),color var(--theme-fade-timing)}.post-search__fields :focus-visible{outline:2px solid var(--accent-color);outline-offset:2px}.post-search__status{flex:none;margin:0;padding:.38rem 1rem;border-top:1px solid var(--border-color);color:var(--gray);font-size:.85rem;transition:border-color 0s,color 0s}:where(.theme-fading) .post-search__status{transition:border-color var(--theme-fade-timing),color var(--theme-fade-timing)}.post-search__status:empty{display:none}.post-search__results{min-height:0;overflow-y:auto;overscroll-behavior:contain;margin:0;padding:0 1rem;list-style:none}.post-search__results li{padding:.8rem 0;border-top:1px solid var(--border-color);overflow-wrap:anywhere;transition:border-color 0s}:where(.theme-fading) .post-search__results li{transition:border-color var(--theme-fade-timing)}.post-search__results a{color:var(--body-color);text-decoration:underline;text-decoration-color:var(--accent-color);text-underline-offset:.2em}.post-search__results p{margin:.4rem 0 0;color:var(--gray);font-size:.88rem}.post-search__metadata{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.15rem .85rem;margin-top:.2rem;color:var(--gray);font-size:.8rem;line-height:1.4}.post-search__metadata time{margin-inline-start:auto;white-space:nowrap}@media (min-width: 42rem) and (hover: hover) and (pointer: fine){.post-search__shortcut{display:block}.post-search__query input{padding-inline-end:4rem}}@supports (appearance: base-select){.post-search__scope select,.post-search__scope select::picker(select){appearance:base-select}.post-search__scope select{display:flex;align-items:center}.post-search__scope select::picker-icon{display:none}.post-search__scope select::picker(select){margin-top:.25rem;padding:.2rem;border:1px solid var(--border-color);border-radius:.3rem;background:var(--body-bg);color:var(--body-color);box-shadow:0 0.3rem 1rem rgba(0,0,0,0.15);transition:background-color 0s,border-color 0s,color 0s}:where(.theme-fading) .post-search__scope select::picker(select){transition:background-color var(--theme-fade-timing),border-color var(--theme-fade-timing),color var(--theme-fade-timing)}.post-search__scope option{padding:.5rem .6rem;border-radius:.2rem;cursor:pointer;transition:background-color 0s}:where(.theme-fading) .post-search__scope option{transition:background-color var(--theme-fade-timing)}.post-search__scope option:checked,.post-search__scope option:hover,.post-search__scope option:focus-visible{background:color-mix(in srgb, var(--body-bg) 89%, var(--body-color))}}@media (max-width: 30rem){.post-search__fields{gap:.35rem;padding-inline:.65rem}}@media (max-width: 22.5rem){.post-search__fields{grid-template-columns:minmax(0, 1fr) auto}.post-search__query{grid-column:1 / -1}.post-search__scope{justify-self:start}}@keyframes post-search-enter{from{transform:translateY(-0.75rem);opacity:0}to{transform:translateY(0);opacity:1}}@media (prefers-reduced-motion: reduce){.post-search:not([hidden]){animation:none}}
 
 </style>
 
@@ -653,15 +649,16 @@
         <span class="icon-menu"></span>
       </a>
       
-        <button type="button" class="nav-btn no-hover" id="post-search-open" aria-label="Search posts" aria-controls="post-search" aria-expanded="false">
+        <button type="button" class="nav-btn no-hover" id="post-search-open" aria-label="Search posts" aria-controls="post-search" aria-expanded="false" aria-keyshortcuts="Control+K">
           <span class="icon-search" aria-hidden="true"></span>
         </button>
-        <div class="post-search" id="post-search" hidden data-index-url="/assets/sitedata.json?v=1796327936">
+        <div class="post-search" id="post-search" hidden data-index-url="/assets/sitedata.json?v=1796404284">
   <form class="post-search__fields" role="search" aria-label="Search posts">
     <label class="post-search__query" for="post-search-query">
       <span class="sr-only">Search query</span>
       <span class="icon-search" aria-hidden="true"></span>
       <input type="search" id="post-search-query" placeholder="Search…" autocomplete="off">
+      <kbd class="post-search__shortcut" aria-hidden="true">Ctrl + K</kbd>
     </label>
     <label class="post-search__scope" for="post-search-scope">
       <span class="sr-only">Search in</span>
@@ -705,6 +702,103 @@
   
 
 
+
+
+  
+
+
+
+
+
+<article id="post-physics-bra-ket-notation-and-wavefunction" class="page post post-preview">
+  <header>
+    <h1 class="post-title flip-project-title">
+      <a href="/physics/bra-ket-notation-and-wavefunction.html" class="flip-title">
+        Bra-ket Notation and Wavefunction
+      </a>
+    </h1>
+    
+      <p class="post-classification">Quantum Mechanics 1.2</p>
+    
+
+    <div class="post-date post-meta">
+      
+      <span class="post-meta__summary ellipsis"><time datetime="2023-02-08T00:00:00+09:00">08 Feb 2023</time> in <a href="/physics/" class="flip-title">Physics</a> on <a href="/tag-quantum-mechanics/" class="flip-title">Quantum Mechanics</a></span>
+      <span class="post-meta__reading-time">
+        <span aria-hidden="true">·</span>
+        <!--
+  Calculate the post's reading time, and display the word count in tooltip
+ -->
+
+
+
+<!-- words per minute  -->
+
+
+
+
+
+
+
+
+<time class="readtime" datetime="PT8M" title="526 words">
+  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
+  8 min
+</time>
+
+      </span>
+      
+        
+      
+
+    </div>
+
+    
+    
+    
+      <a href="/physics/bra-ket-notation-and-wavefunction.html" class="no-hover no-print-link flip-project" tabindex="-1">
+        <div class="img-wrapper lead aspect-ratio sixteen-nine flip-project-img">
+          
+
+
+<img src="/assets/img/physics/quantum-mechanics/Sakurai.svg" alt="Bra-ket Notation and Wavefunction" width="864" height="486" loading="lazy">
+
+        </div>
+      </a>
+      
+    
+
+    
+
+
+
+  
+
+
+  </header>
+
+  
+    
+    <div class="post-preview__excerpt">
+<p class="figcaption">from <strong>「Modern Quantum Mechanics」</strong>: <em>Sakurai, J. J.</em></p>
+
+<blockquote>
+  <p>Bras &amp; Kets, the most basic and important notation in quantum mechanics.</p>
+</blockquote>
+
+</div>
+
+    
+    
+
+    
+    
+    <footer class="post-preview__footer">
+      <p class="read-more">Continue reading <a href="/physics/bra-ket-notation-and-wavefunction.html" class="heading flip-title ellipsis" title="Bra-ket Notation and Wavefunction">Bra-ket Notation and Wavefunction</a>
+</p>
+    </footer>
+  
+</article>
 
 
   
@@ -1599,938 +1693,6 @@ each point that satisfy some axioms formalizing the concept of closeness.</p>
 </article>
 
 
-  
-
-
-
-
-
-<article id="post-computer-science-dfs-and-bfs" class="page post post-preview">
-  <header>
-    <h1 class="post-title flip-project-title">
-      <a href="/computer-science/dfs-and-bfs.html" class="flip-title">
-        DFS &amp; BFS
-      </a>
-    </h1>
-    
-
-    <div class="post-date post-meta">
-      
-      <span class="post-meta__summary ellipsis"><time datetime="2023-02-04T00:00:00+09:00">04 Feb 2023</time> in <a href="/computer-science/" class="flip-title">Computer Science</a> on <a href="/tag-algorithms/" class="flip-title">Algorithms</a></span>
-      <span class="post-meta__reading-time">
-        <span aria-hidden="true">·</span>
-        <!--
-  Calculate the post's reading time, and display the word count in tooltip
- -->
-
-
-
-<!-- words per minute  -->
-
-
-
-
-
-
-
-
-<time class="readtime" datetime="PT9M" title="556 words">
-  <i class="fa-regular fa-hourglass-half" aria-hidden="true"></i>
-  9 min
-</time>
-
-      </span>
-      
-        
-      
-
-    </div>
-
-    
-    
-    
-
-    
-
-
-
-  
-
-
-  </header>
-
-  
-    
-    <div class="post-preview__excerpt">
-<ul hidden>
-  <li><a href="#introduction" data-excerpt-toc-id="markdown-toc-introduction">Introduction</a></li>
-</ul>
-
-<h2 data-excerpt-heading="introduction">Introduction</h2>
-<p>DFS and BFS are both algorithms used for searching graphs, i.e. graph traversal.
-There are other algorithms such as backtracking, but these two are the most useful ones.</p>
-
-</div>
-
-    
-    
-      
-      
-        <div class="post-preview__visualizer">
-
-<div id="dfs-demo" class="dbv-root">
-  <style>
-    #dfs-demo { width: 100%; max-width: 760px; margin: 1.25rem auto; border: 1px solid #d8dee8; border-radius: 8px; background: #f8fafc; color: #1f2937; overflow: hidden; }
-    #dfs-demo * { box-sizing: border-box; }
-    #dfs-demo .dbv-controls-shell { padding: 0.65rem; border-bottom: 1px solid #d8dee8; background: #eef3f8; }
-    #dfs-demo .dbv-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; margin: 0; }
-    #dfs-demo .dbv-controls button {
-      appearance: none;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 2rem;
-      border: 1px solid #b9c5d6;
-      background: #ffffff;
-      color: #1f2937;
-      padding: 0.45rem 0.65rem;
-      border-radius: 6px;
-      font: inherit;
-      font-size: 0.85rem;
-      line-height: 1;
-      cursor: pointer;
-      white-space: nowrap;
-    }
-    #dfs-demo .dbv-controls button:hover { background: #e6edf5; }
-    #dfs-demo .dbv-controls button:disabled { opacity: 0.45; cursor: not-allowed; }
-    #dfs-demo .dbv-controls button.is-active { background: #dbeafe; border-color: #2563eb; color: #1d4ed8; }
-    #dfs-demo .dbv-counter { margin-left: auto; color: #475569; font-size: 0.85rem; white-space: nowrap; }
-    #dfs-demo .dbv-graph { width: 100%; padding: 0.75rem; background: #ffffff; overflow: hidden; }
-    #dfs-demo .dbv-graph svg { display: block; width: min(100%, 620px); height: auto; margin: 0 auto; }
-    #dfs-demo .dbv-edge { stroke: #64748b; stroke-width: 2.2; }
-    #dfs-demo .dbv-edge-tree { stroke: #2563eb; stroke-width: 4; }
-    #dfs-demo .dbv-edge-active { stroke: #dc2626; stroke-width: 5; }
-    #dfs-demo .dbv-node circle { fill: #f8fafc; stroke: #475569; stroke-width: 2.5; }
-    #dfs-demo .dbv-node-visited circle { fill: #dbeafe; stroke: #2563eb; }
-    #dfs-demo .dbv-node-frontier circle { fill: #fef3c7; stroke: #d97706; }
-    #dfs-demo .dbv-node-current circle { fill: #fee2e2; stroke: #dc2626; stroke-width: 4; }
-    #dfs-demo .dbv-node text { fill: #111827; font-family: Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 700; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
-    #dfs-demo .dbv-divider { display: none; }
-    #dfs-demo .dbv-step-title { margin: 0; padding: 0.75rem 0.85rem 0; border-top: 1px solid #d8dee8; font-size: 1em; font-weight: 700; }
-    #dfs-demo .dbv-step-text { margin: 0; padding: 0.35rem 0.85rem 0.75rem; line-height: 1.65; }
-    #dfs-demo .dbv-step-text code,
-    #dfs-demo .dbv-info-line code { padding: 0.08rem 0.38rem; border-radius: 0.35rem; background: rgba(148, 163, 184, 0.14); font-family: var(--code-font-family); font-size: 0.94em; }
-    #dfs-demo .dbv-info-grid { display: grid; grid-template-columns: 1fr; gap: 0.65rem; margin: 0; padding: 0.75rem 0.85rem; border-top: 1px solid #d8dee8; background: #ffffff; }
-    #dfs-demo .dbv-info-block h4 { margin: 0 0 0.5rem 0; font-size: 1em; }
-    #dfs-demo .dbv-info-line { min-height: 1.8rem; line-height: 1.8; overflow-x: auto; overflow-y: hidden; white-space: nowrap; }
-    #dfs-demo .dbv-legend { display: grid; gap: 0.35rem; margin-top: 0.25rem; font-size: 0.9em; line-height: 1.55; }
-    #dfs-demo .dbv-legend-item { display: flex; gap: 0.55rem; align-items: center; }
-    #dfs-demo .dbv-swatch { width: 0.95rem; height: 0.95rem; border-radius: 999px; flex: 0 0 auto; border: 2px solid transparent; }
-    #dfs-demo .dbv-swatch-current { background: #fee2e2; border-color: #dc2626; }
-    #dfs-demo .dbv-swatch-frontier { background: #fef3c7; border-color: #d97706; }
-    #dfs-demo .dbv-swatch-visited { background: #dbeafe; border-color: #2563eb; }
-    #dfs-demo .dbv-swatch-normal { background: #f8fafc; border-color: #475569; }
-  </style>
-
-  <div class="dbv-controls-shell">
-    <div class="dbv-controls" role="group" aria-label="DFS and BFS visualizer controls">
-      
-      <button type="button" data-role="prev">Prev</button>
-      <button type="button" data-role="next">Step</button>
-      <button type="button" data-role="run">Run</button>
-      <button type="button" data-role="reset">Reset</button>
-      <span class="dbv-counter">Step <span data-role="counter"></span></span>
-    </div>
-  </div>
-
-  <div class="dbv-graph" data-role="graph"></div>
-  <hr class="dbv-divider">
-  <div class="dbv-step-title" data-role="step-title"></div>
-  <p class="dbv-step-text" data-role="step-desc"></p>
-
-  <div class="dbv-info-grid">
-    <div class="dbv-info-block">
-      <h4 data-role="frontier-title">Stack</h4>
-      <div class="dbv-info-line" data-role="frontier-state"></div>
-    </div>
-    <div class="dbv-info-block">
-      <h4 data-role="order-title">Traversal order</h4>
-      <div class="dbv-info-line" data-role="visited-state"></div>
-    </div>
-    <div class="dbv-info-block">
-      <h4>Legend</h4>
-      <div class="dbv-legend">
-        <div class="dbv-legend-item">
-<span class="dbv-swatch dbv-swatch-current"></span> Current vertex</div>
-        <div class="dbv-legend-item">
-<span class="dbv-swatch dbv-swatch-frontier"></span> Vertex currently in the stack or queue</div>
-        <div class="dbv-legend-item">
-<span class="dbv-swatch dbv-swatch-visited"></span> Vertex already in the traversal order</div>
-        <div class="dbv-legend-item">
-<span class="dbv-swatch dbv-swatch-normal"></span> Unvisited vertex</div>
-        <div class="dbv-legend-item">
-<span style="color:#dc2626;font-weight:700;">-</span> Traversal edge used in the current step</div>
-        <div class="dbv-legend-item">
-<span style="color:#2563eb;font-weight:700;">-</span> Tree edge of the traversal</div>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    (function () {
-      var root = document.getElementById("dfs-demo");
-      if (!root) return;
-
-      function byRole(name) {
-        return root.querySelector('[data-role="' + name + '"]');
-      }
-
-      function key(a, b) {
-        return a < b ? a + "-" + b : b + "-" + a;
-      }
-
-      function has(arr, x) {
-        return arr.indexOf(x) !== -1;
-      }
-
-      function esc(s) {
-        return String(s)
-          .replace(/&/g, "&amp;")
-          .replace(/</g, "&lt;")
-          .replace(/>/g, "&gt;");
-      }
-
-      function inlineCode(s) {
-        return esc(s).replace(/`([^`]+)`/g, "<code>$1</code>");
-      }
-
-      function listText(name, arr, state) {
-        return "<code>" + name + " = [" + arr.map(function (x) { return label(state.mode, x); }).join(", ") + "]</code>";
-      }
-
-      function copy(arr) {
-        return arr.slice();
-      }
-
-      var svgNS = "http://www.w3.org/2000/svg";
-      var nodes = [1, 2, 3, 4, 5, 6, 7, 8, 9];
-      var edges = [
-        [1, 2], [1, 3], [1, 4],
-        [2, 5], [2, 6],
-        [3, 7], [4, 8],
-        [6, 9], [7, 8]
-      ];
-      var pos = {
-        1: [300, 42],
-        2: [170, 115],
-        3: [300, 115],
-        4: [430, 115],
-        5: [100, 210],
-        6: [230, 210],
-        7: [360, 210],
-        8: [500, 210],
-        9: [230, 300]
-      };
-      var adj = {};
-      nodes.forEach(function (n) { adj[n] = []; });
-      edges.forEach(function (e) {
-        adj[e[0]].push(e[1]);
-        adj[e[1]].push(e[0]);
-      });
-      nodes.forEach(function (n) {
-        adj[n].sort(function (a, b) { return a - b; });
-      });
-
-      var dfsTraversalOrder = {};
-      (function assignDfsTraversalOrder() {
-        var seen = {};
-        var order = 0;
-        function walk(u) {
-          seen[u] = true;
-          dfsTraversalOrder[u] = ++order;
-          adj[u].forEach(function (v) {
-            if (!seen[v]) walk(v);
-          });
-        }
-        walk(1);
-      })();
-
-      function label(modeName, n) {
-        return modeName === "DFS" ? dfsTraversalOrder[n] : n;
-      }
-
-      function edgeKeys(active) {
-        if (!active) return [];
-        if (!active.length) return [];
-        if (Array.isArray(active[0])) {
-          return active.map(function (e) { return key(e[0], e[1]); });
-        }
-        return [key(active[0], active[1])];
-      }
-
-      function makeState(mode, title, desc, current, active, frontier, visited, tree) {
-        return {
-          mode: mode,
-          title: title,
-          desc: desc,
-          current: current,
-          active: edgeKeys(active),
-          frontier: copy(frontier),
-          visited: copy(visited),
-          tree: copy(tree)
-        };
-      }
-
-      function buildDFS() {
-        var states = [];
-        var visited = [];
-        var stack = [];
-        var tree = [];
-
-        function push(title, desc, current, active) {
-          states.push(makeState("DFS", title, desc, current, active, stack, visited, tree));
-        }
-
-        function dfs(u, parent) {
-          visited.push(u);
-          stack.push(u);
-          if (parent === null) {
-            push("Visit " + label("DFS", u), "Start at `" + label("DFS", u) + "` and push it onto the DFS call stack.", u, null);
-          } else {
-            var previous = states.length ? states[states.length - 1].current : null;
-            var prefix = previous === parent ? "Move" : "After completed branches are popped, move";
-            push("Visit " + label("DFS", u), prefix + " from `" + label("DFS", parent) + "` to `" + label("DFS", u) + "` and push `" + label("DFS", u) + "` onto the DFS call stack.", u, [parent, u]);
-          }
-
-          adj[u].forEach(function (v) {
-            if (!has(visited, v)) {
-              tree.push(key(u, v));
-              dfs(v, u);
-            }
-          });
-
-          stack.pop();
-        }
-
-        dfs(1, null);
-        states.push(makeState("DFS", "Finished", "The DFS call stack is empty, so the traversal is complete.", null, null, stack, visited, tree));
-        return states;
-      }
-
-      function buildBFS() {
-        var states = [];
-        var seen = [1];
-        var visited = [];
-        var queue = [1];
-        var tree = [];
-
-        function push(title, desc, current, active) {
-          states.push(makeState("BFS", title, desc, current, active, queue, visited, tree));
-        }
-
-        while (queue.length) {
-          var u = queue.shift();
-          visited.push(u);
-          var active = [];
-          var added = [];
-          adj[u].forEach(function (v) {
-            if (!has(seen, v)) {
-              seen.push(v);
-              queue.push(v);
-              tree.push(key(u, v));
-              active.push([u, v]);
-              added.push(v);
-            }
-          });
-          if (added.length) {
-            push("Visit " + label("BFS", u), "Dequeue `" + label("BFS", u) + "` and enqueue `" + added.map(function (v) { return label("BFS", v); }).join("`, `") + "`.", u, active);
-          } else {
-            push("Visit " + label("BFS", u), "Dequeue `" + label("BFS", u) + "`. No new vertex is enqueued.", u, active);
-          }
-        }
-        states.push(makeState("BFS", "Finished", "The BFS queue is empty, so the traversal is complete.", null, null, queue, visited, tree));
-        return states;
-      }
-
-      var fixedMode = "dfs";
-      var states = {
-        dfs: buildDFS(),
-        bfs: buildBFS()
-      };
-      var mode = fixedMode === "bfs" ? "bfs" : "dfs";
-      var index = 0;
-      var timer = null;
-
-      function svgEl(name, attrs) {
-        var el = document.createElementNS(svgNS, name);
-        Object.keys(attrs || {}).forEach(function (k) { el.setAttribute(k, attrs[k]); });
-        return el;
-      }
-
-      function edgeClass(state, e) {
-        if (has(state.active, key(e[0], e[1]))) return "dbv-edge dbv-edge-active";
-        if (has(state.tree, key(e[0], e[1]))) return "dbv-edge dbv-edge-tree";
-        return "dbv-edge";
-      }
-
-      function nodeClass(state, n) {
-        if (state.current === n) return "dbv-node dbv-node-current";
-        if (has(state.frontier, n)) return "dbv-node dbv-node-frontier";
-        if (has(state.visited, n)) return "dbv-node dbv-node-visited";
-        return "dbv-node";
-      }
-
-      function draw(state) {
-        var target = byRole("graph");
-        target.innerHTML = "";
-        var svg = svgEl("svg", { viewBox: "0 0 600 340", role: "img", "aria-label": state.mode + " traversal graph" });
-
-        edges.forEach(function (e) {
-          var a = pos[e[0]], b = pos[e[1]];
-          svg.appendChild(svgEl("line", {
-            x1: a[0], y1: a[1],
-            x2: b[0], y2: b[1],
-            class: edgeClass(state, e),
-            "stroke-linecap": "round"
-          }));
-        });
-
-        nodes.forEach(function (n) {
-          var p = pos[n];
-          var g = svgEl("g", { class: nodeClass(state, n) });
-          g.appendChild(svgEl("circle", { cx: p[0], cy: p[1], r: 24 }));
-          var text = svgEl("text", { x: p[0], y: p[1] });
-          text.textContent = String(label(state.mode, n));
-          g.appendChild(text);
-          svg.appendChild(g);
-        });
-
-        target.appendChild(svg);
-      }
-
-      function render() {
-        var state = states[mode][index];
-        var last = states[mode].length - 1;
-        var frontierTitle = mode === "dfs" ? "DFS call stack" : "BFS queue after this visit";
-        var frontierName = mode === "dfs" ? "Call stack" : "Queue";
-        var orderName = mode === "dfs" ? "DFS order" : "BFS order";
-
-        byRole("counter").textContent = index + " / " + last;
-        byRole("step-title").textContent = state.mode + " Step " + index + " - " + state.title;
-        byRole("step-desc").innerHTML = inlineCode(state.desc);
-        byRole("frontier-title").textContent = frontierTitle;
-        byRole("order-title").textContent = "Traversal order so far";
-        byRole("frontier-state").innerHTML = listText(frontierName, state.frontier, state);
-        byRole("visited-state").innerHTML = listText(orderName, state.visited, state);
-
-        if (fixedMode === "both") {
-          root.querySelector('[data-role="mode-dfs"]').classList.toggle("is-active", mode === "dfs");
-          root.querySelector('[data-role="mode-bfs"]').classList.toggle("is-active", mode === "bfs");
-        }
-        byRole("prev").disabled = index === 0;
-        byRole("next").disabled = index === last;
-        byRole("run").textContent = timer ? "Pause" : "Run";
-        draw(state);
-      }
-
-      function stopRun() {
-        if (timer) clearInterval(timer);
-        timer = null;
-        var button = byRole("run");
-        if (button) button.textContent = "Run";
-      }
-
-      function stepForward() {
-        if (index >= states[mode].length - 1) {
-          stopRun();
-          return false;
-        }
-        index += 1;
-        render();
-        if (index >= states[mode].length - 1) stopRun();
-        return true;
-      }
-
-      function toggleRun() {
-        if (timer) {
-          stopRun();
-          return;
-        }
-        if (index >= states[mode].length - 1) {
-          index = 0;
-          render();
-        }
-        timer = setInterval(stepForward, 760);
-        byRole("run").textContent = "Pause";
-      }
-
-      function setMode(nextMode) {
-        stopRun();
-        mode = nextMode;
-        index = 0;
-        render();
-      }
-
-      function start() {
-        if (root.dataset.initialized === "true") return;
-        root.dataset.initialized = "true";
-        if (fixedMode === "both") {
-          byRole("mode-dfs").addEventListener("click", function () { setMode("dfs"); });
-          byRole("mode-bfs").addEventListener("click", function () { setMode("bfs"); });
-        }
-        byRole("prev").addEventListener("click", function () { stopRun(); if (index > 0) { index -= 1; render(); } });
-        byRole("next").addEventListener("click", function () { stopRun(); stepForward(); });
-        byRole("run").addEventListener("click", toggleRun);
-        byRole("reset").addEventListener("click", function () { stopRun(); index = 0; render(); });
-        render();
-      }
-
-      if (document.readyState === "loading") {
-        document.addEventListener("DOMContentLoaded", start, { once: true });
-      } else {
-        start();
-      }
-    })();
-  </script>
-</div>
-
-</div>
-      
-    
-      
-      
-        <div class="post-preview__visualizer">
-
-<div id="bfs-demo" class="dbv-root">
-  <style>
-    #bfs-demo { width: 100%; max-width: 760px; margin: 1.25rem auto; border: 1px solid #d8dee8; border-radius: 8px; background: #f8fafc; color: #1f2937; overflow: hidden; }
-    #bfs-demo * { box-sizing: border-box; }
-    #bfs-demo .dbv-controls-shell { padding: 0.65rem; border-bottom: 1px solid #d8dee8; background: #eef3f8; }
-    #bfs-demo .dbv-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; margin: 0; }
-    #bfs-demo .dbv-controls button {
-      appearance: none;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 2rem;
-      border: 1px solid #b9c5d6;
-      background: #ffffff;
-      color: #1f2937;
-      padding: 0.45rem 0.65rem;
-      border-radius: 6px;
-      font: inherit;
-      font-size: 0.85rem;
-      line-height: 1;
-      cursor: pointer;
-      white-space: nowrap;
-    }
-    #bfs-demo .dbv-controls button:hover { background: #e6edf5; }
-    #bfs-demo .dbv-controls button:disabled { opacity: 0.45; cursor: not-allowed; }
-    #bfs-demo .dbv-controls button.is-active { background: #dbeafe; border-color: #2563eb; color: #1d4ed8; }
-    #bfs-demo .dbv-counter { margin-left: auto; color: #475569; font-size: 0.85rem; white-space: nowrap; }
-    #bfs-demo .dbv-graph { width: 100%; padding: 0.75rem; background: #ffffff; overflow: hidden; }
-    #bfs-demo .dbv-graph svg { display: block; width: min(100%, 620px); height: auto; margin: 0 auto; }
-    #bfs-demo .dbv-edge { stroke: #64748b; stroke-width: 2.2; }
-    #bfs-demo .dbv-edge-tree { stroke: #2563eb; stroke-width: 4; }
-    #bfs-demo .dbv-edge-active { stroke: #dc2626; stroke-width: 5; }
-    #bfs-demo .dbv-node circle { fill: #f8fafc; stroke: #475569; stroke-width: 2.5; }
-    #bfs-demo .dbv-node-visited circle { fill: #dbeafe; stroke: #2563eb; }
-    #bfs-demo .dbv-node-frontier circle { fill: #fef3c7; stroke: #d97706; }
-    #bfs-demo .dbv-node-current circle { fill: #fee2e2; stroke: #dc2626; stroke-width: 4; }
-    #bfs-demo .dbv-node text { fill: #111827; font-family: Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 700; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
-    #bfs-demo .dbv-divider { display: none; }
-    #bfs-demo .dbv-step-title { margin: 0; padding: 0.75rem 0.85rem 0; border-top: 1px solid #d8dee8; font-size: 1em; font-weight: 700; }
-    #bfs-demo .dbv-step-text { margin: 0; padding: 0.35rem 0.85rem 0.75rem; line-height: 1.65; }
-    #bfs-demo .dbv-step-text code,
-    #bfs-demo .dbv-info-line code { padding: 0.08rem 0.38rem; border-radius: 0.35rem; background: rgba(148, 163, 184, 0.14); font-family: var(--code-font-family); font-size: 0.94em; }
-    #bfs-demo .dbv-info-grid { display: grid; grid-template-columns: 1fr; gap: 0.65rem; margin: 0; padding: 0.75rem 0.85rem; border-top: 1px solid #d8dee8; background: #ffffff; }
-    #bfs-demo .dbv-info-block h4 { margin: 0 0 0.5rem 0; font-size: 1em; }
-    #bfs-demo .dbv-info-line { min-height: 1.8rem; line-height: 1.8; overflow-x: auto; overflow-y: hidden; white-space: nowrap; }
-    #bfs-demo .dbv-legend { display: grid; gap: 0.35rem; margin-top: 0.25rem; font-size: 0.9em; line-height: 1.55; }
-    #bfs-demo .dbv-legend-item { display: flex; gap: 0.55rem; align-items: center; }
-    #bfs-demo .dbv-swatch { width: 0.95rem; height: 0.95rem; border-radius: 999px; flex: 0 0 auto; border: 2px solid transparent; }
-    #bfs-demo .dbv-swatch-current { background: #fee2e2; border-color: #dc2626; }
-    #bfs-demo .dbv-swatch-frontier { background: #fef3c7; border-color: #d97706; }
-    #bfs-demo .dbv-swatch-visited { background: #dbeafe; border-color: #2563eb; }
-    #bfs-demo .dbv-swatch-normal { background: #f8fafc; border-color: #475569; }
-  </style>
-
-  <div class="dbv-controls-shell">
-    <div class="dbv-controls" role="group" aria-label="DFS and BFS visualizer controls">
-      
-      <button type="button" data-role="prev">Prev</button>
-      <button type="button" data-role="next">Step</button>
-      <button type="button" data-role="run">Run</button>
-      <button type="button" data-role="reset">Reset</button>
-      <span class="dbv-counter">Step <span data-role="counter"></span></span>
-    </div>
-  </div>
-
-  <div class="dbv-graph" data-role="graph"></div>
-  <hr class="dbv-divider">
-  <div class="dbv-step-title" data-role="step-title"></div>
-  <p class="dbv-step-text" data-role="step-desc"></p>
-
-  <div class="dbv-info-grid">
-    <div class="dbv-info-block">
-      <h4 data-role="frontier-title">Stack</h4>
-      <div class="dbv-info-line" data-role="frontier-state"></div>
-    </div>
-    <div class="dbv-info-block">
-      <h4 data-role="order-title">Traversal order</h4>
-      <div class="dbv-info-line" data-role="visited-state"></div>
-    </div>
-    <div class="dbv-info-block">
-      <h4>Legend</h4>
-      <div class="dbv-legend">
-        <div class="dbv-legend-item">
-<span class="dbv-swatch dbv-swatch-current"></span> Current vertex</div>
-        <div class="dbv-legend-item">
-<span class="dbv-swatch dbv-swatch-frontier"></span> Vertex currently in the stack or queue</div>
-        <div class="dbv-legend-item">
-<span class="dbv-swatch dbv-swatch-visited"></span> Vertex already in the traversal order</div>
-        <div class="dbv-legend-item">
-<span class="dbv-swatch dbv-swatch-normal"></span> Unvisited vertex</div>
-        <div class="dbv-legend-item">
-<span style="color:#dc2626;font-weight:700;">-</span> Traversal edge used in the current step</div>
-        <div class="dbv-legend-item">
-<span style="color:#2563eb;font-weight:700;">-</span> Tree edge of the traversal</div>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    (function () {
-      var root = document.getElementById("bfs-demo");
-      if (!root) return;
-
-      function byRole(name) {
-        return root.querySelector('[data-role="' + name + '"]');
-      }
-
-      function key(a, b) {
-        return a < b ? a + "-" + b : b + "-" + a;
-      }
-
-      function has(arr, x) {
-        return arr.indexOf(x) !== -1;
-      }
-
-      function esc(s) {
-        return String(s)
-          .replace(/&/g, "&amp;")
-          .replace(/</g, "&lt;")
-          .replace(/>/g, "&gt;");
-      }
-
-      function inlineCode(s) {
-        return esc(s).replace(/`([^`]+)`/g, "<code>$1</code>");
-      }
-
-      function listText(name, arr, state) {
-        return "<code>" + name + " = [" + arr.map(function (x) { return label(state.mode, x); }).join(", ") + "]</code>";
-      }
-
-      function copy(arr) {
-        return arr.slice();
-      }
-
-      var svgNS = "http://www.w3.org/2000/svg";
-      var nodes = [1, 2, 3, 4, 5, 6, 7, 8, 9];
-      var edges = [
-        [1, 2], [1, 3], [1, 4],
-        [2, 5], [2, 6],
-        [3, 7], [4, 8],
-        [6, 9], [7, 8]
-      ];
-      var pos = {
-        1: [300, 42],
-        2: [170, 115],
-        3: [300, 115],
-        4: [430, 115],
-        5: [100, 210],
-        6: [230, 210],
-        7: [360, 210],
-        8: [500, 210],
-        9: [230, 300]
-      };
-      var adj = {};
-      nodes.forEach(function (n) { adj[n] = []; });
-      edges.forEach(function (e) {
-        adj[e[0]].push(e[1]);
-        adj[e[1]].push(e[0]);
-      });
-      nodes.forEach(function (n) {
-        adj[n].sort(function (a, b) { return a - b; });
-      });
-
-      var dfsTraversalOrder = {};
-      (function assignDfsTraversalOrder() {
-        var seen = {};
-        var order = 0;
-        function walk(u) {
-          seen[u] = true;
-          dfsTraversalOrder[u] = ++order;
-          adj[u].forEach(function (v) {
-            if (!seen[v]) walk(v);
-          });
-        }
-        walk(1);
-      })();
-
-      function label(modeName, n) {
-        return modeName === "DFS" ? dfsTraversalOrder[n] : n;
-      }
-
-      function edgeKeys(active) {
-        if (!active) return [];
-        if (!active.length) return [];
-        if (Array.isArray(active[0])) {
-          return active.map(function (e) { return key(e[0], e[1]); });
-        }
-        return [key(active[0], active[1])];
-      }
-
-      function makeState(mode, title, desc, current, active, frontier, visited, tree) {
-        return {
-          mode: mode,
-          title: title,
-          desc: desc,
-          current: current,
-          active: edgeKeys(active),
-          frontier: copy(frontier),
-          visited: copy(visited),
-          tree: copy(tree)
-        };
-      }
-
-      function buildDFS() {
-        var states = [];
-        var visited = [];
-        var stack = [];
-        var tree = [];
-
-        function push(title, desc, current, active) {
-          states.push(makeState("DFS", title, desc, current, active, stack, visited, tree));
-        }
-
-        function dfs(u, parent) {
-          visited.push(u);
-          stack.push(u);
-          if (parent === null) {
-            push("Visit " + label("DFS", u), "Start at `" + label("DFS", u) + "` and push it onto the DFS call stack.", u, null);
-          } else {
-            var previous = states.length ? states[states.length - 1].current : null;
-            var prefix = previous === parent ? "Move" : "After completed branches are popped, move";
-            push("Visit " + label("DFS", u), prefix + " from `" + label("DFS", parent) + "` to `" + label("DFS", u) + "` and push `" + label("DFS", u) + "` onto the DFS call stack.", u, [parent, u]);
-          }
-
-          adj[u].forEach(function (v) {
-            if (!has(visited, v)) {
-              tree.push(key(u, v));
-              dfs(v, u);
-            }
-          });
-
-          stack.pop();
-        }
-
-        dfs(1, null);
-        states.push(makeState("DFS", "Finished", "The DFS call stack is empty, so the traversal is complete.", null, null, stack, visited, tree));
-        return states;
-      }
-
-      function buildBFS() {
-        var states = [];
-        var seen = [1];
-        var visited = [];
-        var queue = [1];
-        var tree = [];
-
-        function push(title, desc, current, active) {
-          states.push(makeState("BFS", title, desc, current, active, queue, visited, tree));
-        }
-
-        while (queue.length) {
-          var u = queue.shift();
-          visited.push(u);
-          var active = [];
-          var added = [];
-          adj[u].forEach(function (v) {
-            if (!has(seen, v)) {
-              seen.push(v);
-              queue.push(v);
-              tree.push(key(u, v));
-              active.push([u, v]);
-              added.push(v);
-            }
-          });
-          if (added.length) {
-            push("Visit " + label("BFS", u), "Dequeue `" + label("BFS", u) + "` and enqueue `" + added.map(function (v) { return label("BFS", v); }).join("`, `") + "`.", u, active);
-          } else {
-            push("Visit " + label("BFS", u), "Dequeue `" + label("BFS", u) + "`. No new vertex is enqueued.", u, active);
-          }
-        }
-        states.push(makeState("BFS", "Finished", "The BFS queue is empty, so the traversal is complete.", null, null, queue, visited, tree));
-        return states;
-      }
-
-      var fixedMode = "bfs";
-      var states = {
-        dfs: buildDFS(),
-        bfs: buildBFS()
-      };
-      var mode = fixedMode === "bfs" ? "bfs" : "dfs";
-      var index = 0;
-      var timer = null;
-
-      function svgEl(name, attrs) {
-        var el = document.createElementNS(svgNS, name);
-        Object.keys(attrs || {}).forEach(function (k) { el.setAttribute(k, attrs[k]); });
-        return el;
-      }
-
-      function edgeClass(state, e) {
-        if (has(state.active, key(e[0], e[1]))) return "dbv-edge dbv-edge-active";
-        if (has(state.tree, key(e[0], e[1]))) return "dbv-edge dbv-edge-tree";
-        return "dbv-edge";
-      }
-
-      function nodeClass(state, n) {
-        if (state.current === n) return "dbv-node dbv-node-current";
-        if (has(state.frontier, n)) return "dbv-node dbv-node-frontier";
-        if (has(state.visited, n)) return "dbv-node dbv-node-visited";
-        return "dbv-node";
-      }
-
-      function draw(state) {
-        var target = byRole("graph");
-        target.innerHTML = "";
-        var svg = svgEl("svg", { viewBox: "0 0 600 340", role: "img", "aria-label": state.mode + " traversal graph" });
-
-        edges.forEach(function (e) {
-          var a = pos[e[0]], b = pos[e[1]];
-          svg.appendChild(svgEl("line", {
-            x1: a[0], y1: a[1],
-            x2: b[0], y2: b[1],
-            class: edgeClass(state, e),
-            "stroke-linecap": "round"
-          }));
-        });
-
-        nodes.forEach(function (n) {
-          var p = pos[n];
-          var g = svgEl("g", { class: nodeClass(state, n) });
-          g.appendChild(svgEl("circle", { cx: p[0], cy: p[1], r: 24 }));
-          var text = svgEl("text", { x: p[0], y: p[1] });
-          text.textContent = String(label(state.mode, n));
-          g.appendChild(text);
-          svg.appendChild(g);
-        });
-
-        target.appendChild(svg);
-      }
-
-      function render() {
-        var state = states[mode][index];
-        var last = states[mode].length - 1;
-        var frontierTitle = mode === "dfs" ? "DFS call stack" : "BFS queue after this visit";
-        var frontierName = mode === "dfs" ? "Call stack" : "Queue";
-        var orderName = mode === "dfs" ? "DFS order" : "BFS order";
-
-        byRole("counter").textContent = index + " / " + last;
-        byRole("step-title").textContent = state.mode + " Step " + index + " - " + state.title;
-        byRole("step-desc").innerHTML = inlineCode(state.desc);
-        byRole("frontier-title").textContent = frontierTitle;
-        byRole("order-title").textContent = "Traversal order so far";
-        byRole("frontier-state").innerHTML = listText(frontierName, state.frontier, state);
-        byRole("visited-state").innerHTML = listText(orderName, state.visited, state);
-
-        if (fixedMode === "both") {
-          root.querySelector('[data-role="mode-dfs"]').classList.toggle("is-active", mode === "dfs");
-          root.querySelector('[data-role="mode-bfs"]').classList.toggle("is-active", mode === "bfs");
-        }
-        byRole("prev").disabled = index === 0;
-        byRole("next").disabled = index === last;
-        byRole("run").textContent = timer ? "Pause" : "Run";
-        draw(state);
-      }
-
-      function stopRun() {
-        if (timer) clearInterval(timer);
-        timer = null;
-        var button = byRole("run");
-        if (button) button.textContent = "Run";
-      }
-
-      function stepForward() {
-        if (index >= states[mode].length - 1) {
-          stopRun();
-          return false;
-        }
-        index += 1;
-        render();
-        if (index >= states[mode].length - 1) stopRun();
-        return true;
-      }
-
-      function toggleRun() {
-        if (timer) {
-          stopRun();
-          return;
-        }
-        if (index >= states[mode].length - 1) {
-          index = 0;
-          render();
-        }
-        timer = setInterval(stepForward, 760);
-        byRole("run").textContent = "Pause";
-      }
-
-      function setMode(nextMode) {
-        stopRun();
-        mode = nextMode;
-        index = 0;
-        render();
-      }
-
-      function start() {
-        if (root.dataset.initialized === "true") return;
-        root.dataset.initialized = "true";
-        if (fixedMode === "both") {
-          byRole("mode-dfs").addEventListener("click", function () { setMode("dfs"); });
-          byRole("mode-bfs").addEventListener("click", function () { setMode("bfs"); });
-        }
-        byRole("prev").addEventListener("click", function () { stopRun(); if (index > 0) { index -= 1; render(); } });
-        byRole("next").addEventListener("click", function () { stopRun(); stepForward(); });
-        byRole("run").addEventListener("click", toggleRun);
-        byRole("reset").addEventListener("click", function () { stopRun(); index = 0; render(); });
-        render();
-      }
-
-      if (document.readyState === "loading") {
-        document.addEventListener("DOMContentLoaded", start, { once: true });
-      } else {
-        start();
-      }
-    })();
-  </script>
-</div>
-
-</div>
-      
-    
-
-    
-    
-    <footer class="post-preview__footer">
-      <p class="read-more">Continue reading <a href="/computer-science/dfs-and-bfs.html" class="heading flip-title ellipsis" title="DFS &amp; BFS">DFS &amp; BFS</a>
-</p>
-    </footer>
-  
-</article>
-
-
 
 
   <h2 class="sr-only">Pagination</h2>
@@ -2623,6 +1785,8 @@ There are other algorithms such as backtracking, but these two are the most usef
       const summary = document.createElement("summary");
       summary.className = "heading";
       summary.textContent = label;
+      const chapterContent = document.createElement("div");
+      chapterContent.className = "tag-toc__chapter-content";
       const list = document.createElement("ul");
       list.className = "tag-toc__entries";
 
@@ -2635,7 +1799,8 @@ There are other algorithms such as backtracking, but these two are the most usef
         }
         list.append(item);
       }
-      details.append(summary, list);
+      chapterContent.append(list);
+      details.append(summary, chapterContent);
       return details;
     }
 
@@ -2698,6 +1863,15 @@ There are other algorithms such as backtracking, but these two are the most usef
   var root = document.documentElement;
   var frame;
   var timer;
+  var duration;
+
+  function readDuration() {
+    return parseFloat(window.getComputedStyle(root).getPropertyValue('--theme-fade-duration')) || 0;
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    duration = readDuration();
+  }, { once: true });
 
   document.addEventListener('hydejack-dark-mode-toggle', function () {
     root.classList.add('theme-fading');
@@ -2706,10 +1880,9 @@ There are other algorithms such as backtracking, but these two are the most usef
 
     /* Wait for the shared fade to start before scheduling cleanup. */
     frame = window.requestAnimationFrame(function () {
-      var duration = parseFloat(window.getComputedStyle(root).getPropertyValue('--theme-fade-duration')) || 0;
       timer = window.setTimeout(function () {
         root.classList.remove('theme-fading');
-      }, duration + 50);
+      }, (duration || readDuration()) + 50);
     });
   });
 })();
@@ -2718,40 +1891,45 @@ There are other algorithms such as backtracking, but these two are the most usef
   <!--[if gt IE 10]><!---->
 <script nomodule>!function(){var t,n=document.createElement("script");!("noModule"in n)&&"onbeforeload"in n&&(t=!1,document.addEventListener("beforeload",function(e){if(e.target===n)t=!0;else if(!e.target.hasAttribute("nomodule")||!t)return;e.preventDefault()},!0),n.type="module",n.src=".",document.head.appendChild(n),n.remove())}();
 </script>
-<script src="/assets/js/hydejack-9.1.6.js" type="module"></script>
-<script src="/assets/js/LEGACY-hydejack-9.1.6.js" nomodule defer></script>
+<script src="/assets/js/hydejack-9.1.6.js?v=1796404284" type="module"></script>
+<script src="/assets/js/LEGACY-hydejack-9.1.6.js?v=1796404284" nomodule defer></script>
 <script src="/assets/js/sidebar-folder.js"></script>
 <script src="/assets/js/clap-button.js" defer></script>
+<script src="/assets/js/horizontal-wheel.js?v=1796404284" defer></script>
 
-  <script src="/assets/js/post-search.js?v=1796327936" defer></script>
+  <script src="/assets/js/giscus-theme.js?v=1796404284" defer></script>
 
-<script src="/assets/js/katex.js"></script>
 
-  <script src="/assets/js/lightbox.js"></script>
+  <script src="/assets/js/post-search.js?v=1796404284" defer></script>
+
+
+  <script src="/assets/js/lightbox.js?v=1796404284" defer></script>
 
 
 <script type="module">
-  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
-  let config = {
-    startOnLoad: true,
-    fontFamily: "JetBrains Mono",
-    theme: "neutral"
-  };
-  mermaid.initialize(config);
-  mermaid.run({ querySelector: ".language-mermaid" });
-  document
-    .getElementById("_pushState")
-    .addEventListener("hy-push-state-after", function () {
-      mermaid.run({ querySelector: ".language-mermaid" });
+  let mermaidReady;
+
+  async function renderDiagrams() {
+    const nodes = Array.from(document.querySelectorAll("#_main .language-mermaid, #_main .mermaid"));
+    if (!nodes.length) return;
+
+    mermaidReady ??= import("https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs").then(({ default: mermaid }) => {
+      mermaid.initialize({ startOnLoad: false, fontFamily: "JetBrains Mono", theme: "neutral" });
+      return mermaid;
     });
+    try {
+      const mermaid = await mermaidReady;
+      await mermaid.run({ nodes: nodes.filter(node => node.isConnected) });
+    } catch (error) {
+      console.error("Could not render Mermaid diagrams", error);
+    }
+  }
+
+  document.getElementById("_pushState").addEventListener("hy-push-state-after", renderDiagrams);
+  renderDiagrams();
 </script>
 
 <script>
-  document
-    .getElementById("_pushState")
-    .addEventListener("hy-push-state-load", function () {
-      apply_lightbox();
-    });
   document
     .getElementById("_pushState")
     .addEventListener("hy-push-state-after", function () {

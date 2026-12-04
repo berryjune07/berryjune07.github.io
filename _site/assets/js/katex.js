@@ -1,11 +1,16 @@
+const renderedMath = new WeakSet();
+
 function render_KaTeX() {
-    renderMathInElement(document.body, {
+    const main = document.getElementById("_main");
+    if (!main || renderedMath.has(main) || typeof renderMathInElement !== "function") return;
+    renderMathInElement(main, {
         delimiters: [
             {left: '$$', right: '$$', display: true},
             {left: '$', right: '$', display: false},
             {left: '\\(', right: '\\)', display: false},
             {left: '\\[', right: '\\]', display: true}
         ],
+        ignoredClasses: ['katex'],
         throwOnError : false,
         trust: (context) => ['\\htmlId', '\\href'].includes(context.command),
         macros: {
@@ -79,6 +84,7 @@ function render_KaTeX() {
             "\\eV": "\\text{eV}"
         }
     });
+    renderedMath.add(main);
 }
 
 document.addEventListener("DOMContentLoaded", render_KaTeX);

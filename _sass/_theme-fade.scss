@@ -1,6 +1,13 @@
 @mixin theme-color-transition($properties, $normal-timing: 0s, $transitions: ()) {
+  $normal-transitions: $transitions;
+  $theme-transitions: $transitions;
   @each $property in $properties {
-    $transitions: append($transitions, $property var(--theme-fade-timing, #{$normal-timing}), comma);
+    $normal-transitions: append($normal-transitions, $property $normal-timing, comma);
+    $theme-transitions: append($theme-transitions, $property var(--theme-fade-timing), comma);
   }
-  transition: $transitions;
+  transition: $normal-transitions;
+
+  :where(.theme-fading) & {
+    transition: $theme-transitions;
+  }
 }

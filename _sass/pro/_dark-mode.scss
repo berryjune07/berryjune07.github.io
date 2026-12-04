@@ -16,11 +16,6 @@
   --inv-body-bg: #{$body-bg};
   --scrollbar-color: rgb(185, 185, 185);
   --scrollbar-bg-color: rgb(82, 82, 82);
-
-  .content {
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-  }
 }
 
 @media screen {

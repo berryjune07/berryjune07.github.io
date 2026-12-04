@@ -33,5 +33,5 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
 
 {% if site.lightbox %}
-  <link rel="stylesheet" href="/assets/css/lightbox.css">
+  <link rel="stylesheet" href="{{ '/assets/css/lightbox.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 {% endif %}
